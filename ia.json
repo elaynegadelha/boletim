@@ -1,6 +1,153 @@
 {
  "dias": [
   {
+   "date": "2026-11-30",
+   "titulo": "IA que lê contratos e processos vira negócio; atendimento e compras testam os limites dos agentes",
+   "resumo": "Os casos do fim de semana têm um padrão comum: Granto, Docato e Real Price cresceram usando IA para ler documentos longos (contratos, processos e laudos) e deixar a decisão com pessoas. Ao mesmo tempo, os agentes avançam no atendimento, mas esbarram em limites nas compras online e na exigência de revisão humana. Para empresas e escritórios, o ganho está na triagem de documentos com governança: ferramentas homologadas, custo controlado e conferência final por especialista.",
+   "negocios": [
+    {
+     "nome": "Granto Seguros",
+     "quem": "Felipe Ramos, fundador e CEO",
+     "local": "Uberaba (MG)",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/negocios/startup-capta-r-24-milhoes-para-colocar-ia-para-ler-contratos-e-agilizar-emissao-de-apolices/",
+     "negocio": "Corretora de seguro garantia para quase 8 mil empresas, a maioria pequenas e médias.",
+     "comoUsaIA": "Um agente coordena sete soluções internas; a ferramenta de subscrição usa IA para analisar documentos, contratos e processos e reduzir o trabalho manual de cotação e emissão de apólices.",
+     "numeros": "Captação de até R$ 2,4 milhões com a BR Angels a valuation de R$ 33 milhões; receita de R$ 4,3 milhões no 1º semestre de 2026 (+83%); cerca de R$ 15 milhões em prêmios (+89%); projeção de R$ 8 milhões de receita em 2026.",
+     "licao": "Analisar contratos e documentos para uma decisão padronizada é rotina de escritório. Um checklist de leitura assistida por IA, com conferência humana, encurta o atendimento a clientes que participam de licitações e contratos públicos."
+    },
+    {
+     "nome": "Docato",
+     "quem": "Vicente Barbur, CEO, e Cláudio Bernardo, sócio e CRO",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "29/11/2026",
+     "url": "https://exame.com/negocios/a-aposta-de-r-50-milhoes-em-uma-startup-para-reduzir-as-perdas-de-empresas-na-justica/",
+     "negocio": "Plataforma que prepara a defesa de empresas em processos judiciais de massa.",
+     "comoUsaIA": "Agentes captam processos nos tribunais, organizam os dados, sinalizam possíveis fraudes, buscam documentos nos sistemas do cliente e estimam a chance de êxito ou acordo, entregando uma minuta de defesa editável para o advogado.",
+     "numeros": "Receita recorrente anual de R$ 50 milhões; dobrou de tamanho em 2024 e em 2025; plano de investir mais de R$ 50 milhões em IA até 2027; no BMG, quase 2 mil relatórios por dia feitos com IA.",
+     "licao": "O ganho vem de juntar dados espalhados antes de escrever a peça. Escritórios que atendem contencioso tributário ou trabalhista podem começar organizando os documentos de origem por cliente e processo."
+    },
+    {
+     "nome": "Real Price",
+     "quem": "André Araújo, CEO",
+     "local": "Brasil (com operação na Flórida)",
+     "fonte": "Exame",
+     "data": "28/11/2026",
+     "url": "https://exame.com/negocios/quanto-vale-minha-casa-hoje-esta-empresa-tem-um-plano-de-r-48-milhoes-para-acompanhar-esse-valor/",
+     "negocio": "Avaliação de imóveis para bancos e fundos, com rede de engenheiros e arquitetos.",
+     "comoUsaIA": "Avalia automaticamente imóveis que se encaixam no modelo e usa uma ferramenta que confere laudos contra as normas técnicas, apontando problemas para revisão humana.",
+     "numeros": "R$ 48 milhões investidos no ciclo 2022–2027; mais de 15 mil profissionais cadastrados; capacidade de revisar mais de 120 mil laudos por dia; clientes como Caixa, Banco do Brasil e BNDES.",
+     "licao": "Conferir documento contra norma é tarefa repetitiva que a IA faz bem. O mesmo raciocínio serve para revisar notas fiscais e obrigações acessórias contra a regra vigente."
+    },
+    {
+     "nome": "Sysmais (SYNC TAX)",
+     "quem": "Kayo Souza, fundador",
+     "local": "Pernambuco",
+     "fonte": "Fique Sabendo PE",
+     "data": "29/11/2026",
+     "url": "https://fiquesabendope.com/startup-pernambucana-lanca-inteligencia-artificial-voltada-a-reforma-tributaria/",
+     "negocio": "Startup que lançou ferramenta de apoio a decisões sobre a reforma tributária.",
+     "comoUsaIA": "Seis agentes de IA (documental, tributário, financeiro, riscos, processos e executivo) analisam o impacto da reforma; o fundador afirma que a ferramenta não substitui a revisão de especialistas.",
+     "numeros": "A matéria não traz números de receita ou clientes; o texto tem caráter de divulgação.",
+     "licao": "A reforma abre espaço para produtos de nicho do Nordeste; escritórios podem empacotar o próprio conhecimento da transição em serviços com apoio de IA."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Para 79% dos líderes brasileiros, agentes de IA serão maioria no atendimento em até dois anos",
+     "fonte": "Exame",
+     "data": "27/11/2026",
+     "url": "https://exame.com/tecnologia/zendesk-agentes-ia-atendimento-brasil/",
+     "tema": "Empresas",
+     "resumo": "Relatório Zendesk CX Trends 2027 mostra que 79% dos líderes no Brasil esperam mais agentes de IA que atendentes humanos em dois anos e 86% querem pagar aos fornecedores por resultado verificado. Entre os consumidores, 90% querem um humano disponível quando necessário. A Centauro resolveu mais de 60% dos chamados de pós-venda sem atendente. Os dados são do próprio fornecedor.",
+     "porQueImporta": "Contratos de IA passam a ser negociados por resolução, o que exige medir custo por atendimento. Empresas precisam manter canal humano para não perder clientes."
+    },
+    {
+     "titulo": "IA pode liberar de 12% a 29% do tempo do encarregado de dados",
+     "fonte": "Exame",
+     "data": "28/11/2026",
+     "url": "https://exame.com/tecnologia/agentes-de-ia-chegam-a-protecao-de-dados-quanto-do-trabalho-humano-podem-assumir/",
+     "tema": "Trabalho",
+     "resumo": "Estudo do b/luz com o Reglab mapeou 90 tarefas do DPO e estimou 49,6% do tempo em atividades automatizáveis, com potencial maior em contratos com terceiros (82%) e direitos dos titulares (80%). São projeções por simulação.",
+     "porQueImporta": "Rotinas de LGPD de empresas e escritórios contábeis, como revisão de contratos com fornecedores, são candidatas a automação assistida."
+    },
+    {
+     "titulo": "Split payment fica para agosto de 2027 e recolhimento pelo adquirente ganha peso",
+     "fonte": "Exame",
+     "data": "27/11/2026",
+     "url": "https://exame.com/economia/adiamento-do-split-payment-coloca-recolhimento-pelo-adquirente-no-centro-da-reforma/",
+     "tema": "Fisco",
+     "resumo": "O CGIBS informou que o split payment começa em 12/08/2027. Até lá, a CBS pode ser recolhida pelo comprador (RAD), que paga ao fornecedor o valor líquido. A documentação da API do RAD saiu em 17/11, sem data para a API em produção; a integração leva de 2 a 3 meses, segundo especialistas.",
+     "porQueImporta": "O fisco da reforma funciona por API: ERP e conciliação financeira precisam estar integrados para a empresa usar o RAD em 2027."
+    },
+    {
+     "titulo": "Tributarista defende um \"Fisco algorítmico\" com IA (conteúdo de marca)",
+     "fonte": "Exame",
+     "data": "27/11/2026",
+     "url": "https://exame.com/negocios/receita-federal-faustino-junior/",
+     "tema": "Fisco",
+     "resumo": "Entrevista patrocinada com o advogado Faustino Júnior, que associa documentos fiscais eletrônicos, meios de pagamento e IA a uma fiscalização automatizada. Cita a alíquota de referência de cerca de 11,3% calculada pelo TCU e a LC 225/2026, que criou o Código de Defesa do Contribuinte. É opinião, em conteúdo de marca.",
+     "porQueImporta": "O cruzamento automático de notas e pagamentos já é realidade parcial; inconsistência de cadastro tende a virar autuação mais rápido."
+    },
+    {
+     "titulo": "NeoSpace, que o Itaú quer comprar por R$ 2,9 bilhões, vence prêmio de IA do Startup Awards",
+     "fonte": "Exame",
+     "data": "27/11/2026",
+     "url": "https://exame.com/negocios/startup-de-ia-que-o-itau-quer-comprar-por-r-29-bi-esta-entre-as-vencedoras-do-oscar-das-startups/",
+     "tema": "Mercado",
+     "resumo": "A NeoSpace, que desenvolve modelos próprios de IA para dados empresariais, venceu a categoria de IA do Startup Awards 2026, da ABStartups. A compra pelo Itaú ainda depende do Cade e do Banco Central. A Asaas, de Joinville, foi a scaleup do ano.",
+     "porQueImporta": "Bancos pagam caro por IA treinada em dados próprios; organizar a base de dados da empresa é o ativo que viabiliza esse tipo de uso."
+    },
+    {
+     "titulo": "Semana de quatro dias com IA: o que os estudos mostram (conteúdo de marca)",
+     "fonte": "Exame",
+     "data": "29/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/semana-de-quatro-dias-vira-realidade-com-ia-o-que-isso-muda-para-quem-trabalha/",
+     "tema": "Trabalho",
+     "resumo": "Texto com tag de conteúdo de marca reúne estudos: o Fed de St. Louis estimou economia média de 5,4% das horas, cerca de 2,2 horas por semana de 40 horas, para quem usa IA generativa. O piloto brasileiro da semana de quatro dias reuniu 21 empresas e cerca de 280 funcionários.",
+     "porQueImporta": "O ganho medido de tempo ainda é modesto; vale medir antes de prometer redução de jornada ou de equipe."
+    },
+    {
+     "titulo": "Na Nomad, 90% dos funcionários usam IA e há cota de tokens e revisão humana obrigatória",
+     "fonte": "Mobile Time",
+     "data": "27/11/2026",
+     "url": "https://www.mobiletime.com.br/noticias/27/11/2026/ia-nomad-funcionarios/",
+     "tema": "Empresas",
+     "resumo": "A fintech, com 500 funcionários e 3,8 milhões de clientes, usa o Claude como plataforma central, treinou toda a equipe e mantém catálogo interno com 19 plugins e 50 habilidades. Entre 30 engenheiros, quem mais usa IA entregou seis vezes mais que quem menos usa.",
+     "porQueImporta": "Homologação de ferramentas, limite de custo e revisão humana formam a governança mínima que escritórios podem copiar."
+    },
+    {
+     "titulo": "Na Black Friday, varejistas barram compras feitas por agentes de IA",
+     "fonte": "Startups",
+     "data": "27/11/2026",
+     "url": "https://startups.com.br/negocios/inteligencia-artificial/na-black-friday-dos-agentes-ia-e-barrada-nas-lojas-e-frustra-clientes/",
+     "tema": "Mercado",
+     "resumo": "Walmart e Sephora abriram seus sites a agentes de compra, enquanto Amazon, eBay e Kohl's limitam ou bloqueiam. Segundo a Bain, agentes respondem por 0,4% das transações do e-commerce global, e estudo da Visa com 22 modelos apontou falha em cerca de 43% das tarefas de compra.",
+     "porQueImporta": "A responsabilidade por compras feitas por agentes ainda não tem regra; empresas devem limitar o que um agente pode pagar em seu nome."
+    },
+    {
+     "titulo": "Claude ganha barra lateral no Google Docs, Planilhas e Apresentações para planos pagos",
+     "fonte": "Canaltech",
+     "data": "28/11/2026",
+     "url": "https://canaltech.com.br/inteligencia-artificial/como-funciona-claude-docs-slides-prompts-para-aprender/",
+     "tema": "Ferramentas",
+     "resumo": "A integração lê e edita textos, tabelas e slides, com modo que pede confirmação antes de editar e registro no histórico de versões. Está nos planos Pro, Max, Team e Enterprise; no Enterprise há API de conformidade e chaves de criptografia do cliente. A matéria não informa a data de lançamento.",
+     "porQueImporta": "Planilhas de apuração e conferência podem ser revisadas com IA dentro do próprio arquivo, mantendo histórico das alterações."
+    },
+    {
+     "titulo": "ChatGPT no Android pode ganhar ligações, SMS e leitura de tela",
+     "fonte": "Canaltech",
+     "data": "27/11/2026",
+     "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-quer-tomar-vaga-do-gemini-no-android-fazendo-ligacoes-e-lendo-a-tela/",
+     "tema": "Ferramentas",
+     "resumo": "O código da versão 1.2026.328 do app traz recursos para fazer chamadas, ler e enviar SMS, acessar contatos e interpretar a tela. A OpenAI não anunciou oficialmente.",
+     "porQueImporta": "Assistentes com acesso a contatos e mensagens exigem política clara em celulares corporativos que guardam dados de clientes."
+    }
+   ]
+  },
+  {
    "date": "2026-11-27",
    "titulo": "IA vira produto que se cria sozinho e agente que faz Pix; licitação e crédito viram negócio",
    "resumo": "A IA avança do texto para a ação: o Claude passa a criar programas para o computador e o PicPay prepara agente que faz pagamentos por voz. Startups brasileiras crescem automatizando leitura de editais e análise de risco, enquanto o Congresso discute agentes e cibersegurança sem prazo para o marco legal. Para empresas e escritórios, o ganho vem com uma exigência: saber quem autoriza o que o agente faz e com que dados.",

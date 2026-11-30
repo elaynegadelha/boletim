@@ -1,0 +1,887 @@
+{
+ "date": "2026-11-30",
+ "titulo": "Receita abre consulta da IN de dividendos; STF limita multa por distribuir lucros com débito",
+ "periodo": "De sexta-feira, 27/11, até a manhã de segunda-feira, 30/11/2026, incluindo o fim de semana. Sem feriado no intervalo.",
+ "tags": [
+  "Dividendos",
+  "Altas rendas",
+  "CBS",
+  "Split payment",
+  "STF",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "Dezembro é o mês de decidir a distribuição de lucros de 2026 já com a Lei nº 15.270/2025 em vigor: acima de R$ 50 mil por mês, por empresa e por sócio, há retenção de 10% sobre o total pago, e a tributação mínima de quem recebe mais de R$ 600 mil no ano será apurada na declaração de 2027. A regulamentação ainda está em consulta pública até 9/12. Antes de aprovar dividendos, conferir também a situação fiscal: pelo acórdão da ADI 5161, a multa por distribuir lucros com débito federal exige débito inscrito em dívida ativa, exigível e sem garantia.",
+ "destaques": [
+  "Receita abre consulta pública, até 9/12, da IN que regulamenta a tributação mínima das altas rendas e o IR de 10% sobre dividendos (Lei nº 15.270/2025).",
+  "STF divulga acórdão da ADI 5161: multa por distribuir lucros com débito federal só se o débito estiver inscrito, exigível e sem garantia.",
+  "CBS: Senado tem até 15/12 para fixar a alíquota de referência; estimativas vão de 11,3% (TCU) a 12,5% (relatório); ADI 8053 segue sem decisão.",
+  "Receita e CGIBS esclarecem que condomínio só emite nota de IBS/CBS se optar pelo regime regular ou se as cotas ficarem abaixo de 80% da receita.",
+  "IA e dados: split payment fica para 12/08/2027 e a API do RAD vira o caminho da CBS; Granto e Docato crescem com IA que lê contratos e processos."
+ ],
+ "conexao": {
+  "texto": "A consulta pública da IN de dividendos e o acórdão da ADI 5161 tratam do mesmo ato: a decisão de distribuir lucros. Um define quanto o sócio paga de IR a partir de 2026; o outro, quando a empresa é multada por distribuir com débito federal. Para dezembro, a aprovação de dividendos passa a exigir duas conferências antes da assembleia: a situação fiscal da empresa (dívida ativa, suspensão, garantia) e o valor mensal por sócio frente ao limite de R$ 50 mil.",
+  "liga": [
+   "Consulta pública da IN da Lei nº 15.270/2025",
+   "Acórdão da ADI 5161 (multa por distribuição de lucros)",
+   "Lei nº 15.270/2025, arts. 6º-A e 16-A da Lei 9.250/1995"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza ou da Assembleia Legislativa no período. Em entrevista ao O POVO (28/11), o secretário da Fazenda, Fabrízio Gomes, informou que a arrecadação de ICMS do Ceará subiu 13,3% no 3º trimestre (de R$ 5,55 bilhões para R$ 6,29 bilhões), que a Sefaz-CE prepara cinco estudos para pleitear recursos do Fundo Nacional de Desenvolvimento Regional (calçados, energia, tecnologia e agronegócio) e defendeu alíquota de referência da CBS abaixo de 11,3%. O fundo é o que substituirá a guerra fiscal do ICMS como instrumento de atração de empresas: os repasses da União começam em 2029. Das novidades nacionais, o efeito local mais direto é sobre sócios de empresas cearenses que recebem mais de R$ 50 mil por mês em dividendos e sobre condomínios comerciais de Fortaleza com lojas, antenas ou painéis alugados. A partir de amanhã, 1º/12, vale a IN SEFAZ nº 114/2026: inventários e partilhas extrajudiciais sem ITCD prévio são comunicados pelo cartório à Sefaz-CE em até 5 dias.",
+  "olho": "Hoje, 30/11, terminam o cadastro no Nota Fortaleza (desconto extra no IPTU 2027) e o acúmulo de pontos do Sua Nota Tem Valor (desconto no IPVA 2027). O Refis 2026 do Ceará exige pagamento da cota única ou da 1ª parcela até 30/12."
+ },
+ "normaExplicada": {
+  "norma": "Lei nº 15.270, de 26/11/2025, publicada no DOU de 27/11/2025 (Seção 1, p. 3) — tributação mínima das altas rendas e IR sobre lucros e dividendos",
+  "ementa": "Altera a Lei nº 9.250/1995 e a Lei nº 9.249/1995 para reduzir o IR de quem ganha menos e instituir a tributação mínima do IRPF das altas rendas e a retenção sobre lucros e dividendos.",
+  "pontos": [
+   "Art. 2º (art. 6º-A da Lei 9.250/1995): desde janeiro de 2026, lucros e dividendos pagos por uma mesma pessoa jurídica a uma mesma pessoa física residente acima de R$ 50.000 no mês sofrem retenção de IR de 10% sobre o total pago, sem deduções.",
+   "Art. 2º (art. 6º-A, § 3º): ficam fora da retenção os lucros apurados até 2025 cuja distribuição tenha sido aprovada até 31/12/2025 e que sejam pagos nos termos do ato de aprovação.",
+   "Art. 2º (art. 16-A): a partir do ano-calendário 2026 (declaração de 2027), quem recebe mais de R$ 600.000 no ano se sujeita à tributação mínima do IRPF, com alíquota que sobe de 0% a 10% e chega a 10% a partir de R$ 1.200.000; o IR retido sobre dividendos é deduzido.",
+   "Art. 2º (art. 16-B): redutor quando a soma da tributação efetiva da empresa e da pessoa física ultrapassa as alíquotas nominais de IRPJ e CSLL: 34% na regra geral, 40% para seguradoras e entidades financeiras listadas e 45% para bancos.",
+   "Art. 3º (art. 10, § 4º, da Lei 9.249/1995): lucros remetidos ao exterior ficam sujeitos a IR na fonte de 10%; o art. 10-A prevê crédito ao beneficiário no exterior, a ser regulamentado.",
+   "Art. 8º: vigência na publicação, com efeitos a partir de 1º/1/2026."
+  ],
+  "literal": "Art. 8º \"Esta Lei entra em vigor na data de sua publicação e produzirá efeitos a partir de 1º de janeiro de 2026.\" Art. 16-A, § 2º, II, da Lei 9.250/1995 (fórmula da alíquota entre R$ 600 mil e R$ 1,2 milhão): \"Alíquota % = (REND/60.000) - 10\".",
+  "oQueDiz": "A lei cria duas camadas de IR para lucros e dividendos de pessoas físicas residentes. Na fonte, mensalmente: acima de R$ 50 mil pagos pela mesma empresa ao mesmo sócio no mês, retém-se 10% sobre o total. No ajuste anual: quem soma mais de R$ 600 mil de rendimentos no ano paga um IR mínimo, de até 10%, descontado o que já pagou, o IR retido sobre dividendos e um redutor que impede que empresa e sócio, somados, paguem mais que 34% (regra geral). A minuta de IN em consulta pública até 9/12/2026 detalha esses cálculos.",
+  "porQue": "A lei compensa a ampliação da faixa de isenção do IR para rendas mais baixas com a tributação de quem recebe muito em dividendos, até então isentos. O redutor evita que lucros já tributados na empresa a alíquotas altas sejam tributados de novo além do limite nominal de IRPJ e CSLL.",
+  "datas": [
+   {
+    "data": "27/11/2025",
+    "quem": "Publicação da Lei nº 15.270/2025 no DOU"
+   },
+   {
+    "data": "31/12/2025",
+    "quem": "Limite para aprovar a distribuição de lucros apurados até 2025 fora da retenção"
+   },
+   {
+    "data": "1º/1/2026",
+    "quem": "Início dos efeitos: retenção mensal de 10% sobre dividendos acima de R$ 50 mil"
+   },
+   {
+    "data": "27/11 a 9/12/2026",
+    "quem": "Consulta pública da minuta de IN da Receita"
+   },
+   {
+    "data": "2027",
+    "quem": "Primeira Declaração de Ajuste Anual com tributação mínima (ano-calendário 2026)"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: sócia de clínica em Fortaleza (números ilustrativos)",
+   "passos": [
+    "A Clínica Meireles Ltda. (fictícia) paga à sócia Ana R$ 80.000 de dividendos por mês em 2026, totalizando R$ 960.000 no ano, sem outros rendimentos.",
+    "Na fonte: como R$ 80.000 passa de R$ 50.000 no mês, a clínica retém 10% sobre o total, R$ 8.000 por mês, ou R$ 96.000 no ano.",
+    "No ajuste de 2027: alíquota mínima = (960.000 / 60.000) − 10 = 6%, ou seja, IR mínimo de R$ 57.600, antes do redutor.",
+    "Do IR mínimo deduz-se o IR retido (R$ 96.000): o valor retido supera o mínimo, e a diferença é tratada no ajuste anual, conforme a regulamentação.",
+    "Efeito de caixa: R$ 96.000 saem ao longo de 2026, e a recuperação do excesso só ocorre depois da declaração de 2027. Distribuições menores e regulares, até R$ 50 mil por mês, evitam a retenção mensal, mas não a tributação mínima anual."
+   ]
+  },
+  "oQueFazer": [
+   "Levantar, por sócio e por empresa, os dividendos pagos em 2026 e projetar o IR mínimo da declaração de 2027.",
+   "Planejar a distribuição de dezembro sabendo que o limite de R$ 50 mil é por mês, por empresa e por sócio.",
+   "Conferir a situação fiscal antes de aprovar dividendos (débitos inscritos, suspensos ou garantidos), à luz da ADI 5161.",
+   "Ler a minuta em consulta pública e enviar dúvidas práticas à Receita até 9/12/2026.",
+   "Guardar as demonstrações financeiras: o redutor depende delas (art. 16-B, § 4º)."
+  ],
+  "cuidado": "A minuta de IN ainda pode mudar; não tratar como regra definitiva os detalhes do redutor e do crédito a beneficiários no exterior. Os lucros de 2025 com distribuição aprovada até 31/12/2025 seguem fora da retenção apenas se pagos nos termos do ato de aprovação.",
+  "fonte": "Lei nº 15.270/2025 — publicação original (Câmara dos Deputados, Legislação Informatizada)",
+  "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html"
+ },
+ "cadeia": {
+  "titulo": "Da Lei 15.270 até a decisão de distribuir lucros",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A Lei 15.270 retém 10% de dividendos acima de R$ 50 mil por mês e cria IR mínimo anual acima de R$ 600 mil."
+   },
+   {
+    "etapa": "Processo",
+    "texto": "A empresa passa a controlar pagamentos por sócio e por mês e a reter o IR no ato do pagamento."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "Folha de sócios, atas de distribuição e situação fiscal da empresa precisam estar consolidadas por CPF."
+   },
+   {
+    "etapa": "Crédito",
+    "texto": "O IR retido vira crédito do sócio no ajuste anual, com redutor que depende da tributação da empresa."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "A retenção antecipa saída de caixa em 2026; o excesso só volta depois da declaração de 2027."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Definir valor, mês e forma da distribuição de dezembro com a simulação de IR por sócio em mãos."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Dividendos acima de R$ 50 mil por sócio no mês",
+  "texto": "A retenção de 10% depende de três chaves: empresa pagadora, CPF do sócio e mês do pagamento. A conferência mostra quais pagamentos de 2026 ultrapassaram o limite e se o IR foi retido.",
+  "checklist": [
+   "Os pagamentos de dividendos de 2026 estão registrados por CPF e por data de pagamento, não só por ata?",
+   "Algum sócio recebeu mais de R$ 50 mil no mesmo mês da mesma empresa sem retenção de 10%?",
+   "A distribuição planejada para dezembro foi simulada contra o limite mensal?",
+   "A empresa tem débito federal inscrito em dívida ativa, exigível e sem garantia?",
+   "Os sócios com mais de R$ 600 mil no ano já têm projeção do IR mínimo de 2027?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Dividendos por sócio e mês acima de R$ 50 mil em 2026\n-- Tabela fictícia: dividendos(cnpj_pagador, cpf_socio, dt_pagamento, valor, ir_retido)\nSELECT cnpj_pagador,\n       cpf_socio,\n       EXTRACT(MONTH FROM dt_pagamento) AS mes,\n       SUM(valor) AS total_mes,\n       SUM(ir_retido) AS ir_retido,\n       ROUND(SUM(valor) * 0.10, 2) AS ir_esperado\nFROM dividendos\nWHERE dt_pagamento BETWEEN DATE '2026-01-01' AND DATE '2026-12-31'\nGROUP BY cnpj_pagador, cpf_socio, EXTRACT(MONTH FROM dt_pagamento)\nHAVING SUM(valor) > 50000\nORDER BY total_mes DESC;",
+  "ferramenta": "Consulta pública da Receita sobre altas rendas e dividendos",
+  "ferramentaUrl": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/participacao-social/audiencias-e-consultas-publicas/2026/consulta-publica-sobre-tributacao-minima-das-altas-rendas-e-tributacao-de-lucros-e-dividendos"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Receita abre consulta pública da IN que regulamenta a tributação mínima das altas rendas e o IR sobre dividendos",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "Em 27/11/2026 a Receita Federal colocou em consulta pública a minuta de instrução normativa que regulamenta a Lei nº 15.270, de 26/11/2025, publicada no DOU de 27/11/2025. A minuta trata de cinco eixos: apuração da tributação mínima na Declaração de Ajuste Anual, redutor para residentes, retenção na fonte sobre lucros e dividendos de residentes, tributação de beneficiários no exterior e crédito para esses beneficiários. As contribuições vão até 9/12/2026. A minuta ainda não tem número e pode mudar antes da publicação.",
+     "pontos": [
+      "Art. 2º (art. 6º-A da Lei 9.250/1995): desde janeiro de 2026, lucros e dividendos pagos por uma mesma pessoa jurídica a uma mesma pessoa física residente acima de R$ 50.000 no mês sofrem retenção de IR de 10% sobre o total pago, sem deduções.",
+      "Art. 2º (art. 6º-A, § 3º): ficam fora da retenção os lucros apurados até 2025 cuja distribuição tenha sido aprovada até 31/12/2025 e que sejam pagos nos termos do ato de aprovação.",
+      "Art. 2º (art. 16-A): a partir do ano-calendário 2026 (declaração de 2027), quem recebe mais de R$ 600.000 no ano se sujeita à tributação mínima do IRPF, com alíquota que sobe de 0% a 10% e chega a 10% a partir de R$ 1.200.000; o IR retido sobre dividendos é deduzido.",
+      "Art. 2º (art. 16-B): redutor quando a soma da tributação efetiva da empresa e da pessoa física ultrapassa as alíquotas nominais de IRPJ e CSLL: 34% na regra geral, 40% para seguradoras e entidades financeiras listadas e 45% para bancos.",
+      "Art. 3º (art. 10, § 4º, da Lei 9.249/1995): lucros remetidos ao exterior ficam sujeitos a IR na fonte de 10%; o art. 10-A prevê crédito ao beneficiário no exterior, a ser regulamentado.",
+      "Art. 8º: vigência na publicação, com efeitos a partir de 1º/1/2026."
+     ],
+     "literal": "Lei nº 15.270/2025, art. 6º-A, § 1º, da Lei nº 9.250/1995: \"São vedadas quaisquer deduções da base de cálculo.\"",
+     "impacto": "A primeira declaração com tributação mínima é a de 2027 (ano-calendário 2026). A IN definirá como calcular o redutor e a retenção, o que muda o valor final de IR de sócios que recebem mais de R$ 600 mil por ano. Empresas e escritórios ainda podem levar dúvidas práticas à Receita até 9/12.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "27/11/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+      },
+      {
+       "nome": "Receita Federal — página da consulta pública",
+       "data": "27/11/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/participacao-social/audiencias-e-consultas-publicas/2026/consulta-publica-sobre-tributacao-minima-das-altas-rendas-e-tributacao-de-lucros-e-dividendos"
+      },
+      {
+       "nome": "Lei nº 15.270/2025 (Câmara dos Deputados, publicação original)",
+       "data": "27/11/2025",
+       "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita e CGIBS esclarecem quando o condomínio emite documento fiscal de IBS e CBS",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Comunicado conjunto de 27/11/2026: em regra, o condomínio edilício não é contribuinte de IBS e CBS, e as cotas condominiais que custeiam despesas comuns não são operação tributada. A obrigação surge em duas hipóteses do art. 26, § 2º, da LC nº 214/2025: opção pelo regime regular ou taxas dos condôminos abaixo de 80% da receita total. Nesses casos, a emissão usa a NFS-e de padrão nacional, ainda em adaptação.",
+     "pontos": [
+      "LC 214/2025, art. 26, caput: condomínio edilício está entre as entidades que, em regra, não são contribuintes de IBS e CBS.",
+      "Art. 26, § 2º, I: o condomínio passa a contribuinte se optar pelo regime regular.",
+      "Art. 26, § 2º, II: também passa a contribuinte quando as taxas cobradas dos condôminos ficam abaixo de 80% da receita total (aluguel de lojas, antenas e publicidade pesam contra).",
+      "Comunicado de 27/11: emissão pela NFS-e de padrão nacional, ainda em adaptação."
+     ],
+     "literal": "",
+     "impacto": "Síndicos e administradoras precisam medir, mês a mês, o peso das receitas não condominiais. Condomínio com shopping no térreo, antenas ou painéis pode cruzar a linha de 80% e passar a emitir nota em 2027.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "27/11/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem instrução normativa, portaria ou ato conjunto novo no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Entre 27/11 e a manhã de 30/11 não houve IN, portaria normativa, ato conjunto RFB/CGIBS ou resolução do CGSN novos. O DOU de 27/11 trouxe uma solução de consulta vinculada à SC Cosit nº 264/2023 (imposto de renda), de efeito restrito, e a Portaria MF nº 3.522, que prorroga por 30 dias a subvenção ao diesel, sem efeito tributário. A lista de atos conjuntos RFB/CGIBS segue no nº 6 no portal da reforma, embora o portal da NFS-e cite o Ato Conjunto nº 7.",
+     "literal": "",
+     "impacto": "Sem regra nova da Receita para aplicar nesta semana; o foco fica nas consultas públicas e nos prazos de dezembro.",
+     "fontes": [
+      {
+       "nome": "Receita Federal — notícias",
+       "data": "30/11/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+      },
+      {
+       "nome": "Receita Federal — reforma tributária do consumo",
+       "data": "30/11/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Alíquota de referência da CBS: Senado tem até 15/12; estimativas vão de 11,3% a 12,5%",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "A Instituição Fiscal Independente (IFI) do Senado publicou em 27/11 nota técnica com cenários para a alíquota de referência da CBS: sem benefícios fiscais, a alíquota poderia ficar abaixo dos 11,3% calculados pelo TCU. Segundo o Mix Vale (27/11), o CGIBS apresentou à CAE uma conta de cerca de 12,3% sem a premissa de queda da sonegação, e o relatório no Senado propõe 12,5%. A resolução precisa ser votada até 15/12/2026; sem ela, vale provisoriamente o cálculo do TCU. Os números do CGIBS vêm de fonte secundária.",
+     "literal": "",
+     "impacto": "Cada ponto percentual na alíquota muda preço, margem e crédito de todo contrato de 2027. Tabelas de preço precisam de simulação em pelo menos dois cenários (11,3% e 12,5%) até a votação.",
+     "fontes": [
+      {
+       "nome": "Agência Senado",
+       "data": "27/11/2026",
+       "url": "https://www12.senado.leg.br/noticias/audios/2026/11/ifi-analisa-cenarios-para-aliquota-da-cbs-e-impacto-de-isencoes-fiscais-no-tributo"
+      },
+      {
+       "nome": "Mix Vale",
+       "data": "27/11/2026",
+       "url": "https://www.mixvale.com.br/2026/11/27/cbs-pode-chegar-a-123-sem-premissa-de-reducao-da-sonegacao/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF: multa por distribuir lucros com débito federal exige débito inscrito, exigível e sem garantia (ADI 5161)",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Divulgado em 27/11 o acórdão da ADI 5161, julgada em 30/09/2026. O STF deu interpretação conforme ao art. 32 da Lei 4.357/1964 e, por arrastamento, ao art. 52 da Lei 8.212/1991: a multa sobre empresa que distribui lucros estando em débito com a União só cabe se o débito estiver inscrito em dívida ativa, com exigibilidade não suspensa e sem garantia. Provisão contábil sozinha não basta, e foi afastado o art. 263, § 2º, da IN RFB 2.110/2022. A informação vem do Atlas Público e deve ser conferida no portal do STF.",
+     "literal": "",
+     "impacto": "Empresas com débito em discussão administrativa, parcelado ou garantido ganham segurança para distribuir lucros em dezembro, antes da regra dos R$ 50 mil por mês. Quem tem débito inscrito e sem garantia continua exposto à multa.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "28/11/2026",
+       "url": "https://atlaspublico.com.br/stf/noticias/stf-condiciona-multa-por-distribuicao-de-lucros-por-105767"
+      }
+     ]
+    },
+    {
+     "titulo": "STF: ação das confederações contra a CBS em 2027 está com o ministro Dias Toffoli, sem decisão",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "O STF noticiou em 27/11 a ADI 8053, de CNA, CNC e CNT. A ação pede liminar para manter as regras de 2026 até 90 dias depois do último ato de regulamentação e da resolução do Senado sobre a alíquota da CBS, anterioridade anual para o IBS, 30 dias para MF, RFB e CGIBS sanarem omissões e, de forma subsidiária, 2027 como ano de conformidade sem multas acessórias. Até a manhã de 30/11 não havia decisão.",
+     "literal": "",
+     "impacto": "Nada muda sem decisão: a CBS continua prevista para 1º/1/2027 pela LC 214/2025. O pedido subsidiário, se acolhido, afetaria multas por obrigações acessórias, não o tributo.",
+     "fontes": [
+      {
+       "nome": "STF — Notícias",
+       "data": "27/11/2026",
+       "url": "https://noticias.stf.jus.br/postsnoticias/confederacoes-pedem-ao-stf-adiamento-de-nova-etapa-da-reforma-tributaria/"
+      }
+     ]
+    },
+    {
+     "titulo": "CARF admite crédito de PIS/Cofins sobre IPTU e condomínio pagos pelo locatário",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A 1ª Turma Ordinária da 4ª Câmara da 3ª Seção do CARF, por unanimidade (processo 10314.720390/2020-18), reconheceu crédito de PIS/Cofins sobre IPTU e condomínio de lojas alugadas, por integrarem o custo do aluguel, e sobre equipamentos de projeção e som. Há divergência: a CSRF decidiu em sentido contrário em 2024 (processo 19515.720828/2018-43).",
+     "literal": "",
+     "impacto": "Varejistas e serviços em lojas alugadas podem rever créditos dos últimos cinco anos, com risco por causa da divergência na CSRF. Para IBS e CBS, o tema passa a ser regido pelo art. 255, § 2º, da LC 214/2025.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "27/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81236/carf-reconhece-direito-a-creditos-de-pis-cofins-sobre-iptu-e-condominio/"
+      }
+     ]
+    },
+    {
+     "titulo": "CARF admite deduzir do IRPJ e da CSLL a PLR paga a diretores empregados",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A 1ª Turma Ordinária da 1ª Câmara da 1ª Seção do CARF, por maioria, aceitou a dedução da PLR paga a diretores com vínculo celetista. Em outubro de 2026, outra turma decidiu em sentido oposto (processo 16327.720413/2014-75), o que mantém a divergência.",
+     "literal": "",
+     "impacto": "Empresas do lucro real que pagam PLR a diretores empregados têm um precedente favorável, mas a dedução ainda depende de documentação do vínculo e do acordo de PLR, e o tema pode chegar à CSRF.",
+     "fontes": [
+      {
+       "nome": "JOTA",
+       "data": "27/11/2026",
+       "url": "https://www.jota.info/tributos/carf-permite-dedutibilidade-de-plr-paga-a-diretores-celetistas"
+      }
+     ]
+    },
+    {
+     "titulo": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Instalado em 26/11 com base na IN STJ/GP nº 59/2026, o observatório tem caráter consultivo e acompanhará litígios de IBS, CBS e IS e conflitos federativos. A próxima reunião está marcada para 17/12.",
+     "literal": "",
+     "impacto": "Sinal de que o STJ prepara a gestão de teses repetitivas da reforma; não altera obrigações das empresas.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "27/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81226/stj-cria-observatorio-para-monitorar-disputas-da-reforma/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem NBC, pronunciamento CPC ou resolução CVM nova entre 27/11 e 30/11. Lembrete prático: a anuidade 2027 do CFC (Resolução CFC nº 1.807/2026) dá 5% de desconto a quem aderir ao Diploma Eletrônico (D-e) até 04/12/2026.",
+     "literal": "",
+     "impacto": "Contadores e organizações contábeis podem reduzir a anuidade aderindo ao D-e nesta semana.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "28/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81163/anuidade-2027-do-cfc-veja-como-garantir-descontos/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Tax Prático: sem atos federais novos listados no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "A Tax Prático não listou atos federais novos em 27/11 nem na manhã de 30/11; os destaques foram a live do novo PGDAS, já tratada na edição de 26/11, e regras do Pix definidas pelo Banco Central.",
+     "literal": "",
+     "impacto": "Confirma a semana sem regra federal nova a aplicar.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "30/11/2026",
+       "url": "https://taxpratico.com.br/"
+      }
+     ]
+    },
+    {
+     "titulo": "Marketplaces passam a responder pelo IBS e pela CBS de vendedores irregulares em 2027",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "A Exame (29/11) detalha a responsabilidade solidária das plataformas prevista na LC 214/2025: a plataforma responde quando não envia os dados ao fisco ou quando o vendedor não emite NF-e, com 30 dias para regularizar. Quem usar o split payment e enviar os dados fica livre da responsabilidade. A Câmara-e.net propõe consultas automáticas à situação cadastral dos vendedores.",
+     "literal": "",
+     "impacto": "Vendedores de marketplace sem nota ou com cadastro irregular tendem a ser bloqueados ou retidos pelas plataformas em 2027. Clientes que vendem por Shopee, Mercado Livre e similares precisam emitir NF-e em todas as vendas.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "29/11/2026",
+       "url": "https://exame.com/economia/com-a-reforma-marketplaces-passam-a-responder-pelo-imposto-de-vendedores-irregulares/"
+      }
+     ]
+    },
+    {
+     "titulo": "LC 239/2026: limite a compensações pode chegar a IRPJ e CSLL em 2027",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Análise do Portal Contábeis (28/11) sobre a LC nº 239, de 24/11/2026, publicada no DOU (edição extra) de 24/11/2026: saldos de PIS/Cofins continuam podendo abater a CBS, mas não há a mesma garantia para compensações com IRPJ e CSLL, cujos percentuais dependem de regulamento. Tributaristas apontam risco de questionamento judicial.",
+     "pontos": [
+      "LC 200/2023, arts. 6º-C a 6º-F (incluídos pela LC 239): autorizam o Executivo a limitar empenho e a reduzir a compensação de débitos com créditos de tributos federais, exceto PIS/Cofins contra CBS.",
+      "Art. 4º: altera a LC 224/2025; benefícios fiscais passam a ser considerados em 80% de sua efetividade, com acréscimo de 20% nos regimes de presunção, como o lucro presumido acima de R$ 5 milhões por ano.",
+      "Art. 13: autoriza subvenção ao diesel de até R$ 10,5 bilhões, deduzida da meta fiscal.",
+      "Art. 15: vigência na publicação; o art. 4º produz efeitos após a noventena ou em 1º/1/2027, conforme o tributo."
+     ],
+     "literal": "",
+     "impacto": "Empresas com créditos de PIS/Cofins, saldo negativo ou PER/DCOMP em andamento devem priorizar compensações ainda em 2026 e acompanhar o decreto que fixará os limites.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "28/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81220/creditos-tributarios-nova-lei-pode-limitar-compensacoes-em-2027/"
+      },
+      {
+       "nome": "Tax Prático (texto da LC 239)",
+       "data": "24/11/2026",
+       "url": "https://taxpratico.com.br/detalhes-artigo/lei-complementar-no-239-de-24-de-novembro-de-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: split payment só em agosto de 2027; API do RAD vira o caminho da CBS até lá",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "Segundo a Exame (27/11), o CGIBS informou que o split payment começa em 12/08/2027. Até lá, a CBS pode ser recolhida pelo adquirente (RAD): o comprador recolhe o tributo e paga ao fornecedor o valor líquido. A documentação técnica da API do RAD saiu em 17/11, só para a CBS, e a API em produção não tem data. Especialistas estimam de 2 a 3 meses para integrar o RAD ao ERP.",
+     "literal": "",
+     "impacto": "Empresas compradoras do regime regular que quiserem usar o RAD em janeiro precisam contratar a integração agora. Fornecedores devem prever receber valor líquido de alguns clientes e ajustar a conciliação de recebíveis.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "27/11/2026",
+       "url": "https://exame.com/economia/adiamento-do-split-payment-coloca-recolhimento-pelo-adquirente-no-centro-da-reforma/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA em empresas: na Nomad, 90% dos 500 funcionários usam IA e 90% do código sai com apoio de IA",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A fintech adotou o Claude como plataforma central, treinou todos os funcionários e mantém um catálogo interno com 19 plugins e 50 habilidades, homologação formal de ferramentas, cota de tokens e revisão humana obrigatória. Entre 30 engenheiros analisados, quem mais usa IA entregou seis vezes mais que quem menos usa.",
+     "literal": "",
+     "impacto": "Mostra a governança mínima para usar IA com dados sensíveis: ferramentas homologadas, limite de custo e revisão humana. É o mesmo desenho que um escritório contábil pode adotar.",
+     "fontes": [
+      {
+       "nome": "Mobile Time",
+       "data": "27/11/2026",
+       "url": "https://www.mobiletime.com.br/noticias/27/11/2026/ia-nomad-funcionarios/"
+      }
+     ]
+    },
+    {
+     "titulo": "Caso real: Granto Seguros capta até R$ 2,4 milhões para IA que lê contratos e emite seguro garantia",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A corretora de Uberaba (MG), que atende quase 8 mil empresas, usa agentes de IA para analisar documentos, contratos e processos na cotação e emissão de apólices. A receita do 1º semestre de 2026 foi de R$ 4,3 milhões (+83%), e a captação com a BR Angels foi feita a valuation de R$ 33 milhões.",
+     "literal": "",
+     "impacto": "Leitura de contrato com IA já é produto vendável para PMEs; escritórios que analisam documentos de licitação e garantias podem aplicar a mesma triagem.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "30/11/2026",
+       "url": "https://exame.com/negocios/startup-capta-r-24-milhoes-para-colocar-ia-para-ler-contratos-e-agilizar-emissao-de-apolices/"
+      }
+     ]
+    },
+    {
+     "titulo": "Caso real: Docato chega a R$ 50 milhões de receita recorrente com agentes que preparam a defesa judicial de empresas",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Os agentes captam processos nos tribunais, organizam os dados, apontam possíveis fraudes e buscam documentos nos sistemas do cliente, entregando minuta de defesa editável. A empresa dobrou de tamanho em 2024 e em 2025 e planeja investir mais de R$ 50 milhões em IA até 2027.",
+     "literal": "",
+     "impacto": "Contencioso de massa (inclusive tributário e trabalhista) é o primeiro alvo da automação; quem gera os dados de origem organizados ganha velocidade na defesa.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "29/11/2026",
+       "url": "https://exame.com/negocios/a-aposta-de-r-50-milhoes-em-uma-startup-para-reduzir-as-perdas-de-empresas-na-justica/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: analista fiscal está entre as profissões em alta para 2027, com salário de até R$ 12 mil",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Estudo do Talenses Group sobre 16 cargos, divulgado pelo Correio (28/11), aponta analista tributário sênior com salário-base de até R$ 12 mil, consultor ERP até R$ 25 mil e engenheiro de IA até R$ 25 mil. Engenharia de dados aparece entre os cargos em alta.",
+     "literal": "",
+     "impacto": "A combinação de tributário com ERP e dados segue como a mais valorizada na transição da reforma; parametrização fiscal é a habilidade que liga as duas pontas.",
+     "fontes": [
+      {
+       "nome": "Correio",
+       "data": "28/11/2026",
+       "url": "https://www.correio24horas.com.br/economia/as-profissoes-em-alta-para-2027-vao-do-analista-fiscal-ao-engenheiro-de-ia-e-na-diretoria-de-marketing-o-salario-pode-chegar-a-r-150-mil-1126"
+      }
+     ]
+    },
+    {
+     "titulo": "Trabalho: IA pode liberar de 12% a 29% do tempo do encarregado de dados (DPO)",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Estudo do escritório b/luz com o Reglab mapeou 90 tarefas do DPO e estimou que 49,6% do tempo vai para atividades automatizáveis, com maior potencial em contratos com terceiros (82%) e direitos dos titulares (80%). São projeções por simulação, não medições em empresas.",
+     "literal": "",
+     "impacto": "Rotinas de LGPD em escritórios e empresas (inventário de dados, contratos com fornecedores) são candidatas diretas a automação assistida.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "28/11/2026",
+       "url": "https://exame.com/tecnologia/agentes-de-ia-chegam-a-protecao-de-dados-quanto-do-trabalho-humano-podem-assumir/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "30/11/2026",
+   "obrigacao": "2ª quota do IRPJ e da CSLL do 3º trimestre (lucro real trimestral e presumido)",
+   "afetados": "Empresas que parcelaram o IRPJ/CSLL do 3º trimestre",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/"
+  },
+  {
+   "data": "30/11/2026",
+   "obrigacao": "Último dia do cadastro no Nota Fortaleza para desconto extra no IPTU 2027",
+   "afetados": "Proprietários de imóveis residenciais em Fortaleza",
+   "fonte": "Prefeitura de Fortaleza",
+   "url": "https://fortaleza.ce.gov.br/noticias/cadastro-no-nota-fortaleza-para-obter-descontos-no-iptu-2027-vai-ate-30-de-novembro"
+  },
+  {
+   "data": "30/11/2026",
+   "obrigacao": "Último dia para acumular pontos do Sua Nota Tem Valor (desconto no IPVA 2027)",
+   "afetados": "Consumidores do Ceará",
+   "fonte": "LegisWeb",
+   "url": "https://www.legisweb.com.br/noticia/?id=34750"
+  },
+  {
+   "data": "01/12/2026",
+   "obrigacao": "Início da vigência da IN SEFAZ nº 114/2026 (ITCD em inventários e partilhas extrajudiciais)",
+   "afetados": "Cartórios, herdeiros e advogados no Ceará",
+   "fonte": "LegisWeb",
+   "url": "https://www.legisweb.com.br/noticia/?id=34942"
+  },
+  {
+   "data": "04/12/2026",
+   "obrigacao": "Adesão ao D-e para desconto de 5% na anuidade 2027 do CFC",
+   "afetados": "Contadores, técnicos e organizações contábeis",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81163/anuidade-2027-do-cfc-veja-como-garantir-descontos/"
+  },
+  {
+   "data": "07/12/2026",
+   "obrigacao": "Produção dos releases 1 a 3 da NT 009 da NFS-e nacional",
+   "afetados": "Prestadores de serviço e emissores de NFS-e",
+   "fonte": "Portal da NFS-e Nacional",
+   "url": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009"
+  },
+  {
+   "data": "09/12/2026",
+   "obrigacao": "Fim da consulta pública da IN de tributação mínima e dividendos",
+   "afetados": "Empresas, sócios e contadores",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/participacao-social/audiencias-e-consultas-publicas/2026/consulta-publica-sobre-tributacao-minima-das-altas-rendas-e-tributacao-de-lucros-e-dividendos"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "Prazo do Senado para fixar a alíquota de referência da CBS",
+   "afetados": "Todas as empresas do regime regular",
+   "fonte": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/11/ifi-analisa-cenarios-para-aliquota-da-cbs-e-impacto-de-isencoes-fiscais-no-tributo"
+  },
+  {
+   "data": "18/12/2026",
+   "obrigacao": "IRRF, INSS e FGTS Digital de novembro e INSS do 13º (dia 20 cai no domingo; conferir na agenda oficial)",
+   "afetados": "Empregadores",
+   "fonte": "e-Auditoria",
+   "url": "https://www.e-auditoria.com.br/blog/obrigacoes-fiscais-dezembro/"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Fim do prazo para cancelar as opções de 2027 (Simples e regime regular de IBS/CBS)",
+   "afetados": "Optantes do Simples Nacional",
+   "fonte": "LegisWeb",
+   "url": "https://www.legisweb.com.br/noticia/?id=34449"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Pagamento da cota única ou da 1ª parcela do Refis 2026 do Ceará (Lei nº 19.915/2026)",
+   "afetados": "Devedores de ICMS, IPVA e ITCD no Ceará",
+   "fonte": "TrendsCE",
+   "url": "https://www.trendsce.com.br/2026/11/03/refis-2026-veja-quais-impostos-podem-ser-renegociados-no-ceara/"
+  }
+ ],
+ "acoes": [
+  "Simular, por sócio, os dividendos de 2026 contra o limite de R$ 50 mil por mês e projetar o IR mínimo da declaração de 2027 antes de aprovar a distribuição de dezembro.",
+  "Conferir a situação fiscal de cada cliente que vai distribuir lucros (débitos inscritos, suspensos ou garantidos), à luz do acórdão da ADI 5161.",
+  "Simular os preços de janeiro/2027 com CBS de 11,3% e de 12,5% até a votação do Senado, prevista até 15/12.",
+  "Medir em condomínios comerciais clientes a participação das receitas não condominiais (lojas, antenas, publicidade) frente ao limite de 80%.",
+  "Estudar: rodar a consulta SQL de dividendos por sócio e mês, levar o resultado a um painel do Power BI com alerta acima de R$ 50 mil e, depois, automatizar a projeção do IR mínimo em Python."
+ ],
+ "glossario": [
+  {
+   "termo": "Tributação mínima do IRPF",
+   "def": "IR mínimo de até 10% para quem recebe mais de R$ 600 mil no ano, apurado na declaração."
+  },
+  {
+   "termo": "Retenção sobre dividendos",
+   "def": "IR de 10% na fonte sobre o total pago quando dividendos da mesma empresa ao mesmo sócio passam de R$ 50 mil no mês."
+  },
+  {
+   "termo": "Redutor",
+   "def": "Desconto no IR mínimo quando empresa e sócio, somados, superam a alíquota nominal de IRPJ e CSLL (34% na regra geral)."
+  },
+  {
+   "termo": "Consulta pública",
+   "def": "Período em que a Receita recebe sugestões sobre uma minuta antes de publicá-la."
+  },
+  {
+   "termo": "Dívida ativa",
+   "def": "Débito tributário inscrito para cobrança judicial depois de esgotada a fase administrativa."
+  },
+  {
+   "termo": "RAD",
+   "def": "Recolhimento pelo adquirente: o comprador recolhe a CBS e paga ao fornecedor o valor líquido."
+  },
+  {
+   "termo": "Split payment",
+   "def": "Separação automática do tributo no momento do pagamento, previsto para começar em 12/08/2027."
+  },
+  {
+   "termo": "Alíquota de referência",
+   "def": "Alíquota da CBS fixada pelo Senado para manter a arrecadação dos tributos substituídos."
+  },
+  {
+   "termo": "Condomínio edilício",
+   "def": "Condomínio de prédio; em regra não é contribuinte de IBS e CBS."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "titulo": "Notícias da Receita Federal",
+   "data": "30/11/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "Normas da Receita Federal (Sijut)",
+   "data": "30/11/2026",
+   "url": "http://normas.receita.fazenda.gov.br/"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "Legislação da Receita Federal",
+   "data": "30/11/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "Reforma Tributária",
+   "data": "30/11/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/reforma-tributaria"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "Reforma Tributária do Consumo",
+   "data": "30/11/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "Consulta pública: tributação mínima e dividendos",
+   "data": "27/11/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "Receita e CGIBS: documento fiscal de condomínios",
+   "data": "27/11/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios"
+  },
+  {
+   "nome": "Imprensa Nacional",
+   "titulo": "Diário Oficial da União",
+   "data": "30/11/2026",
+   "url": "https://www.in.gov.br/"
+  },
+  {
+   "nome": "Tax Prático",
+   "titulo": "Atos federais do dia",
+   "data": "30/11/2026",
+   "url": "https://taxpratico.com.br/"
+  },
+  {
+   "nome": "Câmara dos Deputados",
+   "titulo": "Lei nº 15.270/2025 — publicação original",
+   "data": "27/11/2025",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html"
+  },
+  {
+   "nome": "STF",
+   "titulo": "ADI 8053: confederações pedem adiamento",
+   "data": "27/11/2026",
+   "url": "https://noticias.stf.jus.br/postsnoticias/confederacoes-pedem-ao-stf-adiamento-de-nova-etapa-da-reforma-tributaria/"
+  },
+  {
+   "nome": "Atlas Público",
+   "titulo": "ADI 5161: multa por distribuição de lucros",
+   "data": "28/11/2026",
+   "url": "https://atlaspublico.com.br/stf/noticias/stf-condiciona-multa-por-distribuicao-de-lucros-por-105767"
+  },
+  {
+   "nome": "Agência Senado",
+   "titulo": "IFI analisa cenários para a alíquota da CBS",
+   "data": "27/11/2026",
+   "url": "https://www12.senado.leg.br/noticias/audios/2026/11/ifi-analisa-cenarios-para-aliquota-da-cbs-e-impacto-de-isencoes-fiscais-no-tributo"
+  },
+  {
+   "nome": "Mix Vale",
+   "titulo": "CBS pode chegar a 12,3%",
+   "data": "27/11/2026",
+   "url": "https://www.mixvale.com.br/2026/11/27/cbs-pode-chegar-a-123-sem-premissa-de-reducao-da-sonegacao/"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "STJ cria observatório da reforma",
+   "data": "27/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81226/stj-cria-observatorio-para-monitorar-disputas-da-reforma/"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "CARF: crédito de PIS/Cofins sobre IPTU e condomínio",
+   "data": "27/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81236/carf-reconhece-direito-a-creditos-de-pis-cofins-sobre-iptu-e-condominio/"
+  },
+  {
+   "nome": "JOTA",
+   "titulo": "CARF: dedutibilidade de PLR de diretores celetistas",
+   "data": "27/11/2026",
+   "url": "https://www.jota.info/tributos/carf-permite-dedutibilidade-de-plr-paga-a-diretores-celetistas"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "LC 239 pode limitar compensações em 2027",
+   "data": "28/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81220/creditos-tributarios-nova-lei-pode-limitar-compensacoes-em-2027/"
+  },
+  {
+   "nome": "Tax Prático",
+   "titulo": "Texto da LC nº 239/2026",
+   "data": "24/11/2026",
+   "url": "https://taxpratico.com.br/detalhes-artigo/lei-complementar-no-239-de-24-de-novembro-de-2026"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "Anuidade 2027 do CFC",
+   "data": "28/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81163/anuidade-2027-do-cfc-veja-como-garantir-descontos/"
+  },
+  {
+   "nome": "O POVO+",
+   "titulo": "Arrecadação do ICMS sobe 13,3% no Ceará",
+   "data": "28/11/2026",
+   "url": "https://mais.opovo.com.br/jornal/economia/2026/11/28/arrecadacao-do-icms-sobe-133-no-ceara-no-terceiro-trimestre.html"
+  },
+  {
+   "nome": "Prefeitura de Fortaleza",
+   "titulo": "Nota Fortaleza e IPTU 2027",
+   "data": "12/11/2026",
+   "url": "https://fortaleza.ce.gov.br/noticias/cadastro-no-nota-fortaleza-para-obter-descontos-no-iptu-2027-vai-ate-30-de-novembro"
+  },
+  {
+   "nome": "LegisWeb",
+   "titulo": "Sua Nota Tem Valor e IPVA 2027",
+   "data": "06/11/2026",
+   "url": "https://www.legisweb.com.br/noticia/?id=34750"
+  },
+  {
+   "nome": "LegisWeb",
+   "titulo": "IN SEFAZ nº 114/2026",
+   "data": "25/11/2026",
+   "url": "https://www.legisweb.com.br/noticia/?id=34942"
+  },
+  {
+   "nome": "TrendsCE",
+   "titulo": "Refis 2026 do Ceará",
+   "data": "03/11/2026",
+   "url": "https://www.trendsce.com.br/2026/11/03/refis-2026-veja-quais-impostos-podem-ser-renegociados-no-ceara/"
+  },
+  {
+   "nome": "Portal da NFS-e Nacional",
+   "titulo": "Release 2 da NT 009",
+   "data": "25/11/2026",
+   "url": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009"
+  },
+  {
+   "nome": "e-Auditoria",
+   "titulo": "Obrigações fiscais de dezembro",
+   "data": "15/11/2026",
+   "url": "https://www.e-auditoria.com.br/blog/obrigacoes-fiscais-dezembro/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "Split payment adiado e RAD",
+   "data": "27/11/2026",
+   "url": "https://exame.com/economia/adiamento-do-split-payment-coloca-recolhimento-pelo-adquirente-no-centro-da-reforma/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "Marketplaces e IBS/CBS de vendedores irregulares",
+   "data": "29/11/2026",
+   "url": "https://exame.com/economia/com-a-reforma-marketplaces-passam-a-responder-pelo-imposto-de-vendedores-irregulares/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "Granto Seguros capta para IA",
+   "data": "30/11/2026",
+   "url": "https://exame.com/negocios/startup-capta-r-24-milhoes-para-colocar-ia-para-ler-contratos-e-agilizar-emissao-de-apolices/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "Docato e agentes de defesa judicial",
+   "data": "29/11/2026",
+   "url": "https://exame.com/negocios/a-aposta-de-r-50-milhoes-em-uma-startup-para-reduzir-as-perdas-de-empresas-na-justica/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "Real Price e avaliação de imóveis com IA",
+   "data": "28/11/2026",
+   "url": "https://exame.com/negocios/quanto-vale-minha-casa-hoje-esta-empresa-tem-um-plano-de-r-48-milhoes-para-acompanhar-esse-valor/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "Zendesk: agentes de IA no atendimento",
+   "data": "27/11/2026",
+   "url": "https://exame.com/tecnologia/zendesk-agentes-ia-atendimento-brasil/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "IA e o trabalho do DPO",
+   "data": "28/11/2026",
+   "url": "https://exame.com/tecnologia/agentes-de-ia-chegam-a-protecao-de-dados-quanto-do-trabalho-humano-podem-assumir/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "Fisco algorítmico (conteúdo de marca)",
+   "data": "27/11/2026",
+   "url": "https://exame.com/negocios/receita-federal-faustino-junior/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "NeoSpace vence o Startup Awards",
+   "data": "27/11/2026",
+   "url": "https://exame.com/negocios/startup-de-ia-que-o-itau-quer-comprar-por-r-29-bi-esta-entre-as-vencedoras-do-oscar-das-startups/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "Semana de quatro dias com IA (conteúdo de marca)",
+   "data": "29/11/2026",
+   "url": "https://exame.com/inteligencia-artificial/semana-de-quatro-dias-vira-realidade-com-ia-o-que-isso-muda-para-quem-trabalha/"
+  },
+  {
+   "nome": "Mobile Time",
+   "titulo": "IA na Nomad",
+   "data": "27/11/2026",
+   "url": "https://www.mobiletime.com.br/noticias/27/11/2026/ia-nomad-funcionarios/"
+  },
+  {
+   "nome": "Startups",
+   "titulo": "Black Friday dos agentes de IA",
+   "data": "27/11/2026",
+   "url": "https://startups.com.br/negocios/inteligencia-artificial/na-black-friday-dos-agentes-ia-e-barrada-nas-lojas-e-frustra-clientes/"
+  },
+  {
+   "nome": "Canaltech",
+   "titulo": "Claude no Google Docs e Planilhas",
+   "data": "28/11/2026",
+   "url": "https://canaltech.com.br/inteligencia-artificial/como-funciona-claude-docs-slides-prompts-para-aprender/"
+  },
+  {
+   "nome": "Canaltech",
+   "titulo": "ChatGPT no Android",
+   "data": "27/11/2026",
+   "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-quer-tomar-vaga-do-gemini-no-android-fazendo-ligacoes-e-lendo-a-tela/"
+  },
+  {
+   "nome": "Fique Sabendo PE",
+   "titulo": "Sysmais lança IA para a reforma",
+   "data": "29/11/2026",
+   "url": "https://fiquesabendope.com/startup-pernambucana-lanca-inteligencia-artificial-voltada-a-reforma-tributaria/"
+  },
+  {
+   "nome": "Correio",
+   "titulo": "Profissões em alta para 2027",
+   "data": "28/11/2026",
+   "url": "https://www.correio24horas.com.br/economia/as-profissoes-em-alta-para-2027-vao-do-analista-fiscal-ao-engenheiro-de-ia-e-na-diretoria-de-marketing-o-salario-pode-chegar-a-r-150-mil-1126"
+  }
+ ]
+}
