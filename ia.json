@@ -1,6 +1,132 @@
 {
  "dias": [
   {
+   "date": "2026-12-01",
+   "titulo": "Agentes chegam ao ERP e ao pacote de escritório; IA vira produto em atendimento e comércio exterior",
+   "resumo": "A Amazon entrou no mercado de editores de texto e planilhas com agentes que fazem alterações rastreadas, e a Omie levou agentes ao ERP de pequenas empresas, inclusive para rotinas fiscais, sempre com aprovação humana. Os casos do dia mostram o mesmo movimento na prática: Khal, Amigo Tech e Einship transformaram tarefas repetitivas de atendimento, software e comércio exterior em produto com IA. Para empresas e escritórios, a vantagem depende de dados organizados e de revisão humana, num mercado de trabalho em que as funções de entrada são as mais expostas.",
+   "negocios": [
+    {
+     "nome": "Khal",
+     "quem": "Antônio Gouvea (CEO, cofundador da Gira) e Raphael Rosa",
+     "local": "Brasil",
+     "fonte": "Brazil Journal",
+     "data": "01/12/2026",
+     "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai",
+     "negocio": "Agentes de IA que fazem atendimento e vendas por WhatsApp e telefone para grandes empresas.",
+     "comoUsaIA": "Começou como consultoria e transformou o serviço em produto: os agentes rodam sobre modelos da OpenAI e da Anthropic, e a empresa planeja um modelo próprio.",
+     "numeros": "Rodada seed de R$ 10 milhões liderada pela Big Bets, com Vivo Ventures, Norte e Valutia; seis clientes, entre eles Vivo, Hapvida e Cogna; mais de 3 milhões de interações por mês, com meta de 40 milhões; cerca de 5 vezes mais eficiência da equipe e 60% menos custo; na Hapvida, conversão de vendas 2 pontos percentuais maior.",
+     "licao": "Um serviço que se repete para vários clientes pode virar produto. Escritórios podem começar pelo atendimento de dúvidas recorrentes (prazos, guias, documentos), com escalonamento para um especialista."
+    },
+    {
+     "nome": "Amigo Tech",
+     "quem": "Fernando Raposo, CEO",
+     "local": "Recife (PE)",
+     "fonte": "Exame",
+     "data": "26/11/2026",
+     "url": "https://exame.com/negocios/da-inteligencia-artificial-as-empresas-milionarias-as-licoes-de-negocios-em-expansao-do-recife/",
+     "negocio": "Software de gestão para clínicas e consultórios médicos.",
+     "comoUsaIA": "Usa IA no desenvolvimento de software, o que, segundo a empresa, triplicou a produtividade dos programadores.",
+     "numeros": "Cerca de 14 mil clientes; receita anualizada de R$ 150 milhões; equipe reduzida de cerca de 450 para 350 pessoas; captação de R$ 160 milhões com a Riverwood Capital.",
+     "licao": "O ganho veio de aplicar IA no processo interno mais caro, não de um produto novo. Em escritórios, o equivalente é medir onde a equipe gasta mais horas e começar a automação por ali."
+    },
+    {
+     "nome": "Einship",
+     "quem": "Luiz Policarpo (fundador e CEO), com Guido Andrade e Sérgio Braga",
+     "local": "Fortaleza (CE)",
+     "fonte": "Startups",
+     "data": "30/07/2026",
+     "url": "https://startups.com.br/negocios/inteligencia-artificial/com-rodada-de-r-53m-startup-quer-escalar-ia-para-comercio-exterior/",
+     "negocio": "Plataforma de comércio exterior nativa em IA, vendida por assinatura.",
+     "comoUsaIA": "Reúne dados de importação, exportação, preços, fornecedores e frete e usa IA para transformá-los em análise para quem compra e vende no exterior.",
+     "numeros": "Captação de US$ 1 milhão (cerca de R$ 5,3 milhões) liderada pela Parceiro Ventures; receita cresceu mais de 400% em 2025 e, nos cinco primeiros meses de 2026, já superou todo o ano anterior; mais de 100 clientes, entre eles APM Terminals e M. Dias Branco.",
+     "licao": "Caso cearense de dado público organizado que vira serviço pago. Escritórios com clientes importadores podem oferecer análise de custos de importação e da nova tributação do consumo a partir das próprias bases."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Amazon lança pacote de escritório com agentes que editam textos, planilhas e slides",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/amazon-aws-quick-docs-sheets-slides/",
+     "tema": "Ferramentas",
+     "resumo": "A AWS anunciou Quick Docs, Quick Sheets e Quick Slides, em que agentes de IA com cursor próprio comentam e fazem alterações rastreadas. O Quick Docs entra em prévia em dezembro de 2026; Sheets, com mais de 500 funções, e Slides começam testes em janeiro de 2027. Os aplicativos importam e exportam arquivos do Word, Excel e PowerPoint e entram na assinatura do AWS Quick.",
+     "porQueImporta": "Amplia a concorrência com Microsoft e Google em planilhas com agentes. Para escritórios, a escolha passa a considerar onde os dados ficam e como as alterações do agente são auditadas."
+    },
+    {
+     "titulo": "Ada e Cia de Talentos se fundem para disputar o recrutamento com IA",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/negocios/ada-e-cia-de-talentos-anunciam-fusao-para-disputar-mercado-de-recrutamento-com-ia/",
+     "tema": "Empresas",
+     "resumo": "A Ada, de avaliação de habilidades com IA, e a Cia de Talentos, de recrutamento e estágios, se unem com base de mais de 4 milhões de candidatos na América Latina. Felipe Paiva assume como CEO do grupo. O primeiro produto é a contratação de estagiários com IA; uma plataforma de preparação de candidatos está prevista para o início de 2027.",
+     "porQueImporta": "Processos seletivos de estágio e trainee passam a ter triagem por IA. Empresas contratantes precisam saber quais critérios o sistema usa, inclusive por exigência da LGPD."
+    },
+    {
+     "titulo": "Ferramentas de IA para reuniões: transcrição, ata e tarefas (conteúdo de marca)",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/ia-para-reunioes-transcricao-ata-e-tarefas-automaticas-quais-ferramentas-valem-o-uso/",
+     "tema": "Ferramentas",
+     "resumo": "Conteúdo de marca compara Teams (resumo inteligente, que exige Teams Premium ou Microsoft 365 Copilot), Google Meet com Gemini, Zoom AI Companion e Otter.ai. As ferramentas geram transcrição, ata e lista de tarefas; a exportação de tarefas depende do plano contratado.",
+     "porQueImporta": "Atas automáticas de reuniões com clientes economizam tempo, mas registram dados sensíveis. Vale definir antes quando gravar e onde guardar as transcrições."
+    },
+    {
+     "titulo": "Memória do ChatGPT, Gemini e Claude: como funciona e como desligar (conteúdo de marca)",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/chatgpt-gemini-e-claude-agora-lembram-de-voce-como-funciona-a-memoria-das-ias-e-como-desliga-la/",
+     "tema": "Ferramentas",
+     "resumo": "Conteúdo de marca explica que os três assistentes passaram a lembrar informações de conversas anteriores e indica onde pausar ou apagar a memória em cada um. Desligar a memória mantém o histórico de conversas. O texto recomenda não compartilhar informação confidencial da empresa sem autorização.",
+     "porQueImporta": "Dados de clientes digitados num assistente podem reaparecer em outras conversas. Escritórios devem definir regra de uso e revisar essa configuração nas contas da equipe."
+    },
+    {
+     "titulo": "Profissionais acima de 45 anos usam IA quase tanto quanto os mais jovens (conteúdo de marca)",
+     "fonte": "Exame",
+     "data": "29/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/profissionais-acima-dos-45-na-era-da-ia-estao-ficando-para-tras-ou-aprendendo-mais-rapido/",
+     "tema": "Trabalho",
+     "resumo": "Pesquisa Ipsos para a CWI Works com 1.842 adultos nos EUA mostra que 71% das pessoas de 46 a 61 anos já usaram IA generativa, contra 74% dos millennials; 41% da geração X tem forte interesse em aprender. Pela OCDE, trabalhadores de 55 a 65 anos têm 7 pontos percentuais menos chance de fazer treinamento que os de 25 a 34.",
+     "porQueImporta": "A barreira para profissionais experientes é o acesso a treinamento, não o interesse. Equipes contábeis podem combinar a experiência técnica dos seniores com capacitação prática em IA."
+    },
+    {
+     "titulo": "Do comando à delegação: como os agentes mudam o uso da IA no trabalho (conteúdo de marca)",
+     "fonte": "Exame",
+     "data": "28/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/o-fim-do-prompt-como-a-interacao-com-a-ia-passa-de-escrever-comandos-para-delegar-tarefas/",
+     "tema": "Trabalho",
+     "resumo": "Conteúdo de marca descreve agentes que executam tarefas em várias etapas, como o agente do ChatGPT, o Claude Cowork e os fluxos do Microsoft Copilot. Recomenda começar por tarefas de baixo risco, definir critérios de qualidade, revisar resultados e manter etapas de aprovação humana.",
+     "porQueImporta": "Para escritórios, delegar a agente começa por tarefas reversíveis, como organizar documentos, e não por transmissões ao Fisco."
+    },
+    {
+     "titulo": "Omie coloca agentes de IA no ERP de pequenas empresas, inclusive para o fiscal",
+     "fonte": "Jornal de Barueri",
+     "data": "30/11/2026",
+     "url": "https://jornaldebarueri.com.br/tecnologia/ia-no-erp-omie-lanca-agentes-para-automatizar-rotinas",
+     "tema": "Fisco",
+     "resumo": "O ERP passou a ter chat em que o usuário cria automações em linguagem natural, como cobrar semanalmente clientes com mais de 5 dias de atraso. Cada fluxo só roda após aprovação humana e fica registrado no painel \"Meus Agentes\". Há agentes pré-treinados para Financeiro, Vendas, CRM, Compras e Fiscal. A matéria cita pesquisa Sebrae/Meta: 52% das micro e pequenas empresas já usam IA.",
+     "porQueImporta": "Agentes fiscais dentro do ERP só funcionam com cadastro correto de produtos e tributos. Contadores passam a ter papel na configuração e na revisão dessas automações."
+    },
+    {
+     "titulo": "Anthropic adia próximo modelo para janeiro e propõe auditoria obrigatória de IA",
+     "fonte": "Mobile Time",
+     "data": "30/11/2026",
+     "url": "https://www.mobiletime.com.br/noticias/30/11/2026/anthropic-llm-adiado/",
+     "tema": "Regulação",
+     "resumo": "Dario Amodei adiou em cerca de seis semanas o pré-treino do próximo modelo, por segurança, depois de cerca de 18 mil falhas corrigidas internamente e 100 pessoas deslocadas para segurança e monitoramento. A empresa propõe lei baseada em risco, auditorias por governo ou terceiros e espera mínima de 60 a 90 dias antes de lançar modelos. A OpenAI apresentou proposta de limites horas depois.",
+     "porQueImporta": "Os próprios fornecedores passam a defender regras de auditoria. Empresas que usam IA devem documentar desde já como as ferramentas são escolhidas e supervisionadas; o marco legal brasileiro segue sem data de votação."
+    },
+    {
+     "titulo": "30 milhões de brasileiros trabalham em funções expostas à IA generativa",
+     "fonte": "Olhar Digital",
+     "data": "01/12/2026",
+     "url": "https://olhardigital.com.br/2026/12/01/pro/resumo-do-od-openai-segue-anthropic-desinformacao-derruba-vacinacao-nos-eua",
+     "tema": "Trabalho",
+     "resumo": "Pela FGV Ibre, 29,6% dos ocupados estão em ocupações expostas à IA generativa (3º trimestre de 2025). Estudo da FGV com dados da PNAD indica que, entre 18 e 29 anos nessas funções, a chance de estar empregado caiu cerca de 5% e a renda cerca de 7%; entre 30 e 59 anos o efeito foi quase nulo. Nos EUA, a Stanford mediu queda de cerca de 11% no emprego de 22 a 25 anos nas funções mais expostas.",
+     "porQueImporta": "O impacto aparece primeiro nas vagas de entrada. Escritórios precisam repensar a formação de assistentes e estagiários para tarefas de análise e revisão."
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "titulo": "IA que lê contratos e processos vira negócio; atendimento e compras testam os limites dos agentes",
    "resumo": "Os casos do fim de semana têm um padrão comum: Granto, Docato e Real Price cresceram usando IA para ler documentos longos (contratos, processos e laudos) e deixar a decisão com pessoas. Ao mesmo tempo, os agentes avançam no atendimento, mas esbarram em limites nas compras online e na exigência de revisão humana. Para empresas e escritórios, o ganho está na triagem de documentos com governança: ferramentas homologadas, custo controlado e conferência final por especialista.",

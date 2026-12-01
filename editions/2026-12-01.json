@@ -1,0 +1,853 @@
+{
+ "date": "2026-12-01",
+ "titulo": "CNPJ da pessoa física entra no ar; DANFE passa a mostrar IBS e CBS",
+ "periodo": "De segunda-feira, 30/11, até a manhã de terça-feira, 01/12/2026 (8h30). Sem fim de semana nem feriado no intervalo.",
+ "tags": [
+  "CNPJ da pessoa física",
+  "NF-e",
+  "CBS",
+  "Agenda tributária",
+  "STJ",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "Autônomos, profissionais liberais, cartórios e pessoas físicas que alugam mais de 3 imóveis com receita acima de R$ 240 mil por ano passam a precisar de CNPJ para emitir documento fiscal de IBS e CBS a partir de 1º/1/2027. O serviço da Receita está aberto desde 30/11 e exige conta gov.br prata ou ouro. Restam 31 dias. Para escritórios, o trabalho de dezembro é listar os clientes pessoa física que se enquadram e fazer as inscrições antes da virada; nanoempreendedores e produtores rurais não contribuintes têm dispensa até 31/12/2028. Quem contrata pessoa física deve prever no cadastro de fornecedores o novo CNPJ, que passa a constar das notas a partir de janeiro.",
+ "destaques": [
+  "Receita libera o CNPJ da pessoa física com atividade econômica; ADE Cocad nº 96/2026 cria a natureza jurídica 413-8 para pessoas físicas contribuintes da CBS e do IBS.",
+  "Desde hoje, 1º/12, o DANFE da NF-e passa a exibir IBS, CBS e Imposto Seletivo (NT 2026.010).",
+  "Receita divulga a agenda tributária de dezembro (ADE Corat nº 95/2026): DCTFWeb anual em 16/12 e 2ª parcela do 13º até 18/12.",
+  "STJ nega exclusão automática de incentivos municipais (ISS, IPTU, ITBI) das bases de IRPJ, CSLL, PIS e Cofins.",
+  "IA e dados: Amazon lança pacote de escritório com agentes, a Omie põe agentes fiscais no ERP e a Khal capta R$ 10 milhões para automatizar atendimento com IA."
+ ],
+ "conexao": {
+  "texto": "O CNPJ da pessoa física e o novo DANFE com IBS e CBS fazem parte do mesmo movimento: a partir de 2027, cada operação tributada precisa sair num documento eletrônico ligado a um cadastro, inclusive a do autônomo e a do locador de imóveis. Os agentes fiscais que a Omie colocou no ERP mostram o outro lado: quando o dado fiscal fica padronizado, ele passa a ser lido e conferido por software. Para escritórios, o ganho de automação em 2027 depende de cadastro e emissão certos agora.",
+  "liga": [
+   "CNPJ da pessoa física (ADE Cocad nº 96/2026)",
+   "DANFE com IBS e CBS (NT 2026.010)",
+   "Agentes fiscais no ERP da Omie"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza ou da Assembleia Legislativa no período. A novidade nacional com efeito mais direto no estado é o CNPJ da pessoa física: profissionais liberais e autônomos de Fortaleza que prestam serviço com autonomia, pessoas físicas que alugam mais de 3 imóveis com receita anual acima de R$ 240 mil e cartórios cearenses precisam se inscrever para emitir documento fiscal de IBS e CBS a partir de 1º/1/2027. Em Belo Horizonte, a prefeitura já exige também um cadastro municipal da pessoa física com atividade econômica e a baixa da inscrição antiga de autônomo; convém acompanhar a Sefin de Fortaleza para exigência equivalente na NFS-e. Terminou em 30/11 o acúmulo de pontos do Sua Nota Tem Valor, que dá até 5% de desconto no IPVA 2027 (teto de R$ 1 mil, exige estar sem débito no Cadine).",
+  "olho": "Refis 2026 do Ceará: a adesão vai até 30/12, com pagamento da cota única ou da 1ª parcela até essa data, para débitos com fato gerador até abril de 2026 (ICMS com até 100% de desconto à vista e parcelamento em até 60 vezes)."
+ },
+ "normaExplicada": {
+  "norma": "Ato Declaratório Executivo Cocad nº 96, de 27/11/2026, publicado no DOU de 30/11/2026, e o CNPJ da pessoa física com atividade econômica",
+  "ementa": "Cria a natureza jurídica 413-8, \"Pessoas físicas contribuintes da CBS e do IBS\", na tabela do CNPJ, base para a inscrição de pessoas físicas que passam a emitir documento fiscal na reforma tributária.",
+  "pontos": [
+   "ADE Cocad nº 96/2026, art. 1º: cria na tabela de natureza jurídica do CNPJ o código 413-8, \"Pessoas físicas contribuintes da CBS e do IBS\", que não se confunde com empresário individual (213-5), empresa domiciliada no exterior (221-6) nem serviço notarial e registral (303-4).",
+   "ADE Cocad nº 96/2026, art. 2º: vigência na data de publicação (DOU de 30/11/2026).",
+   "Quem se inscreve (guia oficial da Receita, v1.0): profissional liberal ou autônomo; pessoa física com locação, cessão, arrendamento ou venda de imóveis acima de R$ 240 mil de receita anual em mais de 3 imóveis; titulares e interinos de cartórios; demais pessoas físicas contribuintes ou responsáveis pela CBS e pelo IBS.",
+   "Dispensas temporárias (guia oficial): nanoempreendedor e produtor rural não contribuinte ficam dispensados da inscrição até 31/12/2028, salvo opção pelo regime regular.",
+   "Como funciona: pedido gratuito no Portal de Serviços da Receita com conta gov.br prata ou ouro; um CNPJ por ocupação e endereço; a inscrição não transforma a pessoa física em pessoa jurídica.",
+   "Prazos: a inscrição e a emissão de documento fiscal pela pessoa física contribuinte passam a ser exigidas a partir de 1º/1/2027; a primeira versão do serviço cobre só inscrição e alteração, e a baixa chega depois."
+  ],
+  "literal": "",
+  "oQueDiz": "O ADE cria um código de natureza jurídica no CNPJ só para pessoas físicas contribuintes da CBS e do IBS. Com ele, a Receita abriu em 30/11 o serviço de inscrição da pessoa física com atividade econômica no Portal de Serviços. A pessoa continua pessoa física para o Imposto de Renda; o CNPJ serve para identificá-la nos documentos fiscais e na apuração do IBS e da CBS. O texto integral do ADE é reproduzido pela LegisWeb; o guia oficial da Receita descreve o serviço, mas não cita o número do ato.",
+  "porQue": "A LC nº 214/2025 trata como contribuintes da CBS e do IBS pessoas físicas que exercem atividade econômica com habitualidade ou acima dos limites legais, como o locador de vários imóveis e o profissional autônomo. Para que essas operações entrem nas notas eletrônicas, no crédito do comprador e, depois, no split payment, cada contribuinte precisa de um cadastro padronizado no CNPJ. A data de 1º/1/2027 foi fixada pelo regulamento da CBS (Decreto nº 12.955/2026, alterado pelo Decreto nº 13.075/2026).",
+  "datas": [
+   {
+    "data": "30/11/2026",
+    "quem": "Publicação do ADE Cocad nº 96/2026 no DOU e abertura do serviço de inscrição"
+   },
+   {
+    "data": "31/12/2026",
+    "quem": "Último dia em que valem só os mecanismos atuais de identificação (CPF e inscrição municipal)"
+   },
+   {
+    "data": "1º/1/2027",
+    "quem": "Inscrição e emissão de documento fiscal exigidas das pessoas físicas contribuintes da CBS e do IBS"
+   },
+   {
+    "data": "31/12/2028",
+    "quem": "Fim da dispensa do nanoempreendedor e do produtor rural não contribuinte"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: locador de salas comerciais em Fortaleza (números ilustrativos)",
+   "passos": [
+    "Paulo (fictício), pessoa física, aluga 4 salas comerciais na Aldeota por R$ 6.250 por mês cada: R$ 25.000 por mês, R$ 300.000 por ano.",
+    "Teste dos dois requisitos: mais de 3 imóveis (são 4) e receita anual acima de R$ 240.000 (são R$ 300.000). Paulo se enquadra como pessoa física contribuinte da CBS e do IBS.",
+    "Em dezembro de 2026, ele pede o CNPJ no Portal de Serviços da Receita com conta gov.br prata ou ouro; o cadastro sai com a natureza jurídica 413-8.",
+    "A partir de janeiro de 2027, cada aluguel precisa sair com documento fiscal que identifique o CNPJ de Paulo e destaque IBS e CBS. As empresas locatárias do regime regular passam a poder usar esse valor como crédito.",
+    "Efeito de contrato: sem cláusula que trate dos novos tributos, o aluguel de R$ 6.250 pode passar a embutir o imposto e reduzir a receita líquida de Paulo. A revisão dos 4 contratos em dezembro evita essa perda."
+   ]
+  },
+  "oQueFazer": [
+   "Listar os clientes pessoa física que prestam serviço com autonomia, alugam mais de 3 imóveis com receita acima de R$ 240 mil ou são titulares de cartório.",
+   "Conferir se cada cliente tem conta gov.br prata ou ouro antes de iniciar o pedido.",
+   "Fazer a inscrição em dezembro, um CNPJ por ocupação e endereço.",
+   "Revisar contratos de aluguel e de prestação de serviço para tratar IBS e CBS a partir de 2027.",
+   "Para quem contrata pessoas físicas: incluir o campo do novo CNPJ no cadastro de fornecedores e no ERP."
+  ],
+  "cuidado": "Há divergência entre fontes sobre o alcance das dispensas: o guia oficial da Receita fixa 31/12/2028 para nanoempreendedor e produtor rural não contribuinte, enquanto parte da doutrina lê o regulamento da CBS como exigindo a inscrição já em 2027, salvo dispensa por ato conjunto. Na dúvida, vale seguir o guia oficial e acompanhar novos atos conjuntos RFB/CGIBS.",
+  "fonte": "Receita Federal — guia CNPJ para pessoas físicas (v1.0, novembro de 2026); ADE Cocad nº 96/2026 conforme reprodução da LegisWeb",
+  "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.0.pdf/@@download/file"
+ },
+ "cadeia": {
+  "titulo": "Do ADE Cocad nº 96 ao caixa de quem aluga ou presta serviço como pessoa física",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "O ADE Cocad nº 96/2026 cria a natureza jurídica 413-8 para pessoas físicas contribuintes da CBS e do IBS."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O Portal de Serviços da Receita abre a inscrição da pessoa física com atividade econômica desde 30/11."
+   },
+   {
+    "etapa": "Cadastro",
+    "texto": "Cada ocupação e endereço gera um CNPJ, que passa a identificar a pessoa física nas notas de 2027."
+   },
+   {
+    "etapa": "Crédito",
+    "texto": "Com a nota emitida, a empresa locatária ou contratante do regime regular passa a tomar crédito de IBS e CBS."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Sem contrato revisado, o tributo sai da receita do locador ou do autônomo; com revisão, pode ser repassado."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Para alguns profissionais, a comparação entre seguir como pessoa física ou abrir empresa no Simples entra na pauta de dezembro."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Fornecedores pessoa física que podem precisar de CNPJ em 2027",
+  "texto": "Quem contrata autônomos ou aluga imóveis de pessoas físicas pode antecipar o impacto: os pagamentos de 2026 mostram quais fornecedores tendem a emitir nota com IBS e CBS em 2027 e quais contratos precisam de revisão.",
+  "checklist": [
+   "O cadastro de fornecedores separa pessoas físicas (CPF) por tipo de serviço e por imóvel alugado?",
+   "Quais pessoas físicas receberam da empresa mais de R$ 40 mil em 2026?",
+   "Os contratos de aluguel com pessoa física têm cláusula sobre novos tributos?",
+   "O ERP aceita CNPJ com natureza jurídica 413-8 no cadastro de fornecedor sem tratá-lo como pessoa jurídica para retenções de IR?",
+   "Há rotina para pedir o novo CNPJ aos fornecedores antes de janeiro?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Fornecedores pessoa física com pagamentos relevantes em 2026\n-- Tabela fictícia: pagamentos(doc_fornecedor, tipo_doc, nome, natureza, dt_pagamento, valor)\nSELECT doc_fornecedor,\n       nome,\n       natureza,              -- ex.: 'servico autonomo', 'aluguel'\n       COUNT(*)   AS qtd_pagamentos,\n       SUM(valor) AS total_2026\nFROM pagamentos\nWHERE tipo_doc = 'CPF'\n  AND dt_pagamento BETWEEN DATE '2026-01-01' AND DATE '2026-12-31'\nGROUP BY doc_fornecedor, nome, natureza\nHAVING SUM(valor) > 40000\nORDER BY total_2026 DESC;",
+  "ferramenta": "Guia da Receita: CNPJ para pessoas físicas (perguntas e respostas)",
+  "ferramentaUrl": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.0.pdf/@@download/file"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "ADE Cocad nº 96/2026 cria natureza jurídica para pessoas físicas contribuintes da CBS e do IBS; inscrição no CNPJ é aberta",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "O Ato Declaratório Executivo Cocad nº 96, de 27/11/2026, publicado no DOU de 30/11/2026, cria o código 413-8 na tabela de natureza jurídica do CNPJ. No mesmo dia, a Receita abriu no Portal de Serviços a inscrição da pessoa física com atividade econômica e publicou um guia de perguntas e respostas. O número do ato vem da reprodução da LegisWeb; o guia oficial descreve o serviço sem citar o ADE. Há divergência entre fontes sobre a lista de categorias (algumas incluem importadores e adquirentes em leilão, o guia não).",
+     "pontos": [
+      "ADE Cocad nº 96/2026, art. 1º: cria na tabela de natureza jurídica do CNPJ o código 413-8, \"Pessoas físicas contribuintes da CBS e do IBS\", que não se confunde com empresário individual (213-5), empresa domiciliada no exterior (221-6) nem serviço notarial e registral (303-4).",
+      "ADE Cocad nº 96/2026, art. 2º: vigência na data de publicação (DOU de 30/11/2026).",
+      "Quem se inscreve (guia oficial da Receita, v1.0): profissional liberal ou autônomo; pessoa física com locação, cessão, arrendamento ou venda de imóveis acima de R$ 240 mil de receita anual em mais de 3 imóveis; titulares e interinos de cartórios; demais pessoas físicas contribuintes ou responsáveis pela CBS e pelo IBS.",
+      "Dispensas temporárias (guia oficial): nanoempreendedor e produtor rural não contribuinte ficam dispensados da inscrição até 31/12/2028, salvo opção pelo regime regular.",
+      "Como funciona: pedido gratuito no Portal de Serviços da Receita com conta gov.br prata ou ouro; um CNPJ por ocupação e endereço; a inscrição não transforma a pessoa física em pessoa jurídica.",
+      "Prazos: a inscrição e a emissão de documento fiscal pela pessoa física contribuinte passam a ser exigidas a partir de 1º/1/2027; a primeira versão do serviço cobre só inscrição e alteração, e a baixa chega depois."
+     ],
+     "literal": "",
+     "impacto": "Autônomos, profissionais liberais, cartórios e locadores com mais de 3 imóveis e receita acima de R$ 240 mil precisam do CNPJ para emitir documento fiscal de IBS e CBS a partir de 1º/1/2027. Escritórios contábeis ganham uma tarefa de dezembro: mapear e inscrever esses clientes.",
+     "fontes": [
+      {
+       "nome": "Receita Federal — guia CNPJ para pessoas físicas",
+       "data": "11/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.0.pdf/@@download/file"
+      },
+      {
+       "nome": "Oliveira, Augusto, Maaze Advogados (reprodução do ADE)",
+       "data": "30/11/2026",
+       "url": "https://www.oam.adv.br/2026/11/receita-federal-cria-nova-natureza-juridica-no-cnpj-para-pessoas-fisicas-contribuintes-do-ibs-e-da-cbs/"
+      },
+      {
+       "nome": "Tax Prático",
+       "data": "30/11/2026",
+       "url": "https://taxpratico.com.br/detalhes-artigo/cnpj-tecnico-receita-federal-deve-liberar-novo-cadastro-para-pessoas-fisicas-nesta-segunda-feira-30"
+      },
+      {
+       "nome": "O Tempo",
+       "data": "30/11/2026",
+       "url": "https://www.otempo.com.br/cidades/2026/11/30/mudanca-na-emissao-de-notas-fiscais-atinge-autonomos-e-profissionais-liberais-de-bh-entenda"
+      }
+     ]
+    },
+    {
+     "titulo": "Agenda tributária de dezembro: ADE Corat nº 95/2026 fixa os prazos federais do mês",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Receita divulgou o Ato Declaratório Executivo Corat nº 95, de 26/11/2026, com a agenda de obrigações e pagamentos de dezembro. A data de publicação no DOU não consta da fonte. Dezembro concentra a DCTFWeb anual e a 2ª parcela do 13º, além da DeRE.",
+     "pontos": [
+      "10/12: SisObraPref.",
+      "14/12: EFD-Contribuições (fatos de outubro).",
+      "15/12: DeRE e EFD-Reinf (fatos de novembro).",
+      "16/12: DCTFWeb Anual 2026.",
+      "18/12: 2ª parcela do 13º salário, já que 20/12/2026 cai num domingo; 21/12: PGDAS-D.",
+      "30/12: DCTFWeb, DeCripto e DME de novembro; 31/12: DOI."
+     ],
+     "literal": "",
+     "impacto": "Departamentos pessoais devem programar o caixa da 2ª parcela do 13º para sexta-feira, 18/12. Escritórios têm cinco entregas federais entre 14 e 21/12, no mesmo período de preparação para a CBS.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "30/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+      }
+     ]
+    },
+    {
+     "titulo": "NF-e: DANFE passa a exibir IBS, CBS e Imposto Seletivo a partir de hoje (NT 2026.010)",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Nota Técnica 2026.010 da NF-e entra em produção em 1º/12/2026 e leva ao DANFE (modelo 55) os valores de IBS, CBS e Imposto Seletivo. Na mesma série, a NT 2026.002 remarcou para 14/12/2026 as regras do DANFE simplificado e a NT 2026.008 leva a validação do grupo de ICMS à homologação em 1º/2/2027 e à produção em 1º/3/2027.",
+     "pontos": [
+      "NT 2026.010: IBS, CBS e IS impressos no DANFE da NF-e modelo 55, em produção desde 1º/12/2026.",
+      "NT 2026.002: regras do DANFE simplificado a partir de 14/12/2026.",
+      "NT 2026.008: validação do grupo de ICMS em homologação em 1º/2/2027 e em produção em 1º/3/2027."
+     ],
+     "literal": "",
+     "impacto": "Emissores de NF-e precisam do leiaute atualizado: o cliente passa a ver no documento impresso os tributos da reforma, o que antecipa dúvidas de compradores sobre valores destacados em 2026 (fase de teste, sem cobrança efetiva).",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "02/10/2026",
+       "url": "https://www.contabeis.com.br/noticias/79836/nf-e-e-nfc-e-cinco-notas-tecnicas-atualizam-regras-do-ibs-e-da-cbs/"
+      }
+     ]
+    },
+    {
+     "titulo": "Ato Cotepe/ICMS nº 126/2026 retira 13 empresas de telecomunicações de regime especial de ICMS",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Publicado no DOU de 27/11/2026, com efeitos a partir de 1º/1/2027, o ato revoga 13 itens e altera 2 no Anexo Único do Ato Cotepe 13/2013, lista das prestadoras de telecomunicações sob o Convênio ICMS 17/2013.",
+     "pontos": [
+      "Revoga 13 itens do Anexo Único do Ato Cotepe 13/2013.",
+      "Altera 2 itens da mesma lista.",
+      "Efeitos a partir de 1º/1/2027."
+     ],
+     "literal": "",
+     "impacto": "As operadoras retiradas perdem o regime especial de emissão e escrituração do Convênio ICMS 17/2013 em 2027; empresas que contratam telecom podem ver mudança no formato das faturas.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "30/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81292/confaz-exclui-13-empresas-de-regime-especial-de-icms/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem instrução normativa, portaria ou ato conjunto novo no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "As notícias da Receita de 30/11 trataram de educação fiscal (encontro do GT66 do Confaz em Fortaleza e reunião do CIAT em Bogotá) e de operações de fiscalização aduaneira, sem efeito normativo. Os atos do período foram os ADEs Cocad nº 96 e Corat nº 95.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem nova regra federal de apuração no período; o foco de dezembro segue nos atos de transição da CBS e na consulta pública da IN de dividendos, aberta até 9/12.",
+     "fontes": [
+      {
+       "nome": "Receita Federal — notícias",
+       "data": "30/11/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "CFT da Câmara ouve o secretário da Receita em 2/12 sobre a alíquota da CBS e o Imposto Seletivo",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "A Comissão de Finanças e Tributação fará audiência pública com Robinson Barreirinhas na quarta-feira, 2/12, às 10h. Na pauta: a alíquota de referência da CBS calculada em 11,3468% (arredondada para 11,3%), a MP nº 1.399/2026 do Imposto Seletivo, a inclusão do IS na base da CBS e do IBS e os custos de conformidade. No Senado, o relator Eduardo Braga espera votar a alíquota até 9/12; o prazo legal é 15/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A audiência pode sinalizar a alíquota que as empresas usarão na precificação de janeiro. Sem resolução do Senado até 15/12, vale provisoriamente a proposta do TCU.",
+     "fontes": [
+      {
+       "nome": "Agência Câmara",
+       "data": "30/11/2026",
+       "url": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria"
+      },
+      {
+       "nome": "Portal Reforma Tributária",
+       "data": "26/11/2026",
+       "url": "https://www.reformatributaria.com/iva/relator-espera-votar-cbs-ate-9-de-dezembro-e-defende-medicao-trimestral-do-hiato-de-conformidade/"
+      }
+     ]
+    },
+    {
+     "titulo": "Comissão de Educação aprova isenção de IR para verbas indenizatórias de professores (PL 2721/26)",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "BAIXA",
+     "resumo": "Aprovado em 30/11 na Comissão de Educação da Câmara, o projeto isenta de Imposto de Renda as verbas indenizatórias pagas a professores por condições especiais de trabalho. Segue em caráter conclusivo para a CFT e a CCJC.",
+     "pontos": [
+      "Isenção de IR para verbas indenizatórias de professores ligadas a condições especiais de trabalho.",
+      "Tramitação conclusiva: falta a análise da CFT e da CCJC."
+     ],
+     "literal": "",
+     "impacto": "Se aprovado, muda a retenção na folha de escolas e redes de ensino; ainda sem efeito prático.",
+     "fontes": [
+      {
+       "nome": "Agência Câmara",
+       "data": "30/11/2026",
+       "url": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STJ nega exclusão automática de incentivos municipais das bases de IRPJ, CSLL, PIS e Cofins",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A 2ª Turma do STJ, no AgInt no REsp 2.213.507/RN (julgado em 19/11 e publicado em 24/11/2026, unânime), rejeitou o pedido da CDL Natal para excluir automaticamente das bases de IRPJ, CSLL, PIS e Cofins benefícios de ISS, IPTU e ITBI. A decisão considera a revogação do art. 30 da Lei 12.973/2014 pela Lei 14.789/2023 e o Tema 1.182.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas com incentivos municipais não podem tratá-los como exclusão automática; o enquadramento depende das regras da Lei 14.789/2023 e da prova dos requisitos.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "30/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81284/incentivos-municipais-stj-rejeita-exclusao-automatica/"
+      }
+     ]
+    },
+    {
+     "titulo": "STJ admite arresto pelo Sisbajud antes da citação por edital em execução fiscal",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A 1ª Turma do STJ (REsp 2.189.427, divulgado em 26/11/2026) admitiu o bloqueio de contas pelo Sisbajud antes da citação por edital, depois de frustradas as citações por correio e por oficial de Justiça.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas com execução fiscal e endereço desatualizado podem ter contas bloqueadas antes de saber do processo. Manter o cadastro na Receita e na PGFN atualizado reduz esse risco.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "30/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81283/stj-permite-arresto-via-sisbajud-antes-de-citacao-por-edital/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem norma nova do CFC, do CPC ou do IASB no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem efeito novo.",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Tax Prático: CNPJ técnico para pessoas físicas é o destaque federal de 30/11",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "O único item federal do período na Tax Prático trata da liberação do CNPJ técnico (Coletor PFAE) e da ampliação nacional do cadastro do produtor rural pessoa física no Coletor Nacional do CNPJ. Baixa, consultas e a categoria de transportador autônomo de cargas ficam para o 1º trimestre de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Confirma o cronograma em etapas: em dezembro só há inscrição e alteração; correções de cadastro mais complexas ficam para 2027.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "30/11/2026",
+       "url": "https://taxpratico.com.br/detalhes-artigo/cnpj-tecnico-receita-federal-deve-liberar-novo-cadastro-para-pessoas-fisicas-nesta-segunda-feira-30"
+      }
+     ]
+    },
+    {
+     "titulo": "ADI 8.053: confederações estimam até R$ 42,7 bilhões por mês de capital de giro preso com a CBS",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "A ação de CNC, CNA e CNT segue com o ministro Dias Toffoli, sem decisão sobre a liminar. As entidades pedem manter o regime de transição de 2026 e contar 90 dias de adaptação só depois de publicadas as regras. A Afrac lista mais de 40 pendências técnicas. Estimativas citadas: até R$ 50 bilhões de receita federal em 2027 em jogo; pela CNC, R$ 42,7 bilhões por mês de capital de giro imobilizado e R$ 10,4 bilhões de custo financeiro. A Receita mantém o cronograma e prepara programa de conformidade para 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Enquanto não houver decisão, vale a data de 1º/1/2027. O número da CNC serve de alerta para o planejamento de caixa de janeiro, mas é estimativa de parte interessada.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "30/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/"
+      }
+     ]
+    },
+    {
+     "titulo": "Split payment: Serpro testa com 20 empresas, mas implantação depende de ato conjunto",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Os testes de integração começaram em 15/10/2026 com 20 empresas. A implantação depende de ato conjunto RFB/CGIBS (LC 214/2025, art. 35, § 2º) e, pelo Decreto 12.955/2026, art. 33, ocorrerá em pelo menos duas etapas. Os manuais e a OpenAPI constam do Ato Técnico Conjunto nº 5, de 22/09/2026. A data de agosto de 2027 é previsão de imprensa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem ato conjunto, não há obrigação de split payment em janeiro. Empresas e adquirentes seguem com o recolhimento pela apuração e o RAD.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "30/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/"
+      }
+     ]
+    },
+    {
+     "titulo": "São Paulo tira mais 149 produtos da substituição tributária do ICMS em 2027",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "A lista paulista de ICMS-ST cai de 749 para 59 itens a partir de abril de 2027, ou 92,1% fora do regime. A matéria não informa o número do ato.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas cearenses que compram ou vendem para São Paulo precisam revisar cadastro de produtos e preço a partir de abril de 2027.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "30/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81291/sao-paulo-exclui-149-produtos-do-icms-st-em-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: Amazon lança Quick Docs, Sheets e Slides, com agentes que editam documentos",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A AWS anunciou editores de texto, planilhas e apresentações em que agentes de IA comentam e fazem alterações rastreadas. O Quick Docs entra em prévia em dezembro de 2026; Quick Sheets (mais de 500 funções) e Quick Slides começam testes em janeiro de 2027. Os aplicativos importam e exportam arquivos do Word, Excel e PowerPoint.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mais uma opção de planilha com agente para conferências e relatórios. Antes de usar com dados de clientes, vale avaliar onde os dados ficam e que permissões o agente tem.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "30/11/2026",
+       "url": "https://exame.com/inteligencia-artificial/amazon-aws-quick-docs-sheets-slides/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: NFS-e nacional ganha calculadora com a alíquota da CBS de 2027 e novas validações",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Em 25/11 a NFS-e nacional recebeu na produção restrita novas validações (endereços de tomador e prestador, comércio exterior, eventos, importação de serviços) e a API de Parâmetros Municipais. Em 27/11 saiu nova Calculadora de Tributos, com a tabela cIndOp e a alíquota da CBS de 2027. O cronograma inicial do CGNFS-e propõe os releases 1 a 3 da NT 009 em produção em 7/12 e o release 4, do Simples Nacional, em 24/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Emissores e softwares de NFS-e precisam testar as novas validações antes de 7/12; erros de endereço do tomador passam a barrar notas.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "30/11/2026",
+       "url": "https://www.contabeis.com.br/noticias/81269/nfs-e-novas-atualizacoes-incluem-mudancas-em-apis-e-calculadora/"
+      },
+      {
+       "nome": "NotaGateway",
+       "data": "30/11/2026",
+       "url": "https://notagateway.com.br/blog/nt-009-nfse-cronograma/"
+      }
+     ]
+    },
+    {
+     "titulo": "Caso real: Khal capta R$ 10 milhões para automatizar centrais de atendimento com IA",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Fundada por Antônio Gouvea (cofundador da Gira, vendida ao Santander) e Raphael Rosa, a Khal nasceu como consultoria e virou produto: agentes de IA que atendem e vendem por WhatsApp e telefone. Captou R$ 10 milhões com Big Bets, Vivo Ventures, Norte e Valutia. Tem seis clientes, entre eles Vivo, Hapvida e Cogna, e mais de 3 milhões de interações por mês.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mostra o caminho de transformar um serviço de consultoria repetitivo em produto com IA, modelo que escritórios de serviços podem estudar.",
+     "fontes": [
+      {
+       "nome": "Brazil Journal",
+       "data": "01/12/2026",
+       "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: Omie coloca agentes de IA no ERP, inclusive para rotinas fiscais",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "O ERP de pequenas e médias empresas passou a oferecer chat em que o usuário cria automações em linguagem natural; cada fluxo só roda após aprovação humana e fica registrado no painel \"Meus Agentes\". Há agentes pré-treinados para Financeiro, Vendas, CRM, Compras e Fiscal. A matéria cita pesquisa Sebrae/Meta segundo a qual 52% das micro e pequenas empresas já usam IA.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Agentes fiscais dentro do ERP elevam a exigência sobre cadastro: com dados de produto, NCM e cClassTrib errados, a automação replica o erro. Une dados e fiscal na rotina do escritório.",
+     "fontes": [
+      {
+       "nome": "Jornal de Barueri",
+       "data": "30/11/2026",
+       "url": "https://jornaldebarueri.com.br/tecnologia/ia-no-erp-omie-lanca-agentes-para-automatizar-rotinas"
+      }
+     ]
+    },
+    {
+     "titulo": "Regulação: Anthropic adia próximo modelo para janeiro e propõe auditoria obrigatória de IA",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "A Anthropic adiou em cerca de seis semanas o pré-treino do próximo modelo, por segurança, após corrigir cerca de 18 mil falhas internas e deslocar 100 pessoas para monitoramento. A empresa propôs lei baseada em risco, auditorias e espera mínima de 60 a 90 dias antes de lançar modelos. A OpenAI apresentou proposta de limites horas depois.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas que usam essas ferramentas devem planejar com cronogramas de lançamento menos previsíveis. No Brasil, o marco legal da IA (PL 2338) segue sem data de votação.",
+     "fontes": [
+      {
+       "nome": "Mobile Time",
+       "data": "30/11/2026",
+       "url": "https://www.mobiletime.com.br/noticias/30/11/2026/anthropic-llm-adiado/"
+      },
+      {
+       "nome": "Olhar Digital",
+       "data": "01/12/2026",
+       "url": "https://olhardigital.com.br/2026/12/01/pro/resumo-do-od-openai-segue-anthropic-desinformacao-derruba-vacinacao-nos-eua"
+      }
+     ]
+    },
+    {
+     "titulo": "Trabalho: 30 milhões de brasileiros estão em ocupações expostas à IA generativa",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Pela FGV Ibre, cerca de 29,6% dos ocupados estão em funções expostas à IA generativa (dados do 3º trimestre de 2025). Estudo da FGV com a PNAD indica que, entre 18 e 29 anos nessas funções, a chance de estar empregado caiu cerca de 5% e a renda cerca de 7%; entre 30 e 59 anos, o efeito foi próximo de zero.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Funções de entrada em escritórios (lançamentos, conferências simples) são as mais expostas. Investir em análise de dados e regras da reforma diferencia quem está começando.",
+     "fontes": [
+      {
+       "nome": "Olhar Digital",
+       "data": "01/12/2026",
+       "url": "https://olhardigital.com.br/2026/12/01/pro/resumo-do-od-openai-segue-anthropic-desinformacao-derruba-vacinacao-nos-eua"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "02/12/2026",
+   "obrigacao": "Audiência da CFT com o secretário da Receita sobre CBS e Imposto Seletivo",
+   "afetados": "Empresas do regime regular",
+   "fonte": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria"
+  },
+  {
+   "data": "04/12/2026",
+   "obrigacao": "Adesão ao D-e para desconto de 5% na anuidade 2027 do CFC",
+   "afetados": "Contadores e organizações contábeis",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81163/anuidade-2027-do-cfc-veja-como-garantir-descontos/"
+  },
+  {
+   "data": "07/12/2026",
+   "obrigacao": "Produção dos releases 1 a 3 da NT 009 da NFS-e nacional (cronograma proposto)",
+   "afetados": "Prestadores de serviço e emissores de NFS-e",
+   "fonte": "NotaGateway",
+   "url": "https://notagateway.com.br/blog/nt-009-nfse-cronograma/"
+  },
+  {
+   "data": "09/12/2026",
+   "obrigacao": "Fim da consulta pública da IN de tributação mínima e dividendos",
+   "afetados": "Empresas, sócios e contadores",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/participacao-social/audiencias-e-consultas-publicas/2026/consulta-publica-sobre-tributacao-minima-das-altas-rendas-e-tributacao-de-lucros-e-dividendos"
+  },
+  {
+   "data": "14/12/2026",
+   "obrigacao": "EFD-Contribuições (outubro) e início das regras do DANFE simplificado (NT 2026.002)",
+   "afetados": "Empresas do lucro real e presumido; emissores de NF-e",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "DeRE e EFD-Reinf (novembro); prazo do Senado para a alíquota de referência da CBS",
+   "afetados": "Empresas em geral",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+  },
+  {
+   "data": "16/12/2026",
+   "obrigacao": "DCTFWeb Anual 2026",
+   "afetados": "Empregadores",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+  },
+  {
+   "data": "18/12/2026",
+   "obrigacao": "2ª parcela do 13º salário (20/12 cai no domingo)",
+   "afetados": "Empregadores",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+  },
+  {
+   "data": "21/12/2026",
+   "obrigacao": "PGDAS-D de novembro",
+   "afetados": "Empresas do Simples Nacional",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+  },
+  {
+   "data": "24/12/2026",
+   "obrigacao": "Release 4 da NT 009 da NFS-e (Simples Nacional), conforme cronograma proposto",
+   "afetados": "Empresas do Simples que emitem NFS-e",
+   "fonte": "NotaGateway",
+   "url": "https://notagateway.com.br/blog/nt-009-nfse-cronograma/"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Refis 2026 do Ceará: adesão e pagamento da cota única ou 1ª parcela; DCTFWeb de novembro",
+   "afetados": "Contribuintes com débitos de ICMS, IPVA e ITCD no Ceará; empregadores",
+   "fonte": "O POVO",
+   "url": "https://mais.opovo.com.br/jornal/economia/2026/11/03/refis-2026-no-ceara-comeca-nesta-terca-veja-como-obter-ate-100-de-desconto.html"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Último dia antes da exigência do CNPJ da pessoa física contribuinte da CBS e do IBS",
+   "afetados": "Autônomos, profissionais liberais, cartórios e locadores com mais de 3 imóveis",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.0.pdf/@@download/file"
+  }
+ ],
+ "acoes": [
+  "Mapear os clientes pessoa física que se enquadram no CNPJ da pessoa física e fazer as inscrições ainda em dezembro.",
+  "Revisar contratos de aluguel e de prestação de serviço com pessoas físicas para tratar IBS e CBS a partir de 2027.",
+  "Testar a emissão de NF-e com o novo DANFE e de NFS-e com as validações que entram em produção em 7/12.",
+  "Programar o caixa da 2ª parcela do 13º para 18/12 e as entregas federais de 14 a 21/12.",
+  "Rodar a consulta SQL de fornecedores pessoa física no Power BI ou em Python e testar, em ambiente controlado, um agente de IA do ERP que confira cadastro de fornecedores, sempre com aprovação humana."
+ ],
+ "glossario": [
+  {
+   "termo": "PFAE",
+   "def": "Pessoa física com atividade econômica: categoria de inscrição no CNPJ para pessoas físicas contribuintes da CBS e do IBS."
+  },
+  {
+   "termo": "Natureza jurídica 413-8",
+   "def": "Código do CNPJ criado pelo ADE Cocad nº 96/2026 para pessoas físicas contribuintes da CBS e do IBS."
+  },
+  {
+   "termo": "Nanoempreendedor",
+   "def": "Pessoa física com receita bruta anual abaixo de metade do limite do MEI, que não é contribuinte do IBS e da CBS salvo opção."
+  },
+  {
+   "termo": "Coletor Nacional do CNPJ",
+   "def": "Aplicativo da Receita para pedidos de inscrição, alteração e baixa no CNPJ."
+  },
+  {
+   "termo": "DANFE",
+   "def": "Documento auxiliar impresso da NF-e, que a partir de 1º/12/2026 mostra IBS, CBS e IS."
+  },
+  {
+   "termo": "ADE",
+   "def": "Ato Declaratório Executivo: ato de uma coordenação da Receita que detalha procedimentos, tabelas e prazos."
+  },
+  {
+   "termo": "Arresto",
+   "def": "Bloqueio preventivo de bens antes da citação do devedor, para garantir a cobrança."
+  },
+  {
+   "termo": "Sisbajud",
+   "def": "Sistema do Judiciário que envia ordens de bloqueio de valores às instituições financeiras."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "titulo": "Notícias da Receita Federal",
+   "data": "30/11/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "Normas da Receita Federal (Sijut)",
+   "data": "01/12/2026",
+   "url": "http://normas.receita.fazenda.gov.br/"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "Legislação da Receita Federal",
+   "data": "01/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "Reforma Tributária",
+   "data": "01/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/reforma-tributaria"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "Reforma Tributária do Consumo",
+   "data": "01/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo"
+  },
+  {
+   "nome": "Receita Federal",
+   "titulo": "CNPJ para pessoas físicas: guia de perguntas e respostas",
+   "data": "11/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.0.pdf/@@download/file"
+  },
+  {
+   "nome": "Oliveira, Augusto, Maaze Advogados",
+   "titulo": "Receita cria nova natureza jurídica no CNPJ para pessoas físicas contribuintes do IBS e da CBS",
+   "data": "30/11/2026",
+   "url": "https://www.oam.adv.br/2026/11/receita-federal-cria-nova-natureza-juridica-no-cnpj-para-pessoas-fisicas-contribuintes-do-ibs-e-da-cbs/"
+  },
+  {
+   "nome": "O Tempo",
+   "titulo": "Mudança na emissão de notas atinge autônomos de BH",
+   "data": "30/11/2026",
+   "url": "https://www.otempo.com.br/cidades/2026/11/30/mudanca-na-emissao-de-notas-fiscais-atinge-autonomos-e-profissionais-liberais-de-bh-entenda"
+  },
+  {
+   "nome": "Barbieri Advogados",
+   "titulo": "CNPJ de pessoa física: quem precisa e prazo de 2027",
+   "data": "11/2026",
+   "url": "https://www.barbieriadvogados.com/cnpj-pessoa-fisica-reforma-tributaria/"
+  },
+  {
+   "nome": "Tax Prático",
+   "titulo": "CNPJ técnico: Receita deve liberar novo cadastro para pessoas físicas",
+   "data": "30/11/2026",
+   "url": "https://taxpratico.com.br/detalhes-artigo/cnpj-tecnico-receita-federal-deve-liberar-novo-cadastro-para-pessoas-fisicas-nesta-segunda-feira-30"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "Agenda tributária de dezembro de 2026",
+   "data": "30/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "NF-e e NFC-e: cinco notas técnicas atualizam regras do IBS e da CBS",
+   "data": "02/10/2026",
+   "url": "https://www.contabeis.com.br/noticias/79836/nf-e-e-nfc-e-cinco-notas-tecnicas-atualizam-regras-do-ibs-e-da-cbs/"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "Confaz exclui 13 empresas de regime especial de ICMS",
+   "data": "30/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81292/confaz-exclui-13-empresas-de-regime-especial-de-icms/"
+  },
+  {
+   "nome": "Agência Câmara",
+   "titulo": "Comissão de Finanças debate com Receita a regulamentação da reforma",
+   "data": "30/11/2026",
+   "url": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria"
+  },
+  {
+   "nome": "Agência Câmara",
+   "titulo": "Comissão aprova critérios para isentar de IR gratificações de professores",
+   "data": "30/11/2026",
+   "url": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores"
+  },
+  {
+   "nome": "Portal Reforma Tributária",
+   "titulo": "Relator espera votar CBS até 9 de dezembro",
+   "data": "26/11/2026",
+   "url": "https://www.reformatributaria.com/iva/relator-espera-votar-cbs-ate-9-de-dezembro-e-defende-medicao-trimestral-do-hiato-de-conformidade/"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "Incentivos municipais: STJ rejeita exclusão automática",
+   "data": "30/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81284/incentivos-municipais-stj-rejeita-exclusao-automatica/"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "STJ permite arresto via Sisbajud antes de citação por edital",
+   "data": "30/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81283/stj-permite-arresto-via-sisbajud-antes-de-citacao-por-edital/"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "Pendências da reforma geram pedido de adiamento",
+   "data": "30/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "Split payment: Serpro relata testes com 20 empresas",
+   "data": "30/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "São Paulo exclui 149 produtos do ICMS-ST em 2027",
+   "data": "30/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81291/sao-paulo-exclui-149-produtos-do-icms-st-em-2027/"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "titulo": "NFS-e: novas atualizações em APIs e calculadora",
+   "data": "30/11/2026",
+   "url": "https://www.contabeis.com.br/noticias/81269/nfs-e-novas-atualizacoes-incluem-mudancas-em-apis-e-calculadora/"
+  },
+  {
+   "nome": "NotaGateway",
+   "titulo": "NT 009 da NFS-e: cronograma",
+   "data": "30/11/2026",
+   "url": "https://notagateway.com.br/blog/nt-009-nfse-cronograma/"
+  },
+  {
+   "nome": "O POVO",
+   "titulo": "Sua Nota Tem Valor: prazo para desconto no IPVA 2027 acaba nesta segunda",
+   "data": "30/11/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/11/30/sua-nota-tem-valorprazo-para-desconto-no-ipva-2027-acaba-hoje.html"
+  },
+  {
+   "nome": "O POVO",
+   "titulo": "Refis 2026 no Ceará começa nesta terça",
+   "data": "03/11/2026",
+   "url": "https://mais.opovo.com.br/jornal/economia/2026/11/03/refis-2026-no-ceara-comeca-nesta-terca-veja-como-obter-ate-100-de-desconto.html"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "Amazon lança seu próprio Office com IA",
+   "data": "30/11/2026",
+   "url": "https://exame.com/inteligencia-artificial/amazon-aws-quick-docs-sheets-slides/"
+  },
+  {
+   "nome": "Exame",
+   "titulo": "Ada e Cia de Talentos anunciam fusão",
+   "data": "30/11/2026",
+   "url": "https://exame.com/negocios/ada-e-cia-de-talentos-anunciam-fusao-para-disputar-mercado-de-recrutamento-com-ia/"
+  },
+  {
+   "nome": "Brazil Journal",
+   "titulo": "Big Bets e Vivo investem na Khal",
+   "data": "01/12/2026",
+   "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai"
+  },
+  {
+   "nome": "Jornal de Barueri",
+   "titulo": "IA no ERP: Omie lança agentes para automatizar rotinas",
+   "data": "30/11/2026",
+   "url": "https://jornaldebarueri.com.br/tecnologia/ia-no-erp-omie-lanca-agentes-para-automatizar-rotinas"
+  },
+  {
+   "nome": "Mobile Time",
+   "titulo": "Anthropic adia lançamento de seu próximo LLM para janeiro",
+   "data": "30/11/2026",
+   "url": "https://www.mobiletime.com.br/noticias/30/11/2026/anthropic-llm-adiado/"
+  },
+  {
+   "nome": "Olhar Digital",
+   "titulo": "Resumo do OD: OpenAI segue Anthropic",
+   "data": "01/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/01/pro/resumo-do-od-openai-segue-anthropic-desinformacao-derruba-vacinacao-nos-eua"
+  }
+ ]
+}
