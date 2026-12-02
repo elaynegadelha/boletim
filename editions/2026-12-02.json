@@ -1,0 +1,832 @@
+{
+ "date": "2026-12-02",
+ "titulo": "CBS sobre combustíveis sobe em março; IPI de 2027 em consulta para a Zona Franca",
+ "periodo": "De terça-feira, 01/12, até a manhã de quarta-feira, 02/12/2026 (8h30), incluindo a edição extra do DOU de 30/11/2026, divulgada depois do fechamento da edição anterior. Sem fim de semana nem feriado no intervalo.",
+ "tags": [
+  "CBS",
+  "Combustíveis",
+  "IPI e Zona Franca",
+  "NF-e",
+  "Fraude em compensação",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "Desde 1º/12 a NF-e passou a ser obrigatória para quem é contribuinte do IBS e da CBS sem inscrição estadual de ICMS, como prestadores de serviço que vendem um bem do ativo, transferem itens de uso e consumo entre filiais ou fazem devoluções. A autorização depende de CNPJ ativo e de cadastro coerente no CCC; erro cadastral barra a nota. Ao mesmo tempo, a Operação Mirage (Receita, PF e MPF) mostrou o custo de aceitar créditos de terceiros: 664 clientes compensaram tributos com créditos inexistentes, pagaram comissão e tiveram os débitos devolvidos à cobrança. Oferta de crédito de terceiros para quitar tributo federal deve ser recusada sem análise jurídica e documental completa.",
+ "destaques": [
+  "Portaria MF nº 3.543/2026 (DOU extra de 30/11) eleva a CBS por litro sobre 7 dos 8 combustíveis a partir de 1º/3/2027; diesel vai a R$ 0,3771 e gasolina a R$ 0,8404.",
+  "Receita abre consulta pública (até 9/12) sobre as listas de produtos da Zona Franca de Manaus que mantêm IPI em 2027; para os demais, a alíquota vai a zero.",
+  "NF-e obrigatória desde 1º/12 para contribuintes do IBS e da CBS sem inscrição estadual (NT 2026.007).",
+  "Operação Mirage: compensações com créditos inexistentes somam R$ 282 milhões e alcançam 664 clientes em 22 estados e no DF.",
+  "IA e dados: Agent.Shop capta para vender por WhatsApp com agentes, iFood leva assistente de dados a cerca de 85 mil restaurantes e DeRE abre testes de eventos transacionais."
+ ],
+ "conexao": {
+  "texto": "A nova tabela da CBS sobre combustíveis e a consulta do IPI da Zona Franca têm a mesma chave de leitura: em 2027 o tributo passa a depender do código do produto. No combustível, a CBS é um valor fixo por litro ou quilo ligado ao produto; no IPI, só a NCM que constar da lista da ZFM continua tributada. O assistente de dados do iFood e os agentes de venda da Agent.Shop mostram o outro lado: empresas que já organizam o cadastro de produtos em dados estruturados conseguem simular preço e margem antes da virada.",
+  "liga": [
+   "Portaria MF nº 3.543/2026 (CBS sobre combustíveis)",
+   "Consulta pública do IPI na Zona Franca de Manaus",
+   "Toqan (iFood) e Agent.Shop"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza ou da Assembleia Legislativa no período. Duas novidades nacionais pesam no estado. A primeira é a CBS sobre combustíveis: transportadoras, distribuidoras e frotas cearenses passam a pagar R$ 0,3771 por litro de diesel a partir de março de 2027 (R$ 0,3515 em janeiro e fevereiro), o que muda contratos de frete e tabelas de preço do primeiro trimestre. A segunda é a NF-e para quem não tem inscrição estadual: prestadores de serviço de Fortaleza que vendem equipamento usado ou transferem bens entre unidades já precisam emitir NF-e modelo 55 desde 1º/12. Para indústrias e comércios do Ceará que compram eletroeletrônicos e motocicletas fabricados na Zona Franca, a lista em consulta define quais produtos seguem com IPI em 2027.",
+  "olho": "Refis 2026 do Ceará: a adesão vai até 30/12, com pagamento da cota única ou da 1ª parcela até essa data, para débitos de ICMS, IPVA e ITCD com fato gerador até abril de 2026."
+ },
+ "normaExplicada": {
+  "norma": "Portaria MF nº 3.543, de 30/11/2026, publicada no DOU (edição extra) de 30/11/2026",
+  "ementa": "Substitui o Anexo da Portaria MF nº 3.074/2026 e fixa novas alíquotas específicas da CBS sobre combustíveis, com efeitos a partir de 1º/3/2027.",
+  "pontos": [
+   "Art. 1º (substituição do anexo): a Portaria MF nº 3.543/2026 substitui o Anexo da Portaria MF nº 3.074, de 9/10/2026, que fixa as alíquotas específicas (ad rem) da CBS sobre os 8 combustíveis do art. 259, I a VIII, do Decreto nº 12.955/2026, inclusive nas operações iniciadas no exterior.",
+   "Vigência: entra em vigor na data de publicação (DOU, edição extra de 30/11/2026), com efeitos a partir de 1º/3/2027; em janeiro e fevereiro de 2027 vale a tabela de outubro.",
+   "Anexo, fósseis (por litro): gasolina de R$ 0,7925 para R$ 0,8404 (+6,0%); óleo diesel de R$ 0,3515 para R$ 0,3771 (+7,3%); querosene de aviação de R$ 0,0712 para R$ 0,0826 (+16,0%).",
+   "Anexo, por quilo: GLP (inclusive o derivado de gás natural) de R$ 0,1677 para R$ 0,1840 (+9,7%); óleo combustível de R$ 0,3403 para R$ 0,3590 (+5,5%).",
+   "Anexo, biocombustíveis (por litro): etanol anidro e hidratado de R$ 0,1922 para R$ 0,2097 (+9,1%); biodiesel B100 mantido em R$ 0,1480. As ressalvas da tabela anterior para biodiesel da agricultura familiar e GLP em botijões de até 13 kg não constam do novo anexo.",
+   "Fundamento: arts. 174 e 175 da LC nº 214/2025, arts. 471 a 478 do Decreto nº 12.955/2026 e Portaria Conjunta MF/CGIBS nº 14/2026, que limita a CBS de 2027 à carga tributária de referência de cada combustível."
+  ],
+  "literal": "",
+  "oQueDiz": "A portaria troca a tabela de valores da CBS sobre combustíveis divulgada em outubro. A CBS desses produtos é cobrada em reais por litro ou por quilo, num regime monofásico, e não em percentual sobre o preço. A tabela de outubro vale em janeiro e fevereiro de 2027; a nova, a partir de 1º/3/2027. Sete dos oito produtos sobem, entre 5,5% (óleo combustível) e 16,0% (querosene de aviação); o biodiesel B100 fica igual. Os artigos e o anexo são reproduzidos por MG Contécnica e Atlas Público; o texto oficial está no DOU, edição extra de 30/11/2026.",
+  "porQue": "A EC 132/2023 e a LC nº 214/2025 extinguem PIS e Cofins em 2027 e criam um regime específico para combustíveis, com alíquotas uniformes por unidade de medida. O Decreto nº 13.133/2026 delegou ao ministro da Fazenda a divulgação e o reajuste dessas alíquotas, e a Portaria Conjunta MF/CGIBS nº 14/2026 fixou que a CBS de 2027 não pode superar a carga de referência de cada combustível. O motivo do reajuste não consta do texto divulgado.",
+  "datas": [
+   {
+    "data": "30/11/2026",
+    "quem": "Publicação da Portaria MF nº 3.543 (DOU, edição extra) e entrada em vigor"
+   },
+   {
+    "data": "1º/1/2027",
+    "quem": "Extinção de PIS e Cofins"
+   },
+   {
+    "data": "8/1/2027",
+    "quem": "Início da cobrança da CBS sobre combustíveis pela tabela de outubro, após a noventena, segundo o Portal Reforma Tributária"
+   },
+   {
+    "data": "1º/3/2027",
+    "quem": "Novos valores da CBS passam a valer para os 8 combustíveis"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: transportadora de Fortaleza com 100 mil litros de diesel por mês (números ilustrativos)",
+   "passos": [
+    "A Transnorte (fictícia), de Fortaleza, compra 100.000 litros de diesel por mês para a frota.",
+    "Janeiro e fevereiro de 2027: CBS embutida no diesel = 100.000 × R$ 0,3515 = R$ 35.150 por mês.",
+    "A partir de março: 100.000 × R$ 0,3771 = R$ 37.710 por mês. Diferença de R$ 2.560 por mês, ou R$ 25.600 de março a dezembro.",
+    "Se a Transnorte for do regime regular, esse valor tende a virar crédito de CBS, conforme as regras do regime específico de combustíveis; o efeito, então, é de caixa e de prazo, não de custo final.",
+    "Se for do Simples Nacional, o aumento entra no custo. Os contratos de frete com reajuste anual precisam de cláusula de repasse a partir de março."
+   ]
+  },
+  "oQueFazer": [
+   "Atualizar no ERP e no emissor de NF-e as duas tabelas de CBS sobre combustíveis: uma para janeiro e fevereiro, outra a partir de 1º/3/2027.",
+   "Recalcular o custo do frete e da frota para 2027 com o valor por litro, e não com percentual sobre o preço.",
+   "Revisar contratos de transporte e de fornecimento com cláusula de repasse de tributo para março.",
+   "Para clientes do regime regular, prever a apropriação do crédito de CBS sobre combustível e conferir as vedações de crédito do regime específico.",
+   "Acompanhar se há ato que retome a ressalva do biodiesel da agricultura familiar e do GLP em botijão de até 13 kg."
+  ],
+  "cuidado": "Há divergência na imprensa sobre a data de publicação: Atlas Público, MG Contécnica e Adial apontam a edição extra do DOU de 30/11/2026; o Portal Reforma Tributária menciona também 1º/12. O texto oficial deve ser conferido no DOU. As variações percentuais são cálculo da edição sobre os valores do anexo.",
+  "fonte": "Atlas Público (resumo da Portaria MF nº 3.543/2026 com link ao DOU); MG Contécnica (reprodução do anexo); Portal Reforma Tributária",
+  "url": "https://atlaspublico.com.br/noticias/fazenda-substitui-tabela-de-aliquotas-da-cbs-sobre-106256"
+ },
+ "cadeia": {
+  "titulo": "Da Portaria MF nº 3.543 ao preço do frete",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A Portaria MF nº 3.543/2026 fixa a CBS do diesel em R$ 0,3771 por litro a partir de 1º/3/2027."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "Distribuidoras e emissores de NF-e trocam a tabela ad rem em março, sem mudar o leiaute da nota."
+   },
+   {
+    "etapa": "Cadastro",
+    "texto": "Cada produto precisa do código e da unidade de medida certos (litro ou quilo) para o cálculo bater."
+   },
+   {
+    "etapa": "Preço ou crédito",
+    "texto": "O diesel fica R$ 25,60 mais caro por mil litros; quem está no regime regular pode tomar o valor como crédito."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "A transportadora antecipa mais CBS na bomba e recupera depois na apuração, ou absorve o custo no Simples."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Contratos de frete de 2027 precisam de cláusula de repasse e de tabela de preço revista para março."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Quanto a CBS sobre combustível pesa no caixa de 2027",
+  "texto": "Com a CBS cobrada por litro ou quilo, a conta do impacto sai do volume consumido, e não do valor gasto. O histórico de abastecimentos de 2026 permite projetar a CBS de 2027 nas duas tabelas e separar o que vira crédito do que vira custo.",
+  "checklist": [
+   "O cadastro de produtos separa diesel, gasolina, etanol, GLP e óleo combustível com unidade de medida padronizada?",
+   "O ERP aceita duas tabelas de CBS no mesmo ano, com troca automática em 1º/3/2027?",
+   "Os contratos de frete e de fornecimento de combustível têm cláusula de reajuste por tributo?",
+   "A empresa sabe quanto da CBS sobre combustível poderá aproveitar como crédito no regime regular?",
+   "Há rotina para conferir, nas notas de compra, se o valor por litro destacado bate com a tabela vigente?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Projeção da CBS de 2027 a partir do consumo de 2026\n-- Tabela fictícia: abastecimentos(dt, produto, unidade, quantidade)\nSELECT produto,\n       SUM(quantidade) / 12 AS media_mensal,\n       ROUND(SUM(quantidade) / 12 *\n         CASE produto WHEN 'DIESEL' THEN 0.3515 WHEN 'GASOLINA' THEN 0.7925\n                      WHEN 'ETANOL' THEN 0.1922 END, 2) AS cbs_mes_jan_fev,\n       ROUND(SUM(quantidade) / 12 *\n         CASE produto WHEN 'DIESEL' THEN 0.3771 WHEN 'GASOLINA' THEN 0.8404\n                      WHEN 'ETANOL' THEN 0.2097 END, 2) AS cbs_mes_a_partir_mar\nFROM abastecimentos\nWHERE dt BETWEEN DATE '2026-01-01' AND DATE '2026-12-31'\n  AND unidade = 'L'\nGROUP BY produto\nORDER BY cbs_mes_a_partir_mar DESC;",
+  "ferramenta": "Portal Reforma Tributária: tabela da CBS sobre combustíveis",
+  "ferramentaUrl": "https://www.reformatributaria.com/iva/governo-aumenta-cobranca-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Portaria MF nº 3.543/2026 eleva a CBS sobre 7 dos 8 combustíveis a partir de 1º/3/2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "A Portaria MF nº 3.543, de 30/11/2026, publicada no DOU (edição extra) de 30/11/2026, substitui o anexo da Portaria MF nº 3.074/2026. A tabela de outubro vale em janeiro e fevereiro; a nova, a partir de março. Sete combustíveis sobem e o biodiesel B100 fica igual. Há divergência na imprensa sobre a data (30/11 ou 1º/12); prevalece o DOU.",
+     "pontos": [
+      "Art. 1º (substituição do anexo): a Portaria MF nº 3.543/2026 substitui o Anexo da Portaria MF nº 3.074, de 9/10/2026, que fixa as alíquotas específicas (ad rem) da CBS sobre os 8 combustíveis do art. 259, I a VIII, do Decreto nº 12.955/2026, inclusive nas operações iniciadas no exterior.",
+      "Vigência: entra em vigor na data de publicação (DOU, edição extra de 30/11/2026), com efeitos a partir de 1º/3/2027; em janeiro e fevereiro de 2027 vale a tabela de outubro.",
+      "Anexo, fósseis (por litro): gasolina de R$ 0,7925 para R$ 0,8404 (+6,0%); óleo diesel de R$ 0,3515 para R$ 0,3771 (+7,3%); querosene de aviação de R$ 0,0712 para R$ 0,0826 (+16,0%).",
+      "Anexo, por quilo: GLP (inclusive o derivado de gás natural) de R$ 0,1677 para R$ 0,1840 (+9,7%); óleo combustível de R$ 0,3403 para R$ 0,3590 (+5,5%).",
+      "Anexo, biocombustíveis (por litro): etanol anidro e hidratado de R$ 0,1922 para R$ 0,2097 (+9,1%); biodiesel B100 mantido em R$ 0,1480. As ressalvas da tabela anterior para biodiesel da agricultura familiar e GLP em botijões de até 13 kg não constam do novo anexo.",
+      "Fundamento: arts. 174 e 175 da LC nº 214/2025, arts. 471 a 478 do Decreto nº 12.955/2026 e Portaria Conjunta MF/CGIBS nº 14/2026, que limita a CBS de 2027 à carga tributária de referência de cada combustível."
+     ],
+     "literal": "",
+     "impacto": "Transportadoras, distribuidoras, postos, companhias aéreas e empresas com frota precisam de duas tabelas de CBS em 2027 e de cláusula de repasse em contratos de frete a partir de março. No regime regular, o efeito é de caixa; no Simples, de custo.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "30/11/2026",
+       "url": "https://atlaspublico.com.br/noticias/fazenda-substitui-tabela-de-aliquotas-da-cbs-sobre-106256"
+      },
+      {
+       "nome": "MG Contécnica",
+       "data": "01/12/2026",
+       "url": "https://mgcontecnica.com.br/2026/12/01/reforma-tributaria-divulgadas-as-aliquotas-da-cbs-incidentes-sobre-as-operacoes-com-combustiveis-a-partir-de-1o-03-2027/"
+      },
+      {
+       "nome": "Portal Reforma Tributária",
+       "data": "01/12/2026",
+       "url": "https://www.reformatributaria.com/iva/governo-aumenta-cobranca-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/"
+      },
+      {
+       "nome": "Adial",
+       "data": "01/12/2026",
+       "url": "https://www.adial.com.br/post/cbs-combustiveis-aliquotas-marco-2027"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita abre consulta pública sobre os produtos da Zona Franca de Manaus que mantêm IPI em 2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "A Receita divulgou em 1º/12 duas listas preliminares: produtos com industrialização incentivada na ZFM que manterão alíquota positiva de IPI a partir de 1º/1/2027 e novos ex-tarifários ligados a esses produtos. Contribuições até 9/12, por formulário. A divulgação é consultiva e não produz efeitos jurídicos; a lista final depende de ato próprio. Para os demais produtos, o IPI vai a zero em 2027.",
+     "pontos": [
+      "ADCT, art. 126, III, \"a\" (EC 132/2023): a partir de 2027, as alíquotas do IPI ficam reduzidas a zero, exceto para produtos com industrialização incentivada na ZFM.",
+      "LC nº 214/2025, art. 454: define os critérios para manter o IPI, como industrialização incentivada na ZFM e projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa.",
+      "Consulta: duas listas (produtos com alíquota mantida e novos ex-tarifários), elaboradas com dados da Receita e da Suframa.",
+      "Cada contribuição deve trazer NCM, descrição, alteração proposta (inclusão, exclusão ou correção) e fundamentação técnica, de fato e de direito.",
+      "Prazo: de 1º a 9/12/2026; projetos de lei em tramitação não foram considerados nesta etapa."
+     ],
+     "literal": "",
+     "impacto": "Fabricantes fora da ZFM cujos produtos constarem da lista continuam pagando IPI em 2027; os demais deixam de pagar. Indústrias e comércios precisam conferir as NCMs dos seus itens nas listas antes de 9/12 e ajustar preços e cadastro para janeiro.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "01/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027"
+      },
+      {
+       "nome": "Fenacon",
+       "data": "02/12/2026",
+       "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027/"
+      },
+      {
+       "nome": "Fradema",
+       "data": "02/12/2026",
+       "url": "https://www.fradema.com.br/ipi-zona-franca-manaus-2027-consulta-publica/"
+      }
+     ]
+    },
+    {
+     "titulo": "NF-e obrigatória desde 1º/12 para contribuintes do IBS e da CBS sem inscrição estadual",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Começou em 1º/12/2026 a obrigatoriedade de NF-e modelo 55 para sujeitos passivos do IBS e da CBS sem inscrição estadual habilitada no ICMS, prevista no Ato Conjunto RFB/CGIBS nº 4/2026 e mantida no cronograma do Ato Conjunto nº 7/2026. A falta de IE, sozinha, não define a obrigação: é preciso ser contribuinte do IBS e da CBS e realizar operação com bem material.",
+     "pontos": [
+      "Ato Conjunto RFB/CGIBS nº 4/2026, com o cronograma alterado pelo Ato Conjunto nº 7, de 11/11/2026 (DOU de 13/11/2026): emissão de NF-e (modelo 55) obrigatória desde 1º/12/2026 para sujeitos passivos do IBS e da CBS sem inscrição estadual habilitada no ICMS.",
+      "Operações alcançadas: fornecimentos sujeitos ao IBS e à CBS, movimentações de bens materiais e devoluções, como venda de ativo imobilizado e transferência de bens de uso e consumo entre estabelecimentos.",
+      "NT 2026.007: a nota é autorizada sem IE quando a tag de IE não é informada, o CNPJ está ativo e o Cadastro Centralizado de Contribuintes (CCC) não aponta IE habilitada na UF do emitente.",
+      "Autorização centralizada na Sefaz Virtual do Rio Grande do Sul (SVRS), com consulta ao cadastro da Receita e ao CCC: inconsistência cadastral barra a emissão.",
+      "O Programa Nacional de Conformidade Tributária permite corrigir inconsistências, mas não adia a data de início."
+     ],
+     "literal": "",
+     "impacto": "Prestadores de serviço (ISS) que vendem ativo imobilizado, transferem bens entre estabelecimentos ou fazem devoluções precisam de emissor de NF-e atualizado e de CNPJ e CCC coerentes desde já.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "01/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/"
+      }
+     ]
+    },
+    {
+     "titulo": "CNPJ da pessoa física: Receita confirma primeira versão do serviço e leva o produtor rural a todos os estados",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Comunicado da Receita de 1º/12 confirma a primeira versão das funcionalidades de inscrição das pessoas físicas com atividade econômica (PFAE) no CNPJ, com natureza jurídica 413-8, e estende a inscrição do produtor rural pessoa física (natureza 412-0), antes restrita a São Paulo e Alagoas, a todos os estados. A baixa cadastral da PFAE fica para março de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Produtores rurais pessoa física do Ceará passam a poder se inscrever no CNPJ. Para a PFAE, erros de inscrição feitos em dezembro não poderão ser desfeitos por baixa até março de 2027; convém conferir ocupação e endereço antes de enviar o pedido.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "01/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+      }
+     ]
+    },
+    {
+     "titulo": "Operação Mirage: Receita, PF e MPF atacam venda de créditos inexistentes para compensar tributos",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A operação, de 1º/12, apura a venda de direitos creditórios inexistentes, entre eles um suposto crédito de empresa portuária contra o INSS já afastado na esfera administrativa e judicial. O prejuízo estimado passa de R$ 282 milhões, com 664 clientes em 184 municípios de 22 estados e do DF; 135 contribuintes teriam vencido licitações com certidões obtidas a partir dessas compensações. Em operação separada (Black Friday, 30/11), Receita, PF e MPF investigam notas fiscais e empresas de fachada num grupo de importados de Minas Gerais.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Os débitos compensados voltaram à cobrança e as empresas perderam a comissão paga. Certidões emitidas com base nessas compensações estão sob investigação, o que afeta contratos públicos. Créditos oferecidos por terceiros exigem análise jurídica e documental antes de qualquer uso.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "01/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-de-compensacoes-fraudulentas-que-alcancou-22-estados-e-o-df"
+      },
+      {
+       "nome": "Portal Contábeis",
+       "data": "01/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81344/operacao-black-friday-investigacao-de-fraudes-fiscais-envolve-r-1-5-bilhao/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem instrução normativa, portaria ou ato declaratório novo no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "As publicações da Receita no período foram a consulta pública da ZFM, o comunicado sobre PFAE e PRPF, a Operação Mirage e notícias de apreensões aduaneiras (Cascavel, ônibus de turismo e Ponte Tancredo Neves), estas sem efeito tributário.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem nova regra federal de apuração; o ato aguardado é o programa de conformidade da CBS, com dispensa de multa para quem age de boa-fé, que a Receita indicou para 2/12.",
+     "fontes": [
+      {
+       "nome": "Receita Federal — notícias",
+       "data": "02/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Alíquota da CBS: relator no Senado prevê votação até 9/12, com revisão trimestral",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "O relator Eduardo Braga prevê aprovar até 9/12 o projeto de resolução da alíquota de referência da CBS, a ser elaborado pela CAE; o prazo final é 15/12. O TCU calculou 11,3% com hiato de conformidade de 15,9%, número que o relator contesta. A IFI estima a alíquota entre 11,03% e 11,42%, conforme o hiato. A resolução deve prever revisão trimestral, com prestação de contas de Receita e TCU à CAE.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A alíquota usada na precificação de janeiro deve ficar entre 11,0% e 11,4%; sem resolução até 15/12, vale a proposta do TCU. Tabelas de preço de 2027 precisam de margem para ajuste.",
+     "fontes": [
+      {
+       "nome": "Brasil em Folhas",
+       "data": "01/12/2026",
+       "url": "https://brasilemfolhas.com.br/2026/12/senado-preve-aprovar-aliquota-da-cbs-ate-9-de-dezembro/"
+      },
+      {
+       "nome": "JOTA",
+       "data": "01/12/2026",
+       "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro"
+      }
+     ]
+    },
+    {
+     "titulo": "CFT da Câmara ouve hoje, às 10h, a Receita sobre CBS, Imposto Seletivo e sistemas",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "A audiência da Comissão de Finanças e Tributação com o secretário Robinson Barreirinhas trata da alíquota da CBS, da MP do Imposto Seletivo e dos custos de conformidade. Ocorre depois do fechamento desta edição.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Pode sinalizar ajustes de cronograma e o conteúdo do programa de conformidade de 2027.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "01/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/"
+      }
+     ]
+    },
+    {
+     "titulo": "Congresso prorroga MP nº 1.395/2026, de R$ 7,52 bilhões em subvenções ao diesel",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "BAIXA",
+     "resumo": "O Ato nº 122/2026, publicado no DOU de 30/11, prorrogou por 60 dias a MP que paga subvenções já realizadas à produção e importação de diesel e derivados. O prazo de votação vai a 18/3/2027. A MP nº 1.380/2026 perdeu a vigência em 19/11.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem efeito tributário direto; mantém o pagamento das subvenções a produtores e importadores de diesel.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "01/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81354/congresso-prorroga-mp-de-r-7-52-bi-para-combustiveis/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF e STJ estudam modelo para julgar juntas as ações de IBS e CBS",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "O Observatório do STJ propõe definir a competência pelo valor da causa (estadual abaixo de um limite, federal acima), ainda sem limite fixado. O grupo do STF propõe que o contribuinte escolha a Justiça Estadual ou Federal e que os dois tributos sejam julgados juntos. A PGFN defende manter a divisão atual. O STJ recebe contribuições até 11/12 e se reúne de novo em 17/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Nada muda por ora: ação sobre IBS segue na Justiça Estadual e sobre CBS na Federal, com risco de decisões diferentes para a mesma operação. Pesa na avaliação de contingências de 2027.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "01/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/"
+      }
+     ]
+    },
+    {
+     "titulo": "STJ aplica Tema 1.113: ITBI sobre o valor declarado, não sobre o valor de referência do município",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Em decisão monocrática no REsp 2.302.579/SP, publicada em 1º/12/2026, o ministro Teodoro Silva Santos afastou o valor de referência fixado unilateralmente pelo município (R$ 926.746) e restabeleceu o cálculo do ITBI sobre o valor da transação. O Fisco só pode revisar por processo administrativo (CTN, art. 148).",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas e pessoas que compram imóveis podem recolher o ITBI sobre o valor declarado; cobrança pelo valor de referência sem processo administrativo é contestável.",
+     "fontes": [
+      {
+       "nome": "Rota da Jurisprudência",
+       "data": "01/12/2026",
+       "url": "https://rotadajurisprudencia.com.br/2026/12/stj-aplica-tema-1-113-e-rejeita-inversao-do-onus-da-prova-na-determinacao-da-base-de-calculo-do-itbi/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "IN BCB nº 790/2026 cria contas de CBS e IBS no Cosif a partir de janeiro de 2027",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Instrução Normativa BCB nº 790, de 26/11/2026, publicada no DOU de 27/11/2026, altera sete instruções normativas de 2023 e cria rubricas para tributos sobre bens e serviços no plano contábil das instituições reguladas pelo Banco Central.",
+     "pontos": [
+      "Cria as contas Tributos Diferidos sobre Bens e Serviços (1.8.8.26.00.00-5) e Créditos a Compensar de Tributos sobre Bens e Serviços (1.8.8.45.70.00-9).",
+      "Cria as contas Recebimento de Tributos sobre Bens e Serviços (4.9.1.70.00.00-3), Tributos sobre Bens e Serviços a recolher (4.9.4.20.70.00-8) e Despesas de Tributos sobre Bens e Serviços (8.1.9.21.00.00-9).",
+      "Exclui da IN BCB nº 426/2023 as contas de ativos fiscais diferidos – MP 992 e – Demais.",
+      "Vigência em 1º/1/2027, aplicada a partir da data-base de janeiro de 2027."
+     ],
+     "literal": "",
+     "impacto": "Bancos, cooperativas de crédito, financeiras e demais instituições reguladas precisam ajustar o plano de contas e os sistemas de escrituração para janeiro.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "01/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Tax Prático: sem ato federal novo no período",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "A lista de atos da Tax Prático não registra ato federal, do CGSN, do CGIBS ou do Ceará em 1º e 2/12; os mais recentes são a LC nº 239/2026 e a Resolução CGSN nº 196/2026, de 24/11. As notícias do dia tratam do saldo de emprego de outubro e da isenção de IR para gratificações de professores.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Confirma que a Portaria MF nº 3.543/2026, em edição extra, foi a principal norma tributária publicada no intervalo.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "02/12/2026",
+       "url": "https://taxpratico.com.br/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita deve publicar hoje o programa de conformidade da CBS, com dispensa de multa por boa-fé",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "Segundo Fernando Mombelli, gerente de projeto da Receita, o texto sai em 2/12, preparado com o CGIBS. A dispensa de multa alcançaria quem não omite dados e tem dúvida sobre procedimentos sem orientação em notas técnicas ou manuais. Base legal, prazo e condições ainda não foram divulgados; o anúncio inicial previa a publicação para meados de novembro.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Se confirmado, reduz o risco de multa nos primeiros meses de 2027 para quem emitir e declarar dentro das regras conhecidas. Não dispensa o recolhimento do tributo.",
+     "fontes": [
+      {
+       "nome": "Portal Reforma Tributária",
+       "data": "01/12/2026",
+       "url": "https://www.reformatributaria.com/iva/receita-deve-publicar-na-4a-feira-detalhes-sobre-dispensa-de-multas-da-cbs-por-boa-fe/"
+      }
+     ]
+    },
+    {
+     "titulo": "e-BEF: sociedades com sócio pessoa jurídica têm até 31/12 para declarar beneficiários finais",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Pela IN RFB nº 2.290/2025, sociedades anônimas fechadas, limitadas com ao menos uma pessoa jurídica no quadro e entidades estrangeiras com CNPJ entregam o formulário até 31/12/2026. Beneficiário final é quem detém mais de 25% do capital ou dos votos, ou influência significativa; cada pessoa física identificada valida os dados no gov.br.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A falta de entrega pode levar a multa, suspensão do CNPJ e bloqueio de operações bancárias. MEI, empresário individual e sociedades unipessoais estão dispensados nesta etapa.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "01/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81362/e-bef-empresas-tem-ate-31-de-dezembro-para-enviar-formulario/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: iFood leva o assistente de dados Toqan a cerca de 85 mil restaurantes",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "O assistente, criado pela Prosus com o iFood, cruza vendas, operação e avaliações do restaurante e compara com negócios parecidos da região; é gratuito para parceiros e manda relatórios por WhatsApp. Segundo a empresa, cerca de 70% da base usa algum recurso por semana, e quem adotou teve 5,1% mais vendas em valor que os demais, comparação que um consultor ouvido pela Exame diz não bastar para atribuir o ganho à IA. A próxima etapa é chegar a 600 mil restaurantes fora do aplicativo, via sistemas de PDV.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Análise de margem, preço e promoção chega ao pequeno restaurante sem custo de consultoria. Para escritórios, é concorrência e oportunidade: o cliente passa a chegar com dados prontos e quer leitura fiscal e tributária deles.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "30/11/2026",
+       "url": "https://exame.com/inteligencia-artificial/exclusivo-a-aposta-do-ifood-para-levar-ia-a-gestao-de-quase-80-mil-restaurantes/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: DeRE abre testes de eventos transacionais para empresas do piloto",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Desde 30/11 o ambiente de produção restrita da DeRE aceita eventos transacionais de serviços financeiros, recebíveis, arrendamento, arranjos de pagamento, seguros, planos de saúde e apostas (D-2201 a D-4201), com novo pacote XSD. As validações ainda não estão completas, e um arquivo aceito hoje pode ser rejeitado depois; os testes não têm efeito tributário.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Bancos, financeiras, seguradoras, operadoras de saúde e bets têm a primeira chance de testar os eventos que passam a ser obrigatórios em 2027. Equipes de TI fiscal precisam do evento D-1001 ativo e de rotina para reabertura de período (D-1198).",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "01/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: NF-e de imóveis (NF-e ABI) e eSocial com novos códigos de jornada entram em produção em dezembro",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A NT 2026.001 da NF-e ABI está em homologação desde 30/11 e vai à produção em 14/12, com o novo tipo \"transição\", eventos de pagamento de parcela e de desfazimento da venda e QR Code reformulado. No eSocial, a NT S-1.3 nº 08/2026 pôs em produção em 1º/12 os leiautes S-2200 e S-2206 com sete novos códigos de jornada (13 a 19), preparando a EC nº 141/2026, que reduz a jornada máxima para 42 horas semanais a partir de 16/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Incorporadoras, loteadoras e imobiliárias precisam testar a NF-e ABI antes de 14/12. Departamentos pessoais têm até 15/1/2027 para enviar as alterações contratuais; os códigos 3 a 6 deixam de ser aceitos em admissões e alterações a partir de 16/12.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "01/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/"
+      },
+      {
+       "nome": "Portal Contábeis",
+       "data": "01/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81339/esocial-novos-codigos-de-jornada-de-trabalho-entram-em-producao/"
+      }
+     ]
+    },
+    {
+     "titulo": "Caso real: Agent.Shop capta para vender por WhatsApp com agentes de IA e mira os EUA",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Fundada em 2025 por Eduardo Petrelli e Paulo Monçores, a Agent.Shop cria agentes que atendem, recomendam produtos, montam o carrinho, calculam frete e geram o Pix no WhatsApp, Instagram e sites. A rodada foi liderada pela Caravela Capital, com o fundo BB Ventures 2. Há divergência sobre o valor: a Exame informa R$ 12 milhões (R$ 17,5 milhões no total); a Startups, US$ 2 milhões (R$ 16,5 milhões no total). Em agosto, com sete meses, tinha 25 clientes, como Heineken e Positivo, e R$ 75 milhões em vendas anualizadas feitas ou influenciadas pelos agentes.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Venda fechada por agente gera pedido, Pix e nota sem intervenção humana: o cadastro fiscal do produto (NCM, cClassTrib, CBS e IBS) precisa estar certo antes de o agente vender.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "01/12/2026",
+       "url": "https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/"
+      },
+      {
+       "nome": "Startups",
+       "data": "01/12/2026",
+       "url": "https://startups.com.br/negocios/agent-shop-capta-us-2m-para-levar-agentic-commerce-ao-exterior/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: 86% de quem usa IA no trabalho usa ferramenta que a empresa não forneceu",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A pesquisa \"IA na Vida Real\", da Talk com apoio do inovabra (2.400 entrevistas, agosto a outubro de 2026), aponta que o uso profissional de IA subiu de 43% em 2024 para 56% em 2026. Entre os que usam no trabalho, 86% recorrem a contas pessoais e 47% dizem que o gestor não sabe, ou sabe só em parte, quanto usam. Em supermercados, levantamento da APAS mostra IA no marketing de 53% das lojas, mas 78% das pequenas sem plano para falhas de tecnologia.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Em escritórios contábeis, a IA paralela com dados de clientes é risco de LGPD e de sigilo fiscal. Política de uso, ferramenta corporativa e plano de contingência viram item de governança, não só de TI.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "01/12/2026",
+       "url": "https://exame.com/negocios/funcionarios-adotam-ia-por-conta-propria-e-desafiam-empresas-a-acompanhar-tecnologia/"
+      },
+      {
+       "nome": "Exame",
+       "data": "01/12/2026",
+       "url": "https://exame.com/negocios/supermercados-ia-plano-de-continuidade-apas/"
+      }
+     ]
+    },
+    {
+     "titulo": "Ferramentas: Gemini 4 Carbon mira tarefas longas e finanças; preço dobra após a promoção",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "O modelo mais forte da família Gemini 4 aceita cerca de 1 milhão de tokens de contexto e é vendido via API, AI Studio e Gemini Enterprise. O preço promocional (US$ 2 por milhão de tokens de entrada e US$ 10 de saída) valia até 30/11; passa a US$ 4 e US$ 20. Os resultados em testes de finanças foram divulgados pelo Google e por parceiros.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Leitura de grandes volumes de documentos, como SPED e contratos, fica mais viável, mas o custo por uso dobrou em dezembro; projetos de automação precisam orçar por token.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "30/11/2026",
+       "url": "https://exame.com/inteligencia-artificial/gemini-4-carbon-chega-ao-mercado-com-foco-em-tarefas-longas-financas-e-ciberseguranca/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "02/12/2026",
+   "obrigacao": "Audiência da CFT com a Receita sobre CBS e Imposto Seletivo; publicação prevista do programa de conformidade da CBS",
+   "afetados": "Empresas do regime regular",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/"
+  },
+  {
+   "data": "09/12/2026",
+   "obrigacao": "Fim das consultas públicas do IPI na Zona Franca de Manaus e da IN de dividendos; votação prevista da alíquota da CBS no Senado",
+   "afetados": "Indústrias, comércios, sócios e empresas em geral",
+   "fonte": "Fenacon",
+   "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027/"
+  },
+  {
+   "data": "14/12/2026",
+   "obrigacao": "Produção da NF-e ABI (NT 2026.001) e das NTs do Simples Nacional e do valor líquido (2026.005, 2026.006, 2026.008)",
+   "afetados": "Incorporadoras, imobiliárias, optantes do Simples e emissores de NF-e",
+   "fonte": "Portal Reforma Tributária",
+   "url": "https://www.reformatributaria.com/documentos-fiscais/fisco-altera-cronograma-de-implantacao-para-notas-tecnicas-sobre-o-simples-nacional-e-valores-liquidos-de-produtos/"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "Prazo legal da resolução do Senado sobre a alíquota de referência da CBS; DeRE e EFD-Reinf de novembro",
+   "afetados": "Empresas em geral",
+   "fonte": "Brasil em Folhas",
+   "url": "https://brasilemfolhas.com.br/2026/12/senado-preve-aprovar-aliquota-da-cbs-ate-9-de-dezembro/"
+  },
+  {
+   "data": "16/12/2026",
+   "obrigacao": "Fim dos códigos 3 a 6 de jornada no eSocial para admissões e alterações; jornada máxima de 42 horas (EC nº 141/2026); DCTFWeb Anual 2026",
+   "afetados": "Empregadores",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81339/esocial-novos-codigos-de-jornada-de-trabalho-entram-em-producao/"
+  },
+  {
+   "data": "18/12/2026",
+   "obrigacao": "2ª parcela do 13º salário",
+   "afetados": "Empregadores",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Refis 2026 do Ceará: adesão e pagamento da cota única ou da 1ª parcela",
+   "afetados": "Contribuintes com débitos de ICMS, IPVA e ITCD no Ceará",
+   "fonte": "O POVO",
+   "url": "https://mais.opovo.com.br/jornal/economia/2026/11/03/refis-2026-no-ceara-comeca-nesta-terca-veja-como-obter-ate-100-de-desconto.html"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Entrega do e-BEF (beneficiários finais)",
+   "afetados": "S.A. fechadas, limitadas com sócio pessoa jurídica e entidades estrangeiras com CNPJ",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81362/e-bef-empresas-tem-ate-31-de-dezembro-para-enviar-formulario/"
+  },
+  {
+   "data": "15/01/2027",
+   "obrigacao": "Envio ao eSocial das alterações contratuais ligadas à nova jornada",
+   "afetados": "Empregadores",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81339/esocial-novos-codigos-de-jornada-de-trabalho-entram-em-producao/"
+  },
+  {
+   "data": "01/03/2027",
+   "obrigacao": "Novos valores da CBS sobre combustíveis (Portaria MF nº 3.543/2026)",
+   "afetados": "Distribuidoras, postos, transportadoras e empresas com frota",
+   "fonte": "Atlas Público",
+   "url": "https://atlaspublico.com.br/noticias/fazenda-substitui-tabela-de-aliquotas-da-cbs-sobre-106256"
+  }
+ ],
+ "acoes": [
+  "Cadastrar no ERP as duas tabelas da CBS sobre combustíveis de 2027 e revisar contratos de frete com cláusula de repasse para março.",
+  "Conferir as NCMs de produtos fabricados ou comprados na Zona Franca nas listas da Receita e enviar contribuição até 9/12, se houver erro.",
+  "Mapear clientes prestadores de serviço sem inscrição estadual que vendem ativo ou transferem bens e testar a emissão de NF-e modelo 55.",
+  "Recusar ofertas de créditos de terceiros para compensar tributos federais e revisar compensações feitas por clientes nos últimos cinco anos.",
+  "Rodar a consulta SQL de abastecimentos no Power BI ou em Python e definir uma política de uso de IA no escritório, com ferramenta corporativa e proibição de dados de clientes em contas pessoais."
+ ],
+ "glossario": [
+  {
+   "termo": "Alíquota ad rem",
+   "def": "Valor fixo em reais por unidade (litro ou quilo), e não percentual sobre o preço; é a forma da CBS sobre combustíveis."
+  },
+  {
+   "termo": "Regime monofásico",
+   "def": "Cobrança concentrada numa única etapa da cadeia, em geral no produtor ou importador."
+  },
+  {
+   "termo": "Ex-tarifário",
+   "def": "Destaque dentro de uma NCM que permite dar tratamento tributário próprio a um produto específico."
+  },
+  {
+   "termo": "Industrialização incentivada na ZFM",
+   "def": "Produção na Zona Franca de Manaus com projeto aprovado pela Suframa; em 2027 é a condição para manter IPI positivo."
+  },
+  {
+   "termo": "CCC",
+   "def": "Cadastro Centralizado de Contribuintes do ICMS, consultado na autorização da NF-e."
+  },
+  {
+   "termo": "Direito creditório",
+   "def": "Crédito contra o Fisco (ou terceiros) usado para compensar tributos; o de terceiros, em regra, não pode ser usado para quitar tributo federal."
+  },
+  {
+   "termo": "DeRE",
+   "def": "Declaração de regimes específicos do IBS e da CBS, para serviços financeiros, seguros, saúde e apostas, entre outros."
+  },
+  {
+   "termo": "Shadow AI",
+   "def": "Uso de ferramentas de IA não fornecidas nem controladas pela empresa."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "02/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "02/12/2026",
+   "url": "https://normas.receita.fazenda.gov.br/",
+   "titulo": "Normas da Receita Federal (Sijut)"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "02/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao",
+   "titulo": "Legislação da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "02/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
+   "titulo": "Reforma Tributária do Consumo"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "01/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027",
+   "titulo": "Consulta pública sobre produtos da ZFM e IPI a partir de 2027"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "01/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+   "titulo": "Funcionalidades para PFAE e expansão do PRPF"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "01/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-de-compensacoes-fraudulentas-que-alcancou-22-estados-e-o-df",
+   "titulo": "Operação Mirage contra compensações fraudulentas"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "30/11/2026",
+   "url": "https://atlaspublico.com.br/noticias/fazenda-substitui-tabela-de-aliquotas-da-cbs-sobre-106256",
+   "titulo": "Portaria MF nº 3.543/2026 (resumo com link ao DOU)"
+  },
+  {
+   "nome": "MG Contécnica",
+   "data": "01/12/2026",
+   "url": "https://mgcontecnica.com.br/2026/12/01/reforma-tributaria-divulgadas-as-aliquotas-da-cbs-incidentes-sobre-as-operacoes-com-combustiveis-a-partir-de-1o-03-2027/",
+   "titulo": "Alíquotas da CBS sobre combustíveis a partir de 1º/3/2027"
+  },
+  {
+   "nome": "Portal Reforma Tributária",
+   "data": "01/12/2026",
+   "url": "https://www.reformatributaria.com/iva/governo-aumenta-cobranca-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/",
+   "titulo": "Governo aumenta a CBS sobre combustíveis a partir de março de 2027"
+  },
+  {
+   "nome": "Portal Reforma Tributária",
+   "data": "01/12/2026",
+   "url": "https://www.reformatributaria.com/iva/receita-deve-publicar-na-4a-feira-detalhes-sobre-dispensa-de-multas-da-cbs-por-boa-fe/",
+   "titulo": "Programa de conformidade e dispensa de multa por boa-fé"
+  },
+  {
+   "nome": "Fenacon",
+   "data": "02/12/2026",
+   "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027/",
+   "titulo": "Consulta pública da ZFM e IPI"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "02/12/2026",
+   "url": "https://taxpratico.com.br/",
+   "titulo": "Atos e notícias do dia"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "01/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/",
+   "titulo": "NF-e para não contribuinte do ICMS"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "01/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/",
+   "titulo": "DeRE: testes de eventos transacionais"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "01/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/",
+   "titulo": "IN BCB nº 790/2026"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "01/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
+   "titulo": "STF e STJ e a competência sobre IBS e CBS"
+  },
+  {
+   "nome": "Brasil em Folhas",
+   "data": "01/12/2026",
+   "url": "https://brasilemfolhas.com.br/2026/12/senado-preve-aprovar-aliquota-da-cbs-ate-9-de-dezembro/",
+   "titulo": "Senado prevê aprovar alíquota da CBS até 9/12"
+  },
+  {
+   "nome": "Rota da Jurisprudência",
+   "data": "01/12/2026",
+   "url": "https://rotadajurisprudencia.com.br/2026/12/stj-aplica-tema-1-113-e-rejeita-inversao-do-onus-da-prova-na-determinacao-da-base-de-calculo-do-itbi/",
+   "titulo": "STJ aplica Tema 1.113 ao ITBI"
+  },
+  {
+   "nome": "Exame",
+   "data": "01/12/2026",
+   "url": "https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/",
+   "titulo": "Agent.Shop capta e mira os EUA"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/11/2026",
+   "url": "https://exame.com/inteligencia-artificial/exclusivo-a-aposta-do-ifood-para-levar-ia-a-gestao-de-quase-80-mil-restaurantes/",
+   "titulo": "iFood leva IA a restaurantes"
+  },
+  {
+   "nome": "Exame",
+   "data": "01/12/2026",
+   "url": "https://exame.com/negocios/funcionarios-adotam-ia-por-conta-propria-e-desafiam-empresas-a-acompanhar-tecnologia/",
+   "titulo": "Funcionários adotam IA por conta própria"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/11/2026",
+   "url": "https://exame.com/inteligencia-artificial/gemini-4-carbon-chega-ao-mercado-com-foco-em-tarefas-longas-financas-e-ciberseguranca/",
+   "titulo": "Gemini 4 Carbon"
+  }
+ ]
+}

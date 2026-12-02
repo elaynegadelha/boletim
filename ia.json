@@ -1,6 +1,132 @@
 {
  "dias": [
   {
+   "date": "2026-12-02",
+   "titulo": "Agentes passam a vender e a ler os números do pequeno negócio; uso de IA sem controle preocupa empresas",
+   "resumo": "Os agentes de IA avançam do atendimento para a venda e a gestão: a Agent.Shop fecha compras pelo WhatsApp com Pix e o iFood leva um assistente de dados a cerca de 85 mil restaurantes. Ao mesmo tempo, pesquisas mostram que 86% de quem usa IA no trabalho recorre a contas pessoais e que pequenos supermercados adotam a tecnologia sem plano para falhas. Para empresas e escritórios, o ganho depende de cadastro limpo, política de uso e controle de acesso dos agentes.",
+   "negocios": [
+    {
+     "nome": "Agent.Shop",
+     "quem": "Eduardo Petrelli (CEO, criador do James Delivery) e Paulo Monçores (CTO, ex-diretor de tecnologia da Shopify e da VTEX)",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "01/12/2026",
+     "url": "https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/",
+     "negocio": "Agentes de IA que vendem por WhatsApp, Instagram e sites para varejistas e marcas.",
+     "comoUsaIA": "O agente responde dúvidas, consulta estoque, recomenda produtos, monta o carrinho, calcula o frete e gera o Pix; depois da compra, atende sobre entrega e troca. Também recebe pedidos encaminhados por assistentes de IA de terceiros.",
+     "numeros": "Rodada de R$ 12 milhões liderada pela Caravela Capital, com o BB Ventures 2 (a Startups informa US$ 2 milhões); total captado de R$ 17,5 milhões; em agosto, com sete meses de operação, 25 clientes (Heineken, Positivo, VAIO, Época Cosméticos, marcas do Grupo Soma) e R$ 75 milhões em vendas anualizadas feitas ou influenciadas pelos agentes; mais de 40 integrações.",
+     "licao": "O agente só vende bem com catálogo, estoque e preço corretos. Pequenos negócios podem começar pelo WhatsApp com perguntas frequentes e Pix, e escritórios podem oferecer a revisão do cadastro fiscal dos produtos que o agente vende."
+    },
+    {
+     "nome": "Taxcel",
+     "quem": "Pedro Lima (CEO, advogado tributarista) e Leonardo Souza (CTO)",
+     "local": "São Paulo (SP)",
+     "fonte": "Exame",
+     "data": "09/05/2026",
+     "url": "https://exame.com/negocios/a-empresa-que-quer-usar-ia-para-resolver-o-maior-pesadelo-tributario-das-empresas/",
+     "negocio": "Software fiscal que corrige arquivos SPED, EFD, ECD e ECF no Excel e reúne dados fiscais em painéis na nuvem.",
+     "comoUsaIA": "A assistente Olyve AI responde perguntas e faz análises a partir dos próprios arquivos fiscais da empresa; a plataforma inclui simulador da reforma tributária. Os fundadores defendem modelo híbrido, com a IA nas tarefas repetitivas e o especialista na estratégia.",
+     "numeros": "Receita operacional líquida de R$ 6,7 milhões em 2024; cerca de 750 clientes ativos; 27 funcionários; R$ 1,6 milhão investido em produto em 2025; clientes relatam até 90% menos tempo em revisões (dado da empresa).",
+     "licao": "O arquivo fiscal que o escritório já entrega todo mês é matéria-prima para análise com IA. Organizar SPED e EFD por cliente numa base única é o primeiro passo para cruzar dados e oferecer diagnóstico da reforma."
+    },
+    {
+     "nome": "Papila",
+     "quem": "Rede de delivery usuária do assistente Toqan, do iFood",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/exclusivo-a-aposta-do-ifood-para-levar-ia-a-gestao-de-quase-80-mil-restaurantes/",
+     "negocio": "Rede de restaurantes de delivery.",
+     "comoUsaIA": "Usa o assistente de dados do iFood para cruzar vendas, entregas e anúncios e decidir onde cortar subsídio de frete e como ajustar campanhas.",
+     "numeros": "Corte de 12% no gasto com frete grátis sem perda de volume de vendas e cerca de 50% mais visitas após ajustar os anúncios no iFood; o CEO reconhece que mudanças de cardápio e promoção também contaram.",
+     "licao": "A IA serviu para achar o custo que não trazia venda. Escritórios podem fazer o mesmo com clientes de varejo: cruzar taxas de plataforma, frete e descontos com a margem real depois dos tributos."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "iFood leva o assistente de dados Toqan a cerca de 85 mil restaurantes",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/exclusivo-a-aposta-do-ifood-para-levar-ia-a-gestao-de-quase-80-mil-restaurantes/",
+     "tema": "Empresas",
+     "resumo": "Criado pela Prosus com o iFood e treinado com 15 anos de dados anonimizados, o Toqan cruza vendas, operação e avaliações e compara o restaurante com vizinhos. É gratuito para parceiros e envia relatórios por WhatsApp. Cerca de 70% da base usa algum recurso por semana; quem adotou teve 5,1% mais vendas em valor e 4,7% mais pedidos, comparação que não isola o efeito da IA. A meta é chegar a 600 mil restaurantes fora do app.",
+     "porQueImporta": "Análise de preço e margem chega ao pequeno negócio sem custo. O cliente do escritório passa a ter dados operacionais prontos e a pedir leitura fiscal deles."
+    },
+    {
+     "titulo": "Startup que fecha compras pelo WhatsApp com IA capta e mira os EUA",
+     "fonte": "Exame",
+     "data": "01/12/2026",
+     "url": "https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/",
+     "tema": "Negócios",
+     "resumo": "A Agent.Shop captou R$ 12 milhões (US$ 2 milhões, segundo a Startups) com Caravela Capital e BB Ventures 2. Seus agentes fecham a venda inteira, do atendimento ao Pix, para marcas como Heineken e Positivo. Em sete meses chegou a 25 clientes e R$ 75 milhões em vendas anualizadas influenciadas.",
+     "porQueImporta": "Venda feita por agente gera nota e Pix sem conferência humana; erro de cadastro fiscal se repete em escala."
+    },
+    {
+     "titulo": "86% de quem usa IA no trabalho recorre a ferramentas não fornecidas pela empresa",
+     "fonte": "Exame",
+     "data": "01/12/2026",
+     "url": "https://exame.com/negocios/funcionarios-adotam-ia-por-conta-propria-e-desafiam-empresas-a-acompanhar-tecnologia/",
+     "tema": "Trabalho",
+     "resumo": "Pesquisa da Talk com apoio do inovabra (2.400 entrevistas) mostra uso profissional de IA em 56% dos brasileiros em 2026, contra 43% em 2024. Entre usuários no trabalho, 86% usam contas pessoais e 47% dizem que o gestor não sabe bem do uso. Servidores públicos lideram (61%). A pesquisa foi feita por partes interessadas e não informa margem de erro.",
+     "porQueImporta": "Dados de clientes em contas pessoais de IA são risco de LGPD e de sigilo fiscal. Escritórios precisam de política de uso e de ferramenta oficial."
+    },
+    {
+     "titulo": "Supermercados ampliam IA, mas 78% das pequenas lojas não têm plano contra falhas",
+     "fonte": "Exame",
+     "data": "01/12/2026",
+     "url": "https://exame.com/negocios/supermercados-ia-plano-de-continuidade-apas/",
+     "tema": "Mercado",
+     "resumo": "Levantamento da APAS com 245 supermercados mostra IA no marketing de 53% das lojas (31% em 2025) e na segurança de 16% (5% em 2025). Entre lojas de 1 a 5 caixas, 78% não têm plano de continuidade para falhas de tecnologia; no total, 28% não têm.",
+     "porQueImporta": "Com nota fiscal, Pix e estoque dependentes de sistema, a pane vira risco fiscal e de caixa. Plano de contingência entra na conversa do contador com o varejista."
+    },
+    {
+     "titulo": "Gemini 4 Carbon chega com foco em tarefas longas, finanças e cibersegurança",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/gemini-4-carbon-chega-ao-mercado-com-foco-em-tarefas-longas-financas-e-ciberseguranca/",
+     "tema": "Ferramentas",
+     "resumo": "O modelo mais forte da família Gemini 4 aceita cerca de 1 milhão de tokens e gera planilhas, apresentações e relatórios em formatos definidos. O preço promocional de US$ 2 e US$ 10 por milhão de tokens (entrada e saída) valeu até 30/11; agora é de US$ 4 e US$ 20. Os resultados de testes foram divulgados pelo Google e parceiros.",
+     "porQueImporta": "Ler um SPED inteiro ou um lote de contratos de uma vez fica mais viável, mas o custo dobrou; automações precisam ser orçadas por uso."
+    },
+    {
+     "titulo": "Fabricante do Gripen trata agentes de IA como consultores externos para evitar vazamentos",
+     "fonte": "Exame",
+     "data": "01/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/saab-gripen-firewall-humano-ciberseguranca-ia/",
+     "tema": "Empresas",
+     "resumo": "A Saab dá a pessoas e agentes de IA só o acesso necessário a cada tarefa e aplica um teste simples: se não daria aquele acesso a uma pessoa, o agente recebe ainda menos. A empresa treina funcionários contra golpes feitos com IA. Estudo da IBM citado aponta custo médio de US$ 6 milhões por violação quando o criminoso usa IA.",
+     "porQueImporta": "Escritórios que ligam agentes a e-CAC, ERPs e bancos de clientes precisam do mesmo critério: acesso mínimo, registro de ações e revisão humana."
+    },
+    {
+     "titulo": "Google planeja transformar a busca em assistente pessoal de IA a partir de 2027",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/plano-google-busca-assistente-pessoal-ia/",
+     "tema": "Ferramentas",
+     "resumo": "Documento interno citado pelo Business Insider descreve uma busca com memória de interesses e assinaturas, que executa tarefas em nome do usuário. A integração com o Google Wallet foi liberada em 23/11 só para consultas; Drive e Agenda seguem restritos aos EUA e ao inglês.",
+     "porQueImporta": "A busca por serviços contábeis e tributários pode passar a ser feita por agentes que comparam e contratam. Conteúdo claro e dados estruturados no site do escritório ganham peso."
+    },
+    {
+     "titulo": "IA em finanças: Copilot no Excel, Claude e Datarails entre as ferramentas para analistas e CFOs (conteúdo de marca)",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/ia-em-financas-as-5-ferramentas-que-analistas-gerentes-e-cfos-precisam-conhecer/",
+     "tema": "Ferramentas",
+     "resumo": "Conteúdo de marca ligado a escola de negócios lista cinco ferramentas: Copilot no Excel (com registro de alterações), Bloomberg ASKB, AlphaSense, Claude for Financial Services (suplemento de Excel com modelos prontos de fluxo de caixa descontado) e Datarails, para planejamento financeiro. O texto afirma que a decisão final segue com o profissional.",
+     "porQueImporta": "Para controladoria e BPO financeiro, o recurso mais útil é o registro auditável das mudanças que a IA faz na planilha."
+    },
+    {
+     "titulo": "Queensland suspende por 60 dias úteis a decisão sobre data center que teria a Anthropic como inquilina",
+     "fonte": "Exame",
+     "data": "30/11/2026",
+     "url": "https://exame.com/inteligencia-artificial/anthropic-data-center-australia-queensland/",
+     "tema": "Governo",
+     "resumo": "O governo do estado australiano suspendeu a aprovação local de um complexo de cerca de 1,44 gigawatt, citando energia, água e infraestrutura; mais de 600 manifestações foram enviadas ao conselho regional. A revisão vai para 2027, enquanto o estado finaliza regras para data centers.",
+     "porQueImporta": "Energia e licenciamento passam a limitar a oferta de IA. No Brasil, o Redata disputa esses investimentos; preço e disponibilidade de capacidade afetam o custo das ferramentas usadas pelas empresas."
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "titulo": "Agentes chegam ao ERP e ao pacote de escritório; IA vira produto em atendimento e comércio exterior",
    "resumo": "A Amazon entrou no mercado de editores de texto e planilhas com agentes que fazem alterações rastreadas, e a Omie levou agentes ao ERP de pequenas empresas, inclusive para rotinas fiscais, sempre com aprovação humana. Os casos do dia mostram o mesmo movimento na prática: Khal, Amigo Tech e Einship transformaram tarefas repetitivas de atendimento, software e comércio exterior em produto com IA. Para empresas e escritórios, a vantagem depende de dados organizados e de revisão humana, num mercado de trabalho em que as funções de entrada são as mais expostas.",

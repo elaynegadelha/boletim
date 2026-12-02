@@ -1,6 +1,103 @@
 {
  "temas": [
   {
+   "id": "cbs-combustiveis",
+   "titulo": "CBS sobre combustíveis: os valores por litro de 2027",
+   "sub": "A Portaria MF nº 3.543/2026 eleva a CBS sobre 7 dos 8 combustíveis a partir de 1º/3/2027; janeiro e fevereiro seguem a tabela de outubro.",
+   "atualizado": "2026-12-02",
+   "norma": "Portaria MF nº 3.543, de 30/11/2026, publicada no DOU (edição extra) de 30/11/2026",
+   "ementa": "Substitui o Anexo da Portaria MF nº 3.074/2026 e fixa novas alíquotas específicas da CBS sobre combustíveis, com efeitos a partir de 1º/3/2027.",
+   "literal": "",
+   "literalRef": "Texto oficial no DOU, edição extra de 30/11/2026; anexo reproduzido por MG Contécnica",
+   "oQueDiz": "A portaria troca a tabela de valores da CBS sobre combustíveis divulgada em outubro. A CBS desses produtos é cobrada em reais por litro ou por quilo, num regime monofásico, e não em percentual sobre o preço. A tabela de outubro vale em janeiro e fevereiro de 2027; a nova, a partir de 1º/3/2027. Sete dos oito produtos sobem, entre 5,5% (óleo combustível) e 16,0% (querosene de aviação); o biodiesel B100 fica igual. Os artigos e o anexo são reproduzidos por MG Contécnica e Atlas Público; o texto oficial está no DOU, edição extra de 30/11/2026.",
+   "pontos": [
+    "Art. 1º (substituição do anexo): a Portaria MF nº 3.543/2026 substitui o Anexo da Portaria MF nº 3.074, de 9/10/2026, que fixa as alíquotas específicas (ad rem) da CBS sobre os 8 combustíveis do art. 259, I a VIII, do Decreto nº 12.955/2026, inclusive nas operações iniciadas no exterior.",
+    "Vigência: entra em vigor na data de publicação (DOU, edição extra de 30/11/2026), com efeitos a partir de 1º/3/2027; em janeiro e fevereiro de 2027 vale a tabela de outubro.",
+    "Anexo, fósseis (por litro): gasolina de R$ 0,7925 para R$ 0,8404 (+6,0%); óleo diesel de R$ 0,3515 para R$ 0,3771 (+7,3%); querosene de aviação de R$ 0,0712 para R$ 0,0826 (+16,0%).",
+    "Anexo, por quilo: GLP (inclusive o derivado de gás natural) de R$ 0,1677 para R$ 0,1840 (+9,7%); óleo combustível de R$ 0,3403 para R$ 0,3590 (+5,5%).",
+    "Anexo, biocombustíveis (por litro): etanol anidro e hidratado de R$ 0,1922 para R$ 0,2097 (+9,1%); biodiesel B100 mantido em R$ 0,1480. As ressalvas da tabela anterior para biodiesel da agricultura familiar e GLP em botijões de até 13 kg não constam do novo anexo.",
+    "Fundamento: arts. 174 e 175 da LC nº 214/2025, arts. 471 a 478 do Decreto nº 12.955/2026 e Portaria Conjunta MF/CGIBS nº 14/2026, que limita a CBS de 2027 à carga tributária de referência de cada combustível."
+   ],
+   "porQue": "A EC 132/2023 e a LC nº 214/2025 extinguem PIS e Cofins em 2027 e criam um regime específico para combustíveis, com alíquotas uniformes por unidade de medida. O Decreto nº 13.133/2026 delegou ao ministro da Fazenda a divulgação e o reajuste dessas alíquotas, e a Portaria Conjunta MF/CGIBS nº 14/2026 fixou que a CBS de 2027 não pode superar a carga de referência de cada combustível. O motivo do reajuste não consta do texto divulgado.",
+   "datas": [
+    {
+     "data": "30/11/2026",
+     "quem": "Publicação da Portaria MF nº 3.543 (DOU, edição extra) e entrada em vigor"
+    },
+    {
+     "data": "1º/1/2027",
+     "quem": "Extinção de PIS e Cofins"
+    },
+    {
+     "data": "8/1/2027",
+     "quem": "Início da cobrança da CBS sobre combustíveis pela tabela de outubro, após a noventena, segundo o Portal Reforma Tributária"
+    },
+    {
+     "data": "1º/3/2027",
+     "quem": "Novos valores da CBS passam a valer para os 8 combustíveis"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: transportadora de Fortaleza com 100 mil litros de diesel por mês (números ilustrativos)",
+    "passos": [
+     "A Transnorte (fictícia), de Fortaleza, compra 100.000 litros de diesel por mês para a frota.",
+     "Janeiro e fevereiro de 2027: CBS embutida no diesel = 100.000 × R$ 0,3515 = R$ 35.150 por mês.",
+     "A partir de março: 100.000 × R$ 0,3771 = R$ 37.710 por mês. Diferença de R$ 2.560 por mês, ou R$ 25.600 de março a dezembro.",
+     "Se a Transnorte for do regime regular, esse valor tende a virar crédito de CBS, conforme as regras do regime específico de combustíveis; o efeito, então, é de caixa e de prazo, não de custo final.",
+     "Se for do Simples Nacional, o aumento entra no custo. Os contratos de frete com reajuste anual precisam de cláusula de repasse a partir de março."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Pontos em aberto",
+     "itens": [
+      "O texto divulgado não explica o motivo do reajuste nem estima o efeito no preço na bomba.",
+      "O novo anexo não repete as ressalvas da tabela de outubro para o biodiesel da agricultura familiar e para o GLP em botijões de até 13 kg.",
+      "A noventena faz a cobrança da tabela de outubro começar em 8/1/2027, enquanto PIS e Cofins acabam em 1º/1/2027, segundo o Portal Reforma Tributária."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Atualizar no ERP e no emissor de NF-e as duas tabelas de CBS sobre combustíveis: uma para janeiro e fevereiro, outra a partir de 1º/3/2027.",
+    "Recalcular o custo do frete e da frota para 2027 com o valor por litro, e não com percentual sobre o preço.",
+    "Revisar contratos de transporte e de fornecimento com cláusula de repasse de tributo para março.",
+    "Para clientes do regime regular, prever a apropriação do crédito de CBS sobre combustível e conferir as vedações de crédito do regime específico.",
+    "Acompanhar se há ato que retome a ressalva do biodiesel da agricultura familiar e do GLP em botijão de até 13 kg."
+   ],
+   "cuidado": "Há divergência na imprensa sobre a data de publicação: Atlas Público, MG Contécnica e Adial apontam a edição extra do DOU de 30/11/2026; o Portal Reforma Tributária menciona também 1º/12. O texto oficial deve ser conferido no DOU. As variações percentuais são cálculo da edição sobre os valores do anexo.",
+   "fonte": "Atlas Público (resumo da Portaria MF nº 3.543/2026 com link ao DOU); MG Contécnica (reprodução do anexo); Portal Reforma Tributária",
+   "url": "https://atlaspublico.com.br/noticias/fazenda-substitui-tabela-de-aliquotas-da-cbs-sobre-106256",
+   "cadeia": {
+    "titulo": "Da Portaria MF nº 3.543 ao preço do frete",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "A Portaria MF nº 3.543/2026 fixa a CBS do diesel em R$ 0,3771 por litro a partir de 1º/3/2027."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "Distribuidoras e emissores de NF-e trocam a tabela ad rem em março, sem mudar o leiaute da nota."
+     },
+     {
+      "etapa": "Cadastro",
+      "texto": "Cada produto precisa do código e da unidade de medida certos (litro ou quilo) para o cálculo bater."
+     },
+     {
+      "etapa": "Preço ou crédito",
+      "texto": "O diesel fica R$ 25,60 mais caro por mil litros; quem está no regime regular pode tomar o valor como crédito."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "A transportadora antecipa mais CBS na bomba e recupera depois na apuração, ou absorve o custo no Simples."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Contratos de frete de 2027 precisam de cláusula de repasse e de tabela de preço revista para março."
+     }
+    ]
+   }
+  },
+  {
    "id": "pacote-fiscal",
    "titulo": "Pacote fiscal: a LC nº 239/2026 explicada",
    "sub": "O ajuste fiscal sancionado em 24/11/2026: o que muda na compensação de créditos, no corte de benefícios e no caixa das empresas.",

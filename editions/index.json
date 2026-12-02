@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-02",
+  "titulo": "CBS sobre combustíveis sobe em março; IPI de 2027 em consulta para a Zona Franca",
+  "atencao": "Desde 1º/12 a NF-e passou a ser obrigatória para quem é contribuinte do IBS e da CBS sem inscrição estadual de ICMS, como prestadores de serviço que vendem um bem do ativo, transferem itens de uso e consumo entre filiais ou fazem devoluções. A autorização depende de CNPJ ativo e de cadastro coerente no CCC; erro cadastral barra a nota. Ao mesmo tempo, a Operação Mirage (Receita, PF e MPF) mostrou o custo de aceitar créditos de terceiros: 664 clientes compensaram tributos com créditos inexistentes, pagaram comissão e tiveram os débitos devolvidos à cobrança. Oferta de crédito de terceiros para quitar tributo federal deve ser recusada sem análise jurídica e documental completa.",
+  "norma": "Portaria MF nº 3.543/2026 (alíquotas da CBS sobre combustíveis a partir de 1º/3/2027)",
+  "conexao": "A nova tabela da CBS sobre combustíveis e a consulta do IPI da Zona Franca têm a mesma chave de leitura: em 2027 o tributo passa a depender do código do produto. No combustível, a CBS é um valor fixo por litro ou quilo ligado ao produto; no IPI, só a NCM que constar da lista da ZFM continua tributada. O assistente de dados do iFood e os agentes de venda da Agent.Shop mostram o outro lado: empresas que já organizam o cadastro de produtos em dados estruturados conseguem simular preço e margem antes da virada.",
+  "tags": [
+   "CBS",
+   "Combustíveis",
+   "IPI e Zona Franca",
+   "NF-e",
+   "Fraude em compensação",
+   "IA",
+   "Dados"
+  ]
+ },
+ {
   "date": "2026-12-01",
   "titulo": "CNPJ da pessoa física entra no ar; DANFE passa a mostrar IBS e CBS",
   "atencao": "Autônomos, profissionais liberais, cartórios e pessoas físicas que alugam mais de 3 imóveis com receita acima de R$ 240 mil por ano passam a precisar de CNPJ para emitir documento fiscal de IBS e CBS a partir de 1º/1/2027. O serviço da Receita está aberto desde 30/11 e exige conta gov.br prata ou ouro. Restam 31 dias. Para escritórios, o trabalho de dezembro é listar os clientes pessoa física que se enquadram e fazer as inscrições antes da virada; nanoempreendedores e produtores rurais não contribuintes têm dispensa até 31/12/2028. Quem contrata pessoa física deve prever no cadastro de fornecedores o novo CNPJ, que passa a constar das notas a partir de janeiro.",
