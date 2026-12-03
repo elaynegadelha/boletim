@@ -1,0 +1,868 @@
+{
+ "date": "2026-12-03",
+ "titulo": "Regulamento da CBS e do IBS é revisto e programa de conformidade protege a boa-fé em 2027",
+ "periodo": "De quarta-feira, 02/12, a partir do fechamento da edição anterior, até a manhã de quinta-feira, 03/12/2026 (8h30), incluindo a edição extra do DOU de 02/12/2026. Sem fim de semana nem feriado no intervalo.",
+ "tags": [
+  "CBS e IBS",
+  "Regulamento",
+  "Conformidade",
+  "Estoque de abertura",
+  "Fraude em compensação",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "Dois pontos do Decreto nº 13.194/2026 pedem providência ainda em dezembro. O primeiro é o estoque de abertura: o crédito presumido sobre o estoque de 1º/1/2027 só se sustenta com memória de cálculo item a item e documento de origem, guardados por 5 anos, o que muda o inventário de 31/12. O segundo é o adiantamento de clientes: a partir de 2027, o documento fiscal do pagamento antecipado deve sair em até 5 dias do recebimento. O programa de conformidade dá proteção contra multa acessória a quem interpreta de boa-fé, mas exige resposta no prazo às comunicações do Fisco; sem rotina de resposta, a proteção se perde.",
+ "destaques": [
+  "Decreto nº 13.194/2026 (DOU extra de 02/12) e Resolução CGIBS nº 23/2026 revisam os regulamentos da CBS e do IBS: documento do pagamento antecipado em 5 dias, troca de nota com erro e estoque de abertura com memória de cálculo por item.",
+  "Ato Conjunto RFB/CGIBS nº 9 (DOU de 02/12) cria o Programa Nacional de Conformidade de 2027: sem multa acessória para interpretação de boa-fé que cumpra 5 requisitos; contador pode ser indicado.",
+  "Operação Eh Spettro: falsa consultoria vendeu créditos inexistentes e mais de R$ 1,2 bilhão em débitos foi compensado por 879 contribuintes.",
+  "Alíquota da CBS: sem resolução do Senado até 15/12, vale 11,3% (TCU); cooperativas têm até 15/12 para optar pelo regime específico.",
+  "IA e dados: Receita lança IA generativa para compras internacionais, ChatGPT Dots e Gemini Tasks levam agentes aos planos pagos e a CBS já aparece em 45% das NF-e."
+ ],
+ "conexao": {
+  "texto": "O programa de conformidade e a revisão do regulamento contam a mesma história: em 2027 o Fisco tolera erro de interpretação, mas não falta de dado. A proteção contra multa exige que nenhuma operação tenha sido omitida, e o crédito do estoque de abertura exige memória de cálculo por item. O levantamento da V360 e a Operação Eh Spettro mostram o outro lado: mais da metade das notas ainda sai sem CBS e créditos sem lastro documental acabam glosados com multa e juros. A boa-fé passa a ser demonstrada com dados.",
+  "liga": [
+   "Ato Conjunto RFB/CGIBS nº 9 (PNCT)",
+   "Decreto nº 13.194/2026 (estoque de abertura)",
+   "Levantamento V360 sobre CBS nas NF-e",
+   "Operação Eh Spettro"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza ou da Assembleia Legislativa no período. A revisão do regulamento da CBS e do IBS toca três cadeias fortes do estado. A carcinicultura e a pesca entram expressamente no conceito de produtor rural, o que define como camarão e pescado cearenses são tratados nas compras de empresas do regime regular. Exportadoras de frutas e outros produtos agropecuários in natura passam a ter suspensão da CBS na compra com receita de exportação acima de 30% da receita bruta, e não mais 50%. E as cooperativas cearenses têm até 15/12 para optar pelo regime específico. Para o comércio de Fortaleza, o ponto mais urgente é o inventário de 31/12 com memória de cálculo item a item para o crédito presumido do estoque de abertura.",
+  "olho": "ICMS dos municípios em 2027: pelos índices publicados pela Sefaz-CE, Fortaleza fica com 23,01% da cota-parte de 25% do ICMS, seguida de Maracanaú (6,39%), São Gonçalo do Amarante (3,89%) e Caucaia (3,16%); os dez primeiros somam 48% do repasse aos 184 municípios."
+ },
+ "normaExplicada": {
+  "norma": "Decreto nº 13.194, de 02/12/2026, publicado no DOU (edição extra) de 02/12/2026 (e Resolução CGIBS nº 23, de 02/12/2026, divulgada no sítio do CGIBS em 02/12/2026)",
+  "ementa": "Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços (CBS); a Resolução CGIBS nº 23 altera a Resolução CGIBS nº 6/2026, que regulamenta o IBS.",
+  "pontos": [
+   "Art. 1º (art. 11, §§ 5º-A a 5º-E, do Decreto nº 12.955/2026): o débito de CBS sobre pagamento antecipado deve constar de documento fiscal emitido em até 5 dias do recebimento, limitado ao 3º dia do período de apuração seguinte; fica dispensado quando o fornecimento ocorre em até 5 dias e o documento do fornecimento é emitido.",
+   "Art. 1º (novo art. 61-A): ato conjunto RFB/CGIBS poderá prever a substituição de documento fiscal emitido com erro após o fornecimento; segundo a Resolução CGIBS nº 23, a redução de débito que gerou crédito ao comprador depende do aceite dele.",
+   "Art. 1º (art. 26): a ordem de extinção dos débitos passa a seguir a cronologia de recepção dos documentos pelos sistemas da CBS e do IBS, e não a da autorização.",
+   "Art. 1º (arts. 99 e 393): a receita de exportação mínima para a suspensão da CBS na compra de produtos agropecuários in natura cai para mais de 30% da receita bruta; a opção das cooperativas pelo regime específico passa a ir de 1º de setembro ao último dia de novembro (em 2026, por decisão judicial, até 15/12).",
+   "Art. 606, §§ 3º e 4º (estoque de abertura): o crédito presumido sobre o estoque existente no início da CBS exige memória de cálculo individualizada por item e documentação comprobatória, guardadas por no mínimo 5 anos a partir do primeiro uso do crédito.",
+   "Arts. 2º e 3º: revoga 12 dispositivos do Decreto nº 12.955/2026 (serviços financeiros, seguros, regimes específicos e imóveis); vigência na publicação (02/12/2026), exceto as mudanças dos arts. 528 a 536 (Zona Franca de Manaus e Áreas de Livre Comércio), que produzem efeitos em 1º/1/2027."
+  ],
+  "literal": "Art. 11, § 5º-B (redação dada pelo Decreto nº 13.194/2026): \"Na hipótese do § 5º, o débito referente ao pagamento antecipado deverá ser registrado em documento fiscal emitido no prazo de cinco dias, contado da data de sua ocorrência, limitado ao terceiro dia do período de apuração subsequente ao do pagamento.\"",
+  "oQueDiz": "É a primeira grande revisão dos regulamentos da CBS e do IBS, publicada um mês antes da cobrança efetiva. O decreto e a resolução andam juntos e mudam regras de emissão de documento fiscal (pagamento antecipado, data de fornecimento, substituição de nota com erro), de apuração (ordem de extinção de débitos, ressarcimento) e de regimes específicos (serviços financeiros, fidelidade, imóveis, cooperativas, Zona Franca). Também endurece o controle do crédito presumido do estoque de abertura.",
+  "porQue": "Os regulamentos de abril de 2026 deixaram lacunas apontadas no piloto e pelos setores, principalmente sobre adiantamentos, correção de erros e regimes específicos. Sem regra para substituir nota com erro, o comprador perderia crédito; sem prazo para o documento do adiantamento, o débito ficaria sem data certa. O controle do estoque de abertura responde ao risco de crédito presumido sem lastro, o mesmo tipo de problema que operações como a Eh Spettro mostram nos créditos de PIS e Cofins.",
+  "datas": [
+   {
+    "data": "02/12/2026",
+    "quem": "Publicação do Decreto nº 13.194 (DOU, edição extra) e da Resolução CGIBS nº 23 (sítio do CGIBS); entrada em vigor da maior parte"
+   },
+   {
+    "data": "15/12/2026",
+    "quem": "Fim do prazo de opção das cooperativas pelo regime específico em 2026, por decisão judicial"
+   },
+   {
+    "data": "31/12/2026",
+    "quem": "Data-base do inventário que sustenta o crédito presumido do estoque de abertura"
+   },
+   {
+    "data": "1º/1/2027",
+    "quem": "Início da cobrança efetiva da CBS e efeitos das mudanças dos arts. 528 a 536 (Zona Franca e Áreas de Livre Comércio)"
+   },
+   {
+    "data": "1º/1/2029",
+    "quem": "Efeitos de dispositivos da Resolução CGIBS nº 23 sobre importação e áreas incentivadas (arts. 517, 518, 528, 529, 535, 536-A, 555 e 562)"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: instaladora de ar-condicionado de Fortaleza que recebe sinal de cliente (números ilustrativos)",
+   "passos": [
+    "A Climatiza Nordeste (fictícia), de Fortaleza, regime regular, fecha em 10/3/2027 um contrato de R$ 100.000 e recebe sinal de R$ 50.000 no mesmo dia; os equipamentos serão entregues em 20/4/2027.",
+    "Pela nova redação do art. 11, § 5º-B, o débito de CBS e IBS sobre o sinal deve constar de documento fiscal emitido até 15/3/2027 (5 dias do recebimento), e nunca depois do 3º dia do período de apuração seguinte.",
+    "Com alíquota ilustrativa de 8,8% de CBS e 0,1% de IBS, o débito sobre o sinal seria de R$ 4.400 de CBS e R$ 50 de IBS, registrados em março, e não em abril.",
+    "Se a entrega fosse feita até 15/3 com NF-e do fornecimento, o documento específico do adiantamento estaria dispensado (§ 5º-C).",
+    "No estoque: a Climatiza tem R$ 200.000 em equipamentos em 31/12/2026. Para usar o crédito presumido do estoque de abertura, precisa de planilha item a item (código, quantidade, custo, nota de entrada) e guardá-la por 5 anos."
+   ]
+  },
+  "oQueFazer": [
+   "Mapear contratos com sinal, adiantamento ou pagamento antecipado e criar no ERP a rotina de emissão do documento fiscal em até 5 dias.",
+   "Preparar o inventário de 31/12/2026 com ligação de cada item à nota de entrada, já no formato da memória de cálculo do crédito presumido.",
+   "Informar data prevista de entrega nas notas de venda com entrega futura, respeitando o limite de 90 dias.",
+   "Para cooperativas clientes, decidir a opção pelo regime específico até 15/12/2026.",
+   "Para exportadores agropecuários, recalcular a proporção de receita de exportação com o novo piso de 30%."
+  ],
+  "cuidado": "O ato conjunto que vai regular a substituição de documento fiscal com erro (art. 61-A) ainda não foi publicado; até lá, a correção segue as regras atuais. A alíquota usada no exemplo é ilustrativa: a CBS de 2027 depende da resolução do Senado, e sem ela vale a estimativa de 11,3% do TCU.",
+  "fonte": "Planalto (Decreto nº 13.194/2026); CGIBS (Resolução CGIBS nº 23/2026); Receita Federal",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+ },
+ "cadeia": {
+  "titulo": "Do Decreto nº 13.194 ao caixa de quem recebe adiantamento",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "O art. 11, § 5º-B, manda emitir documento fiscal do pagamento antecipado em até 5 dias."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O ERP precisa gerar a nota do adiantamento a partir do recebimento, e não da entrega."
+   },
+   {
+    "etapa": "Cadastro",
+    "texto": "Cada recebimento precisa estar ligado ao pedido e ao cliente, com data prevista de entrega."
+   },
+   {
+    "etapa": "Preço ou crédito",
+    "texto": "O cliente do regime regular só toma crédito do sinal se o documento existir."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "A CBS e o IBS do sinal entram na apuração do mês do recebimento, antecipando o desembolso."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Contratos com sinal alto devem prever o efeito do tributo antecipado no preço e no prazo."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Adiantamentos sem documento fiscal no prazo de 5 dias",
+  "texto": "A nova regra do pagamento antecipado transforma um dado financeiro (o recebimento) em gatilho fiscal. Cruzar contas a receber com as notas emitidas mostra, antes do fechamento do mês, quais adiantamentos estão sem documento ou fora do prazo.",
+  "checklist": [
+   "O contas a receber identifica quais recebimentos são sinal ou adiantamento, e não pagamento de nota já emitida?",
+   "Cada adiantamento está ligado a um pedido e a uma data prevista de entrega?",
+   "O ERP emite o documento do pagamento antecipado automaticamente ou depende de lançamento manual?",
+   "O inventário de 31/12/2026 terá código, quantidade, custo e nota de entrada por item?",
+   "Há rotina para responder no prazo às comunicações de monitoramento do PNCT?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabelas fictícias)",
+  "sql": "-- Adiantamentos sem documento fiscal em até 5 dias\n-- Tabelas fictícias: recebimentos(id, pedido, cliente, dt_receb, valor, tipo)\n--                   notas(numero, pedido, dt_emissao, finalidade)\nSELECT r.id, r.pedido, r.cliente, r.dt_receb, r.valor,\n       MIN(n.dt_emissao) AS primeira_nota,\n       CASE WHEN MIN(n.dt_emissao) IS NULL THEN 'SEM DOCUMENTO'\n            WHEN MIN(n.dt_emissao) > r.dt_receb + INTERVAL '5' DAY THEN 'FORA DO PRAZO'\n            ELSE 'OK' END AS situacao\nFROM recebimentos r\nLEFT JOIN notas n ON n.pedido = r.pedido\n                 AND n.dt_emissao >= r.dt_receb\nWHERE r.tipo = 'ADIANTAMENTO'\n  AND r.dt_receb >= DATE '2027-01-01'\nGROUP BY r.id, r.pedido, r.cliente, r.dt_receb, r.valor\nHAVING MIN(n.dt_emissao) IS NULL\n    OR MIN(n.dt_emissao) > r.dt_receb + INTERVAL '5' DAY\nORDER BY r.dt_receb;",
+  "ferramenta": "Decreto nº 13.194/2026 no Planalto",
+  "ferramentaUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 revisam os regulamentos da CBS e do IBS",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "O Decreto nº 13.194, de 02/12/2026, publicado no DOU (edição extra) de 02/12/2026, altera cerca de 80 artigos do regulamento da CBS (Decreto nº 12.955/2026); a Resolução CGIBS nº 23, de 02/12/2026, divulgada no sítio do CGIBS em 02/12/2026, faz o mesmo no regulamento do IBS (Resolução CGIBS nº 6/2026). As mudanças tratam de pagamento antecipado, correção de documento fiscal com erro, DeRE, serviços financeiros, programas de fidelidade, imóveis, cooperativas, produtor rural (agora com aquicultura e pesca), Zona Franca e estoque de abertura. Segundo o Ministério da Fazenda, não há aumento de carga.",
+     "pontos": [
+      "Art. 1º (art. 11, §§ 5º-A a 5º-E, do Decreto nº 12.955/2026): o débito de CBS sobre pagamento antecipado deve constar de documento fiscal emitido em até 5 dias do recebimento, limitado ao 3º dia do período de apuração seguinte; fica dispensado quando o fornecimento ocorre em até 5 dias e o documento do fornecimento é emitido.",
+      "Art. 1º (novo art. 61-A): ato conjunto RFB/CGIBS poderá prever a substituição de documento fiscal emitido com erro após o fornecimento; segundo a Resolução CGIBS nº 23, a redução de débito que gerou crédito ao comprador depende do aceite dele.",
+      "Art. 1º (art. 26): a ordem de extinção dos débitos passa a seguir a cronologia de recepção dos documentos pelos sistemas da CBS e do IBS, e não a da autorização.",
+      "Art. 1º (arts. 99 e 393): a receita de exportação mínima para a suspensão da CBS na compra de produtos agropecuários in natura cai para mais de 30% da receita bruta; a opção das cooperativas pelo regime específico passa a ir de 1º de setembro ao último dia de novembro (em 2026, por decisão judicial, até 15/12).",
+      "Art. 606, §§ 3º e 4º (estoque de abertura): o crédito presumido sobre o estoque existente no início da CBS exige memória de cálculo individualizada por item e documentação comprobatória, guardadas por no mínimo 5 anos a partir do primeiro uso do crédito.",
+      "Arts. 2º e 3º: revoga 12 dispositivos do Decreto nº 12.955/2026 (serviços financeiros, seguros, regimes específicos e imóveis); vigência na publicação (02/12/2026), exceto as mudanças dos arts. 528 a 536 (Zona Franca de Manaus e Áreas de Livre Comércio), que produzem efeitos em 1º/1/2027."
+     ],
+     "literal": "Art. 11, § 5º-B (redação dada pelo Decreto nº 13.194/2026): \"Na hipótese do § 5º, o débito referente ao pagamento antecipado deverá ser registrado em documento fiscal emitido no prazo de cinco dias, contado da data de sua ocorrência, limitado ao terceiro dia do período de apuração subsequente ao do pagamento.\"",
+     "impacto": "Empresas que recebem adiantamento de clientes passam a ter prazo de 5 dias para emitir o documento fiscal do pagamento antecipado. Comércios e indústrias que vão usar o crédito presumido do estoque de abertura precisam montar, até a virada, o inventário de 31/12/2026 item a item, com nota de origem. Vale a partir de 02/12/2026, com efeitos práticos na apuração de 2027.",
+     "fontes": [
+      {
+       "nome": "Planalto",
+       "data": "02/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+      },
+      {
+       "nome": "CGIBS",
+       "data": "02/12/2026",
+       "url": "https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf"
+      },
+      {
+       "nome": "Receita Federal",
+       "data": "02/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
+      },
+      {
+       "nome": "Rota da Jurisprudência",
+       "data": "02/12/2026",
+       "url": "https://rotadajurisprudencia.com.br/2026/12/reforma-tributaria-novo-decreto-promove-ampla-revisao-do-regulamento-da-cbs/"
+      }
+     ]
+    },
+    {
+     "titulo": "Ato Conjunto RFB/CGIBS nº 9 cria o Programa Nacional de Conformidade Tributária de 2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "O Ato Conjunto RFB/CGIBS nº 9, de 01/12/2026, publicado no DOU de 02/12/2026, regulamenta o PNCT para o primeiro ano de cobrança efetiva do IBS e da CBS. A adesão é automática. Quem age de boa-fé e adota interpretação razoável e fundamentada em tema ainda não regulamentado não sofre multa por obrigação acessória, mesmo que o Fisco depois oriente em outro sentido. A proteção não alcança o tributo devido, apenas a penalidade das obrigações acessórias.",
+     "pontos": [
+      "Art. 3º: todos os contribuintes e responsáveis do IBS e da CBS entram automaticamente no Programa Nacional de Conformidade Tributária (PNCT); fica fora apenas quem declarar que não quer participar.",
+      "Art. 4º: a permanência exige boa-fé, resposta no prazo às comunicações do Fisco e correção das inconsistências no prazo fixado.",
+      "Art. 6º: não há penalidade por divergência interpretativa nas obrigações acessórias quando a interpretação é razoável e tecnicamente fundamentada e cumpre 5 requisitos cumulativos (dúvida relevante sem norma ou orientação na data do fato gerador, fundamento técnico, sem intenção de reduzir tributo, sem omissão de fatos e sem dificultar o conhecimento da operação); a uniformização posterior não descaracteriza a conduta anterior (§ 2º).",
+      "Art. 7º: comunicações de monitoramento não iniciam procedimento fiscal e não afastam a espontaneidade; a autorregularização continua possível.",
+      "Arts. 8º e 9º: entidades setoriais, o CFC ou o próprio contribuinte (quando questionado) podem apresentar manifestação técnica de conformidade; RFB e CGIBS podem convertê-la em harmonização, norma nova ou orientação, com prazo de adaptação quando exigir mudança de sistema.",
+      "Arts. 10 a 13: o contribuinte pode indicar contador registrado no CRC, com anuência dele, para receber comunicações e apoiar a regularização, sem transferir a responsabilidade tributária; efeitos até 31/12/2027; vigência na publicação no DOU e no sítio do CGIBS."
+     ],
+     "literal": "Art. 6º, caput: \"Não caracterizará descumprimento das obrigações acessórias relativas ao IBS e à CBS, não havendo, consequentemente, penalidade aplicável à espécie, relacionada às divergências interpretativas, a adoção, pelo contribuinte ou responsável, de interpretação razoável e tecnicamente fundamentada da legislação tributária, desde que sejam observados, cumulativamente, os seguintes requisitos:\"",
+     "impacto": "Em 2027, divergência de interpretação documentada deixa de gerar multa acessória, mas a proteção some se houver omissão de operação ou falta de resposta às comunicações. Escritórios contábeis podem ser indicados como responsáveis pela assistência técnica do cliente, sem assumir a responsabilidade tributária. Vale de 02/12/2026 a 31/12/2027.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "02/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+      },
+      {
+       "nome": "CGIBS",
+       "data": "01/12/2026",
+       "url": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Operação Eh Spettro: compensações com créditos falsos somam mais de R$ 1,2 bilhão",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Receita Federal, Polícia Federal e MPF deflagraram em 02/12 operação contra uma falsa consultoria que prometia reduzir em até 20% o custo de tributos federais com supostos direitos creditórios, um deles em nome de pessoa falecida em 2015 e ligado a uma antiga usina. A comissão chegava a 80% do débito; depois da não homologação das PER/DCOMP, o cliente paga o débito integral com juros e multa. São 879 contribuintes em 347 municípios de todas as unidades da federação; 43 deles teriam recebido R$ 146 milhões de órgãos públicos com certidões obtidas por essas compensações.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Segunda operação da semana contra venda de créditos. Empresas que compensaram débitos com créditos de terceiros precisam revisar as declarações e avaliar a autorregularização antes de intimação; quem contrata com o poder público corre risco adicional pela certidão obtida com base nelas.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "02/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-que-causou-prejuizo-superior-a-r-1-2-bilhao"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem instrução normativa nova na janela; notícias aduaneiras sem efeito tributário ficam de fora",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Os atos da Receita no período são o Ato Conjunto RFB/CGIBS nº 9, o Ato Técnico Conjunto nº 13 (seção 3.6) e a nova IA de compras internacionais (seção 3.6). As demais notícias tratam de apreensões e da nova aduana da Ponte Tancredo Neves.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem obrigação nova da Receita além das listadas nesta edição.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "03/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Alíquota da CBS: Senado tem até 15/12; sem resolução, vale a estimativa de 11,3% do TCU",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "A resolução do Senado que fixa a alíquota de referência da CBS de 2027 ainda não foi votada. Sem decisão até 15/12, prevalece o percentual estimado pelo TCU, de 11,3%. Na manhã de 03/12, o presidente da República reúne os presidentes da Câmara e do Senado e a equipe econômica para discutir nova etapa do pacote fiscal.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Preço, contratos e simulações de 2027 seguem com a alíquota de 11,3% como referência provisória. Revisar tabelas logo depois de 15/12.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "02/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/"
+      },
+      {
+       "nome": "InfoMoney",
+       "data": "03/12/2026",
+       "url": "https://www.infomoney.com.br/mercados/producao-industrial-pmis-pacote-fiscal-agenda-03122026/"
+      }
+     ]
+    },
+    {
+     "titulo": "Câmara aprova urgência para o PLP 317/2026, que define ISS e IBS de data centers e nuvem",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Aprovada em 02/12, a urgência leva o projeto direto ao Plenário. O texto define o alcance do item 1.03 da lista do ISS (processamento, armazenamento e hospedagem de dados) e o local da operação para o IBS em serviços de infraestrutura digital, para evitar dupla tributação entre municípios. O mérito ainda não foi votado.",
+     "pontos": [
+      "LC nº 116/2003: esclarece o alcance do item 1.03 da lista do ISS (processamento, armazenamento e hospedagem de dados, colocation e nuvem).",
+      "LC nº 214/2025: define o critério espacial e o local da operação do IBS em serviços de infraestrutura digital.",
+      "Regra de vinculação do serviço a um único município, para evitar dupla tributação.",
+      "Tramitação: urgência aprovada em 02/12; mérito vai direto ao Plenário e, se aprovado, segue ao Senado."
+     ],
+     "literal": "",
+     "impacto": "Empresas de hospedagem, colocation e nuvem, e quem contrata esses serviços, podem ter mudança do município que cobra ISS e do destino do IBS. Acompanhar a votação em Plenário.",
+     "fontes": [
+      {
+       "nome": "Telesíntese",
+       "data": "02/12/2026",
+       "url": "https://telesintese.com.br/camara-aprova-urgencia-para-pl-sobre-tributacao-de-data-centers-e-nuvem/"
+      }
+     ]
+    },
+    {
+     "titulo": "Comissão aprova o PL 1.666/2025, que revoga o adicional da CSLL das regras globais (Pilar 2)",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "BAIXA",
+     "resumo": "A Comissão de Desenvolvimento Econômico da Câmara aprovou em 02/12 o projeto que revoga a Lei nº 15.079/2024 (adicional da CSLL para grupos multinacionais com receita acima de 750 milhões de euros) e permite converter incentivos fiscais em crédito financeiro compensável. Segue para as comissões de Finanças e de Constituição e Justiça, em caráter conclusivo.",
+     "pontos": [
+      "Revoga a Lei nº 15.079/2024, que criou o adicional da CSLL ligado às regras GloBE (tributação mínima de 15% para grupos com receita acima de 750 milhões de euros).",
+      "Permite ao Executivo converter incentivos fiscais em crédito financeiro compensável com tributos federais ou ressarcido em até 48 meses.",
+      "Amplia até 2030 a consolidação de lucros de controladas no exterior e cria crédito presumido de até 9% para investimentos no exterior em setores como alimentos, bebidas e construção.",
+      "Permite deduzir impostos sobre a renda pagos no exterior, inclusive tributos mínimos, com documento oficial do fisco estrangeiro.",
+      "Tramitação: segue, em caráter conclusivo, para as comissões de Finanças e Tributação e de Constituição e Justiça."
+     ],
+     "literal": "",
+     "impacto": "Efeito restrito a grandes grupos multinacionais; nada muda enquanto o projeto não passar pelas duas Casas.",
+     "fontes": [
+      {
+       "nome": "Agência Câmara (via Agência Tocantins)",
+       "data": "02/12/2026",
+       "url": "https://www.agenciatocantins.com.br/noticia/113628/comissao-aprova-fim-de-adicional-da-csll-ligado-as-regras-globais-de-tributacao"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "Cooperativas: decisão judicial fixa em 15/12/2026 o fim do prazo de opção pelo regime específico",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Receita Federal informou, ao divulgar o Decreto nº 13.194/2026, que por decisão judicial o prazo de opção das cooperativas pelo regime específico do IBS e da CBS termina em 15/12/2026. O decreto, para os anos seguintes, fixa a janela de 1º de setembro ao último dia de novembro.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Cooperativas agropecuárias, de crédito, de saúde e de transporte que ainda não optaram têm até 15/12 para decidir; a opção define como os associados tomam crédito em 2027.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "02/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Estoque de abertura: inventário de 31/12/2026 precisa de memória de cálculo item a item",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "O art. 606, §§ 3º e 4º, do regulamento da CBS, na redação do Decreto nº 13.194/2026, exige que o crédito presumido sobre o estoque existente no início da CBS seja demonstrado por memória de cálculo individualizada por item, com documentação comprobatória, guardada por no mínimo 5 anos a partir do primeiro período de uso do crédito.",
+     "pontos": [
+      "Art. 606, § 3º: memória de cálculo por item do estoque de abertura, com a apuração do crédito presumido e a documentação comprobatória.",
+      "Art. 606, § 4º: guarda mínima de 5 anos, contados do primeiro período de utilização do crédito presumido."
+     ],
+     "literal": "",
+     "impacto": "O inventário de fim de ano deixa de ser apenas contábil: precisa ligar cada item à nota de entrada. Sem essa trilha, o crédito pode ser glosado em fiscalização.",
+     "fontes": [
+      {
+       "nome": "Planalto",
+       "data": "02/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "PNCT define o papel do contador no IBS e na CBS em 2027",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Pelo Ato Conjunto RFB/CGIBS nº 9, o contribuinte pode indicar contador registrado no CRC, com anuência expressa, como responsável pela assistência técnica. O profissional recebe comunicações, presta esclarecimentos e ajuda na autorregularização, sem assumir a responsabilidade tributária do cliente. O CFC também pode apresentar manifestações técnicas sobre dúvidas do setor.",
+     "pontos": [
+      "Arts. 10 a 13: o contribuinte pode indicar contador registrado no CRC, com anuência dele, para receber comunicações e apoiar a regularização, sem transferir a responsabilidade tributária; efeitos até 31/12/2027; vigência na publicação no DOU e no sítio do CGIBS.",
+      "Arts. 8º e 9º: entidades setoriais, o CFC ou o próprio contribuinte (quando questionado) podem apresentar manifestação técnica de conformidade; RFB e CGIBS podem convertê-la em harmonização, norma nova ou orientação, com prazo de adaptação quando exigir mudança de sistema.",
+      "Art. 4º: a permanência exige boa-fé, resposta no prazo às comunicações do Fisco e correção das inconsistências no prazo fixado."
+     ],
+     "literal": "",
+     "impacto": "Escritórios precisam formalizar com o cliente o escopo dessa indicação (quem responde às comunicações e em que prazo), porque a falta de resposta no prazo tira o cliente do programa.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "02/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/"
+      },
+      {
+       "nome": "CGIBS",
+       "data": "01/12/2026",
+       "url": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "V360: CBS já aparece em 45% das NF-e, mas só 38% dos fornecedores destacam o tributo",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Levantamento da V360 com 9,89 milhões de NF-e emitidas em 2026 mostra a fatia de notas com CBS subindo de 35,7% em maio para 45,14% em novembro; entre 125.669 fornecedores, só 37,89% emitiram ao menos uma nota com CBS. Nas NFS-e, a fatia é de 22,58%. A cobrança efetiva começa em janeiro de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O gargalo está nos fornecedores. Empresas do regime regular precisam saber quais fornecedores ainda não destacam CBS, porque em 2027 o crédito depende do documento correto.",
+     "fontes": [
+      {
+       "nome": "Agência Brasil",
+       "data": "02/12/2026",
+       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco"
+      }
+     ]
+    },
+    {
+     "titulo": "Tributaristas pedem adiamento da etapa de 2027 diante de normas pendentes",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Tributaristas e entidades empresariais apontam falta de regulamentação do recolhimento pelo adquirente, dos créditos presumidos de transportadores autônomos e produtores rurais e da Justiça competente para os novos tributos. Segundo dados atribuídos à Receita, 48,8% dos 1,5 milhão de fornecedores obrigados não destacam a CBS corretamente. O pedido de adiamento feito ao STF ainda não foi decidido. O número difere do levantamento da V360 por usar base e critério diferentes.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Não há adiamento: o planejamento segue com início da cobrança em 1º/1/2027.",
+     "fontes": [
+      {
+       "nome": "Brasil em Folhas",
+       "data": "02/12/2026",
+       "url": "https://brasilemfolhas.com.br/2026/12/especialistas-defendem-adiamento-de-reforma-tributaria-por-falta-de-regulamentacao"
+      },
+      {
+       "nome": "Portal Contábeis",
+       "data": "02/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA no Fisco: Receita põe no ar IA generativa para orientar compras internacionais",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Lançada em 02/12, a IA Compras Internacionais funciona no Portal Compras Internacionais, sem cadastro, 24 horas por dia. A base de conhecimento se limita ao conteúdo do portal e aos manuais aduaneiros da Receita; explica Imposto de Importação, ICMS e Remessa Conforme, compras acima ou abaixo de US$ 50, restrições de órgãos anuentes e contestação de valores. As respostas são informativas e não substituem a legislação.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mostra o modelo que a Receita adota para IA: base fechada em fonte oficial. Empresas e escritórios que montam assistentes internos podem seguir o mesmo desenho, restringindo a IA a normas e manuais verificados.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "02/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-coloca-inteligencia-artificial-generativa-no-ar-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: Ato Técnico Conjunto nº 13 aprova a DeRE 1.4.0 e adia para 14/12 as NTs de valor líquido e Simples Nacional",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "O Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13, de 30/11/2026, divulgado no portal do CGIBS em 02/12/2026, aprova a documentação da DeRE 1.4.0, a NT da NFS-e nº 009 e as NTs 2026.004, 2026.005, 2026.006 e 2026.008 para os documentos eletrônicos. As mudanças desses documentos entram em produção em 14/12/2026.",
+     "pontos": [
+      "Art. 1º, I a VII: aprova as NTs 2026.004 (valor líquido, v1.02), 2026.005 (Simples Nacional, v1.01), 2026.006 (vinculação com a transação de pagamento, v1.02) e 2026.008 (valor líquido da NF-e, v1.02) para NF-e, NFC-e, CT-e, BP-e, NFCom, NF3e, NFAg e NFGas.",
+      "Art. 1º, parágrafo único: adia para 14/12/2026 a entrada em produção dessas mudanças, salvo data diversa prevista na própria NT.",
+      "Art. 1º, VIII: aprova a NT SE/CGNFS-e nº 009 v1.02 e o Anexo VI (leiautes e regras do IBS e da CBS na NFS-e) v1.04.02.",
+      "Art. 1º, IX, e art. 3º: aprova a versão 1.4.0 da DeRE (manual, eventos, tabelas, regras de validação e XSD); simuladores da versão interativa são apenas orientativos.",
+      "Art. 4º: vigência na publicação no DOU e no sítio do CGIBS."
+     ],
+     "literal": "",
+     "impacto": "Software houses e áreas fiscais têm até 14/12 para subir os novos leiautes; empresas de regimes específicos (financeiras, seguradoras, planos de saúde) devem testar a DeRE 1.4.0 no ambiente de produção restrita.",
+     "fontes": [
+      {
+       "nome": "CGIBS",
+       "data": "01/12/2026",
+       "url": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
+      },
+      {
+       "nome": "Portal Contábeis",
+       "data": "02/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/"
+      }
+     ]
+    },
+    {
+     "titulo": "Ferramentas: ChatGPT Dots e Gemini Tasks levam agentes que trabalham em segundo plano aos planos pagos",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "O Dots, assistente pessoal da OpenAI, roda tarefas numa máquina na nuvem mesmo com o computador desligado e entra no ChatGPT Plus (cerca de R$ 99,90 por mês), Pro e Business; equipes Business elegíveis têm acesso sem custo extra até 13/1/2027, e a memória do Dots é separada da do ChatGPT. O Tasks do Gemini executa tarefas de várias etapas e recorrentes no Gmail, Agenda, Docs, Planilhas e Drive, no Brasil para assinantes AI Pro e Ultra com conta pessoal.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Rotinas como conferir e-mails de clientes e atualizar planilhas passam a rodar sozinhas. Escritórios precisam definir quais contas e dados podem ser ligados a esses agentes, já que o Gemini Tasks não vale para contas de trabalho e a memória do Dots não se apaga ao desligar a do ChatGPT.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "02/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/dots-assistente-pessoal-do-chatgpt-chega-aos-planos-a-partir-de-r-111/"
+      },
+      {
+       "nome": "Exame",
+       "data": "02/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/gemini-tasks-google/"
+      }
+     ]
+    },
+    {
+     "titulo": "Caso real: Tramontina usa IA para revisar todas as conversas de um atendimento de 535 mil contatos por ano",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Desde 2025, a IA avalia a qualidade de cada atendimento encerrado e aponta problemas recorrentes de produto e instruções confusas. O volume passou de 87 mil contatos em 2017 para 535 mil em 2025, com a equipe indo de 6 para 28 pessoas; robôs fazem a triagem de 26% dos contatos. A próxima etapa são agentes para resolver pedidos operacionais 24 horas.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Revisar 100% das interações, em vez de amostras, é o mesmo princípio da auditoria contínua de notas fiscais: a IA lê tudo e o humano trata as exceções.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "01/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/tramontina-ia-avaliacao-atendimento/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: dois terços das empresas já têm agentes de IA, mas só uma em cinco sabe quem os controla",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Dados preliminares do DXi (Insi e Fundação Dom Cabral), divulgados em 02/12, mostram que mais de 40% das empresas não têm controle claro sobre as ferramentas de IA e que um terço não sabe quanto investe nelas. No capital, a Headline contou US$ 449 milhões captados por startups brasileiras de IA até agosto de 2026, 94% delas nativas em IA, com fintechs, legaltechs, healthtechs e RH entre os setores que mais atraem recursos.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Profissionais que unem dados, controles e conhecimento fiscal ganham espaço: o gargalo das empresas já não é adotar IA, e sim governar e medir o que os agentes fazem.",
+     "fontes": [
+      {
+       "nome": "Startups",
+       "data": "02/12/2026",
+       "url": "https://startups.com.br/negocios/inteligencia-artificial/maioria-das-empresas-ja-tem-agentes-mas-nao-os-monitora-mostra-pesquisa/"
+      },
+      {
+       "nome": "Exame",
+       "data": "02/12/2026",
+       "url": "https://exame.com/negocios/startups-brasileiras-de-ia-captam-us-449-milhoes-e-94-vao-para-ai-native/"
+      }
+     ]
+    },
+    {
+     "titulo": "Dados fiscais: o regulamento novo pede trilhas de dados, não só lançamentos",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Três exigências do Decreto nº 13.194/2026 dependem de dados organizados: prazo de 5 dias entre recebimento antecipado e documento fiscal, ordem de extinção pela recepção dos documentos e memória de cálculo do estoque de abertura item a item. A consulta SQL desta edição cruza recebimentos e notas para achar adiantamentos sem documento.",
+     "pontos": [
+      "Art. 1º (art. 11, §§ 5º-A a 5º-E, do Decreto nº 12.955/2026): o débito de CBS sobre pagamento antecipado deve constar de documento fiscal emitido em até 5 dias do recebimento, limitado ao 3º dia do período de apuração seguinte; fica dispensado quando o fornecimento ocorre em até 5 dias e o documento do fornecimento é emitido.",
+      "Art. 1º (art. 26): a ordem de extinção dos débitos passa a seguir a cronologia de recepção dos documentos pelos sistemas da CBS e do IBS, e não a da autorização.",
+      "Art. 606, §§ 3º e 4º (estoque de abertura): o crédito presumido sobre o estoque existente no início da CBS exige memória de cálculo individualizada por item e documentação comprobatória, guardadas por no mínimo 5 anos a partir do primeiro uso do crédito."
+     ],
+     "literal": "",
+     "impacto": "Quem tem os dados em SQL ou Power BI consegue monitorar os prazos automaticamente; quem depende de planilha manual corre risco de perder prazo em janeiro.",
+     "fontes": [
+      {
+       "nome": "Planalto",
+       "data": "02/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "07/12/2026",
+   "obrigacao": "Integrações do Cursor (agora Grok Build) com Slack, GitHub, Linear e Jira passam a usar a menção @Build",
+   "afetados": "Equipes de desenvolvimento e automação",
+   "fonte": "Exame",
+   "url": "https://exame.com/inteligencia-artificial/cursor-grok-build-spacex/"
+  },
+  {
+   "data": "09/12/2026",
+   "obrigacao": "Fim das consultas públicas do IPI na Zona Franca de Manaus e da IN de dividendos",
+   "afetados": "Indústrias, comércios, sócios e empresas em geral",
+   "fonte": "Fenacon",
+   "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027/"
+  },
+  {
+   "data": "14/12/2026",
+   "obrigacao": "Produção das NTs 2026.004, 2026.005, 2026.006 e 2026.008 (valor líquido, Simples Nacional e vínculo com pagamento) nos documentos eletrônicos",
+   "afetados": "Emissores de NF-e, NFC-e, CT-e, NFCom e demais DF-e; software houses",
+   "fonte": "CGIBS (Ato Técnico Conjunto nº 13)",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "Prazo do Senado para a alíquota de referência da CBS (sem decisão, 11,3%); fim da opção das cooperativas pelo regime específico; DeRE e EFD-Reinf de novembro",
+   "afetados": "Empresas em geral e cooperativas",
+   "fonte": "Receita Federal; Portal Contábeis",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
+  },
+  {
+   "data": "16/12/2026",
+   "obrigacao": "Fim dos códigos 3 a 6 de jornada no eSocial; DCTFWeb Anual 2026",
+   "afetados": "Empregadores",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81339/esocial-novos-codigos-de-jornada-de-trabalho-entram-em-producao/"
+  },
+  {
+   "data": "18/12/2026",
+   "obrigacao": "2ª parcela do 13º salário",
+   "afetados": "Empregadores",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Refis 2026 do Ceará: adesão e pagamento da cota única ou da 1ª parcela",
+   "afetados": "Contribuintes com débitos de ICMS, IPVA e ITCD no Ceará",
+   "fonte": "TrendsCE",
+   "url": "https://www.trendsce.com.br/2026/12/02/refis-2026-ceara-prazo-adesao/"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Inventário de estoque com memória de cálculo por item para o crédito presumido; entrega do e-BEF",
+   "afetados": "Empresas do regime regular com estoque; sociedades com sócio pessoa jurídica",
+   "fonte": "Planalto; Portal Contábeis",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+  },
+  {
+   "data": "01/01/2027",
+   "obrigacao": "Início da cobrança efetiva da CBS e do IBS; documento do pagamento antecipado em até 5 dias; PNCT em vigor até 31/12/2027",
+   "afetados": "Contribuintes do IBS e da CBS",
+   "fonte": "Planalto; Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+  }
+ ],
+ "acoes": [
+  "Mapear os contratos de clientes com sinal ou adiantamento e configurar no ERP a emissão do documento fiscal do pagamento antecipado em até 5 dias.",
+  "Planejar o inventário de 31/12/2026 com memória de cálculo item a item (código, quantidade, custo e nota de entrada) para sustentar o crédito presumido do estoque de abertura.",
+  "Formalizar com cada cliente do regime regular quem responde às comunicações do Fisco em 2027 e registrar a indicação do contador no PNCT, se for o caso.",
+  "Revisar compensações feitas com créditos de terceiros nos últimos cinco anos e avaliar a autorregularização antes de intimação.",
+  "Rodar a consulta SQL de adiantamentos no banco do ERP e levar o resultado ao Power BI como painel de prazos; testar um agente de IA (Dots ou Gemini Tasks) apenas com dados não sigilosos, em conta corporativa."
+ ],
+ "glossario": [
+  {
+   "termo": "Pagamento antecipado",
+   "def": "Valor recebido antes do fornecimento do bem ou serviço; na CBS e no IBS gera débito no recebimento."
+  },
+  {
+   "termo": "Substituição de documento fiscal",
+   "def": "Troca de nota emitida com erro após o fornecimento, que desfaz os efeitos da original; ainda depende de ato conjunto."
+  },
+  {
+   "termo": "Estoque de abertura",
+   "def": "Bens em estoque no início da CBS, que dão direito a crédito presumido na transição."
+  },
+  {
+   "termo": "Memória de cálculo",
+   "def": "Demonstração item a item de como o crédito foi apurado, com os documentos de suporte."
+  },
+  {
+   "termo": "PNCT",
+   "def": "Programa Nacional de Conformidade Tributária, que protege contra multa acessória quem interpreta a norma de boa-fé em 2027."
+  },
+  {
+   "termo": "Manifestação técnica de conformidade",
+   "def": "Registro formal de dúvida interpretativa apresentado por entidade, pelo CFC ou pelo contribuinte questionado."
+  },
+  {
+   "termo": "Espontaneidade",
+   "def": "Condição de quem corrige a irregularidade antes de procedimento fiscal, com redução ou exclusão de multa."
+  },
+  {
+   "termo": "DeRE",
+   "def": "Declaração de Regimes Específicos, usada por financeiras, seguradoras e outros setores com apuração própria do IBS e da CBS."
+  },
+  {
+   "termo": "Torna",
+   "def": "Valor complementar pago numa permuta quando os bens trocados têm valores diferentes."
+  },
+  {
+   "termo": "PER/DCOMP",
+   "def": "Pedido eletrônico de restituição ou ressarcimento e declaração de compensação de tributos federais."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "03/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "03/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
+   "titulo": "Reforma Tributária do Consumo"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "02/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+   "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "02/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "titulo": "Programa de conformidade reconhece boa-fé do contribuinte"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "02/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-que-causou-prejuizo-superior-a-r-1-2-bilhao",
+   "titulo": "Operação Eh Spettro"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "02/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-coloca-inteligencia-artificial-generativa-no-ar-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples",
+   "titulo": "IA generativa para compras internacionais"
+  },
+  {
+   "nome": "Planalto",
+   "data": "02/12/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+   "titulo": "Decreto nº 13.194/2026"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "02/12/2026",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
+   "titulo": "Resolução CGIBS nº 23/2026"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "01/12/2026",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 9/2026"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "01/12/2026",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
+   "titulo": "Ato Técnico Conjunto nº 13/2026"
+  },
+  {
+   "nome": "Rota da Jurisprudência",
+   "data": "02/12/2026",
+   "url": "https://rotadajurisprudencia.com.br/2026/12/reforma-tributaria-novo-decreto-promove-ampla-revisao-do-regulamento-da-cbs/",
+   "titulo": "Novo decreto revisa o regulamento da CBS"
+  },
+  {
+   "nome": "Fenacon",
+   "data": "02/12/2026",
+   "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
+   "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "02/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/",
+   "titulo": "Papel do contador na reforma em 2027"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "02/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/",
+   "titulo": "DeRE: nova documentação técnica"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "02/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/",
+   "titulo": "O que ainda falta definir para 2027"
+  },
+  {
+   "nome": "Agência Brasil",
+   "data": "02/12/2026",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco",
+   "titulo": "CBS aparece em mais notas"
+  },
+  {
+   "nome": "Brasil em Folhas",
+   "data": "02/12/2026",
+   "url": "https://brasilemfolhas.com.br/2026/12/especialistas-defendem-adiamento-de-reforma-tributaria-por-falta-de-regulamentacao",
+   "titulo": "Especialistas defendem adiamento"
+  },
+  {
+   "nome": "Telesíntese",
+   "data": "02/12/2026",
+   "url": "https://telesintese.com.br/camara-aprova-urgencia-para-pl-sobre-tributacao-de-data-centers-e-nuvem/",
+   "titulo": "Urgência para o PLP 317/2026"
+  },
+  {
+   "nome": "Agência Tocantins (Agência Câmara)",
+   "data": "02/12/2026",
+   "url": "https://www.agenciatocantins.com.br/noticia/113628/comissao-aprova-fim-de-adicional-da-csll-ligado-as-regras-globais-de-tributacao",
+   "titulo": "Comissão aprova fim do adicional da CSLL"
+  },
+  {
+   "nome": "InfoMoney",
+   "data": "03/12/2026",
+   "url": "https://www.infomoney.com.br/mercados/producao-industrial-pmis-pacote-fiscal-agenda-03122026/",
+   "titulo": "Agenda de 03/12: reunião sobre o pacote fiscal"
+  },
+  {
+   "nome": "Diário do Nordeste",
+   "data": "01/12/2026",
+   "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/victor-ximenes/sefaz-define-distribuicao-do-icms-aos-municipios-do-ceara-para-2027-veja-ranking-1.3809187",
+   "titulo": "Índices do ICMS dos municípios do Ceará para 2027"
+  },
+  {
+   "nome": "TrendsCE",
+   "data": "02/12/2026",
+   "url": "https://www.trendsce.com.br/2026/12/02/refis-2026-ceara-prazo-adesao/",
+   "titulo": "Refis 2026 do Ceará até 30/12"
+  },
+  {
+   "nome": "Exame",
+   "data": "02/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/dots-assistente-pessoal-do-chatgpt-chega-aos-planos-a-partir-de-r-111/",
+   "titulo": "Dots, assistente pessoal do ChatGPT"
+  },
+  {
+   "nome": "Exame",
+   "data": "02/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/gemini-tasks-google/",
+   "titulo": "Gemini Tasks"
+  },
+  {
+   "nome": "Exame",
+   "data": "01/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/amazon-lanca-ergo-ia-de-pesos-abertos-para-escrever-codigo/",
+   "titulo": "Amazon Ergo"
+  },
+  {
+   "nome": "Exame",
+   "data": "02/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/cursor-grok-build-spacex/",
+   "titulo": "Cursor vira Grok Build"
+  },
+  {
+   "nome": "Exame",
+   "data": "02/12/2026",
+   "url": "https://exame.com/negocios/startups-brasileiras-de-ia-captam-us-449-milhoes-e-94-vao-para-ai-native/",
+   "titulo": "Startups de IA captam US$ 449 milhões"
+  },
+  {
+   "nome": "Exame",
+   "data": "01/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/google-agora-monta-compras-no-carrefour-com-ia-veja-como-usar/",
+   "titulo": "Modo IA do Google com Carrefour e Localiza"
+  },
+  {
+   "nome": "Exame",
+   "data": "01/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/a-ia-coloca-em-xeque-a-cobranca-por-hora-na-advocacia-e-outras-conviccoes-do-setor/",
+   "titulo": "IA e a cobrança por hora na advocacia"
+  },
+  {
+   "nome": "Exame",
+   "data": "01/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/tramontina-ia-avaliacao-atendimento/",
+   "titulo": "Tramontina e a IA no atendimento"
+  },
+  {
+   "nome": "Exame",
+   "data": "24/02/2026",
+   "url": "https://exame.com/negocios/empresa-de-ia-cresce-150-sem-investidor-e-mira-dobrar-receita-em-2026/",
+   "titulo": "AutoU cresce 150% sem investidor"
+  },
+  {
+   "nome": "Startups",
+   "data": "02/12/2026",
+   "url": "https://startups.com.br/negocios/inteligencia-artificial/maioria-das-empresas-ja-tem-agentes-mas-nao-os-monitora-mostra-pesquisa/",
+   "titulo": "Empresas têm agentes, mas não os monitoram"
+  },
+  {
+   "nome": "GuaíraNews (Econverse)",
+   "data": "02/12/2026",
+   "url": "https://www.guairanews.com/2026/12/02/agentes-ia-pequenas-lojas-comercio-digital-2027/",
+   "titulo": "Agentes de IA e pequenas lojas em 2027"
+  }
+ ]
+}

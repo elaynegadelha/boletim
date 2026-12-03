@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-03",
+  "titulo": "Regulamento da CBS e do IBS é revisto e programa de conformidade protege a boa-fé em 2027",
+  "atencao": "Dois pontos do Decreto nº 13.194/2026 pedem providência ainda em dezembro. O primeiro é o estoque de abertura: o crédito presumido sobre o estoque de 1º/1/2027 só se sustenta com memória de cálculo item a item e documento de origem, guardados por 5 anos, o que muda o inventário de 31/12. O segundo é o adiantamento de clientes: a partir de 2027, o documento fiscal do pagamento antecipado deve sair em até 5 dias do recebimento. O programa de conformidade dá proteção contra multa acessória a quem interpreta de boa-fé, mas exige resposta no prazo às comunicações do Fisco; sem rotina de resposta, a proteção se perde.",
+  "norma": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 (revisão dos regulamentos da CBS e do IBS)",
+  "conexao": "O programa de conformidade e a revisão do regulamento contam a mesma história: em 2027 o Fisco tolera erro de interpretação, mas não falta de dado. A proteção contra multa exige que nenhuma operação tenha sido omitida, e o crédito do estoque de abertura exige memória de cálculo por item. O levantamento da V360 e a Operação Eh Spettro mostram o outro lado: mais da metade das notas ainda sai sem CBS e créditos sem lastro documental acabam glosados com multa e juros. A boa-fé passa a ser demonstrada com dados.",
+  "tags": [
+   "CBS e IBS",
+   "Regulamento",
+   "Conformidade",
+   "Estoque de abertura",
+   "Fraude em compensação",
+   "IA",
+   "Dados"
+  ]
+ },
+ {
   "date": "2026-12-02",
   "titulo": "CBS sobre combustíveis sobe em março; IPI de 2027 em consulta para a Zona Franca",
   "atencao": "Desde 1º/12 a NF-e passou a ser obrigatória para quem é contribuinte do IBS e da CBS sem inscrição estadual de ICMS, como prestadores de serviço que vendem um bem do ativo, transferem itens de uso e consumo entre filiais ou fazem devoluções. A autorização depende de CNPJ ativo e de cadastro coerente no CCC; erro cadastral barra a nota. Ao mesmo tempo, a Operação Mirage (Receita, PF e MPF) mostrou o custo de aceitar créditos de terceiros: 664 clientes compensaram tributos com créditos inexistentes, pagaram comissão e tiveram os débitos devolvidos à cobrança. Oferta de crédito de terceiros para quitar tributo federal deve ser recusada sem análise jurídica e documental completa.",

@@ -1,6 +1,129 @@
 {
  "dias": [
   {
+   "date": "2026-12-03",
+   "titulo": "Agentes que trabalham sozinhos chegam aos planos pagos; Receita adota IA com base fechada",
+   "resumo": "ChatGPT Dots e Gemini Tasks passam a executar tarefas em segundo plano, e a própria Receita Federal lança uma IA generativa restrita a fontes oficiais para orientar compras internacionais. Ao mesmo tempo, pesquisa mostra que dois terços das empresas já usam agentes, mas só uma em cinco sabe quem os controla. Para empresas e escritórios, o diferencial passa a ser governança: base de conhecimento confiável, contas corporativas e revisão humana das exceções, como faz a Tramontina no atendimento.",
+   "negocios": [
+    {
+     "nome": "Tramontina",
+     "quem": "Fabricante gaúcha de utensílios e ferramentas; área de atendimento ao consumidor, com a parceira Aktie Now (grupo Coaktion)",
+     "local": "Rio Grande do Sul",
+     "fonte": "Exame",
+     "data": "01/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/tramontina-ia-avaliacao-atendimento/",
+     "negocio": "Fabricante de utensílios, ferramentas e eletrodomésticos com atendimento ao consumidor em mais de 15 canais.",
+     "comoUsaIA": "A IA revisa a qualidade de todas as conversas encerradas, e não só amostras, e aponta problemas recorrentes de produto e instruções confusas. Robôs fazem a triagem inicial de parte dos contatos.",
+     "numeros": "535 mil contatos em 2025, ante 87 mil em 2017 (cerca de 515% a mais); equipe de 6 para 28 pessoas; robôs triam 26% dos contatos; central de ajuda com mais de 1.000 artigos. Os dados foram enviados pela empresa à Exame.",
+     "licao": "Auditar 100% das interações com IA e deixar o humano tratar as exceções. Um escritório pode aplicar a mesma lógica às notas fiscais e aos e-mails de clientes: a IA lê tudo e sinaliza o que foge do padrão."
+    },
+    {
+     "nome": "AutoU",
+     "quem": "Lucas Fernandes Lima e Eduardo Julianelli, ex-consultores de processos de grandes empresas",
+     "local": "Rio de Janeiro (RJ)",
+     "fonte": "Exame",
+     "data": "24/02/2026",
+     "url": "https://exame.com/negocios/empresa-de-ia-cresce-150-sem-investidor-e-mira-dobrar-receita-em-2026/",
+     "negocio": "Mapeia processos de empresas e constrói aplicações de IA sob medida, como motores de recomendação e assistentes corporativos.",
+     "comoUsaIA": "Na B3, integrou algoritmos que analisam documentos e cadastros em tempo real e apoiam analistas na aprovação de pedidos; na Stellantis e na L'Oréal, criou ferramentas de treinamento e desenvolvimento de pessoal.",
+     "numeros": "Receita de R$ 4,2 milhões em 2025 (+147%); meta de R$ 8 milhões em 2026; mais de 150 ferramentas em 15 países; projetos de R$ 200 mil a R$ 500 mil; sem investidores nem dívida. Na B3, corte de cerca de 30% em custos de infraestrutura.",
+     "licao": "Começar pelo processo, e não pela ferramenta: mapear onde está o retrabalho antes de pôr IA. Para escritórios de serviços, vender o redesenho do processo com IA pode valer mais que vender horas."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Receita lança IA generativa para orientar compras internacionais",
+     "fonte": "Receita Federal",
+     "data": "02/12/2026",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-coloca-inteligencia-artificial-generativa-no-ar-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples",
+     "tema": "Fisco",
+     "resumo": "A IA Compras Internacionais funciona 24 horas no Portal Compras Internacionais, sem cadastro. A base se limita ao conteúdo do portal e aos manuais aduaneiros da Receita. Explica Imposto de Importação, ICMS, Remessa Conforme, compras acima ou abaixo de US$ 50 e restrições de Anvisa, Mapa e Ibama.",
+     "porQueImporta": "É o modelo de IA com base fechada em fonte oficial, que reduz respostas inventadas. Assistentes internos de escritórios podem seguir o mesmo desenho."
+    },
+    {
+     "titulo": "Dots, assistente pessoal do ChatGPT, chega aos planos pagos",
+     "fonte": "Exame",
+     "data": "02/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/dots-assistente-pessoal-do-chatgpt-chega-aos-planos-a-partir-de-r-111/",
+     "tema": "Ferramentas",
+     "resumo": "O Dots executa tarefas numa máquina na nuvem mesmo com o computador desligado, guarda contexto e se conecta a aplicativos autorizados. Está no Plus (US$ 20, cerca de R$ 99,90 por mês), Pro e Business; equipes Business elegíveis usam sem custo extra até 13/1/2027. A memória do Dots é separada da do ChatGPT.",
+     "porQueImporta": "Desligar a memória do ChatGPT não apaga o que o Dots guardou. Escritórios precisam rever a política de dados antes de ligar o agente a e-mail ou pastas de clientes."
+    },
+    {
+     "titulo": "Gemini Tasks executa tarefas recorrentes no Gmail, Agenda e Planilhas",
+     "fonte": "Exame",
+     "data": "02/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/gemini-tasks-google/",
+     "tema": "Ferramentas",
+     "resumo": "O recurso delega ao Gemini tarefas de várias etapas que rodam em segundo plano e podem se repetir em horários definidos, com integração a Gmail, Agenda, Docs, Planilhas e Drive. No Brasil, é para assinantes Google AI Pro ou Ultra, com conta pessoal; contas de trabalho ficam de fora.",
+     "porQueImporta": "Rotinas como triar e-mails e atualizar planilhas podem ser automatizadas, mas não em contas corporativas do Google Workspace por ora."
+    },
+    {
+     "titulo": "Amazon lança Ergo, IA de pesos abertos para programação",
+     "fonte": "Exame",
+     "data": "01/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/amazon-lanca-ergo-ia-de-pesos-abertos-para-escrever-codigo/",
+     "tema": "Ferramentas",
+     "resumo": "Apresentado no AWS re:Invent, o Ergo escreve código, corrige erros e atualiza sistemas legados. Os pesos estão no Hugging Face e o modelo está no Bedrock a US$ 1 por milhão de tokens de entrada e US$ 3 por milhão de saída. O modo Turbo chega a 2.200 tokens por segundo, em prévia.",
+     "porQueImporta": "Modelo aberto permite rodar em infraestrutura própria, opção para empresas que não podem mandar dados fiscais a terceiros; pelo Bedrock, o processamento não fica garantido no Brasil."
+    },
+    {
+     "titulo": "Cursor vira Grok Build após compra de US$ 60 bilhões pela SpaceX",
+     "fonte": "Exame",
+     "data": "02/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/cursor-grok-build-spacex/",
+     "tema": "Mercado",
+     "resumo": "O editor de código com IA mudou de nome em 30/11, reescreveu a janela de agentes e passou a permitir agentes na nuvem. A OpenAI anunciou o fim do fornecimento de modelos à ferramenta, com acesso prorrogado sem data. Nas integrações com Slack, GitHub, Linear e Jira, a menção muda para @Build em 7/12.",
+     "porQueImporta": "Quem automatiza rotinas com essa ferramenta precisa revisar integrações e a dependência de um único fornecedor de modelo."
+    },
+    {
+     "titulo": "Startups brasileiras de IA captam US$ 449 milhões até agosto",
+     "fonte": "Exame",
+     "data": "02/12/2026",
+     "url": "https://exame.com/negocios/startups-brasileiras-de-ia-captam-us-449-milhoes-e-94-vao-para-ai-native/",
+     "tema": "Mercado",
+     "resumo": "Relatório da Headline com 475 startups mostra captação 58% acima de todo o ano de 2025. As nativas em IA levaram 94% do capital e quatro rodadas somaram 57%. Fintechs, legaltechs, healthtechs, safetytechs e RH techs concentram 83% do dinheiro.",
+     "porQueImporta": "O capital vai para IA vertical, feita para um setor. Ferramentas específicas para finanças e tributos tendem a chegar mais rápido ao mercado contábil."
+    },
+    {
+     "titulo": "Dois terços das empresas têm agentes de IA, mas só uma em cinco sabe quem os controla",
+     "fonte": "Startups",
+     "data": "02/12/2026",
+     "url": "https://startups.com.br/negocios/inteligencia-artificial/maioria-das-empresas-ja-tem-agentes-mas-nao-os-monitora-mostra-pesquisa/",
+     "tema": "Empresas",
+     "resumo": "Dados preliminares do DXi, da Insi com a Fundação Dom Cabral, mostram que mais de 40% das empresas não têm controle claro sobre ferramentas de IA. Para 90%, IA é prioridade estratégica, mas só 55% escolhem casos de uso pelo valor gerado; um terço não sabe quanto investe.",
+     "porQueImporta": "Governança de agentes vira tema de controle interno e auditoria; quem souber medir uso e resultado da IA terá espaço nas empresas."
+    },
+    {
+     "titulo": "Modo IA do Google monta carrinho no Carrefour e busca carro na Localiza",
+     "fonte": "Exame",
+     "data": "01/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/google-agora-monta-compras-no-carrefour-com-ia-veja-como-usar/",
+     "tema": "Negócios",
+     "resumo": "O Modo IA da Busca ganhou no Brasil os Apps Conectados: com @carrefour monta carrinho a partir de uma lista ou cardápio, com @Localiza pesquisa veículos e, via TagMe e GetIn, reserva mesas. A finalização continua no site do parceiro.",
+     "porQueImporta": "O cliente começa a comprar por assistentes. Varejo que não estiver integrado ou com catálogo organizado fica fora dessa vitrine."
+    },
+    {
+     "titulo": "IA põe em xeque a cobrança por hora na advocacia (conteúdo de marca)",
+     "fonte": "Exame",
+     "data": "01/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/a-ia-coloca-em-xeque-a-cobranca-por-hora-na-advocacia-e-outras-conviccoes-do-setor/",
+     "tema": "Trabalho",
+     "resumo": "Conteúdo de marca, assinado por professor da escola de negócios da Exame. Relata que a diretora jurídica da Liberty Mutual espera pagar de 30% a 40% menos por serviços jurídicos com IA, que a Kirkland & Ellis reservou US$ 500 milhões para plataforma própria e que a Baker McKenzie questiona a hora como métrica.",
+     "porQueImporta": "A mesma pressão chega aos escritórios contábeis: honorário por hora ou por volume perde sentido quando a IA faz o trabalho operacional."
+    },
+    {
+     "titulo": "Agentes de IA devem aproximar pequenas lojas das grandes em 2027",
+     "fonte": "GuaíraNews (material da Econverse)",
+     "data": "02/12/2026",
+     "url": "https://www.guairanews.com/2026/12/02/agentes-ia-pequenas-lojas-comercio-digital-2027/",
+     "tema": "Negócios",
+     "resumo": "A Econverse projeta 2027 como o ano em que agentes viram rotina no comércio digital. Cita dados da Global Payments (72% dos brasileiros aceitam que agentes comprem por eles, ante 39% em 2025) e de Sebrae e Meta (52% dos pequenos negócios usaram IA nas duas semanas anteriores à pesquisa).",
+     "porQueImporta": "Pequeno varejo terá acesso a recursos antes restritos a grandes redes, mas precisa de dados de produto e estoque organizados para usá-los."
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "titulo": "Agentes passam a vender e a ler os números do pequeno negócio; uso de IA sem controle preocupa empresas",
    "resumo": "Os agentes de IA avançam do atendimento para a venda e a gestão: a Agent.Shop fecha compras pelo WhatsApp com Pix e o iFood leva um assistente de dados a cerca de 85 mil restaurantes. Ao mesmo tempo, pesquisas mostram que 86% de quem usa IA no trabalho recorre a contas pessoais e que pequenos supermercados adotam a tecnologia sem plano para falhas. Para empresas e escritórios, o ganho depende de cadastro limpo, política de uso e controle de acesso dos agentes.",

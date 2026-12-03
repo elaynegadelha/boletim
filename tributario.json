@@ -1,6 +1,118 @@
 {
  "temas": [
   {
+   "id": "regulamento-cbs-ibs",
+   "titulo": "Revisão dos regulamentos da CBS e do IBS (dezembro de 2026)",
+   "sub": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 mudam pagamento antecipado, correção de notas, estoque de abertura e regimes específicos a um mês da cobrança efetiva.",
+   "atualizado": "2026-12-03",
+   "norma": "Decreto nº 13.194, de 02/12/2026, publicado no DOU (edição extra) de 02/12/2026; Resolução CGIBS nº 23, de 02/12/2026, divulgada no sítio do CGIBS em 02/12/2026",
+   "ementa": "Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços (CBS); a Resolução CGIBS nº 23 altera a Resolução CGIBS nº 6/2026, que regulamenta o IBS.",
+   "literal": "Art. 11, § 5º-B (redação dada pelo Decreto nº 13.194/2026): \"Na hipótese do § 5º, o débito referente ao pagamento antecipado deverá ser registrado em documento fiscal emitido no prazo de cinco dias, contado da data de sua ocorrência, limitado ao terceiro dia do período de apuração subsequente ao do pagamento.\"",
+   "literalRef": "Decreto nº 13.194/2026, art. 1º, na parte que altera o art. 11 do Decreto nº 12.955/2026 (texto do Planalto; publicado no DOU, edição extra, de 02/12/2026)",
+   "oQueDiz": "É a primeira grande revisão dos regulamentos da CBS e do IBS, publicada um mês antes da cobrança efetiva. O decreto e a resolução andam juntos e mudam regras de emissão de documento fiscal (pagamento antecipado, data de fornecimento, substituição de nota com erro), de apuração (ordem de extinção de débitos, ressarcimento) e de regimes específicos (serviços financeiros, fidelidade, imóveis, cooperativas, Zona Franca). Também endurece o controle do crédito presumido do estoque de abertura.",
+   "pontos": [
+    "Art. 1º (art. 11, §§ 5º-A a 5º-E, do Decreto nº 12.955/2026): o débito de CBS sobre pagamento antecipado deve constar de documento fiscal emitido em até 5 dias do recebimento, limitado ao 3º dia do período de apuração seguinte; fica dispensado quando o fornecimento ocorre em até 5 dias e o documento do fornecimento é emitido.",
+    "Art. 1º (novo art. 61-A): ato conjunto RFB/CGIBS poderá prever a substituição de documento fiscal emitido com erro após o fornecimento; segundo a Resolução CGIBS nº 23, a redução de débito que gerou crédito ao comprador depende do aceite dele.",
+    "Art. 1º (art. 26): a ordem de extinção dos débitos passa a seguir a cronologia de recepção dos documentos pelos sistemas da CBS e do IBS, e não a da autorização.",
+    "Art. 1º (arts. 99 e 393): a receita de exportação mínima para a suspensão da CBS na compra de produtos agropecuários in natura cai para mais de 30% da receita bruta; a opção das cooperativas pelo regime específico passa a ir de 1º de setembro ao último dia de novembro (em 2026, por decisão judicial, até 15/12).",
+    "Art. 606, §§ 3º e 4º (estoque de abertura): o crédito presumido sobre o estoque existente no início da CBS exige memória de cálculo individualizada por item e documentação comprobatória, guardadas por no mínimo 5 anos a partir do primeiro uso do crédito.",
+    "Arts. 2º e 3º: revoga 12 dispositivos do Decreto nº 12.955/2026 (serviços financeiros, seguros, regimes específicos e imóveis); vigência na publicação (02/12/2026), exceto as mudanças dos arts. 528 a 536 (Zona Franca de Manaus e Áreas de Livre Comércio), que produzem efeitos em 1º/1/2027.",
+    "Art. 1º (art. 11, §§ 7º a 10): a data de entrega prevista no documento fiscal vale como data do fornecimento, com prazo máximo de 90 dias da emissão; sem ela, vale a data de saída ou de emissão.",
+    "Art. 1º (arts. 25 e 105): FII e Fiagro podem optar, de forma irretratável, pelo regime regular do IBS; cada classe de cotas com patrimônio segregado é tratada como fundo.",
+    "Art. 1º (arts. 39 e 41): o pedido de ressarcimento pode ser cancelado e o saldo usado em compensação; optante do Simples que recebeu ressarcimento no ano corrente ou anterior não pode deixar o regime regular do IBS e da CBS.",
+    "Art. 1º (art. 145-A, Seção VII-A): a DeRE passa a ter três tipos de evento (tabela, periódico mensal e periódico transacional); arts. 315 a 315-D criam o regime de programas de fidelidade com emissão onerosa de pontos."
+   ],
+   "porQue": "Os regulamentos de abril de 2026 deixaram lacunas apontadas no piloto e pelos setores, principalmente sobre adiantamentos, correção de erros e regimes específicos. Sem regra para substituir nota com erro, o comprador perderia crédito; sem prazo para o documento do adiantamento, o débito ficaria sem data certa. O controle do estoque de abertura responde ao risco de crédito presumido sem lastro, o mesmo tipo de problema que operações como a Eh Spettro mostram nos créditos de PIS e Cofins.",
+   "datas": [
+    {
+     "data": "02/12/2026",
+     "quem": "Publicação do Decreto nº 13.194 (DOU, edição extra) e da Resolução CGIBS nº 23 (sítio do CGIBS); entrada em vigor da maior parte"
+    },
+    {
+     "data": "15/12/2026",
+     "quem": "Fim do prazo de opção das cooperativas pelo regime específico em 2026, por decisão judicial"
+    },
+    {
+     "data": "31/12/2026",
+     "quem": "Data-base do inventário que sustenta o crédito presumido do estoque de abertura"
+    },
+    {
+     "data": "1º/1/2027",
+     "quem": "Início da cobrança efetiva da CBS e efeitos das mudanças dos arts. 528 a 536 (Zona Franca e Áreas de Livre Comércio)"
+    },
+    {
+     "data": "1º/1/2029",
+     "quem": "Efeitos de dispositivos da Resolução CGIBS nº 23 sobre importação e áreas incentivadas (arts. 517, 518, 528, 529, 535, 536-A, 555 e 562)"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: instaladora de ar-condicionado de Fortaleza que recebe sinal de cliente (números ilustrativos)",
+    "passos": [
+     "A Climatiza Nordeste (fictícia), de Fortaleza, regime regular, fecha em 10/3/2027 um contrato de R$ 100.000 e recebe sinal de R$ 50.000 no mesmo dia; os equipamentos serão entregues em 20/4/2027.",
+     "Pela nova redação do art. 11, § 5º-B, o débito de CBS e IBS sobre o sinal deve constar de documento fiscal emitido até 15/3/2027 (5 dias do recebimento), e nunca depois do 3º dia do período de apuração seguinte.",
+     "Com alíquota ilustrativa de 8,8% de CBS e 0,1% de IBS, o débito sobre o sinal seria de R$ 4.400 de CBS e R$ 50 de IBS, registrados em março, e não em abril.",
+     "Se a entrega fosse feita até 15/3 com NF-e do fornecimento, o documento específico do adiantamento estaria dispensado (§ 5º-C).",
+     "No estoque: a Climatiza tem R$ 200.000 em equipamentos em 31/12/2026. Para usar o crédito presumido do estoque de abertura, precisa de planilha item a item (código, quantidade, custo, nota de entrada) e guardá-la por 5 anos."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Pontos em aberto",
+     "itens": [
+      "O ato conjunto que vai disciplinar a substituição de documento fiscal com erro (art. 61-A) ainda não foi publicado.",
+      "A alíquota de referência da CBS de 2027 depende de resolução do Senado até 15/12; sem ela, vale a estimativa de 11,3% do TCU.",
+      "Recolhimento pelo adquirente, créditos presumidos de transportadores autônomos e produtores rurais e compensação de PIS/Cofins com a CBS seguem sem regulamentação completa."
+     ]
+    },
+    {
+     "titulo": "O argumento do governo",
+     "itens": [
+      "Segundo o Ministério da Fazenda, as mudanças não criam tributo, não aumentam a carga e não implicam renúncia de receita.",
+      "O objetivo declarado é dar segurança jurídica, proteger o crédito do comprador quando a nota sai com erro e reforçar o controle do crédito presumido do estoque."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Mapear contratos com sinal, adiantamento ou pagamento antecipado e criar no ERP a rotina de emissão do documento fiscal em até 5 dias.",
+    "Preparar o inventário de 31/12/2026 com ligação de cada item à nota de entrada, já no formato da memória de cálculo do crédito presumido.",
+    "Informar data prevista de entrega nas notas de venda com entrega futura, respeitando o limite de 90 dias.",
+    "Para cooperativas clientes, decidir a opção pelo regime específico até 15/12/2026.",
+    "Para exportadores agropecuários, recalcular a proporção de receita de exportação com o novo piso de 30%."
+   ],
+   "cuidado": "O ato conjunto que vai regular a substituição de documento fiscal com erro (art. 61-A) ainda não foi publicado; até lá, a correção segue as regras atuais. A alíquota usada no exemplo é ilustrativa: a CBS de 2027 depende da resolução do Senado, e sem ela vale a estimativa de 11,3% do TCU.",
+   "fonte": "Planalto (Decreto nº 13.194/2026); CGIBS (Resolução CGIBS nº 23/2026); Receita Federal",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+   "cadeia": {
+    "titulo": "Do Decreto nº 13.194 ao caixa de quem recebe adiantamento",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "O art. 11, § 5º-B, manda emitir documento fiscal do pagamento antecipado em até 5 dias."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "O ERP precisa gerar a nota do adiantamento a partir do recebimento, e não da entrega."
+     },
+     {
+      "etapa": "Cadastro",
+      "texto": "Cada recebimento precisa estar ligado ao pedido e ao cliente, com data prevista de entrega."
+     },
+     {
+      "etapa": "Preço ou crédito",
+      "texto": "O cliente do regime regular só toma crédito do sinal se o documento existir."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "A CBS e o IBS do sinal entram na apuração do mês do recebimento, antecipando o desembolso."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Contratos com sinal alto devem prever o efeito do tributo antecipado no preço e no prazo."
+     }
+    ]
+   }
+  },
+  {
    "id": "cbs-combustiveis",
    "titulo": "CBS sobre combustíveis: os valores por litro de 2027",
    "sub": "A Portaria MF nº 3.543/2026 eleva a CBS sobre 7 dos 8 combustíveis a partir de 1º/3/2027; janeiro e fevereiro seguem a tabela de outubro.",
