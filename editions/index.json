@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-04",
+  "titulo": "Simples 2027: receita pré-preenchida no PGDAS-D e opções de IBS e CBS se decidem até 20/12",
+  "atencao": "20/12/2026 concentra duas decisões do Simples que não admitem volta. Até essa data, quem entra no Simples em 2027 vindo de outro regime precisa revisar no PGDAS-D a receita e a folha pré-preenchidas dos meses anteriores; sem revisão, os números da Receita passam a definir a alíquota efetiva que os emissores de nota vão usar. Na mesma data termina o prazo para cancelar, em caráter irretratável, a opção pelo Simples ou pelo regime regular do IBS e da CBS no primeiro semestre de 2027. Quem fica no regime regular precisa saber que receber restituição de crédito de IBS ou de CBS impede o retorno de ambos os tributos ao DAS no restante do ano e no ano seguinte.",
+  "norma": "Resolução CGSN nº 194/2026 (prazos de opção e cancelamento do Simples e do regime regular do IBS e da CBS para 2027)",
+  "conexao": "O módulo de receitas anteriores do PGDAS-D e a chegada dos agentes de compra de IA seguem a mesma lógica: o dado chega pronto e quem não confere aceita. No Simples, a receita e a folha pré-preenchidas pela Receita viram alíquota efetiva nos emissores de nota se não forem revisadas até 20/12. No varejo, o Muse compra com base no catálogo e no preço que as lojas conectam, e a Claranet só automatiza chamados com trilha de auditoria e aprovação humana nas ações sensíveis. Nos dois casos, o controle está na revisão do dado de origem, e não no resultado final.",
+  "tags": [
+   "Simples Nacional",
+   "PGDAS-D",
+   "Cooperativas",
+   "STF e CBS 2027",
+   "Imposto Seletivo",
+   "IA",
+   "Dados"
+  ]
+ },
+ {
   "date": "2026-12-03",
   "titulo": "Regulamento da CBS e do IBS é revisto e programa de conformidade protege a boa-fé em 2027",
   "atencao": "Dois pontos do Decreto nº 13.194/2026 pedem providência ainda em dezembro. O primeiro é o estoque de abertura: o crédito presumido sobre o estoque de 1º/1/2027 só se sustenta com memória de cálculo item a item e documento de origem, guardados por 5 anos, o que muda o inventário de 31/12. O segundo é o adiantamento de clientes: a partir de 2027, o documento fiscal do pagamento antecipado deve sair em até 5 dias do recebimento. O programa de conformidade dá proteção contra multa acessória a quem interpreta de boa-fé, mas exige resposta no prazo às comunicações do Fisco; sem rotina de resposta, a proteção se perde.",

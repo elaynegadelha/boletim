@@ -1,6 +1,123 @@
 {
  "dias": [
   {
+   "date": "2026-12-04",
+   "titulo": "Agentes de compra chegam ao Brasil e a venda por conversa ganha escala",
+   "resumo": "O Muse, agente da Meta, estreia no Brasil com Magalu, Natura e Avon conectadas, e a Lu já vendeu R$ 180 milhões em 12 meses pelo WhatsApp. Na operação interna, Claranet e InDocs mostram agentes especializados com revisão humana e trilha de auditoria. Para empresas e profissionais, o recado é duplo: vagas que pedem IA quase triplicaram e o controle de custo e segurança dos agentes passa a ser tarefa de gestão.",
+   "negocios": [
+    {
+     "nome": "Magalu (Lu)",
+     "quem": "Varejista; fala André Fatala, vice-presidente do Luizalabs e da Magalu Cloud",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "04/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/magalu-estreia-no-muse-da-meta-apos-vender-r-180-milhoes-com-a-lu-no-whatsapp/",
+     "negocio": "Varejo multicanal com assistente de vendas no WhatsApp.",
+     "comoUsaIA": "A assistente Lu vende pelo WhatsApp, e o catálogo foi conectado ao Muse, da Meta, por navegação no site e por MCP. Vendedores do marketplace já usam conectores no ChatGPT e no Claude para consultar vendas e mudar ofertas.",
+     "numeros": "Mais de R$ 180 milhões em vendas pelo canal da Lu em 12 meses; 18 milhões de conversas desde o lançamento (dados da empresa).",
+     "licao": "Antes de pensar em agente próprio, deixar catálogo, preço e estoque legíveis por máquina. Um escritório pode fazer o mesmo com a tabela de serviços e honorários, para que um assistente responda e orce com dados corretos."
+    },
+    {
+     "nome": "Claranet Brasil",
+     "quem": "Provedora de serviços de TI e nuvem; CEO Daniel Galante",
+     "local": "Brasil (operação também no exterior)",
+     "fonte": "Exame",
+     "data": "03/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/com-ia-em-16-mil-chamados-de-ti-por-mes-claranet-leva-tecnologia-brasileira-para-operar-no-exterior/",
+     "negocio": "Serviços gerenciados de TI para mais de 2 mil clientes no Brasil.",
+     "comoUsaIA": "A plataforma Orbit.AI, desenvolvida no Brasil, usa agentes que leem chamados, executam tarefas autorizadas e conferem o resultado; ações sensíveis exigem aprovação humana e todo o histórico fica auditável.",
+     "numeros": "Cerca de 16 mil chamados por mês; 92% menos horas manuais (1.230 horas/mês); custo dos agentes de R$ 138,6 mil em 12 meses ante R$ 384 mil estimados para o trabalho manual (dados da empresa, sem verificação independente).",
+     "licao": "Automatizar primeiro tarefas repetitivas e bem definidas, com aprovação humana no que tem risco. Num escritório contábil, isso vale para triagem de e-mails, emissão de guias e conferência de notas."
+    },
+    {
+     "nome": "InDocs",
+     "quem": "Startup de inteligência contratual; fundadores Luisa Rossi, Luiz Rossi e Guilherme Rossetto",
+     "local": "Brasil",
+     "fonte": "Startups",
+     "data": "04/12/2026",
+     "url": "https://startups.com.br/negocios/indocs-capta-r-620-mil-na-eqseed-para-ampliar-ia-no-juridico-corporativo/",
+     "negocio": "Plataforma que transforma contratos em dados estruturados e acompanha cláusulas, riscos e obrigações.",
+     "comoUsaIA": "Dezenas de agentes de IA, cada um especializado numa etapa da análise contratual, extraem e organizam as informações.",
+     "numeros": "R$ 620 mil captados em equity crowdfunding na EqSeed (meta de R$ 600 mil); mais de 33 mil documentos analisados; 97% de precisão e até 87,5% menos tempo operacional (dados da empresa).",
+     "licao": "Dividir um processo documental em etapas e dar a cada uma um agente com tarefa única. Contratos de clientes com cláusula de reajuste ou de tributos podem ser lidos assim para mapear impactos da reforma."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Muse, agente de IA da Meta, chega ao Brasil e compra pelo WhatsApp",
+     "fonte": "Exame",
+     "data": "03/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/agente-pessoal-de-ia-da-meta-muse-chega-ao-brasil/",
+     "tema": "Ferramentas",
+     "resumo": "O Muse executa tarefas de várias etapas, como comparar preços, acompanhar pedidos e comprar ingressos, pelo WhatsApp, apps e site muse.ai. São mais de 20 conectores no lançamento, com liberação gradual. Compras e e-mails exigem aprovação do usuário; há versão gratuita e planos pagos, para maiores de 18 anos.",
+     "porQueImporta": "Abre um canal de venda operado por agente; lojas e prestadores precisam de dados de produto e preço confiáveis para aparecer e vender por ele."
+    },
+    {
+     "titulo": "Natura e Avon conectam suas lojas ao Muse",
+     "fonte": "Exame",
+     "data": "03/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/natura-avon-compras-muse-meta/",
+     "tema": "Empresas",
+     "resumo": "O cliente pede recomendações, consulta o histórico e repete pedidos em linguagem comum; nada é finalizado sem aval explícito. A Natura cita conversão quatro vezes maior e tíquete 22% superior em ferramentas anteriores das plataformas próprias, sem detalhar período ou base de comparação.",
+     "porQueImporta": "Grandes marcas já tratam o agente como canal de vendas; para pequenas empresas, a recompra automática passa a disputar o cliente recorrente."
+    },
+    {
+     "titulo": "Vagas que pedem IA quase triplicam no Brasil",
+     "fonte": "Exame",
+     "data": "03/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/vagas-de-ia-quase-triplicam-no-brasil-veja-os-cargos-em-alta-e-o-que-as-empresas-exigem/",
+     "tema": "Trabalho",
+     "resumo": "Segundo a PwC, 182 mil vagas exigiram competências em IA em 2025, 3,6% dos anúncios (ante 1,1%). Cerca de 102 mil eram para usuários de IA e 16,7 mil para desenvolvedores. Engenheiro de IA lidera o ranking do LinkedIn, com faixa de R$ 19,5 mil a R$ 27,1 mil.",
+     "porQueImporta": "A maior parte da demanda é por quem usa IA no trabalho, não por quem a constrói; checar informações e proteger dados aparecem como exigência."
+    },
+    {
+     "titulo": "Uso de IA no trabalho é quase duas vezes maior nas classes A e B",
+     "fonte": "Exame",
+     "data": "03/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/uso-de-ia-no-trabalho-e-quase-duas-vezes-maior-nas-classes-a-e-b-mostra-pesquisa/",
+     "tema": "Trabalho",
+     "resumo": "Pesquisa da Fundação Itaú com o Datafolha (3.180 entrevistas em outubro de 2026) mostra uso no trabalho por 72% dos usuários das classes A e B e 39% nas classes D e E. No total, 55% usam IA no trabalho, 71% só usam versões gratuitas e o ChatGPT é citado por 32%.",
+     "porQueImporta": "O uso de versões gratuitas no trabalho exige regra clara sobre dados de clientes e documentos fiscais que podem ser inseridos."
+    },
+    {
+     "titulo": "Criptografia pós-quântica pode custar até 5% de um ano de orçamento de TI",
+     "fonte": "Exame",
+     "data": "03/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/criptografia-pos-quantica-pode-custar-ate-5-do-orcamento-anual-de-ti-das-empresas-diz-bcg/",
+     "tema": "Empresas",
+     "resumo": "O BCG estima custo de 2,5% a 5% do orçamento anual de TI, diluído em vários anos; numa empresa com R$ 100 milhões de TI, seriam R$ 2,5 milhões a R$ 5 milhões. A Cloudflare antecipou de 2029 para 2027 a conclusão da própria migração.",
+     "porQueImporta": "Dados guardados hoje podem ser decifrados no futuro; empresas que mantêm arquivos fiscais e de clientes por anos devem mapear onde usam criptografia."
+    },
+    {
+     "titulo": "Startup de US$ 5 bilhões lança painel de quem gasta mais com IA dentro da empresa",
+     "fonte": "Exame",
+     "data": "03/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/wonderful-gastos-ia-empresas/",
+     "tema": "Mercado",
+     "resumo": "O AI Gateway da Wonderful distribui as chamadas entre modelos e mostra o gasto por área, equipe, usuário e tarefa, com limites e alertas. A empresa captou US$ 550 milhões em série C, avaliada em US$ 5 bilhões. Preço e economia obtida por clientes não foram divulgados.",
+     "porQueImporta": "Com agentes fazendo muitas chamadas por tarefa, o custo de IA precisa de centro de custo e orçamento como qualquer outra despesa."
+    },
+    {
+     "titulo": "Câmara aprova texto-base do PL das big techs",
+     "fonte": "TV Sim Brasil",
+     "data": "03/12/2026",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/03/camara-aprova-pl-big-techs-amplia-poderes-cade",
+     "tema": "Regulação",
+     "resumo": "Por 311 a 160, a Câmara aprovou a criação de uma superintendência no Cade para grandes plataformas com receita acima de R$ 50 bilhões no mundo ou R$ 5 bilhões no Brasil. O texto prevê transparência em busca e recomendação, apps de terceiros e portabilidade gratuita de dados; segue para destaques e Senado.",
+     "porQueImporta": "Portabilidade de dados e regras para plataformas afetam empresas que dependem de lojas de apps, anúncios e nuvem das big techs."
+    },
+    {
+     "titulo": "Receita define quando projeto com IA vale como inovação na Lei do Bem",
+     "fonte": "Tax Prático",
+     "data": "03/12/2026",
+     "url": "https://taxpratico.com.br/detalhes-artigo/receita-federal-esclarece-criterios-para-enquadrar-atividades-com-inteligencia-artificial-como-inovacao-tecnologica",
+     "tema": "Fisco",
+     "resumo": "A Solução de Consulta Cosit nº 193, de 25/09/2026 (DOU de 29/09/2026), admite automação e integração de IA como inovação tecnológica se houver esforço efetivo de P&D, projeto formal e controle de custos. O uso rotineiro de ferramentas de mercado não basta, e uma das exclusões não vale para ME e EPP do Simples.",
+     "porQueImporta": "Empresas do lucro real que desenvolvem IA própria podem ter incentivo fiscal, desde que documentem o projeto desde o início."
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "titulo": "Agentes que trabalham sozinhos chegam aos planos pagos; Receita adota IA com base fechada",
    "resumo": "ChatGPT Dots e Gemini Tasks passam a executar tarefas em segundo plano, e a própria Receita Federal lança uma IA generativa restrita a fontes oficiais para orientar compras internacionais. Ao mesmo tempo, pesquisa mostra que dois terços das empresas já usam agentes, mas só uma em cinco sabe quem os controla. Para empresas e escritórios, o diferencial passa a ser governança: base de conhecimento confiável, contas corporativas e revisão humana das exceções, como faz a Tramontina no atendimento.",

@@ -1,0 +1,760 @@
+{
+ "date": "2026-12-04",
+ "titulo": "Simples 2027: receita pré-preenchida no PGDAS-D e opções de IBS e CBS se decidem até 20/12",
+ "periodo": "De quinta-feira, 03/12/2026, dia inteiro, até a manhã de sexta-feira, 04/12/2026 (8h30). Sem fim de semana nem feriado no intervalo.",
+ "tags": [
+  "Simples Nacional",
+  "PGDAS-D",
+  "Cooperativas",
+  "STF e CBS 2027",
+  "Imposto Seletivo",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "20/12/2026 concentra duas decisões do Simples que não admitem volta. Até essa data, quem entra no Simples em 2027 vindo de outro regime precisa revisar no PGDAS-D a receita e a folha pré-preenchidas dos meses anteriores; sem revisão, os números da Receita passam a definir a alíquota efetiva que os emissores de nota vão usar. Na mesma data termina o prazo para cancelar, em caráter irretratável, a opção pelo Simples ou pelo regime regular do IBS e da CBS no primeiro semestre de 2027. Quem fica no regime regular precisa saber que receber restituição de crédito de IBS ou de CBS impede o retorno de ambos os tributos ao DAS no restante do ano e no ano seguinte.",
+ "destaques": [
+  "Receita põe em produção o módulo Receitas Anteriores à Opção do PGDAS-D: quem entra no Simples em 2027 vindo de outro regime confere receita e folha pré-preenchidas até 20/12.",
+  "Cooperativas: Receita e CGIBS confirmam 15/12 como prazo de opção pelo regime específico do IBS e da CBS, embora o sistema ainda mostre 30/11; 5.173 opções registradas.",
+  "STF: na ADI 8053, o ministro Dias Toffoli dá 5 dias para Congresso, Fazenda, Receita e CGIBS se manifestarem sobre o pedido de adiar a CBS de 2027; o cronograma segue valendo.",
+  "IA: o Muse, agente de compras da Meta, chega ao Brasil pelo WhatsApp com Magalu, Natura e Avon conectadas; a Lu, do Magalu, vendeu R$ 180 milhões em 12 meses.",
+  "Legislativo: MP do Imposto Seletivo precisa ser aprovada até 31/12 para cobrança em 2027; Câmara aprova texto-base do PL das big techs."
+ ],
+ "conexao": {
+  "texto": "O módulo de receitas anteriores do PGDAS-D e a chegada dos agentes de compra de IA seguem a mesma lógica: o dado chega pronto e quem não confere aceita. No Simples, a receita e a folha pré-preenchidas pela Receita viram alíquota efetiva nos emissores de nota se não forem revisadas até 20/12. No varejo, o Muse compra com base no catálogo e no preço que as lojas conectam, e a Claranet só automatiza chamados com trilha de auditoria e aprovação humana nas ações sensíveis. Nos dois casos, o controle está na revisão do dado de origem, e não no resultado final.",
+  "liga": [
+   "Módulo Receitas Anteriores do PGDAS-D",
+   "Muse da Meta com Magalu, Natura e Avon",
+   "Agentes da Claranet com aprovação humana"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza, da Assembleia Legislativa ou do TJCE no período. O efeito local vem das novidades nacionais do Simples. Empresas de Fortaleza que saíram do lucro presumido para o Simples em 2027, ou que foram desenquadradas do Simei em 2026, têm até 20/12 para conferir no PGDAS-D a receita e a folha de 2026 trazidas da EFD-Contribuições e do eSocial; um erro ali muda a alíquota efetiva de 2027 desde a primeira nota. Prestadoras de serviço B2B do Simples que optaram pelo regime regular do IBS e da CBS para atender clientes maiores têm a mesma data para manter ou cancelar a escolha. As cooperativas cearenses (agropecuárias, de crédito, de saúde e de transporte) seguem com prazo até 15/12 para a opção pelo regime específico.",
+  "olho": "Refis-CE: a adesão ao programa da Lei nº 19.915, de 28/10/2026 (DOE de 28/10/2026), para débitos de ICMS, IPVA e ITCD vai até 30/12/2026, com descontos de até 100% em multas e juros e parcela mínima de R$ 200; a adesão se efetiva com o pagamento da cota única ou da primeira parcela."
+ },
+ "normaExplicada": {
+  "norma": "Resolução CGSN nº 194, de 25/09/2026, publicada no DOU (edição extra) de 28/09/2026",
+  "ementa": "Altera a Resolução CGSN nº 186, de 9 de abril de 2026, para mudar os prazos de opção, de cancelamento e de regularização de pendências relativos ao Simples Nacional e ao regime regular do IBS e da CBS para o ano-calendário de 2027.",
+  "pontos": [
+   "Art. 1º (art. 1º da Resolução CGSN nº 186/2026): a opção pelo Simples Nacional para 2027 vai de 1º/9 a 15/10/2026; pendências que levaram ao indeferimento podem ser regularizadas até 30/10/2026, e a ciência do termo de indeferimento ocorre no momento da solicitação.",
+   "Art. 1º (art. 1º, § 1º, I, da Resolução CGSN nº 186/2026): a opção pelo Simples para 2027 pode ser cancelada, em caráter irretratável, de 03/11 a 20/12/2026.",
+   "Art. 1º (art. 2º da Resolução CGSN nº 186/2026): a opção pelo regime regular do IBS e da CBS para janeiro a junho de 2027 vai de 1º/9 a 30/10/2026, com efeitos a partir de 1º/1/2027; IBS e CBS deixam de ser recolhidos pelo DAS.",
+   "Art. 1º (art. 2º, parágrafo único, da Resolução CGSN nº 186/2026): a opção pelo regime regular do IBS e da CBS também pode ser cancelada, em caráter irretratável, de 03/11 a 20/12/2026.",
+   "Art. 1º (art. 3º da Resolução CGSN nº 186/2026): os prazos não se aplicam a empresas em início de atividade inscritas no CNPJ de 16/10 a 31/12/2026 (opção pelo Simples) e de 31/10 a 31/12/2026 (regime regular do IBS e da CBS).",
+   "Art. 2º: vigência na data da publicação (DOU, edição extra, de 28/09/2026)."
+  ],
+  "literal": "Art. 2º, parágrafo único, da Resolução CGSN nº 186/2026 (redação dada pela Resolução CGSN nº 194/2026): \"A opção de que trata o caput poderá ser cancelada pelo solicitante em caráter irretratável no período do dia 03 de novembro de 2026 ao dia 20 de dezembro de 2026.\"",
+  "oQueDiz": "A resolução fixa o calendário das escolhas do Simples para 2027. A empresa que optou pelo Simples ou que, dentro do Simples, optou por apurar IBS e CBS no regime regular no primeiro semestre de 2027 pode desistir até 20/12/2026. Depois dessa data, a escolha vale para o período e não pode ser desfeita. Quem não optou pelo regime regular ganha nova janela de 1º a 31/03/2027, com efeitos no segundo semestre.",
+  "porQue": "A LC nº 214/2025 (art. 41, §§ 3º e 4º) permite que a empresa do Simples recolha IBS e CBS fora do DAS para transferir crédito integral aos clientes do regime regular. Como a decisão mexe em preço, sistema e caixa, o CGSN ampliou os prazos para que as empresas tivessem mais tempo de simular. O regulamento revisado em 02/12 (Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026) acrescentou um custo à escolha: quem recebe restituição de crédito de IBS ou de CBS não pode voltar a recolher os dois tributos pelo DAS no restante do ano e no ano seguinte.",
+  "datas": [
+   {
+    "data": "28/09/2026",
+    "quem": "Publicação da Resolução CGSN nº 194 no DOU (edição extra) e início da vigência"
+   },
+   {
+    "data": "20/12/2026",
+    "quem": "Último dia para cancelar, em caráter irretratável, a opção pelo Simples ou pelo regime regular do IBS e da CBS para 2027; também prazo do módulo Receitas Anteriores do PGDAS-D (dez/2025 a nov/2026)"
+   },
+   {
+    "data": "01/01/2027",
+    "quem": "Efeitos das opções feitas para 2027"
+   },
+   {
+    "data": "01/03/2027 a 31/03/2027",
+    "quem": "Nova janela de opção pelo regime regular do IBS e da CBS, com efeitos no segundo semestre de 2027"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: agência de marketing de Fortaleza que atende indústrias (números ilustrativos)",
+   "passos": [
+    "A Mandacaru Digital (fictícia), de Fortaleza, sai do lucro presumido e entra no Simples em 2027. Em outubro, também optou pelo regime regular do IBS e da CBS, porque 80% da receita vem de indústrias do regime regular.",
+    "Até 20/12, abre o módulo Receitas Anteriores do PGDAS-D e encontra RBT12 pré-preenchida de R$ 1.380.000, enquanto a contabilidade registra R$ 1.180.000 (diferença de nota cancelada que ficou na EFD-Contribuições). Sem correção, a faixa e a alíquota efetiva de 2027 sobem.",
+    "Na simulação de uma fatura de R$ 50.000, no regime regular o cliente toma crédito integral de CBS e IBS; com alíquota ilustrativa de 8,8% de CBS e 0,1% de IBS, o crédito seria de R$ 4.450. Se a agência voltasse ao DAS, o crédito do cliente ficaria limitado à parcela de IBS e CBS paga dentro do Simples.",
+    "Se mantiver o regime regular e, em maio de 2027, receber restituição de crédito de CBS, a agência fica impedida de voltar a recolher IBS e CBS pelo DAS no restante de 2027 e em 2028.",
+    "Decisão: com clientes que exigem crédito integral e sem previsão de crédito acumulado a restituir, manter a opção; caso contrário, cancelar até 20/12."
+   ]
+  },
+  "oQueFazer": [
+   "Listar os clientes do Simples que optaram pelo regime regular do IBS e da CBS e confirmar cada decisão até 20/12/2026.",
+   "Simular, por cliente, o crédito transferido aos compradores e o efeito no preço e no caixa nos dois cenários.",
+   "Verificar se há perspectiva de crédito acumulado e de pedido de restituição em 2027, por causa da restrição de retorno ao DAS.",
+   "Conferir no PGDAS-D a receita e a folha pré-preenchidas de quem entra no Simples em 2027, também até 20/12.",
+   "Registrar a decisão e a simulação no dossiê do cliente."
+  ],
+  "cuidado": "O cancelamento é irretratável para o período e não pode ser refeito depois de 20/12. A restrição de retorno ao DAS depende do recebimento efetivo da restituição: acumular crédito, ter saldo ou apenas pedir não basta para disparar a restrição.",
+  "fonte": "Diário Oficial da União, edição extra de 28/09/2026 (reprodução do Portal Reforma Tributária); LegisWeb",
+  "url": "https://www.reformatributaria.com/wp-content/uploads/2026/09/RESOLUCAO-CGSN-No-194-DE-25-DE-SETEMBRO-DE-2026.pdf"
+ },
+ "cadeia": {
+  "titulo": "Da Resolução CGSN nº 194 ao caixa da empresa do Simples",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A Resolução CGSN nº 194 fecha em 20/12 o prazo para cancelar a opção pelo regime regular do IBS e da CBS."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O Portal do Simples e o PGDAS-D registram a escolha e a receita usada na alíquota efetiva."
+   },
+   {
+    "etapa": "Cadastro",
+    "texto": "O ERP e os emissores de nota passam a destacar IBS e CBS conforme o regime escolhido e a RBT12 informada."
+   },
+   {
+    "etapa": "Preço ou crédito",
+    "texto": "O cliente do regime regular toma crédito integral só se o fornecedor ficar no regime regular."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "IBS e CBS saem do DAS e passam a ter apuração própria, com restrição de retorno se houver restituição."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Manter ou cancelar a opção até 20/12, com base na carteira de clientes e no risco de crédito acumulado."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Receita e folha pré-preenchidas no PGDAS-D: conferir antes de 20/12",
+  "texto": "O módulo Receitas Anteriores traz receita e folha da EFD-Contribuições e do eSocial. Um cruzamento mensal entre o que a contabilidade registra e o que a Receita pré-preencheu mostra, em minutos, os meses em que a RBT12 ou a folha divergem e que precisam ser corrigidos antes do prazo.",
+  "checklist": [
+   "A receita bruta mensal de dez/2025 a nov/2026 da contabilidade bate com a da EFD-Contribuições transmitida?",
+   "Notas canceladas e devoluções foram excluídas nos dois lados?",
+   "A folha usada no FS12 inclui pró-labore e encargos como o eSocial registra?",
+   "O cliente tem opção ativa pelo regime regular do IBS e da CBS que precise ser revista até 20/12?",
+   "A RBT12 corrigida muda a faixa do Simples ou o Fator R?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabelas fictícias)",
+  "sql": "-- Divergências entre contabilidade e PGDAS-D pré-preenchido\n-- Tabelas fictícias: receita_contabil(cnpj, competencia, receita)\n--                   folha_contabil(cnpj, competencia, folha)\n--                   pgdas_prefill(cnpj, competencia, receita_pre, folha_pre)\nSELECT p.cnpj, p.competencia,\n       r.receita, p.receita_pre, p.receita_pre - r.receita AS dif_receita,\n       f.folha,   p.folha_pre,   p.folha_pre - f.folha     AS dif_folha\nFROM pgdas_prefill p\nLEFT JOIN receita_contabil r ON r.cnpj = p.cnpj AND r.competencia = p.competencia\nLEFT JOIN folha_contabil  f ON f.cnpj = p.cnpj AND f.competencia = p.competencia\nWHERE p.competencia BETWEEN '2025-12' AND '2026-11'\n  AND (ABS(p.receita_pre - COALESCE(r.receita,0)) > 1\n       OR ABS(p.folha_pre - COALESCE(f.folha,0)) > 1)\nORDER BY p.cnpj, p.competencia;",
+  "ferramenta": "Roteiro do Módulo de Receitas Anteriores à Opção (Receita Federal)",
+  "ferramentaUrl": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Receita põe em produção o módulo Receitas Anteriores à Opção do PGDAS-D",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Comunicado da Receita Federal de 03/12/2026: o Portal do Simples Nacional passa a ter módulo para informar receita bruta e folha dos meses anteriores à entrada no regime. Os dados compõem a RBT12 e a folha dos 12 meses (FS12), que definem a alíquota efetiva de 2027. O módulo vem pré-preenchido com dados da EFD-Contribuições, do eSocial e de outras bases. O comunicado não cita a resolução do CGSN que fundamenta o módulo.",
+     "pontos": [
+      "Quem usa: empresas que passam a recolher pelo Simples em 1º/1/2027 e que, em 2026, não eram optantes, foram optantes só em parte do ano ou foram desenquadradas do Simei.",
+      "Quem está dispensado: empresas abertas em 2026 que ficaram no Simples desde a inscrição no CNPJ até 31/12/2026.",
+      "O que se informa: receita bruta e folha de salários dos meses anteriores à opção, base do RBT12 e da folha dos 12 meses (FS12) que definem a alíquota efetiva.",
+      "Pré-preenchimento: o módulo traz valores da EFD-Contribuições, do eSocial e de outras bases; o contribuinte confirma, corrige ou completa.",
+      "Prazos: dezembro/2025 a novembro/2026 até 20/12/2026; dezembro/2026 até 20/01/2027.",
+      "Sem envio no prazo, valem os valores pré-preenchidos, que também alimentam a alíquota efetiva disponibilizada aos emissores de documentos fiscais."
+     ],
+     "literal": "",
+     "impacto": "Empresas que entram no Simples em 1º/1/2027 vindas do lucro presumido ou real, optantes de parte de 2026 e ex-MEI desenquadrados precisam revisar os valores até 20/12/2026 (dezembro/2026 até 20/01/2027). Sem revisão, valem os números da Receita, que seguem para os emissores de documentos fiscais.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "03/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao"
+      },
+      {
+       "nome": "Receita Federal (roteiro do módulo)",
+       "data": "03/12/2026",
+       "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Cooperativas: Receita e CGIBS confirmam 15/12 como prazo de opção pelo regime específico do IBS e da CBS",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Comunicado de 03/12/2026: por decisão judicial, o prazo vai até 15/12/2026, mesmo que a versão 2 do sistema da CBS ainda indique 30/11. Até a divulgação havia 5.173 opções e 4.802 listas de associados recebidas (números parciais). O comunicado não identifica o processo nem o tribunal.",
+     "pontos": [
+      "Prazo: 15/12/2026, por decisão judicial, independentemente da data exibida no sistema.",
+      "Caminho: Portal de Serviços da Receita, Negócios > Regimes de Tributação > Outros Regimes > Enviar Arquivos de Dados.",
+      "Até 15/12, a cooperativa formaliza a opção e envia a relação de associados com identificação e data de admissão.",
+      "Efeitos: ano-calendário de 2027.",
+      "Base citada: LC nº 214/2025, Decreto nº 12.955/2026 e Resolução CGIBS nº 6/2026."
+     ],
+     "literal": "",
+     "impacto": "Cooperativas que ainda não optaram ou não enviaram a lista de associados têm até 15/12. Quem fica fora do regime específico apura IBS e CBS pelas regras gerais em 2027.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "03/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+      }
+     ]
+    },
+    {
+     "titulo": "ADE Codar nº 99/2026 cria código de DAS para complemento previdenciário do MEI Caminhoneiro",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "O Ato Declaratório Executivo Codar nº 99, de 01/12/2026, publicado no DOU (edição extra) de 02/12/2026, cria o código 1878, \"Complemento de Contribuição Previdenciária – MEI Caminhoneiro\", para recolhimento no DAS. Os pontos seguem a divulgação do ato; a íntegra deve ser conferida no DOU.",
+     "pontos": [
+      "Cria o código de receita 1878 para o complemento da contribuição previdenciária do MEI Caminhoneiro.",
+      "O recolhimento é feito no DAS.",
+      "Alcança transportadores autônomos de cargas inscritos como MEI Caminhoneiro.",
+      "Vale a partir da publicação, em 02/12/2026."
+     ],
+     "literal": "",
+     "impacto": "Contadores de MEI Caminhoneiro passam a ter código próprio para o complemento previdenciário, o que evita recolhimento em código errado e pendência na contagem do tempo de contribuição.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (divulgação do ADE Codar nº 99)",
+       "data": "02/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-codigo-para-contribuicao-107321"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem instrução normativa nova na janela; notícias aduaneiras sem efeito tributário ficam de fora",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "As publicações da Receita no período com efeito tributário são o módulo do PGDAS-D e o comunicado das cooperativas. As páginas de reforma tributária não trouxeram nova versão de leiaute, API ou calculadora. As demais notícias tratam de apreensões e da nova aduana da Ponte Tancredo Neves.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem obrigação nova da Receita além das listadas nesta edição.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "04/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+      },
+      {
+       "nome": "Receita Federal – Reforma Tributária do Consumo",
+       "data": "04/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "MP nº 1.399/2026 (Imposto Seletivo) precisa ser aprovada até 31/12 para cobrança em 2027",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "A comissão mista foi instalada em 02/12, com a senadora Eliziane Gama na presidência e o deputado Reginaldo Lopes na relatoria, e já recebeu 179 emendas, 117 delas para reduzir a tributação. A intenção é votar na comissão na próxima semana; depois a MP vai aos plenários da Câmara e do Senado, com recesso a partir de 21/12.",
+     "pontos": [
+      "Cobrança prevista a partir de 02/02/2027, respeitados os 90 dias da publicação da MP.",
+      "Aprovação até 31/12/2026 é condição para a cobrança em 2027, pelas regras de anterioridade.",
+      "Em 2027, as alíquotas temporárias partem das alíquotas atuais do IPI, com fatores de conversão.",
+      "Arrecadação estimada de R$ 41,9 bilhões.",
+      "O Executivo deve enviar até 31/05/2027 proposta de alíquotas permanentes, para vigorar a partir de 2028."
+     ],
+     "literal": "",
+     "impacto": "Fabricantes, importadores e distribuidores de bens sujeitos ao IS (como bebidas, cigarros e veículos) precisam manter dois cenários de preço para 2027 até a votação.",
+     "fontes": [
+      {
+       "nome": "InfoMoney",
+       "data": "03/12/2026",
+       "url": "https://infomoney.com.br/politica/imposto-do-pecado-precisa-ser-aprovado-ate-dezembro-para-garantir-cobranca-em-2027"
+      }
+     ]
+    },
+    {
+     "titulo": "Câmara aprova texto-base do PL das big techs, que cria superintendência no Cade",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Aprovado em 03/12 por 311 a 160 votos, o texto-base cria uma superintendência no Cade para supervisionar grandes plataformas digitais. Ainda faltam os destaques e a votação no Senado.",
+     "pontos": [
+      "Enquadramento: receita acima de R$ 50 bilhões no mundo ou R$ 5 bilhões no Brasil, entre seis critérios.",
+      "Ser designada não equivale a infração; a decisão cabe ao Tribunal do Cade, por até 6 anos, renováveis.",
+      "Obrigações: explicar critérios de busca e recomendação, permitir apps de terceiros e garantir portabilidade gratuita de dados.",
+      "A interoperabilidade, antes gratuita no texto original, pode ser cobrada.",
+      "Empresas sem escritório no Brasil ficam sujeitas a multa diária de R$ 20 mil, até R$ 1 milhão."
+     ],
+     "literal": "",
+     "impacto": "Para empresas usuárias, a portabilidade gratuita de dados pode facilitar a troca de plataforma de anúncios, nuvem e lojas de apps; o efeito depende do texto final.",
+     "fontes": [
+      {
+       "nome": "TV Sim Brasil",
+       "data": "03/12/2026",
+       "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/03/camara-aprova-pl-big-techs-amplia-poderes-cade"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "ADI 8053: Toffoli dá 5 dias para manifestações sobre o pedido de adiar a CBS de 2027",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "Em despacho de 02/12/2026, o ministro Dias Toffoli, relator da ADI 8053 (ajuizada por CNA, CNC e CNT), abriu prazo de 5 dias corridos para Congresso, Ministério da Fazenda, Receita Federal e CGIBS. Depois, AGU e PGR terão 3 dias corridos cada. Não há decisão de adiamento.",
+     "pontos": [
+      "Pedido 1: adiar a etapa de 1º/1/2027 da reforma até a publicação dos atos normativos necessários.",
+      "Pedido 2: contar a noventena das novas regras só após a publicação desses atos.",
+      "Pedido 3: manter o regime de transição de 2026 até a solução das pendências.",
+      "As entidades também questionam o prazo de 15/12 para a alíquota de referência da CBS."
+     ],
+     "literal": "",
+     "impacto": "Até eventual decisão, o calendário segue: CBS em 2027. Empresas não devem suspender a adaptação de sistemas e cadastros com base na ação.",
+     "fontes": [
+      {
+       "nome": "STF",
+       "data": "27/11/2026",
+       "url": "https://noticias.stf.jus.br/?p=168237"
+      },
+      {
+       "nome": "Tax Prático",
+       "data": "03/12/2026",
+       "url": "https://taxpratico.com.br/detalhes-artigo/stf-da-prazo-de-cinco-dias-para-manifestacao-sobre-pedido-de-adiamento-da-cobranca-da-cbs-em-2027"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Simples: restituição de crédito de IBS ou de CBS impede retorno dos dois tributos ao DAS",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "O Portal Contábeis detalhou em 03/12 o ajuste no art. 41, § 5º, dos regulamentos da CBS e do IBS (Decreto nº 13.194, de 02/12/2026, publicado no DOU extra de 02/12/2026, e Resolução CGIBS nº 23/2026). A regra já constava da LC nº 214/2025 e da Resolução CGSN nº 190/2026; o regulamento torna explícito que a restituição de qualquer dos dois tributos bloqueia o retorno de ambos.",
+     "pontos": [
+      "Art. 41, § 5º: receber restituição de crédito de IBS, de CBS ou de ambos impede o retorno de IBS e CBS ao recolhimento pelo DAS.",
+      "Prazo da restrição: restituição recebida em maio de 2027 impede o retorno no restante de 2027 e em 2028.",
+      "Art. 39, § 2º: cancelado o pedido de restituição, o saldo pode ser usado em compensação, mas o cancelamento não afasta restrição de restituição já recebida.",
+      "A restrição depende do recebimento efetivo; acumular crédito ou só pedir não basta.",
+      "Não exclui a empresa do Simples; afeta só a forma de apurar IBS e CBS."
+     ],
+     "literal": "",
+     "impacto": "Empresas do Simples no regime regular do IBS e da CBS que acumulem crédito (exportadoras, revendas com margem baixa) precisam avaliar se vale pedir restituição em 2027. A decisão de manter a opção vai até 20/12.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "03/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81417/simples-regulamento-esclarece-restricao-a-saida-do-regime-regular/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Tax Prático: Solução de Consulta Cosit nº 193/2026 define quando projeto com IA conta como inovação na Lei do Bem",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Tax Prático retomou em 03/12 a Solução de Consulta Cosit nº 193, de 25/09/2026, publicada no DOU de 29/09/2026. Automação e integração de IA podem ser inovação tecnológica para os incentivos da Lei nº 11.196/2005, desde que haja esforço real de pesquisa e desenvolvimento; o uso rotineiro de ferramentas de mercado não basta.",
+     "pontos": [
+      "Exige resultado inovador: produto ou processo novo, ou funcionalidade nova com ganho de competitividade.",
+      "Exige esforço efetivo de P&D, além da adoção de tecnologia pronta.",
+      "Exige projeto formal, controle analítico de custos e informações ao MCTI.",
+      "Arts. 17 e 18 da Lei nº 11.196/2005, Decreto nº 5.798/2006 e IN RFB nº 1.187/2011 são a base citada.",
+      "A exclusão de valores recebidos para P&D (art. 4º, § 6º, da IN RFB nº 1.187/2011) não se aplica a ME e EPP do Simples."
+     ],
+     "literal": "",
+     "impacto": "Empresas do lucro real que desenvolvem IA própria podem usar a Lei do Bem se documentarem o projeto; assinar ChatGPT ou Copilot não gera incentivo.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "03/12/2026",
+       "url": "https://taxpratico.com.br/detalhes-artigo/receita-federal-esclarece-criterios-para-enquadrar-atividades-com-inteligencia-artificial-como-inovacao-tecnologica"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Ferramentas: Muse, agente de IA da Meta, chega ao Brasil e compra pelo WhatsApp",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Lançado no Brasil em 03/12, o Muse executa tarefas de várias etapas (comparar preços, acompanhar pedidos, comprar ingressos) pelo WhatsApp, apps e site, com mais de 20 conectores. Compras e envio de e-mails exigem aprovação do usuário. Natura e Avon já integraram suas lojas.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Varejistas passam a ter mais um canal de venda operado por agente; catálogo, preço e estoque precisam estar corretos na integração, porque o agente compra com base neles.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "03/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/agente-pessoal-de-ia-da-meta-muse-chega-ao-brasil/"
+      },
+      {
+       "nome": "Exame",
+       "data": "03/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/natura-avon-compras-muse-meta/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: PGDAS-D passa a pré-preencher receita e folha com EFD-Contribuições e eSocial",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "O módulo Receitas Anteriores à Opção cruza bases da Receita para montar RBT12 e folha de quem entra no Simples em 2027. Os valores aceitos alimentam a alíquota efetiva enviada aos emissores de documentos fiscais.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O dado fiscal transmitido em 2026 vira parâmetro de cálculo em 2027. Escritórios ganham com uma conferência automatizada (SQL ou Power BI) entre contabilidade e pré-preenchido antes de 20/12.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "03/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao"
+      }
+     ]
+    },
+    {
+     "titulo": "Caso real: Lu, do Magalu, vendeu R$ 180 milhões pelo WhatsApp em 12 meses e agora entra no Muse",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "O canal teve 18 milhões de conversas desde o lançamento. O Magalu conecta o catálogo ao Muse por navegação no site e por MCP e planeja conectores semelhantes para ChatGPT, Claude e Gemini, sem data. Na mesma linha, a Claranet automatiza 16 mil chamados de TI por mês com agentes e aprovação humana nas ações sensíveis (dados da empresa).",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mostra que a venda conversacional já tem escala no Brasil e que conectar sistemas a agentes (MCP) está virando requisito comercial.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "04/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/magalu-estreia-no-muse-da-meta-apos-vender-r-180-milhoes-com-a-lu-no-whatsapp/"
+      },
+      {
+       "nome": "Exame",
+       "data": "03/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/com-ia-em-16-mil-chamados-de-ti-por-mes-claranet-leva-tecnologia-brasileira-para-operar-no-exterior/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: vagas que pedem IA quase triplicam no Brasil",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Pelo Barômetro de Empregos de IA 2026 da PwC, as vagas que exigem competências em IA chegaram a 182 mil em 2025 (3,6% dos anúncios, ante 1,1%). Cerca de 102 mil eram para usuários de IA. Ferramentas citadas nas vagas não técnicas incluem ChatGPT, Claude, Gemini, n8n e Copilot.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para profissionais de finanças e fiscal, a exigência é saber usar IA com revisão dos números e cuidado com dados; somar SQL e Power BI a esse uso diferencia o currículo.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "03/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/vagas-de-ia-quase-triplicam-no-brasil-veja-os-cargos-em-alta-e-o-que-as-empresas-exigem/"
+      }
+     ]
+    },
+    {
+     "titulo": "Pesquisa: 72% dos usuários de IA das classes A e B a usam no trabalho, contra 39% nas classes D e E",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Levantamento da Fundação Itaú com o Datafolha (3.180 entrevistas, outubro de 2026): 55% dos usuários usam IA em tarefas de trabalho e 71% só usam versões gratuitas.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O uso predominante de versões gratuitas reforça a necessidade de política interna sobre que dados de clientes podem entrar nessas ferramentas.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "03/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/uso-de-ia-no-trabalho-e-quase-duas-vezes-maior-nas-classes-a-e-b-mostra-pesquisa/"
+      }
+     ]
+    },
+    {
+     "titulo": "Segurança: criptografia pós-quântica pode custar até 5% de um ano de orçamento de TI, diz BCG",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "O BCG estima custo de 2,5% a 5% de um ano de orçamento de TI, diluído em vários anos. A Cloudflare antecipou de 2029 para 2027 a conclusão da própria migração.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas que guardam dados fiscais e de clientes por longos prazos devem começar mapeando onde usam criptografia e o que depende de fornecedores.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "03/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/criptografia-pos-quantica-pode-custar-ate-5-do-orcamento-anual-de-ti-das-empresas-diz-bcg/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "09/12/2026",
+   "obrigacao": "Fim das consultas públicas do IPI na Zona Franca de Manaus e da regulamentação de dividendos e altas rendas; data em que o relator espera votar a alíquota da CBS na CAE",
+   "afetados": "Indústrias, sócios e empresas em geral",
+   "fonte": "Receita Federal; Portal Reforma Tributária",
+   "url": "https://www.reformatributaria.com/iva/relator-espera-votar-cbs-ate-9-de-dezembro-e-defende-medicao-trimestral-do-hiato-de-conformidade/"
+  },
+  {
+   "data": "14/12/2026",
+   "obrigacao": "Produção das NTs de valor líquido, Simples Nacional e vínculo com pagamento nos documentos eletrônicos",
+   "afetados": "Emissores de DF-e e software houses",
+   "fonte": "CGIBS (Ato Técnico Conjunto nº 13)",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "Opção das cooperativas pelo regime específico do IBS e da CBS; prazo do Senado para a alíquota de referência da CBS",
+   "afetados": "Cooperativas e empresas em geral",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+  },
+  {
+   "data": "18/12/2026",
+   "obrigacao": "2ª parcela do 13º salário",
+   "afetados": "Empregadores",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Módulo Receitas Anteriores do PGDAS-D (dez/2025 a nov/2026) e cancelamento irretratável das opções pelo Simples e pelo regime regular do IBS e da CBS para 2027",
+   "afetados": "Empresas que entram no Simples em 2027 e optantes do regime regular",
+   "fonte": "Receita Federal; Resolução CGSN nº 194/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE (ICMS, IPVA, ITCD) com pagamento da cota única ou da 1ª parcela",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "LegisWeb (Lei nº 19.915/2026)",
+   "url": "https://legisweb.com.br/noticia/?id=35003"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Limite para aprovar a MP do Imposto Seletivo com cobrança em 2027",
+   "afetados": "Fabricantes e importadores de bens sujeitos ao IS",
+   "fonte": "InfoMoney",
+   "url": "https://infomoney.com.br/politica/imposto-do-pecado-precisa-ser-aprovado-ate-dezembro-para-garantir-cobranca-em-2027"
+  },
+  {
+   "data": "20/01/2027",
+   "obrigacao": "Módulo Receitas Anteriores do PGDAS-D: competência dezembro/2026",
+   "afetados": "Empresas que entram no Simples em 2027",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao"
+  }
+ ],
+ "acoes": [
+  "Abrir o módulo Receitas Anteriores do PGDAS-D para cada cliente que entra no Simples em 2027 e corrigir receita e folha até 20/12/2026.",
+  "Revisar até 20/12, cliente a cliente, as opções pelo regime regular do IBS e da CBS, com simulação de crédito aos compradores e do risco de restituição bloquear o retorno ao DAS.",
+  "Confirmar com as cooperativas atendidas a opção pelo regime específico e o envio da lista de associados até 15/12, sem se guiar pela data de 30/11 exibida no sistema.",
+  "Montar a consulta SQL de conferência entre contabilidade e PGDAS-D pré-preenchido e levar o resultado a um painel no Power BI com os clientes divergentes.",
+  "Revisar catálogo, preço e estoque de clientes do varejo antes de conectá-los a agentes de IA como o Muse, e definir quem aprova ações automatizadas."
+ ],
+ "glossario": [
+  {
+   "termo": "RBT12",
+   "def": "Receita bruta acumulada dos 12 meses anteriores, base da faixa e da alíquota efetiva do Simples."
+  },
+  {
+   "termo": "FS12",
+   "def": "Folha de salários dos 12 meses anteriores, usada no Fator R do Simples."
+  },
+  {
+   "termo": "PGDAS-D",
+   "def": "Programa de cálculo do DAS e da declaração mensal do Simples Nacional."
+  },
+  {
+   "termo": "Regime regular do IBS e da CBS no Simples",
+   "def": "Opção da empresa do Simples de apurar IBS e CBS fora do DAS para transferir crédito integral."
+  },
+  {
+   "termo": "Cancelamento irretratável",
+   "def": "Desistência de uma opção que, feita, não pode ser desfeita no período."
+  },
+  {
+   "termo": "ADI",
+   "def": "Ação direta de inconstitucionalidade, julgada pelo STF."
+  },
+  {
+   "termo": "Imposto Seletivo",
+   "def": "Tributo federal sobre bens e serviços prejudiciais à saúde ou ao meio ambiente."
+  },
+  {
+   "termo": "Agente de IA",
+   "def": "Sistema que executa tarefas de várias etapas em outros serviços, dentro das permissões dadas."
+  },
+  {
+   "termo": "MCP",
+   "def": "Protocolo que permite a agentes de IA consultar e operar sistemas de outras empresas."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "04/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "04/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
+   "titulo": "Reforma Tributária do Consumo"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "04/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/reforma-tributaria",
+   "titulo": "Reforma Tributária (serviços)"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "03/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao",
+   "titulo": "Módulo de receitas anteriores do PGDAS-D entra em produção"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "03/12/2026",
+   "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf",
+   "titulo": "Roteiro do Módulo de Receitas Anteriores à Opção"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "03/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+   "titulo": "Prazo de opção das cooperativas prorrogado até 15/12"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "04/12/2026",
+   "url": "https://taxpratico.com.br/",
+   "titulo": "Atos e notícias do dia"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "03/12/2026",
+   "url": "https://taxpratico.com.br/detalhes-artigo/stf-da-prazo-de-cinco-dias-para-manifestacao-sobre-pedido-de-adiamento-da-cobranca-da-cbs-em-2027",
+   "titulo": "STF dá prazo de cinco dias sobre adiamento da CBS"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "03/12/2026",
+   "url": "https://taxpratico.com.br/detalhes-artigo/receita-federal-esclarece-criterios-para-enquadrar-atividades-com-inteligencia-artificial-como-inovacao-tecnologica",
+   "titulo": "Critérios para IA como inovação tecnológica"
+  },
+  {
+   "nome": "STF",
+   "data": "27/11/2026",
+   "url": "https://noticias.stf.jus.br/?p=168237",
+   "titulo": "Confederações pedem adiamento da reforma (ADI 8053)"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "02/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-codigo-para-contribuicao-107321",
+   "titulo": "ADE Codar nº 99/2026"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "03/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81417/simples-regulamento-esclarece-restricao-a-saida-do-regime-regular/",
+   "titulo": "Simples: restrição à saída do regime regular"
+  },
+  {
+   "nome": "Portal Reforma Tributária",
+   "data": "28/09/2026",
+   "url": "https://www.reformatributaria.com/wp-content/uploads/2026/09/RESOLUCAO-CGSN-No-194-DE-25-DE-SETEMBRO-DE-2026.pdf",
+   "titulo": "Resolução CGSN nº 194/2026 (DOU, edição extra)"
+  },
+  {
+   "nome": "LegisWeb",
+   "data": "28/09/2026",
+   "url": "https://www.legisweb.com.br/legislacao/?id=502150",
+   "titulo": "Resolução CGSN nº 194/2026"
+  },
+  {
+   "nome": "Portal Reforma Tributária",
+   "data": "26/11/2026",
+   "url": "https://www.reformatributaria.com/iva/relator-espera-votar-cbs-ate-9-de-dezembro-e-defende-medicao-trimestral-do-hiato-de-conformidade/",
+   "titulo": "Relator espera votar a CBS até 9/12"
+  },
+  {
+   "nome": "InfoMoney",
+   "data": "03/12/2026",
+   "url": "https://infomoney.com.br/politica/imposto-do-pecado-precisa-ser-aprovado-ate-dezembro-para-garantir-cobranca-em-2027",
+   "titulo": "Imposto Seletivo precisa ser aprovado até dezembro"
+  },
+  {
+   "nome": "TV Sim Brasil",
+   "data": "03/12/2026",
+   "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/03/camara-aprova-pl-big-techs-amplia-poderes-cade",
+   "titulo": "Câmara aprova PL das big techs"
+  },
+  {
+   "nome": "LegisWeb",
+   "data": "01/12/2026",
+   "url": "https://legisweb.com.br/noticia/?id=35003",
+   "titulo": "Refis-CE 2026"
+  },
+  {
+   "nome": "Exame",
+   "data": "04/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ultimas-noticias/1/",
+   "titulo": "Inteligência Artificial: últimas notícias"
+  },
+  {
+   "nome": "Exame",
+   "data": "04/12/2026",
+   "url": "https://exame.com/negocios/ultimas-noticias/",
+   "titulo": "Negócios: últimas notícias"
+  },
+  {
+   "nome": "Exame",
+   "data": "04/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/magalu-estreia-no-muse-da-meta-apos-vender-r-180-milhoes-com-a-lu-no-whatsapp/",
+   "titulo": "Magalu estreia no Muse"
+  },
+  {
+   "nome": "Exame",
+   "data": "03/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/agente-pessoal-de-ia-da-meta-muse-chega-ao-brasil/",
+   "titulo": "Muse chega ao Brasil"
+  },
+  {
+   "nome": "Exame",
+   "data": "03/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/natura-avon-compras-muse-meta/",
+   "titulo": "Natura e Avon no Muse"
+  },
+  {
+   "nome": "Exame",
+   "data": "03/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/com-ia-em-16-mil-chamados-de-ti-por-mes-claranet-leva-tecnologia-brasileira-para-operar-no-exterior/",
+   "titulo": "Claranet e IA em chamados de TI"
+  },
+  {
+   "nome": "Exame",
+   "data": "03/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/vagas-de-ia-quase-triplicam-no-brasil-veja-os-cargos-em-alta-e-o-que-as-empresas-exigem/",
+   "titulo": "Vagas de IA quase triplicam"
+  },
+  {
+   "nome": "Exame",
+   "data": "03/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/uso-de-ia-no-trabalho-e-quase-duas-vezes-maior-nas-classes-a-e-b-mostra-pesquisa/",
+   "titulo": "Uso de IA no trabalho por classe"
+  },
+  {
+   "nome": "Exame",
+   "data": "03/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/criptografia-pos-quantica-pode-custar-ate-5-do-orcamento-anual-de-ti-das-empresas-diz-bcg/",
+   "titulo": "Criptografia pós-quântica e orçamento de TI"
+  },
+  {
+   "nome": "Exame",
+   "data": "03/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/wonderful-gastos-ia-empresas/",
+   "titulo": "Wonderful e gastos com IA"
+  },
+  {
+   "nome": "Startups",
+   "data": "04/12/2026",
+   "url": "https://startups.com.br/negocios/indocs-capta-r-620-mil-na-eqseed-para-ampliar-ia-no-juridico-corporativo/",
+   "titulo": "InDocs capta R$ 620 mil"
+  }
+ ]
+}
