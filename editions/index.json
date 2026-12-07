@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-07",
+  "titulo": "Nota fiscal com tolerância na largada, DeRE em produção e CBS em votação na CAE",
+  "atencao": "A tolerância anunciada para a NF-e e a proteção do programa de conformidade não alcançam dado omitido. O Ato Conjunto RFB/CGIBS nº 9/2026 só afasta penalidade de obrigação acessória quando não há omissão de fatos ou operações e quando o contribuinte responde às comunicações no prazo; diferenças de cálculo aceitas na transição tendem a virar rejeição nas etapas seguintes. Nesta semana, dois prazos pedem ação: a DeRE de novembro vence em 15/12, com a Tabela 11 de códigos revista, e o Senado vota a alíquota da CBS na CAE em 08/12, com prazo final em 15/12.",
+  "norma": "Ato Conjunto RFB/CGIBS nº 9/2026 (Programa Nacional de Conformidade Tributária do IBS e da CBS para 2027)",
+  "conexao": "A flexibilização da NF-e e o guia para agentes de IA seguem a mesma regra: liberdade na operação, desde que haja registro. A Receita aceita diferenças de cálculo na largada, e o programa de conformidade só protege quem não omite operações e responde ao Fisco no prazo. No uso de agentes, a recomendação é acesso mínimo, aprovação humana nas ações sensíveis e histórico de tudo o que o agente fez. Nos dois casos, a proteção depende da trilha de dados guardada pela empresa.",
+  "tags": [
+   "Reforma Tributária",
+   "NF-e",
+   "PNCT",
+   "DeRE",
+   "CBS 2027",
+   "IA",
+   "Dados"
+  ]
+ },
+ {
   "date": "2026-12-04",
   "titulo": "Simples 2027: receita pré-preenchida no PGDAS-D e opções de IBS e CBS se decidem até 20/12",
   "atencao": "20/12/2026 concentra duas decisões do Simples que não admitem volta. Até essa data, quem entra no Simples em 2027 vindo de outro regime precisa revisar no PGDAS-D a receita e a folha pré-preenchidas dos meses anteriores; sem revisão, os números da Receita passam a definir a alíquota efetiva que os emissores de nota vão usar. Na mesma data termina o prazo para cancelar, em caráter irretratável, a opção pelo Simples ou pelo regime regular do IBS e da CBS no primeiro semestre de 2027. Quem fica no regime regular precisa saber que receber restituição de crédito de IBS ou de CBS impede o retorno de ambos os tributos ao DAS no restante do ano e no ano seguinte.",

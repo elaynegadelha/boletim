@@ -1,6 +1,123 @@
 {
  "dias": [
   {
+   "date": "2026-12-07",
+   "titulo": "Criptografia em revisão, agentes com rédea curta e IA que vira produto",
+   "resumo": "OpenAI e Anthropic confirmaram falhas na criptografia da internet, e Chrome e Edge vão alertar, a partir de março de 2027, sites com certificados afetados: segurança digital entra na agenda de quem tem loja virtual. Ao mesmo tempo, os casos de Useall, Jota e Fly Media mostram a IA saindo do teste para o produto, enquanto os guias de uso de agentes reforçam acesso mínimo e aprovação humana. Para profissionais, saber IA passa a ser requisito comprovado com exemplos práticos.",
+   "negocios": [
+    {
+     "nome": "Useall (Volaris Group)",
+     "quem": "Empresa de software de gestão para distribuidoras de energia e indústrias, comprada em 2025 pela Volaris, da Constellation Software",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "06/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/useall-ia-20-aplicacoes-cinco-semanas/",
+     "negocio": "Software de gestão para distribuidoras de energia e para a indústria.",
+     "comoUsaIA": "Usa uma plataforma interna para criar aplicações e um hub de acesso controlado a modelos de IA, com desenvolvimento orientado por especificação: o requisito é escrito antes e o resultado é revisado pela equipe.",
+     "numeros": "9 funcionários criaram 20 aplicações em 5 semanas; 39 iniciativas de IA. Na IDS, do mesmo grupo, entregas mensais subiram de 22 para 34 e as horas com apoio de IA, de 2% para 32% (dados enviados pela empresa).",
+     "licao": "Escrever o que se quer antes de pedir à IA e medir entregas, não horas de uso. Um escritório pode aplicar o mesmo a rotinas como conciliações e conferências de notas."
+    },
+    {
+     "nome": "Jota",
+     "quem": "Fintech fundada por Davi Holanda (CEO), ex-PagBank e Bankly",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "04/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/depois-do-pix-por-voz-jota-poe-ia-para-cuidar-de-e-mails-agenda-e-compras-online/",
+     "negocio": "Conta e pagamentos pelo WhatsApp, agora com agente de IA para tarefas do dia a dia.",
+     "comoUsaIA": "O agente organiza e-mails, avisa sobre conflitos de agenda, pesquisa preços, faz compras on-line e cria páginas com link de pagamento; usa Open Finance com autorização e exige confirmação do cliente em compras e pagamentos.",
+     "numeros": "Quase 500 mil clientes; volume anualizado de R$ 8,4 bilhões; cerca de 1 milhão de tarefas programadas em 30 dias; rodada de R$ 150 milhões liderada pela Haun Ventures.",
+     "licao": "O agente cresce quando faz tarefas fora do produto original, mas sempre com confirmação do cliente nas ações com dinheiro. Pequenos negócios podem testar link de pagamento e cobrança automatizada pelo WhatsApp com a mesma regra de aprovação."
+    },
+    {
+     "nome": "Fly Media",
+     "quem": "Startup de influenciadores virtuais; cofundador e CEO Victor Trindade",
+     "local": "São Paulo (SP), com sede em mudança para Miami (EUA)",
+     "fonte": "Exame",
+     "data": "04/12/2026",
+     "url": "https://exame.com/negocios/dona-da-cazetv-lidera-captacao-de-r-569-milhoes-em-startup-que-cria-influenciadores-com-ia/",
+     "negocio": "Cria personagens e séries de vídeo produzidos com IA para redes sociais.",
+     "comoUsaIA": "A plataforma Fly Studio leva do roteiro ao vídeo final, e o tempo de visualização orienta os episódios seguintes; vídeos curtos testam personagens antes de investir em séries longas.",
+     "numeros": "Captação de US$ 10 milhões (R$ 56,9 milhões) liderada pela LiveMode, dona da CazéTV; 2 bilhões de visualizações e 5,8 milhões de seguidores desde dezembro de 2025, segundo a empresa.",
+     "licao": "Testar barato com conteúdo curto e escalar só o que os dados de audiência aprovam. Vale para qualquer negócio que produza conteúdo para atrair clientes."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "OpenAI e Anthropic confirmam falhas na criptografia da internet",
+     "fonte": "Exame",
+     "data": "05/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/openai-e-anthropic-confirmam-descoberta-de-falhas-na-criptografia-da-internet/",
+     "tema": "Empresas",
+     "resumo": "As duas empresas encontraram, separadamente e ao testar modelos ainda não lançados, falhas matemáticas em técnicas que protegem o tráfego da internet, sem nomear os algoritmos. Ambas migram para criptografia pós-quântica no primeiro semestre de 2027. Chrome e Edge vão exibir alerta de tela cheia a partir de 15/03/2027 em sites com certificado ligado a autoridade com chave ECDSA P-256. O NIST manteve a confiança nos padrões pós-quânticos.",
+     "porQueImporta": "Empresas com site ou loja virtual precisam confirmar o tipo de certificado com o provedor e trocá-lo antes de março, para não exibir alerta aos clientes."
+    },
+    {
+     "titulo": "O que checar antes de dar acesso a um agente de IA",
+     "fonte": "Exame",
+     "data": "06/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/vai-delegar-tarefas-a-um-agente-de-ia-o-que-checar-antes-de-dar-acesso-aos-seus-sistemas/",
+     "tema": "Ferramentas",
+     "resumo": "Com base em recomendação da OWASP, o guia propõe acesso mínimo, aprovação humana para transferências, exclusões e envios externos, testes com arquivos fictícios e histórico das ações. Também orienta tratar o conteúdo lido pelo agente como informação, e não como ordem, para evitar injeção de comandos.",
+     "porQueImporta": "Escritórios que ligam agentes a e-mail, ERP ou banco precisam de política de permissões e trilha de auditoria antes de automatizar."
+    },
+    {
+     "titulo": "YouTube vai desmonetizar músicas geradas por IA, diz Variety",
+     "fonte": "Exame",
+     "data": "05/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/youtube-vai-desmonetizar-musicas-geradas-por-ia-afirma-variety/",
+     "tema": "Mercado",
+     "resumo": "Faixas totalmente geradas por IA deixariam de receber royalties de assinantes do YouTube Premium e do YouTube Music, que somam mais de 150 milhões, e ficariam só com receita de anúncios. A plataforma também lançaria ferramenta para artistas detectarem deepfakes de voz. O Spotify tirou 50 milhões de faixas de IA das recomendações em 2026.",
+     "porQueImporta": "Quem produz conteúdo com IA para gerar receita precisa contar com regras de monetização mais restritivas nas plataformas."
+    },
+    {
+     "titulo": "LinkedIn aperta o cerco a posts de IA, mas fatia segue perto de 40%",
+     "fonte": "Exame",
+     "data": "04/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/linkedin-aperta-o-cerco-contra-posts-de-ia-mas-textos-automaticos-continuam-em-alta-na-rede/",
+     "tema": "Trabalho",
+     "resumo": "A rede limita o alcance de conteúdo genérico feito por IA, criou botão de denúncia e diz que as visualizações desse tipo de post caíram cerca de 40% desde abril. Levantamento da GPTZero com mais de 10 milhões de posts estima que cerca de 40% foram totalmente gerados por IA entre maio e outubro.",
+     "porQueImporta": "Profissionais que usam o LinkedIn para captar clientes ganham alcance com experiência própria e casos concretos, usando a IA para revisar, não para inventar o post."
+    },
+    {
+     "titulo": "85% dos profissionais de projetos usam IA; dados ruins são barreira",
+     "fonte": "Exame",
+     "data": "04/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/85-usam-ia-na-gestao-de-projetos-indica-pesquisa-veja-o-que-muda-na-rotina-das-equipes/",
+     "tema": "Empresas",
+     "resumo": "Pesquisa da Artia com 1.265 respondentes mostra 85,4% de uso de IA na rotina, sobretudo para documentos, resumos e relatórios. As barreiras são falta de capacitação (21,2%) e dados desorganizados ou de baixa qualidade (12,4%). A aplicação mais desejada é a previsão de riscos.",
+     "porQueImporta": "O ganho com IA depende de cadastro e base de dados organizados, a mesma exigência da apuração da CBS e do IBS."
+    },
+    {
+     "titulo": "DeepSeek pode condicionar download de modelos avançados a avaliação de risco",
+     "fonte": "Exame",
+     "data": "04/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/deepseek-restricao-download-modelos-ia/",
+     "tema": "Regulação",
+     "resumo": "A política publicada pela DeepSeek em 03/12 classifica modelos em três níveis (L1 a L3) por capacidades em ciberataques, ameaças químicas e biológicas, manipulação e perda de controle. No nível mais alto, a publicação dos pesos depende de margem de segurança, e um modelo pode ficar disponível só por site ou API.",
+     "porQueImporta": "Empresas que planejam rodar modelos abertos em servidor próprio, por sigilo de dados, podem não ter essa opção nas próximas versões."
+    },
+    {
+     "titulo": "Saber IA deixa de ser diferencial e vira requisito em 2027",
+     "fonte": "Exame",
+     "data": "05/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/2027-o-ano-em-que-saber-ia-deixa-de-ser-diferencial-e-vira-requisito-basico/",
+     "tema": "Trabalho",
+     "resumo": "Dados do LinkedIn de outubro mostram que a fatia de vagas que pedem conhecimentos básicos de IA cresceu cerca de 65% em cada um dos dois anos anteriores. A expectativa é que as empresas cobrem aplicação prática, comprovada com exemplos de tarefas automatizadas e da avaliação dos resultados.",
+     "porQueImporta": "Contadores e analistas fiscais se diferenciam mostrando casos concretos de automação, com o antes e o depois."
+    },
+    {
+     "titulo": "Brasil lidera uso de IA para descobrir produtos às vésperas do Natal",
+     "fonte": "CNN Brasil",
+     "data": "05/12/2026",
+     "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/as-vesperas-do-natal-brasil-lidera-uso-de-ia-para-descoberta-de-produtos/",
+     "tema": "Mercado",
+     "resumo": "Pesquisa da Criteo com 10.500 consumidores em dez mercados mostra que 45% dos brasileiros usam IA para encontrar produtos, ante 26% na média global. 42% usariam IA para escolher presentes de fim de ano; privacidade (50%) e informação enganosa (48%) são as principais preocupações.",
+     "porQueImporta": "Varejistas precisam de catálogo com descrição, preço e estoque corretos para serem encontrados por assistentes de IA."
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "titulo": "Agentes de compra chegam ao Brasil e a venda por conversa ganha escala",
    "resumo": "O Muse, agente da Meta, estreia no Brasil com Magalu, Natura e Avon conectadas, e a Lu já vendeu R$ 180 milhões em 12 meses pelo WhatsApp. Na operação interna, Claranet e InDocs mostram agentes especializados com revisão humana e trilha de auditoria. Para empresas e profissionais, o recado é duplo: vagas que pedem IA quase triplicaram e o controle de custo e segurança dos agentes passa a ser tarefa de gestão.",

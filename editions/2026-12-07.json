@@ -1,0 +1,757 @@
+{
+ "date": "2026-12-07",
+ "titulo": "Nota fiscal com tolerância na largada, DeRE em produção e CBS em votação na CAE",
+ "periodo": "De sexta-feira, 04/12/2026, dia inteiro, até a manhã de segunda-feira, 07/12/2026 (8h30), incluindo o fim de semana de 05 e 06/12. Sem feriado no intervalo.",
+ "tags": [
+  "Reforma Tributária",
+  "NF-e",
+  "PNCT",
+  "DeRE",
+  "CBS 2027",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "A tolerância anunciada para a NF-e e a proteção do programa de conformidade não alcançam dado omitido. O Ato Conjunto RFB/CGIBS nº 9/2026 só afasta penalidade de obrigação acessória quando não há omissão de fatos ou operações e quando o contribuinte responde às comunicações no prazo; diferenças de cálculo aceitas na transição tendem a virar rejeição nas etapas seguintes. Nesta semana, dois prazos pedem ação: a DeRE de novembro vence em 15/12, com a Tabela 11 de códigos revista, e o Senado vota a alíquota da CBS na CAE em 08/12, com prazo final em 15/12.",
+ "destaques": [
+  "NF-e e NFC-e: comunicado da Receita de 04/12 amplia exceções para devoluções e notas de crédito e de débito e aceita pequenas diferenças de cálculo na largada da CBS e do IBS.",
+  "DeRE: Produção (Beta) recebe desde 04/12 os eventos mensais de bancos, operadoras de saúde e loterias; novembro vence em 15/12, com a Tabela 11 de códigos revista.",
+  "CBS 2027: CAE vota em 08/12 a alíquota de referência de 11,3% calculada pelo TCU; prazo do Senado termina em 15/12.",
+  "IA: OpenAI e Anthropic confirmam falhas na criptografia da internet; Chrome e Edge alertam, a partir de 15/03/2027, sites com certificado ligado a chave ECDSA P-256.",
+  "Ceará: governador confirma nova edição do Decreto Papai Noel, que parcela o ICMS das vendas de dezembro do varejo, ainda sem data."
+ ],
+ "conexao": {
+  "texto": "A flexibilização da NF-e e o guia para agentes de IA seguem a mesma regra: liberdade na operação, desde que haja registro. A Receita aceita diferenças de cálculo na largada, e o programa de conformidade só protege quem não omite operações e responde ao Fisco no prazo. No uso de agentes, a recomendação é acesso mínimo, aprovação humana nas ações sensíveis e histórico de tudo o que o agente fez. Nos dois casos, a proteção depende da trilha de dados guardada pela empresa.",
+  "liga": [
+   "Flexibilização da NT 2025.002 da NF-e",
+   "Ato Conjunto RFB/CGIBS nº 9/2026 (PNCT)",
+   "Guia de permissões para agentes de IA"
+  ]
+ },
+ "ceara": {
+  "novidade": "Em 05/12, o governador Elmano de Freitas confirmou que haverá nova edição do Decreto Papai Noel, sem data definida (em 2025, saiu em 24/12). Pelas regras das edições anteriores, o varejo pode parcelar o ICMS das vendas de dezembro em três vezes, de janeiro a março, desde que esteja no regime normal de recolhimento e fora do Cadine. Enquanto o decreto não sai, a medida é anúncio, não norma. Para empresas de Fortaleza, o efeito das novidades nacionais é direto: o varejo que emite NFC-e ganha tolerância nas validações da CBS e do IBS em janeiro, e cooperativas de crédito e operadoras de saúde cearenses têm a DeRE de novembro até 15/12.",
+  "olho": "Decreto Papai Noel 2026: confirmado pelo governador em 05/12, ainda sem publicação. Varejistas do regime normal e sem inscrição no Cadine devem preparar o caixa para os dois cenários: ICMS de dezembro integral em janeiro ou parcelado de janeiro a março. Refis-CE (Lei nº 19.915/2026) segue com adesão até 30/12/2026."
+ },
+ "normaExplicada": {
+  "norma": "Ato Conjunto RFB/CGIBS nº 9, de 01/12/2026, publicado no DOU de 02/12/2026",
+  "ementa": "Regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para o exercício de 2027, no período de transição do IBS e da CBS.",
+  "pontos": [
+   "Arts. 1º e 2º: o Programa Nacional de Conformidade Tributária (PNCT) tem por objetivo reconhecer a boa-fé, estimular a autorregularização e prevenir litígios no IBS e na CBS; o ato define dúvida interpretativa relevante, harmonização interpretativa e boa-fé objetiva.",
+   "Arts. 3º e 4º: o enquadramento é automático para contribuintes e responsáveis do IBS e da CBS, salvo manifestação em contrário; para permanecer, é preciso agir com boa-fé objetiva, responder às comunicações no prazo e corrigir as inconsistências no prazo fixado.",
+   "Art. 6º: interpretação razoável e tecnicamente fundamentada não configura descumprimento de obrigação acessória nem gera penalidade, se cumpridos cinco requisitos cumulativos: dúvida relevante sem regulamentação na data do fato gerador, fundamentação técnica, ausência de intenção de reduzir tributo ou informação, nenhuma omissão de fatos ou operações e nenhum obstáculo ao conhecimento do fato gerador pelo Fisco.",
+   "Art. 7º: comunicações de monitoramento e cruzamento de dados não iniciam procedimento fiscal e não afastam a espontaneidade; servem para autorregularização.",
+   "Arts. 8º a 11: entidades representativas, o Conselho Federal de Contabilidade ou o próprio contribuinte podem apresentar manifestação técnica, que pode virar harmonização ou orientação; o contribuinte pode indicar profissional com registro no CRC para a assistência técnica, sem transferir a responsabilidade tributária.",
+   "Arts. 12 e 13: vigência na publicação (DOU de 02/12/2026), com efeitos até 31/12/2027, alcançando as manifestações protocoladas até essa data."
+  ],
+  "literal": "Art. 6º, caput, do Ato Conjunto RFB/CGIBS nº 9/2026: \"Não caracterizará descumprimento das obrigações acessórias relativas ao IBS e à CBS, não havendo, consequentemente, penalidade aplicável à espécie, relacionada às divergências interpretativas, a adoção, pelo contribuinte ou responsável, de interpretação razoável e tecnicamente fundamentada da legislação tributária, desde que sejam observados, cumulativamente, os seguintes requisitos:\" Inciso IV: \"não haja omissão de fatos, operações ou elementos relevantes para a correta compreensão da situação tributária; e\"",
+  "oQueDiz": "Em 2027, quem errar a interpretação de uma regra nova do IBS ou da CBS em obrigação acessória não leva multa, desde que a dúvida seja relevante e sem regulamentação na data do fato gerador, a interpretação tenha fundamento técnico e nada tenha sido omitido ou escondido do Fisco. O enquadramento é automático, mas se perde quem não responde às comunicações ou não corrige inconsistências no prazo. Avisos de cruzamento de dados não abrem fiscalização e preservam a espontaneidade.",
+  "porQue": "A LC nº 214/2025 trouxe centenas de regras novas que começam a valer em 2027 com regulamentos revistos às vésperas (Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026). O ato dá segurança para interpretar e emitir enquanto os entendimentos são harmonizados. A flexibilização das validações da NF-e anunciada em 04/12 segue a mesma lógica no sistema: menos rejeição na largada, rigor depois.",
+  "datas": [
+   {
+    "data": "01/12/2026",
+    "quem": "Assinatura e aprovação pelo Conselho Superior do CGIBS"
+   },
+   {
+    "data": "02/12/2026",
+    "quem": "Publicação no DOU e início da vigência"
+   },
+   {
+    "data": "01/01/2027",
+    "quem": "Início dos fatos geradores de CBS e IBS cobertos pelo programa"
+   },
+   {
+    "data": "31/12/2027",
+    "quem": "Fim dos efeitos e prazo final para protocolar manifestações técnicas"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: distribuidora de Fortaleza com devoluções na virada do ano (números ilustrativos)",
+   "passos": [
+    "A Distribuidora Iracema (fictícia), de Fortaleza, vendeu R$ 50.000 em mercadorias em 15/12/2026 e recebe, em 12/01/2027, devolução de R$ 10.000 dessa venda.",
+    "Não há orientação específica sobre o destaque de CBS e IBS na devolução de venda anterior a 2027. A empresa adota, com parecer técnico assinado pelo contador, o tratamento que entende correto e emite a nota referenciando a venda de origem.",
+    "A nota é autorizada graças às exceções ampliadas para devoluções; a operação aparece integralmente nos documentos e na apuração, sem omissão.",
+    "Em março, o Fisco harmoniza entendimento diferente. Se a diferença de CBS fosse de 11,3% sobre R$ 10.000 (R$ 1.130, ilustrativo), a empresa ajustaria a apuração no prazo dado na comunicação.",
+    "Cumpridos os cinco requisitos do art. 6º, não há penalidade pela obrigação acessória. Se a empresa ignorasse a comunicação do Fisco, perderia o enquadramento (art. 4º)."
+   ]
+  },
+  "oQueFazer": [
+   "Montar, por cliente, um dossiê de interpretações de 2027 com a norma, o fundamento técnico e a data de cada decisão.",
+   "Definir responsável e prazo interno para responder às comunicações de monitoramento da Receita e do CGIBS.",
+   "Avaliar indicar, no programa, profissional com registro no CRC para a assistência técnica, lembrando que isso não transfere a responsabilidade.",
+   "Levar dúvidas recorrentes do escritório às entidades de classe ou ao CFC, que podem apresentar manifestação técnica.",
+   "Conferir que nenhuma operação deixe de ser declarada, mesmo quando houver dúvida sobre o tratamento."
+  ],
+  "cuidado": "O art. 6º trata de penalidade por obrigação acessória ligada a divergência interpretativa; o texto não dispensa tributo que se mostre devido. Os cinco requisitos são cumulativos: basta uma operação omitida para perder a proteção.",
+  "fonte": "CGIBS (texto do ato); Atlas Público (data de publicação no DOU)",
+  "url": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
+ },
+ "cadeia": {
+  "titulo": "Do Ato Conjunto RFB/CGIBS nº 9 ao caixa da empresa",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "O ato afasta a multa acessória de quem interpreta de boa-fé e não omite operações em 2027."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "A NF-e aceita, na largada, devoluções e pequenas diferenças de cálculo que antes seriam rejeitadas."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "A classificação tributária adotada e o parecer que a sustenta ficam registrados por operação."
+   },
+   {
+    "etapa": "Preço ou crédito",
+    "texto": "O cliente recebe a nota sem atraso e mantém o crédito destacado."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Sem multa acessória, o ajuste se limita à diferença de tributo, se houver."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Criar rotina de resposta às comunicações do Fisco e medir as diferenças de cálculo antes do fim da tolerância."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Tolerância hoje, rejeição amanhã: medir o desvio de cálculo de CBS e IBS nas notas",
+  "texto": "A flexibilização da NT 2025.002 aceita pequenas diferenças de cálculo na transição. Uma consulta mensal que recalcula CBS e IBS item a item mostra quais produtos, CFOPs e emissores concentram os desvios, para corrigir o cadastro antes que as validações mais rígidas entrem.",
+  "checklist": [
+   "O valor de CBS e IBS destacado bate com base de cálculo × alíquota, item a item?",
+   "As devoluções e notas de crédito referenciam a nota de origem no cabeçalho ou no item, sem duplicar?",
+   "Quais produtos e CFOPs concentram as diferenças?",
+   "O cadastro de classificação tributária de cada item tem fundamento registrado para o caso de dúvida?",
+   "Há comunicação de monitoramento da Receita ou do CGIBS sem resposta?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Desvios entre CBS/IBS destacados e recalculados por item\n-- Tabela fictícia: nfe_item(chave, n_item, cfop, cod_prod, dt_emissao,\n--                 vbc, aliq_cbs, v_cbs, aliq_ibs, v_ibs)\nSELECT cfop, cod_prod,\n       COUNT(*) AS itens,\n       SUM(ABS(v_cbs - ROUND(vbc * aliq_cbs / 100, 2))) AS desvio_cbs,\n       SUM(ABS(v_ibs - ROUND(vbc * aliq_ibs / 100, 2))) AS desvio_ibs\nFROM nfe_item\nWHERE dt_emissao >= '2026-11-01'\n  AND (ABS(v_cbs - ROUND(vbc * aliq_cbs / 100, 2)) > 0.01\n       OR ABS(v_ibs - ROUND(vbc * aliq_ibs / 100, 2)) > 0.01)\nGROUP BY cfop, cod_prod\nORDER BY desvio_cbs + desvio_ibs DESC;",
+  "ferramenta": "Comunicado da Receita Federal sobre a NT 2025.002",
+  "ferramentaUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Receita e CGIBS flexibilizam validações da NF-e e da NFC-e na largada da CBS e do IBS",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Comunicado da Receita Federal de 04/12/2026 (17h55) sobre a Nota Técnica 2025.002 da NF-e: a etapa inicial prioriza ajustes operacionais para reduzir rejeições indevidas. O comunicado não informa o número da versão nem lista as regras alteradas; a confirmação depende do texto da nota técnica no Portal da NF-e.",
+     "pontos": [
+      "Exceções ampliadas para devoluções, notas de crédito, notas de débito e documentos ligados a operações anteriores à vigência da CBS e do IBS.",
+      "Algumas regras de validação foram simplificadas ou retiradas na etapa inicial.",
+      "Tolerância para pequenas diferenças de cálculo nos novos campos.",
+      "Os campos da reforma podem ser preenchidos sem rejeição desnecessária durante a transição.",
+      "As validações de maior impacto ficam para etapas posteriores, sem data divulgada no comunicado."
+     ],
+     "literal": "",
+     "impacto": "Emissores de NF-e e NFC-e, sobretudo varejo e indústria com muitas devoluções, ganham margem para emitir em janeiro de 2027 sem travar o faturamento. A tolerância é temporária: as diferenças de cálculo aceitas agora tendem a virar rejeição nas etapas seguintes, e convém medi-las desde já.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "04/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
+      },
+      {
+       "nome": "Exame",
+       "data": "04/12/2026",
+       "url": "https://exame.com/economia/reforma-tributaria-receita-detalha-flexibilizacao-das-regras-da-nota-fiscal/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem instrução normativa nova na janela",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Na janela de 04/12 a 07/12 (8h30), as publicações da Receita com efeito tributário são o comunicado da NT 2025.002 e a abertura da Produção (Beta) da DeRE para eventos mensais (ver Dados, IA e tecnologia). As páginas de reforma tributária não trouxeram nova calculadora nem novo leiaute além desses. A notícia de apreensão na aduana da Ponte Tancredo Neves fica de fora por não ter efeito tributário.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem obrigação nova da Receita além das tratadas nesta edição.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "07/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro"
+      },
+      {
+       "nome": "Receita Federal – Reforma Tributária do Consumo",
+       "data": "07/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "CAE vota em 08/12 a alíquota de referência da CBS de 2027 (11,3%, pelo TCU)",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "A pauta da Comissão de Assuntos Econômicos de terça-feira, 08/12, às 10h, abre com o cálculo do TCU para a alíquota de referência da CBS. O tema passou por audiências públicas em 17 e 18/11. O Senado tem até 15/12 para fixar a alíquota por resolução.",
+     "pontos": [
+      "Objeto: Aviso nº 1/2026, com o Acórdão TCU nº 2.933/2026, que calcula a alíquota de referência da CBS para 2027.",
+      "Alíquota calculada pelo TCU: 11,3468%, arredondada para 11,3%.",
+      "Redutor de 44,16% para compras da administração pública direta, autarquias e fundações, inclusive importações.",
+      "Relator na CAE: senador Eduardo Braga; votação marcada para 08/12, às 10h, como primeiro item da pauta.",
+      "O Senado precisa fixar a alíquota por resolução até 15/12/2026; sem aprovação, a imprensa registra que vale o cálculo do TCU."
+     ],
+     "literal": "",
+     "impacto": "A alíquota aprovada define a CBS destacada nas notas a partir de 1º/1/2027. Contratos de longo prazo e tabelas de preço para janeiro dependem desse número; quem precifica com 11,3% precisa revisar se o Senado alterar o percentual.",
+     "fontes": [
+      {
+       "nome": "Agência Senado",
+       "data": "04/12/2026",
+       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+      },
+      {
+       "nome": "Meon",
+       "data": "06/12/2026",
+       "url": "https://meon.com.br/noticias/brasil/congresso-esforco-concentrado-recesso-pec-maioridade-penal-pacote-fiscal-cbs"
+      }
+     ]
+    },
+    {
+     "titulo": "Imposto Seletivo: relator promete parecer da MP nº 1.399/2026 para 08/12",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Segundo a imprensa, o deputado Reginaldo Lopes pretende apresentar o parecer na comissão mista na terça-feira, 08/12. O Congresso quer encerrar os trabalhos em 18/12, e a MP precisa ser aprovada até 31/12 para cobrança em 2027. Na mesma semana, o governo deve enviar novas medidas de ajuste fiscal.",
+     "pontos": [
+      "Cobrança prevista a partir de 02/02/2027, respeitados os 90 dias da publicação da MP.",
+      "Aprovação até 31/12/2026 é condição para a cobrança em 2027, pelas regras de anterioridade.",
+      "Em 2027, as alíquotas temporárias partem das alíquotas atuais do IPI, com fatores de conversão.",
+      "Arrecadação estimada de R$ 41,9 bilhões.",
+      "O Executivo deve enviar até 31/05/2027 proposta de alíquotas permanentes, para vigorar a partir de 2028."
+     ],
+     "literal": "",
+     "impacto": "Fabricantes e importadores de bens sujeitos ao IS mantêm dois cenários de preço para 2027 até a votação; o texto do parecer indicará se as 179 emendas mudam alíquotas ou a lista de produtos.",
+     "fontes": [
+      {
+       "nome": "Meon",
+       "data": "06/12/2026",
+       "url": "https://meon.com.br/noticias/brasil/congresso-esforco-concentrado-recesso-pec-maioridade-penal-pacote-fiscal-cbs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "ADI 8053 (adiamento da CBS de 2027): prazo de informações corre sem decisão",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "O prazo comum de 5 dias corridos dado pelo ministro Dias Toffoli em 02/12 para Congresso, Fazenda, Receita e CGIBS chega ao fim nesta semana; depois, AGU e PGR têm 3 dias corridos cada. O pedido cautelar ainda não foi analisado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O cronograma da CBS segue valendo para 1º/1/2027. Uma decisão cautelar, se vier, deve sair depois da manifestação da PGR, já perto do recesso.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "03/12/2026",
+       "url": "https://atlaspublico.com.br/stf/noticias/toffoli-pede-informacoes-em-cinco-dias-sobre-acao-que-quer-107391"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem norma nova do CFC ou do CPC na janela. O balancete mensal da DeRE (D-1101), tratado em Dados, IA e tecnologia, é o ponto contábil da semana para instituições financeiras, operadoras de saúde e concursos de prognósticos.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem mudança de norma contábil.",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Tax Prático: sem ato novo publicado na janela",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "A lista de atos da Tax Prático tem como item mais recente o Decreto nº 13.194, de 02/12/2026, já tratado nas edições anteriores.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem ato federal ou cearense novo a acrescentar.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "07/12/2026",
+       "url": "https://www.taxpratico.com.br/"
+      }
+     ]
+    },
+    {
+     "titulo": "Split payment pode tirar até R$ 180 bilhões por ano do capital de giro, estima gestora",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Estudo da Reach Capital, citado pelo Mix Vale em 05/12, parte da arrecadação de PIS e Cofins e de um intervalo médio de 45 dias entre a venda e o pagamento do tributo. Com o recolhimento na liquidação financeira, esse fôlego some. O estudo estima ainda R$ 27 bilhões por ano em juros, a 15% ao ano, para repor o caixa. A matéria não traz o cálculo nem o ano-base; os números são da gestora, não do governo.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas que hoje financiam o giro com o prazo de recolhimento precisam projetar o caixa sem esse prazo para quando o split payment entrar em operação e rever prazos de recebimento e linhas de crédito.",
+     "fontes": [
+      {
+       "nome": "Mix Vale",
+       "data": "05/12/2026",
+       "url": "https://www.mixvale.com.br/2026/12/05/split-payment-pode-atingir-r-180-bilhoes-por-ano-no-capital-de-giro/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: DeRE abre a Produção (Beta) para os eventos mensais; novembro vence em 15/12",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Comunicado conjunto da Receita Federal e do CGIBS de 04/12/2026: a Declaração de Regimes Específicos passa a receber, em produção, os eventos mensais de novembro/2026. A DeRE reúne as informações para o cálculo do IBS, da CBS e, quando aplicável, do Imposto Seletivo dos serviços financeiros, planos de assistência à saúde e concursos de prognósticos.",
+     "pontos": [
+      "Desde 04/12/2026, às 9h, a Produção (Beta) recebe os eventos mensais D-1101 (balancete), D-1106 (aplicações financeiras, quando exigível), D-1198 (reabertura), D-1199 (fechamento) e D-2101 (títulos de dívida com oferta pública, quando exigível).",
+      "Período de novembro/2026: entrega até 15/12/2026; período de janeiro/2027 (D-1106 no novo leiaute, D-1121 e D-2102): até 15/02/2027.",
+      "Na Produção (Beta) valem os XSD do pacote \"06 – Arquivos XSD (Produção)\" e o campo tpAmb deve ser 1; a Produção Restrita segue para testes.",
+      "A Tabela 11 (Códigos de Tributação) foi revista, com 15 números reaproveitados com novo conteúdo; quem já transmitiu o D-1011 precisa conferir e enviar alteração.",
+      "Base: cronograma do Ato Conjunto RFB/CGIBS nº 4/2026, com redação do Ato Conjunto nº 7/2026, e documentação técnica 1.4.0 aprovada pelo Ato Técnico Conjunto nº 13, de 30/11/2026."
+     ],
+     "literal": "",
+     "impacto": "Bancos, cooperativas de crédito, seguradoras, operadoras de planos de saúde e loterias têm até 15/12 para transmitir os eventos de novembro. A revisão da Tabela 11 exige conferir o mapeamento de contas no D-1011 antes da primeira entrega, para não declarar código com conteúdo trocado.",
+     "fontes": [
+      {
+       "nome": "Fenacon (comunicado RFB/CGIBS)",
+       "data": "04/12/2026",
+       "url": "https://fenacon.org.br/?p=56894"
+      },
+      {
+       "nome": "CGIBS",
+       "data": "04/12/2026",
+       "url": "https://cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12"
+      },
+      {
+       "nome": "Portal Reforma Tributária",
+       "data": "04/12/2026",
+       "url": "https://www.reformatributaria.com/documentos-fiscais/ambiente-de-producao-da-dere-passa-a-receber-eventos-periodicos-mensais/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: OpenAI e Anthropic confirmam falhas na criptografia da internet; Chrome e Edge alertam a partir de 15/03/2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Em nota conjunta de 05/12, as duas empresas informaram ter encontrado, separadamente e ao testar modelos ainda não lançados, falhas matemáticas em técnicas que protegem o tráfego da internet, sem nomear os algoritmos. Ambas migram seus sistemas para criptografia pós-quântica no primeiro semestre de 2027. Chrome e Edge vão exibir alerta de tela cheia, a partir de 15/03/2027, em sites cujo certificado dependa de autoridade certificadora com chave ECDSA P-256.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas com site, loja virtual ou portal de clientes precisam confirmar com o provedor de hospedagem ou a certificadora se o certificado depende de ECDSA P-256 e pedir a troca antes de março. Não há recomendação de troca de senhas para usuários.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "05/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/openai-e-anthropic-confirmam-descoberta-de-falhas-na-criptografia-da-internet/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA nos negócios: 9 funcionários da Useall criaram 20 aplicações com IA em 5 semanas",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Dados enviados à Exame com exclusividade pela Volaris Group (Constellation Software) mostram que a Useall, de software de gestão, usou plataforma interna e acesso controlado a modelos para criar 20 aplicações. Na IDS, do mesmo grupo, as entregas mensais passaram de 22 para 34 e a fatia de horas com apoio de IA subiu de 2% para 32% entre maio e outubro. Os números são da empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O método é replicável em escritórios e departamentos fiscais: escrever o requisito antes de pedir o código à IA e revisar com a equipe. Medir entregas por mês mostra ganho real melhor do que contar horas de uso.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "06/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/useall-ia-20-aplicacoes-cinco-semanas/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e governança: antes de dar acesso a um agente, conceder o mínimo e exigir aprovação humana",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Guia da Exame de 06/12, com base em recomendação da OWASP, lista os cuidados: acesso mínimo (resumir e-mails exige leitura, não envio), aprovação humana para transferências, exclusões e envios externos, teste com arquivos fictícios, histórico das ações e tratar como informação, e não como ordem, o conteúdo que o agente lê, para evitar injeção de comandos.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Escritórios que conectam agentes de IA a e-mail, ERP, e-CAC ou banco precisam de política de permissões e trilha de auditoria; sem isso, um e-mail malicioso pode induzir o agente a agir.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "06/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/vai-delegar-tarefas-a-um-agente-de-ia-o-que-checar-antes-de-dar-acesso-aos-seus-sistemas/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: vagas que pedem noções de IA crescem cerca de 65% ao ano, segundo dados do LinkedIn",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Reportagem da Exame de 05/12 cita dados do LinkedIn de outubro: a fatia de vagas que exigem conhecimentos básicos de IA cresceu cerca de 65% em cada um dos dois anos anteriores. A tendência para 2027 é cobrar aplicação prática, comprovada com exemplos de tarefas automatizadas e de como o resultado foi avaliado. Os dados não detalham metodologia nem setor.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para profissionais fiscais e contábeis, a vantagem está em mostrar casos concretos: conciliações automatizadas, consultas SQL de conferência e painéis no Power BI com o antes e o depois.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "05/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/2027-o-ano-em-que-saber-ia-deixa-de-ser-diferencial-e-vira-requisito-basico/"
+      }
+     ]
+    },
+    {
+     "titulo": "Dados: 85% dos profissionais de projetos usam IA; falta de treinamento e de dados organizados trava o avanço",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Pesquisa da Artia com 1.265 respondentes, publicada pela Exame em 04/12: 85,4% usam IA na rotina, principalmente para gerar documentos, resumos e relatórios. As principais barreiras são falta de capacitação da equipe (21,2%) e dados desorganizados ou de baixa qualidade (12,4%).",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O gargalo é de dado, não de ferramenta: cadastro de produtos e de clientes em ordem é pré-requisito tanto para a IA quanto para a apuração da CBS e do IBS.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "04/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/85-usam-ia-na-gestao-de-projetos-indica-pesquisa-veja-o-que-muda-na-rotina-das-equipes/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "08/12/2026",
+   "obrigacao": "Votação da alíquota de referência da CBS na CAE; parecer previsto da MP do Imposto Seletivo",
+   "afetados": "Empresas em geral; fabricantes e importadores de bens sujeitos ao IS",
+   "fonte": "Agência Senado; Meon",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+  },
+  {
+   "data": "09/12/2026",
+   "obrigacao": "Fim da consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
+   "afetados": "Indústrias",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027"
+  },
+  {
+   "data": "14/12/2026",
+   "obrigacao": "Produção das NTs de valor líquido, Simples Nacional e vínculo com pagamento nos documentos eletrônicos",
+   "afetados": "Emissores de DF-e e software houses",
+   "fonte": "CGIBS (Ato Técnico Conjunto nº 13)",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "DeRE de novembro/2026 (D-1101, D-1199 e, quando exigíveis, D-1106 e D-2101); opção das cooperativas pelo regime específico; prazo do Senado para a alíquota da CBS",
+   "afetados": "Instituições financeiras, operadoras de saúde, concursos de prognósticos, cooperativas e empresas em geral",
+   "fonte": "Receita Federal e CGIBS",
+   "url": "https://fenacon.org.br/?p=56894"
+  },
+  {
+   "data": "18/12/2026",
+   "obrigacao": "2ª parcela do 13º salário",
+   "afetados": "Empregadores",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026/"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Módulo Receitas Anteriores do PGDAS-D (dez/2025 a nov/2026) e cancelamento irretratável das opções pelo Simples e pelo regime regular do IBS e da CBS para 2027",
+   "afetados": "Empresas que entram no Simples em 2027 e optantes do regime regular",
+   "fonte": "Receita Federal; Resolução CGSN nº 194/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE (ICMS, IPVA, ITCD) com pagamento da cota única ou da 1ª parcela",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "LegisWeb (Lei nº 19.915/2026)",
+   "url": "https://legisweb.com.br/noticia/?id=35003"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Limite para aprovar a MP do Imposto Seletivo com cobrança em 2027",
+   "afetados": "Fabricantes e importadores de bens sujeitos ao IS",
+   "fonte": "Meon",
+   "url": "https://meon.com.br/noticias/brasil/congresso-esforco-concentrado-recesso-pec-maioridade-penal-pacote-fiscal-cbs"
+  },
+  {
+   "data": "15/02/2027",
+   "obrigacao": "DeRE de janeiro/2027 (D-1106 no novo leiaute, D-1121 e D-2102)",
+   "afetados": "Instituições financeiras, operadoras de saúde e concursos de prognósticos",
+   "fonte": "Receita Federal e CGIBS",
+   "url": "https://fenacon.org.br/?p=56894"
+  },
+  {
+   "data": "15/03/2027",
+   "obrigacao": "Chrome e Edge passam a exibir alerta em sites com certificado ligado a autoridade com chave ECDSA P-256",
+   "afetados": "Empresas com site, loja virtual ou portal de clientes",
+   "fonte": "Exame",
+   "url": "https://exame.com/inteligencia-artificial/openai-e-anthropic-confirmam-descoberta-de-falhas-na-criptografia-da-internet/"
+  }
+ ],
+ "acoes": [
+  "Rodar a consulta de desvio de CBS e IBS nas notas de novembro e dezembro e corrigir o cadastro dos itens com maior diferença, antes do fim da tolerância da NT 2025.002.",
+  "Abrir, para cada cliente, o dossiê de interpretações de 2027 e definir quem responde às comunicações do Fisco, para manter o enquadramento no PNCT.",
+  "Conferir o mapeamento de contas no D-1011 contra a Tabela 11 revista e transmitir a DeRE de novembro até 15/12 para clientes de regimes específicos.",
+  "Acompanhar a votação da CAE em 08/12 e atualizar as tabelas de preço de janeiro se a alíquota da CBS mudar.",
+  "Pedir ao provedor do site ou da loja virtual a confirmação do tipo de certificado e, se depender de ECDSA P-256, solicitar a troca antes de 15/03/2027."
+ ],
+ "glossario": [
+  {
+   "termo": "PNCT",
+   "def": "Programa Nacional de Conformidade Tributária, que protege a boa-fé nas obrigações acessórias do IBS e da CBS em 2027."
+  },
+  {
+   "termo": "Boa-fé objetiva",
+   "def": "Conduta leal e transparente avaliada por fatos, e não pela intenção declarada."
+  },
+  {
+   "termo": "Harmonização interpretativa",
+   "def": "Uniformização de entendimento entre Receita e CGIBS sobre uma regra comum ao IBS e à CBS."
+  },
+  {
+   "termo": "Manifestação técnica",
+   "def": "Documento que expõe dúvida relevante e interpretação fundamentada, apresentado por entidade, CFC ou contribuinte."
+  },
+  {
+   "termo": "NT 2025.002",
+   "def": "Nota técnica que adapta NF-e e NFC-e aos campos de IBS, CBS e IS."
+  },
+  {
+   "termo": "DeRE",
+   "def": "Declaração de Regimes Específicos, usada por instituições financeiras, operadoras de saúde e loterias."
+  },
+  {
+   "termo": "Tabela 11 da DeRE",
+   "def": "Tabela de códigos de tributação usada para mapear as contas no evento D-1011."
+  },
+  {
+   "termo": "tpAmb",
+   "def": "Campo que indica o ambiente de envio: 1 para produção, 2 para testes."
+  },
+  {
+   "termo": "Alíquota de referência",
+   "def": "Percentual da CBS fixado pelo Senado para manter a carga tributária anterior."
+  },
+  {
+   "termo": "Criptografia pós-quântica",
+   "def": "Algoritmos de proteção de dados resistentes a ataques de computadores quânticos."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "07/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "07/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro",
+   "titulo": "Notícias de dezembro de 2026"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "07/12/2026",
+   "url": "http://normas.receita.fazenda.gov.br/",
+   "titulo": "Normas da Receita Federal (Sijut)"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "07/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao",
+   "titulo": "Legislação"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "07/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/reforma-tributaria",
+   "titulo": "Reforma Tributária (serviços)"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "07/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
+   "titulo": "Reforma Tributária do Consumo"
+  },
+  {
+   "nome": "Imprensa Nacional",
+   "data": "07/12/2026",
+   "url": "https://www.in.gov.br/",
+   "titulo": "Diário Oficial da União"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "04/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+   "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária"
+  },
+  {
+   "nome": "Fenacon",
+   "data": "04/12/2026",
+   "url": "https://fenacon.org.br/?p=56894",
+   "titulo": "DeRE: produção beta recebe eventos mensais"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "04/12/2026",
+   "url": "https://cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+   "titulo": "Produção beta da DeRE recebe eventos mensais"
+  },
+  {
+   "nome": "Portal Reforma Tributária",
+   "data": "04/12/2026",
+   "url": "https://www.reformatributaria.com/documentos-fiscais/ambiente-de-producao-da-dere-passa-a-receber-eventos-periodicos-mensais/",
+   "titulo": "DeRE passa a receber eventos periódicos mensais"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "01/12/2026",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 9/2026"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "02/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-fixam-regras-do-programa-de-conformidade-do-106692",
+   "titulo": "Receita e CGIBS fixam regras do programa de conformidade"
+  },
+  {
+   "nome": "Agência Senado",
+   "data": "04/12/2026",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+   "titulo": "Cálculo da alíquota da CBS está na pauta da CAE"
+  },
+  {
+   "nome": "Meon",
+   "data": "06/12/2026",
+   "url": "https://meon.com.br/noticias/brasil/congresso-esforco-concentrado-recesso-pec-maioridade-penal-pacote-fiscal-cbs",
+   "titulo": "Esforço concentrado do Congresso antes do recesso"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "03/12/2026",
+   "url": "https://atlaspublico.com.br/stf/noticias/toffoli-pede-informacoes-em-cinco-dias-sobre-acao-que-quer-107391",
+   "titulo": "Toffoli pede informações em cinco dias (ADI 8053)"
+  },
+  {
+   "nome": "O Povo",
+   "data": "05/12/2026",
+   "url": "https://opovo.com.br/noticias/economia/2026/12/05/elmano-confirma-nova-edicao-do-decreto-papai-noel-em-breve.html",
+   "titulo": "Elmano confirma nova edição do Decreto Papai Noel"
+  },
+  {
+   "nome": "Exame",
+   "data": "04/12/2026",
+   "url": "https://exame.com/economia/reforma-tributaria-receita-detalha-flexibilizacao-das-regras-da-nota-fiscal/",
+   "titulo": "Receita detalha flexibilização das regras da nota fiscal"
+  },
+  {
+   "nome": "Mix Vale",
+   "data": "05/12/2026",
+   "url": "https://www.mixvale.com.br/2026/12/05/split-payment-pode-atingir-r-180-bilhoes-por-ano-no-capital-de-giro/",
+   "titulo": "Split payment pode atingir R$ 180 bilhões no capital de giro"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "07/12/2026",
+   "url": "https://www.taxpratico.com.br/",
+   "titulo": "Atos do dia"
+  },
+  {
+   "nome": "Exame",
+   "data": "07/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ultimas-noticias/1/",
+   "titulo": "Inteligência Artificial: últimas notícias"
+  },
+  {
+   "nome": "Exame",
+   "data": "07/12/2026",
+   "url": "https://exame.com/negocios/ultimas-noticias/",
+   "titulo": "Negócios: últimas notícias"
+  },
+  {
+   "nome": "Exame",
+   "data": "05/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/openai-e-anthropic-confirmam-descoberta-de-falhas-na-criptografia-da-internet/",
+   "titulo": "OpenAI e Anthropic confirmam falhas na criptografia"
+  },
+  {
+   "nome": "Exame",
+   "data": "05/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/youtube-vai-desmonetizar-musicas-geradas-por-ia-afirma-variety/",
+   "titulo": "YouTube vai desmonetizar músicas geradas por IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "04/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/linkedin-aperta-o-cerco-contra-posts-de-ia-mas-textos-automaticos-continuam-em-alta-na-rede/",
+   "titulo": "LinkedIn aperta o cerco contra posts de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "04/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/85-usam-ia-na-gestao-de-projetos-indica-pesquisa-veja-o-que-muda-na-rotina-das-equipes/",
+   "titulo": "85% usam IA na gestão de projetos"
+  },
+  {
+   "nome": "Exame",
+   "data": "04/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/deepseek-restricao-download-modelos-ia/",
+   "titulo": "DeepSeek pode barrar download de modelos avançados"
+  },
+  {
+   "nome": "Exame",
+   "data": "06/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/vai-delegar-tarefas-a-um-agente-de-ia-o-que-checar-antes-de-dar-acesso-aos-seus-sistemas/",
+   "titulo": "O que checar antes de dar acesso a um agente de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "05/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/2027-o-ano-em-que-saber-ia-deixa-de-ser-diferencial-e-vira-requisito-basico/",
+   "titulo": "2027: saber IA vira requisito básico"
+  },
+  {
+   "nome": "Exame",
+   "data": "06/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/useall-ia-20-aplicacoes-cinco-semanas/",
+   "titulo": "Useall cria 20 aplicações com IA em 5 semanas"
+  },
+  {
+   "nome": "Exame",
+   "data": "04/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/depois-do-pix-por-voz-jota-poe-ia-para-cuidar-de-e-mails-agenda-e-compras-online/",
+   "titulo": "Jota põe IA para cuidar de e-mails, agenda e compras"
+  },
+  {
+   "nome": "Exame",
+   "data": "04/12/2026",
+   "url": "https://exame.com/negocios/dona-da-cazetv-lidera-captacao-de-r-569-milhoes-em-startup-que-cria-influenciadores-com-ia/",
+   "titulo": "Fly Media capta R$ 56,9 milhões"
+  },
+  {
+   "nome": "CNN Brasil",
+   "data": "05/12/2026",
+   "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/as-vesperas-do-natal-brasil-lidera-uso-de-ia-para-descoberta-de-produtos/",
+   "titulo": "Brasil lidera uso de IA para descoberta de produtos"
+  }
+ ]
+}
