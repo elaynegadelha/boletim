@@ -1,6 +1,141 @@
 {
  "dias": [
   {
+   "date": "2026-12-08",
+   "titulo": "Shadow AI, equipes redesenhadas e dados que viram negócio",
+   "resumo": "Quase metade dos trabalhadores usa IA fora das regras da empresa, enquanto 87% dos executivos esperam redesenhar equipes com agentes até 2027: a adoção avança mais rápido que a governança. Os casos de Suridata e Renner mostram que o valor vem de dados organizados antes da IA. Para profissionais, vagas que exigem IA quase triplicaram, com dados e automação no topo da lista.",
+   "negocios": [
+    {
+     "nome": "Suridata",
+     "quem": "Healthtech fundada em 2018 por Daniel Barra (CEO) e Vagner Assis, que se conheceram na Unicamp",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "07/12/2026",
+     "url": "https://exame.com/negocios/startup-que-usa-dados-para-reduzir-despesas-de-planos-de-saude-capta-r-3-milhoes/",
+     "negocio": "Recebe e padroniza dados de operadoras de planos de saúde e gera relatórios de custo para empresas e corretoras negociarem reajustes.",
+     "comoUsaIA": "Algoritmos próprios tratam dados que chegam em formatos diferentes; parte do novo aporte vai para agentes de IA de auditoria e análise de preços.",
+     "numeros": "Aporte seed de R$ 3 milhões (Triaxis Capital e Crescera Capital); 150 corretoras e mais de 1.000 empresas clientes; 5 milhões de beneficiários; breakeven no fim do ano anterior. A redução de custos informada é dado da própria empresa.",
+     "licao": "Padronizar dados dispersos e transformá-los em relatório para negociação é um serviço que um escritório pode oferecer com dados de folha, benefícios e despesas dos clientes."
+    },
+    {
+     "nome": "Lojas Renner",
+     "quem": "Varejista de moda; projeto liderado por Flávio Reis, Chief Data & AI Officer",
+     "local": "Porto Alegre (RS)",
+     "fonte": "Exame",
+     "data": "07/12/2026",
+     "url": "https://exame.com/negocios/renner-investe-r-352-milhoes-em-tecnologia-e-usa-ia-para-montar-looks-a-partir-de-fotos/",
+     "negocio": "Varejo de moda com 725 lojas e vendas digitais crescentes.",
+     "comoUsaIA": "A assistente Rê, no site e no app, sugere looks a partir de foto, orçamento, local e clima, oferece provador virtual e consulta o estoque de cada loja; a IA aparece em sete etapas, de tendências ao pós-venda.",
+     "numeros": "R$ 351,9 milhões investidos em sistemas e equipamentos em 2025 (R$ 249,3 milhões em 2024); vendas digitais de R$ 705,1 milhões no 3º trimestre, 17,5% do varejo; o app responde por 75% do volume digital. O título da matéria cita 2026, mas o corpo informa o valor de 2025.",
+     "licao": "Antes de criar um assistente, organizar estoque e cadastro por canal: a IA só responde bem sobre o que está registrado."
+    },
+    {
+     "nome": "Redeprime",
+     "quem": "Empresa de videomonitoramento com central na Praia do Futuro",
+     "local": "Fortaleza (CE)",
+     "fonte": "Jornal Empresas & Negócios (coluna News@TI)",
+     "data": "07/12/2026",
+     "url": "https://jornalempresasenegocios.com.br/outras-colunas/news-ti/newsti-08-12-2026/",
+     "negocio": "Monitoramento de segurança com análise de imagens.",
+     "comoUsaIA": "A IA analisa leitura de placas e reconhecimento facial, aponta riscos e orienta as equipes de monitoramento.",
+     "numeros": "Mais de 20 mil dados por dia, cerca de 2 mil ocorrências por mês e confiança média de 90%, segundo a empresa.",
+     "licao": "Caso cearense em nota curta: a IA serve para priorizar o que a equipe olha primeiro, lógica que vale também para filas de conferência fiscal."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Shadow AI: quase metade dos trabalhadores usa IA fora das regras da empresa",
+     "fonte": "Exame",
+     "data": "07/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/shadow-ai-o-risco-de-usar-ia-no-trabalho-sem-regras-e-como-estruturar-o-uso-na-sua-equipe/",
+     "tema": "Empresas",
+     "resumo": "Estudo da Universidade de Melbourne com a KPMG ouviu 48 mil pessoas em 47 países: quase metade usa IA contra as políticas internas, 66% confiaram em respostas sem conferir e 56% erraram no trabalho por isso. No Brasil, relatório da Thomson Reuters aponta 38% de uso sem autorização. A LGPD alcança dados pessoais inseridos em ferramentas de IA.",
+     "porQueImporta": "Escritórios contábeis guardam dados fiscais e pessoais de clientes; sem política de uso e ferramenta aprovada, o risco de vazamento recai sobre o escritório."
+    },
+    {
+     "titulo": "IBM: 87% dos executivos esperam redesenhar equipes com agentes de IA até 2027",
+     "fonte": "Exame",
+     "data": "07/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/87-dos-executivos-esperam-redefinir-equipes-com-ia-em-2027-o-que-isso-muda-para-o-seu-cargo/",
+     "tema": "Empresas",
+     "resumo": "O IBM Institute for Business Value ouviu 750 executivos de operações em seis países. Análise financeira, RH e atendimento estão entre as primeiras áreas afetadas. 74% dizem que a mudança cria lacunas de competência.",
+     "porQueImporta": "Conferências e análises financeiras tendem a passar para agentes; supervisionar e validar resultados vira parte do trabalho."
+    },
+    {
+     "titulo": "Vagas que exigem IA no Brasil passam de 63 mil para 182 mil",
+     "fonte": "Exame",
+     "data": "07/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/vagas-de-negocios-pedem-ia-veja-as-5-habilidades-que-aparecem-com-mais-forca-nos-anuncios/",
+     "tema": "Trabalho",
+     "resumo": "Dados do AI Jobs Barometer 2026, da PwC, comparam 2024 e 2025. Pela Lightcast, machine learning aparece em 48% das vagas de finanças que pedem IA. As habilidades mais citadas incluem IA generativa na rotina, engenharia de prompt, análise de dados e automação com agentes.",
+     "porQueImporta": "Dados e automação passam a requisito em finanças: a trilha SQL, Power BI e Python ganha peso para profissionais fiscais."
+    },
+    {
+     "titulo": "IA assume tarefas de iniciantes e muda o primeiro emprego",
+     "fonte": "Exame",
+     "data": "07/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/ia-assume-tarefas-de-iniciantes-e-obriga-empresas-a-repensar-o-primeiro-degrau-da-carreira/",
+     "tema": "Trabalho",
+     "resumo": "Revisão de Stanford indica que jovens de 22 a 25 anos em funções muito expostas à IA nos EUA têm emprego cerca de 19% abaixo do esperado, por menos contratações. No Brasil, estimativa de Daniel Duque (FGV Ibre) aponta cerca de 5% menos chance de emprego para jovens de 18 a 29 anos em funções administrativas. A IBM, na direção oposta, planeja triplicar contratações de iniciantes nos EUA.",
+     "porQueImporta": "O auxiliar fiscal e contábil está entre as funções expostas; escritórios precisam separar tarefas que formam o profissional das que podem ser automatizadas."
+    },
+    {
+     "titulo": "Liderança e IA: só 26% veem alinhamento claro sobre o uso da tecnologia",
+     "fonte": "Exame",
+     "data": "08/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/liderar-com-ia-o-que-muda-na-rotina-de-quem-gerencia-equipes-e-como-se-preparar/",
+     "tema": "Trabalho",
+     "resumo": "O Work Trend Index 2026, da Microsoft, ouviu 20 mil usuários de IA em dez países: apenas 26% percebem alinhamento claro da liderança sobre como usar IA. Diretrizes genéricas não viram orientação prática para as equipes.",
+     "porQueImporta": "Gestores de escritórios e departamentos fiscais precisam definir quem usa qual ferramenta, em quais tarefas e com qual revisão."
+    },
+    {
+     "titulo": "Aos 23 anos, profissional opera 23 agentes e faz o trabalho de uma equipe de marketing",
+     "fonte": "Exame",
+     "data": "07/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/aos-23-anos-ela-usa-ia-para-fazer-o-trabalho-de-uma-equipe-de-marketing-de-10-pessoas/",
+     "tema": "Trabalho",
+     "resumo": "Haneen Azhar, da startup Lindy, criou 23 agentes no Claude Code e mira 100 anúncios por semana; o marketing da empresa caiu de nove para duas pessoas. Ela relata jornada de 72 horas semanais. A página traz faixa de patrocínio da TOTVS; a matéria se baseia no Business Insider.",
+     "porQueImporta": "Mostra o ganho de escala com agentes e o custo humano da mudança, tema de gestão para qualquer equipe pequena."
+    },
+    {
+     "titulo": "Anthropic reafirma apoio a regras que podem barrar lançamentos de IA",
+     "fonte": "Exame",
+     "data": "07/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/dona-do-claude-promete-apoiar-regras-que-podem-barrar-o-lancamento-de-novas-ias/",
+     "tema": "Regulação",
+     "resumo": "Dario Amodei, CEO da Anthropic, admitiu que o rascunho enviado ao Congresso dos EUA limitava demais as regras estaduais. Repetiu medidas como testes e auditorias obrigatórios, acesso de avaliadores externos, espera de 60 a 90 dias entre etapas e bloqueio de lançamento sem salvaguardas suficientes.",
+     "porQueImporta": "Regras mais rígidas nos EUA podem mudar o ritmo de lançamentos das ferramentas usadas no Brasil, onde o PL 2338 trata de transparência e risco."
+    },
+    {
+     "titulo": "Microsoft, Nvidia, OpenAI e Notion anunciam padronização de agentes de IA",
+     "fonte": "iMasters",
+     "data": "08/12/2026",
+     "url": "https://imasters.com.br/noticia/nvidia-microsoft-e-openai-se-unem-para-padronizar-interoperabilidade-entre-agent",
+     "tema": "Ferramentas",
+     "resumo": "O compromisso, anunciado em 07/12, busca permitir que agentes de plataformas diferentes compartilhem skills, plugins e instruções, citando MCP, AGENTS.md, Agent Skills e Agent Plugins. Não há especificação técnica nem cronograma; Anthropic e Google não assinaram.",
+     "porQueImporta": "Padrões abertos reduzem a dependência de um único fornecedor na automação de rotinas fiscais."
+    },
+    {
+     "titulo": "SoftBank, com US$ 64,6 bilhões na OpenAI, vê seguro contra calote no maior nível desde 2009",
+     "fonte": "Exame",
+     "data": "07/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/com-us-646-bi-na-openai-softbank-ve-seguro-contra-calote-subir-ao-maior-nivel-desde-2009/",
+     "tema": "Mercado",
+     "resumo": "O CDS de cinco anos do SoftBank chegou a cerca de 585 pontos-base em 05/12, maior nível desde agosto de 2009, segundo a Bloomberg. O grupo tem cerca de 13% da OpenAI.",
+     "porQueImporta": "A dúvida sobre o retorno financeiro da IA pode mexer com preços e planos dos fornecedores; diversificar ferramentas reduz o risco."
+    },
+    {
+     "titulo": "NFS-e nacional ganha novo modelo e usa a Calculadora de Tributos da Receita",
+     "fonte": "Receita Federal",
+     "data": "07/12/2026",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+     "tema": "Fisco",
+     "resumo": "Desde 07/12, a NFS-e nacional tem campos de IBS, CBS, Simples Nacional, locação e condomínios. No emissor nacional, o cálculo sai da Calculadora de Tributos, que a partir de janeiro considera a faixa do Simples. A plataforma recebeu mais de 2,8 bilhões de notas em 2026 até 27/11.",
+     "porQueImporta": "O cálculo automatizado pelo Fisco muda o papel do emissor: conferir cadastro e enquadramento passa a valer mais do que calcular."
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "titulo": "Criptografia em revisão, agentes com rédea curta e IA que vira produto",
    "resumo": "OpenAI e Anthropic confirmaram falhas na criptografia da internet, e Chrome e Edge vão alertar, a partir de março de 2027, sites com certificados afetados: segurança digital entra na agenda de quem tem loja virtual. Ao mesmo tempo, os casos de Useall, Jota e Fly Media mostram a IA saindo do teste para o produto, enquanto os guias de uso de agentes reforçam acesso mínimo e aprovação humana. Para profissionais, saber IA passa a ser requisito comprovado com exemplos práticos.",

@@ -1,0 +1,768 @@
+{
+ "date": "2026-12-08",
+ "titulo": "Regras únicas para benefício fiscal, NFS-e com IBS e CBS e CBS em votação na CAE",
+ "periodo": "De segunda-feira, 07/12/2026, dia inteiro, até a manhã de terça-feira, 08/12/2026 (8h30). Sem fim de semana nem feriado nacional no intervalo.",
+ "tags": [
+  "Benefícios fiscais",
+  "NFS-e",
+  "CBS 2027",
+  "Imposto Seletivo",
+  "Ceará",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "Quem usa ou pretende pedir regime especial federal precisa tratar regularidade fiscal como rotina mensal. Pela IN RFB nº 2.352/2026, a comprovação de DTE, certidões, FGTS e Cadin vale por 30 dias, a decisão é preferencial em 60 dias e o benefício usado após cancelamento volta como débito com acréscimos. Na mesma semana, a NFS-e sem IBS e CBS já é tratada como inconformidade, e a CAE vota hoje a alíquota de referência da CBS.",
+ "destaques": [
+  "Benefícios fiscais: IN RFB nº 2.352/2026 cria rito único para habilitar e cancelar regimes especiais, com requisitos que valem por 30 dias e decisão em até 60 dias.",
+  "NFS-e nacional: novo modelo com IBS, CBS, Simples e locação desde 07/12; nota sem os novos tributos já é inconformidade.",
+  "CBS 2027: CAE vota hoje a alíquota de referência de 11,3%; o Senado tem até 15/12.",
+  "IA: quase metade dos trabalhadores usa IA fora das regras da empresa, e vagas que exigem IA no Brasil quase triplicaram.",
+  "Ceará: sem norma nova; Decreto Papai Noel ainda não publicado e Fazenda afirma que não haverá aumento de carga em 2027."
+ ],
+ "conexao": {
+  "texto": "A IN RFB nº 2.352 e o novo modelo da NFS-e mostram o mesmo movimento: o acesso a um benefício ou a uma nota válida passa a depender de dado regular verificado por sistema. A habilitação a regime especial agora exige DTE, certidões e FGTS em dia, com prova que vale só 30 dias; a nota de serviço sem IBS e CBS já conta como inconformidade, e o cálculo sai da calculadora da Receita. A pesquisa sobre shadow AI completa o quadro: quem automatiza sem regra e sem registro perde o controle sobre o próprio dado.",
+  "liga": [
+   "IN RFB nº 2.352/2026 (habilitação a regimes especiais)",
+   "Novo modelo da NFS-e nacional",
+   "Shadow AI nas empresas"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza ou da Assembleia no período. O Decreto Papai Noel, confirmado pelo governador em 05/12, segue sem publicação. Na reunião do Confaz em Fortaleza (04/12), o secretário da Fazenda, Fabrízio Gomes, afirmou que não haverá aumento de carga em 2027 e que a redução dos incentivos estaduais de ICMS só começa em 2029; são declarações, não normas. O Diário do Nordeste informa arrecadação estadual de R$ 22,05 bilhões de janeiro a outubro. Das novidades nacionais, duas chegam direto às empresas cearenses: o novo modelo da NFS-e, para prestadores que emitem pelo padrão nacional, e a IN RFB nº 2.352, para indústrias do Pecém e da ZPE que dependem de regimes especiais federais.",
+  "olho": "Indústrias do Complexo do Pecém com regimes federais (como Reporto e Reidi) devem manter DTE, certidões e FGTS em dia: a prova vale 30 dias e o cancelamento obriga a devolver o benefício usado. Refis-CE segue com adesão até 30/12/2026."
+ },
+ "normaExplicada": {
+  "norma": "Instrução Normativa RFB nº 2.352, de 23/11/2026, publicada no DOU de 04/12/2026 (edição extra)",
+  "ementa": "Estabelece diretrizes para os pedidos de habilitação, coabilitação, concessão, reconhecimento e opção relativos a regimes especiais de tributação, benefícios fiscais e créditos financeiros administrados pela Receita Federal.",
+  "pontos": [
+   "Abrangência: padroniza habilitação, coabilitação, concessão, reconhecimento e opção em regimes especiais, benefícios fiscais e créditos financeiros administrados pela Receita, inclusive os que forem criados por leis futuras (fundamento: art. 43, § 2º, da Lei nº 14.973/2024).",
+   "Pedido: feito em formulário digital próprio de cada regime no site da Receita; sem formulário, excepcionalmente por processo digital. A análise pode ser manual ou automatizada, por critérios de risco.",
+   "Requisitos gerais: cadastro regular, adesão ao Domicílio Tributário Eletrônico (DTE), certidão negativa ou positiva com efeito de negativa, ausência de pendência no Cadin, regularidade no FGTS e ausência de sanções registradas no CNCIAI, no CNEP e em cadastros ambientais. A comprovação vale por 30 dias.",
+   "Prazo: decisão preferencialmente em até 60 dias do protocolo; o prazo é interrompido se o pedido estiver incompleto e suspenso enquanto se aguarda manifestação de ministério, órgão setorial ou ente federativo. Participantes de programas de conformidade da Receita têm prioridade.",
+   "Coabilitação: só quando a lei do regime permitir, vinculada a uma habilitação válida. Recurso segue a Lei nº 9.784/1999, com última instância no titular da unidade; os atos declaratórios saem no site da Receita.",
+   "Cancelamento: a pedido ou de ofício (requisito descumprido, declaração falsa, omissão relevante, irregularidade não sanada). Cancelada a habilitação, caem as coabilitações; o benefício usado indevidamente é devolvido com acréscimos legais. Revoga dispositivos da IN RFB nº 2.121/2022 e da IN RFB nº 1.370/2013 (Reporto)."
+  ],
+  "literal": "",
+  "oQueDiz": "A Receita passa a ter um rito único para todos os pedidos de regime especial e benefício fiscal: formulário digital, requisitos gerais iguais para todos (DTE, certidões, FGTS, Cadin e ausência de sanções), análise por risco, decisão preferencial em 60 dias e cancelamento com devolução do benefício usado indevidamente.",
+  "porQue": "O art. 43, § 2º, da Lei nº 14.973/2024 autorizou a Receita a uniformizar esses procedimentos, que estavam espalhados em instruções de cada regime. Interpretação: com a reforma tributária, regimes como Reidi, Reporto e ZPE continuam previstos na LC nº 214/2025 para IBS e CBS, e o rito único tende a servir de base também para eles, já que o ato alcança benefícios criados por leis futuras.",
+  "datas": [
+   {
+    "data": "23/11/2026",
+    "quem": "Assinatura da IN"
+   },
+   {
+    "data": "04/12/2026",
+    "quem": "Publicação no DOU (edição extra) e início da vigência"
+   },
+   {
+    "data": "07/12/2026",
+    "quem": "Divulgação pela Receita Federal"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: indústria do Pecém que pede regime especial para compra de máquina (números ilustrativos)",
+   "passos": [
+    "A Metalúrgica Jangada (fictícia), instalada no Complexo do Pecém, planeja comprar um equipamento de R$ 2.000.000 com suspensão de tributos federais por regime especial.",
+    "Antes do pedido, confere a adesão ao DTE, a certidão de regularidade federal, o FGTS e o Cadin. As comprovações valem por 30 dias; uma certidão vencida no meio da análise pode travar o processo.",
+    "Protocola o pedido no formulário digital do regime. A decisão sai preferencialmente em até 60 dias; se faltar documento, o prazo é interrompido e recomeça quando o pedido for completado.",
+    "A compra com suspensão só deve ser feita depois do ato declaratório publicado no site da Receita. Se a suspensão representasse 9,25% do valor (ilustrativo), o benefício seria de R$ 185.000.",
+    "Se a habilitação for cancelada, por exemplo por pendência no FGTS não sanada, o uso do benefício a partir do cancelamento é indevido e os R$ 185.000 (ilustrativos) voltam como débito com acréscimos legais."
+   ]
+  },
+  "oQueFazer": [
+   "Listar os clientes com regimes especiais ou benefícios administrados pela Receita e a data de cada habilitação.",
+   "Montar controle mensal de DTE, certidões federais, FGTS e Cadin, já que a comprovação vale por 30 dias.",
+   "Programar compras com benefício só depois da publicação do ato declaratório de habilitação.",
+   "Conferir no texto do DOU os dispositivos revogados da IN RFB nº 2.121/2022 e da IN RFB nº 1.370/2013 que afetam processos em andamento."
+  ],
+  "cuidado": "Fontes especializadas apontam que regras revogadas previam habilitação provisória quando a Receita não respondia no prazo; o novo texto fala em decisão preferencial em 60 dias, sem efeito automático do silêncio. Os pontos desta edição seguem a ordem temática do ato; antes de citar artigo em defesa ou parecer, conferir a numeração no DOU de 04/12/2026 (edição extra).",
+  "fonte": "Atlas Público (síntese do DOU); Receita Federal (divulgação); Fenacon",
+  "url": "https://atlaspublico.com.br/noticias/receita-federal-define-regras-para-pedidos-de-habilitacao-108020"
+ },
+ "cadeia": {
+  "titulo": "Da IN RFB nº 2.352 ao caixa de quem usa benefício fiscal",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A IN cria um rito único e requisitos gerais para habilitar e cancelar regimes especiais."
+   },
+   {
+    "etapa": "Processo",
+    "texto": "O pedido passa a ser digital, analisado por risco, com decisão preferencial em 60 dias."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "DTE, certidões, FGTS e Cadin precisam estar regulares, com prova válida por 30 dias."
+   },
+   {
+    "etapa": "Preço ou crédito",
+    "texto": "A suspensão de tributos reduz o custo do equipamento só depois do ato declaratório."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Cancelamento transforma o benefício usado em débito com multa e juros."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Investimentos com benefício entram no cronograma só com regularidade monitorada todo mês."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Painel de regularidade: certidões que vencem antes da decisão do regime especial",
+  "texto": "Com a comprovação válida por 30 dias e decisão preferencial em 60, uma certidão pode vencer no meio da análise. Uma consulta simples sobre a tabela de certidões dos clientes mostra quem tem documento vencendo nos próximos 30 dias e pedido de regime em andamento.",
+  "checklist": [
+   "O cliente aderiu ao DTE e alguém lê as mensagens toda semana?",
+   "A certidão federal e a do FGTS estão válidas para os próximos 30 dias?",
+   "Há registro no Cadin ou sanção no CNEP?",
+   "O pedido de habilitação tem todos os documentos, para não interromper o prazo?",
+   "A compra com benefício está agendada depois do ato declaratório?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Certidões que vencem em até 30 dias, para clientes com pedido de regime em andamento\n-- Tabelas fictícias: certidao(cnpj, tipo, validade)\n--                   pedido_regime(cnpj, regime, dt_protocolo, situacao)\nSELECT p.cnpj, p.regime, c.tipo, c.validade,\n       c.validade - CURRENT_DATE AS dias_restantes\nFROM pedido_regime p\nJOIN certidao c ON c.cnpj = p.cnpj\nWHERE p.situacao = 'EM ANALISE'\n  AND c.validade <= CURRENT_DATE + 30\nORDER BY dias_restantes;",
+  "ferramenta": "Emissor nacional da NFS-e",
+  "ferramentaUrl": "https://www.gov.br/nfse/pt-br"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Receita unifica as regras de habilitação a regimes especiais e benefícios fiscais (IN RFB nº 2.352/2026)",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Instrução Normativa RFB nº 2.352, de 23/11/2026, publicada no DOU de 04/12/2026 (edição extra), divulgada pela Receita em 07/12. Vigora desde a publicação. Cria um procedimento único para pedir, analisar, conceder e cancelar habilitações em regimes como Reidi, Reporto, Recap e Padis, e para benefícios que vierem a ser criados. Os pontos abaixo seguem a ordem dos temas do ato; a numeração exata dos artigos deve ser conferida no texto do DOU. Fontes especializadas divergem sobre quantos artigos da IN RFB nº 2.121/2022 foram revogados.",
+     "pontos": [
+      "Abrangência: padroniza habilitação, coabilitação, concessão, reconhecimento e opção em regimes especiais, benefícios fiscais e créditos financeiros administrados pela Receita, inclusive os que forem criados por leis futuras (fundamento: art. 43, § 2º, da Lei nº 14.973/2024).",
+      "Pedido: feito em formulário digital próprio de cada regime no site da Receita; sem formulário, excepcionalmente por processo digital. A análise pode ser manual ou automatizada, por critérios de risco.",
+      "Requisitos gerais: cadastro regular, adesão ao Domicílio Tributário Eletrônico (DTE), certidão negativa ou positiva com efeito de negativa, ausência de pendência no Cadin, regularidade no FGTS e ausência de sanções registradas no CNCIAI, no CNEP e em cadastros ambientais. A comprovação vale por 30 dias.",
+      "Prazo: decisão preferencialmente em até 60 dias do protocolo; o prazo é interrompido se o pedido estiver incompleto e suspenso enquanto se aguarda manifestação de ministério, órgão setorial ou ente federativo. Participantes de programas de conformidade da Receita têm prioridade.",
+      "Coabilitação: só quando a lei do regime permitir, vinculada a uma habilitação válida. Recurso segue a Lei nº 9.784/1999, com última instância no titular da unidade; os atos declaratórios saem no site da Receita.",
+      "Cancelamento: a pedido ou de ofício (requisito descumprido, declaração falsa, omissão relevante, irregularidade não sanada). Cancelada a habilitação, caem as coabilitações; o benefício usado indevidamente é devolvido com acréscimos legais. Revoga dispositivos da IN RFB nº 2.121/2022 e da IN RFB nº 1.370/2013 (Reporto)."
+     ],
+     "literal": "",
+     "impacto": "Empresas que usam ou pretendem usar regimes especiais passam a depender de regularidade contínua (DTE, certidões, FGTS, Cadin), com prova válida por 30 dias. O benefício usado após cancelamento vira débito com multa e juros. Vale desde 04/12/2026.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "07/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-define-regras-para-pedidos-de-habilitacao-108020"
+      },
+      {
+       "nome": "Receita Federal",
+       "data": "07/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais"
+      },
+      {
+       "nome": "Fenacon",
+       "data": "07/12/2026",
+       "url": "https://fenacon.org.br/noticias/instrucao-normativa-reune-regras-para-pedidos-de-beneficios-fiscais-e-regimes-especiais/"
+      }
+     ]
+    },
+    {
+     "titulo": "CONFAZ ratifica quatro convênios de ICMS (Ato Declaratório nº 31/2026)",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Ato Declaratório CONFAZ nº 31, de 04/12/2026, publicado no DOU de 07/12/2026 (Seção 1, p. 104), ratifica os convênios da 436ª Reunião Extraordinária, de 17/11/2026. Os convênios tratam de isenção de medicamentos e de crédito presumido para o transporte intermunicipal de passageiros.",
+     "pontos": [
+      "Convênio ICMS 135/26: altera o Convênio ICMS 87/2002, isenção de fármacos e medicamentos destinados a órgãos da administração pública.",
+      "Convênio ICMS 136/26: altera o Convênio ICMS 140/2001, isenção de medicamentos.",
+      "Convênio ICMS 137/26: autoriza crédito presumido de ICMS ao transporte rodoviário intermunicipal de passageiros no valor das gratuidades a pessoas com deficiência e do desconto de 50% a pessoas com 60 anos ou mais.",
+      "Convênio ICMS 138/26: altera o Convênio ICMS 4/2026, isenção e suspensão de ICMS para a Copa do Mundo Feminina FIFA 2027."
+     ],
+     "literal": "",
+     "impacto": "Efeito setorial: fornecedores de medicamentos a órgãos públicos e empresas de ônibus intermunicipais. No Ceará, o benefício autorizativo depende de adoção pela legislação estadual.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (DOU)",
+       "data": "07/12/2026",
+       "url": "https://atlaspublico.com.br/regulacao/dou/ato-declaratorio-n-31-de-4-de-dezembro-de-2026-973960"
+      }
+     ]
+    },
+    {
+     "titulo": "Ato Técnico Conjunto nº 14 formaliza no DOU as novas versões das NTs da NF-e, da NFC-e e do BP-e",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 14, de 03/12/2026, publicado no DOU de 04/12/2026 (edição extra), aprova a documentação técnica que dá base oficial aos ajustes da NF-e comunicados em 04/12, incluindo a NT 2025.002 v1.60.",
+     "pontos": [
+      "Art. 1º, I: aprova, para NF-e e NFC-e, a NT 2025.002 v1.60 (ajustes da reforma), a NT 2026.011 v1.00 (eventos) e a NT 2026.010 v1.10 (DANFE da reforma).",
+      "Art. 1º, II: aprova o Manual do DANFE NFC-e e QR Code, versões 2.00 e 3.00, revisão 6.1.",
+      "Art. 1º, III: aprova, para o BP-e, a NT 2026.006 v1.00 (confirmação de embarque).",
+      "Art. 1º, parágrafo único: a documentação fica nos portais do CGIBS, da SVRS, do CT-e e da NF-e.",
+      "Art. 2º: vigência e efeitos na data da publicação no DOU e no sítio do CGIBS."
+     ],
+     "literal": "Art. 1º do Ato Técnico Conjunto nº 14/2026: \"Fica aprovada a documentação técnica a seguir indicada, cujas especificações se aplicam à Contribuição Social sobre Bens e Serviços - CBS e ao Imposto sobre Bens e Serviços - IBS, relativa:\"",
+     "impacto": "Emissores e software houses devem atualizar os validadores para as versões aprovadas; o ato vigora desde a publicação.",
+     "fontes": [
+      {
+       "nome": "CGIBS",
+       "data": "05/12/2026",
+       "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: outras publicações do período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Em 07/12, a Receita atualizou o Perguntas e Respostas do Adicional da CSLL e informou que o contribuinte pode pedir a retirada de pauta de processo incluído em sessão de julgamento marcada entre 20/12 e 20/01. A notícia de 08/12 sobre mercadorias apreendidas e o comunicado do concurso não têm efeito tributário e ficam de fora. Sem nova solução de consulta Cosit de destaque no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Quem tem processo em julgamento nas DRJ no fim do ano pode avaliar o pedido de retirada de pauta; empresas sujeitas ao Adicional da CSLL devem conferir a versão atualizada do P&R.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "07/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/contribuinte-podera-solicitar-retirada-de-pauta-de-processo-incluido-em-sessao-de-julgamento-para-o-periodo-entre-20-de-dezembro-e-20-de-janeiro"
+      },
+      {
+       "nome": "Receita Federal",
+       "data": "07/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-csll"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "CBS 2027: CAE vota hoje (08/12, 10h) a alíquota de referência de 11,3%",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "Primeiro item da pauta da CAE, relatado por Eduardo Braga (MDB-AM). O TCU calculou 11,3468%, arredondado para 11,3% (art. 349, § 14, da LC nº 214/2025). O relator prevê votação até 09/12 e fala em revisão trimestral em 2027. Sem resolução do Senado até 15/12, vale provisoriamente o percentual do TCU. Há divergência na imprensa sobre possível prorrogação do prazo, sem confirmação oficial.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Define a alíquota que os sistemas de emissão vão destacar a partir de 01/01/2027; preços e contratos com cláusula tributária dependem do resultado.",
+     "fontes": [
+      {
+       "nome": "Agência Senado",
+       "data": "04/12/2026",
+       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+      },
+      {
+       "nome": "CBIC",
+       "data": "07/12/2026",
+       "url": "https://cbic.org.br/reforma-tributaria-definicao-da-aliquota-da-cbs-entra-na-pauta-do-senado/"
+      }
+     ]
+    },
+    {
+     "titulo": "Imposto Seletivo: parecer da MP nº 1.399/2026 previsto para hoje na comissão mista",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "A comissão mista, instalada em 02/12, tem 179 emendas. O relator, deputado Reginaldo Lopes (PT-MG), sinaliza manter o texto original: alíquota zero de IS na extração de petróleo, gás e minério em 2027 e projeto de lei para 2028 até 31/05/2027. A MP tranca a pauta em 19/12 e precisa ser votada até 12/02/2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Fabricantes e importadores de bens sujeitos ao IS dependem da votação para saber se a cobrança começa em fevereiro de 2027.",
+     "fontes": [
+      {
+       "nome": "eixos",
+       "data": "07/12/2026",
+       "url": "https://eixos.com.br/politica/congresso/relator-nao-deve-mudar-mp-que-zera-imposto-seletivo-do-petroleo-em-2027/"
+      },
+      {
+       "nome": "Congresso Nacional",
+       "data": "07/12/2026",
+       "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176208"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "A ADI 8053, que questiona a CBS de 2027, segue sem decisão; corre o prazo de informações aberto em 02/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem efeito novo.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (STF)",
+       "data": "07/12/2026",
+       "url": "https://atlaspublico.com.br/stf/noticias/toffoli-pede-informacoes-em-cinco-dias-sobre-acao-que-quer-107391"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "CFC: pontuação do PEPC precisa ser cumprida até 31/12/2026",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem NBC nova no período. O CFC lembra que dezembro é o último mês para cumprir os 40 pontos do Programa de Educação Profissional Continuada e lançou a RBC nº 281, com reforma tributária e estudos sobre IA.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Contadores obrigados ao PEPC (auditores, peritos e demais grupos previstos) devem fechar a pontuação até 31/12.",
+     "fontes": [
+      {
+       "nome": "CFC",
+       "data": "04/12/2026",
+       "url": "https://cfc.org.br/noticias/dezembro-e-o-ultimo-mes-para-o-cumprimento-da-pontuacao-do-pepc/"
+      },
+      {
+       "nome": "CFC",
+       "data": "07/12/2026",
+       "url": "https://cfc.org.br/noticias/reforma-tributaria-e-protagonismo-dos-profissionais-da-contabilidade-sao-destaques-da-rbc-no-281/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Locação de imóveis: documento fiscal obrigatório a partir de 2027 e regra para pessoa física locadora",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Reportagem de 08/12 informa que, a partir de 01/01/2027, a locação passa a exigir documento fiscal e que a pessoa física locadora entra no regime regular de IBS e CBS se, em 2026, tiver mais de quatro imóveis distintos locados e receita acima de R$ 240 mil corrigidos pelo IPCA (cerca de R$ 260,5 mil). O novo modelo da NFS-e já traz campos para locação e condomínios. Os números devem ser conferidos na LC nº 214/2025 antes de orientar clientes.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Administradoras de imóveis e locadores pessoa física com várias unidades precisam medir a receita de 2026 para saber se entram no regime regular em 2027.",
+     "fontes": [
+      {
+       "nome": "Transmissão Política",
+       "data": "08/12/2026",
+       "url": "https://transmissaopolitica.com.br/cidades/2026/12/08/nota-fiscal-aluguel-condominio-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "NFS-e: NT 009 muda a formação da chave e amplia ajustes por unidade imobiliária",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Segundo o portal Reforma Tributária, a NT SE/CGNFSe 009 v1.02, de 02/12, inclui a série da DPS e um código aleatório na chave da NFS-e, cria o grupo do emitente representante, restringe um tipo de operação à administração e intermediação imobiliária e eleva de 10 para 1.000 o limite de ajustes por unidade imobiliária.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sistemas próprios de emissão de NFS-e precisam rever a geração da chave para evitar rejeição por duplicidade.",
+     "fontes": [
+      {
+       "nome": "Reforma Tributária (portal)",
+       "data": "03/12/2026",
+       "url": "https://www.reformatributaria.com/documentos-fiscais/reforma-tributaria-fisco-atualiza-nota-tecnica-da-nfse-e-muda-formacao-da-chave-unica-para-evitar-duplicidades/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: NFS-e nacional ganha novo modelo com IBS, CBS e Simples; calculadora da Receita faz o cálculo",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Desde 07/12/2026, a NFS-e nacional opera em novo modelo com campos de IBS e CBS, Simples Nacional, locação de bens móveis e imóveis e condomínios. A parte do Simples entra em operação plena em janeiro de 2027. No emissor nacional, IBS e CBS são calculados pela Calculadora de Tributos da Receita, que passa a considerar a faixa do Simples. Até o fim de 2026, a nota sem IBS e CBS não é rejeitada, mas a ausência já é tratada como inconformidade sujeita a sanção. A plataforma recebeu mais de 2,8 bilhões de notas em 2026 até 27/11, em 5.546 municípios.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Prestadores de serviço e software houses com sistema próprio precisam adaptar o leiaute já; escritórios podem emitir e cancelar notas por procuração eletrônica desde 01/11/2026.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "07/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+      }
+     ]
+    },
+    {
+     "titulo": "IA nas empresas: quase metade dos trabalhadores usa IA fora das regras internas (shadow AI)",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Reportagem da Exame reúne o estudo da Universidade de Melbourne com a KPMG (48 mil pessoas em 47 países): quase metade usa IA contra as políticas da empresa, 66% confiaram em respostas sem conferir e 56% erraram no trabalho por isso. No Brasil, relatório da Thomson Reuters aponta 38% de uso sem autorização. A LGPD alcança dados pessoais inseridos em ferramentas de IA.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Escritórios contábeis tratam dados fiscais e pessoais de clientes: sem política de uso e ferramenta aprovada, o risco de vazamento fica com o escritório.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "07/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/shadow-ai-o-risco-de-usar-ia-no-trabalho-sem-regras-e-como-estruturar-o-uso-na-sua-equipe/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e trabalho: 87% dos executivos esperam redesenhar equipes com agentes até 2027 (IBM)",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Pesquisa do IBM Institute for Business Value com 750 executivos de operações em seis países: 87% esperam reorganizar o trabalho com agentes de IA até 2027. Análise financeira, RH e atendimento aparecem entre as primeiras áreas. Trata-se de expectativa, não de mudança já feita.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Conferências e análises financeiras tendem a ser delegadas a agentes; o papel do profissional passa a incluir supervisão e validação dos resultados.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "07/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/87-dos-executivos-esperam-redefinir-equipes-com-ia-em-2027-o-que-isso-muda-para-o-seu-cargo/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA nos negócios: Suridata capta R$ 3 milhões para levar agentes de IA à auditoria de planos de saúde",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A healthtech, fundada em 2018 por Daniel Barra e Vagner Assis, padroniza dados de operadoras de planos de saúde e gera relatórios de custo para empresas e corretoras negociarem reajustes. O aporte seed de R$ 3 milhões (Triaxis Capital e Crescera Capital) vai para agentes de IA de auditoria e análise de preços. Atende 150 corretoras e mais de 1.000 empresas; os números de redução de custo são da própria empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Padronizar dados que chegam em formatos diferentes e transformá-los em relatório de negociação é um serviço replicável por contadores com dados de folha, benefícios e despesas.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "07/12/2026",
+       "url": "https://exame.com/negocios/startup-que-usa-dados-para-reduzir-despesas-de-planos-de-saude-capta-r-3-milhoes/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: vagas que exigem IA no Brasil quase triplicam; machine learning aparece em 48% das vagas de finanças com IA",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Pelo AI Jobs Barometer 2026 da PwC, as vagas que exigem IA no Brasil passaram de 63 mil (2024) para 182 mil (2025). Dados da Lightcast citados pela Exame mostram machine learning em 48% das vagas de finanças que pedem IA. Análise de dados e automação com agentes estão entre as cinco habilidades mais citadas.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para profissionais fiscais, dados e automação deixam de ser diferencial e passam a requisito de vaga.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "07/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/vagas-de-negocios-pedem-ia-veja-as-5-habilidades-que-aparecem-com-mais-forca-nos-anuncios/"
+      }
+     ]
+    },
+    {
+     "titulo": "Ferramentas: Microsoft, Nvidia, OpenAI e Notion anunciam compromisso para agentes de IA compartilharem skills e plugins",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "O compromisso, anunciado em 07/12, cita padrões como MCP, AGENTS.md, Agent Skills e Agent Plugins. Ainda não há especificação técnica nem cronograma, e Anthropic e Google não assinaram. A nota do iMasters informa que foi produzida com apoio de IA e revisão humana.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Ao escolher ferramentas de automação fiscal, padrões abertos reduzem a dependência de um único fornecedor.",
+     "fontes": [
+      {
+       "nome": "iMasters",
+       "data": "08/12/2026",
+       "url": "https://imasters.com.br/noticia/nvidia-microsoft-e-openai-se-unem-para-padronizar-interoperabilidade-entre-agent"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "08/12/2026",
+   "obrigacao": "Votação da alíquota de referência da CBS na CAE; parecer previsto da MP nº 1.399/2026 (Imposto Seletivo)",
+   "afetados": "Empresas em geral; fabricantes e importadores de bens sujeitos ao IS",
+   "fonte": "Agência Senado; eixos",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+  },
+  {
+   "data": "09/12/2026",
+   "obrigacao": "Fim da consulta pública sobre ZFM e alíquotas do IPI de 2027 e da consulta sobre tributação mínima de altas rendas",
+   "afetados": "Indústrias; pessoas físicas de alta renda",
+   "fonte": "Receita Federal; Brasil Participativo",
+   "url": "https://brasilparticipativo.presidencia.gov.br/processes/rfb-2026-11-consulta-publica-altas-rendas"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "DeRE de novembro/2026; opção das cooperativas pelo regime específico de IBS e CBS; prazo do Senado para fixar a alíquota da CBS",
+   "afetados": "Instituições financeiras, operadoras de saúde, cooperativas, empresas em geral",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+  },
+  {
+   "data": "19/12/2026",
+   "obrigacao": "MP nº 1.399/2026 passa a trancar a pauta",
+   "afetados": "Fabricantes e importadores de bens sujeitos ao IS",
+   "fonte": "Congresso Nacional",
+   "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176208"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Simples: revisão da receita pré-preenchida no PGDAS-D e cancelamento da opção pelo regime regular de IBS e CBS",
+   "afetados": "Optantes e ingressantes do Simples em 2027",
+   "fonte": "Receita Federal; Resolução CGSN nº 194/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao"
+  },
+  {
+   "data": "20/12/2026 a 20/01/2027",
+   "obrigacao": "Período em que se pode pedir retirada de pauta de processo em sessão de julgamento",
+   "afetados": "Contribuintes com processo nas DRJ",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/contribuinte-podera-solicitar-retirada-de-pauta-de-processo-incluido-em-sessao-de-julgamento-para-o-periodo-entre-20-de-dezembro-e-20-de-janeiro"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE (ICMS, IPVA, ITCD)",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "LegisWeb (Lei nº 19.915/2026)",
+   "url": "https://legisweb.com.br/noticia/?id=35003"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Fim do prazo para cumprir a pontuação do PEPC",
+   "afetados": "Contadores obrigados ao PEPC",
+   "fonte": "CFC",
+   "url": "https://cfc.org.br/noticias/dezembro-e-o-ultimo-mes-para-o-cumprimento-da-pontuacao-do-pepc/"
+  },
+  {
+   "data": "01/01/2027",
+   "obrigacao": "Início da CBS e do IBS; Simples em operação plena na NFS-e nacional",
+   "afetados": "Empresas em geral; prestadores de serviço",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+  }
+ ],
+ "acoes": [
+  "Mapear os clientes com regimes especiais federais e montar o controle mensal de DTE, certidões, FGTS e Cadin exigido pela IN RFB nº 2.352/2026.",
+  "Testar em homologação a emissão da NFS-e no novo modelo, com IBS e CBS preenchidos, e confirmar com o fornecedor do sistema a nova chave da NT 009.",
+  "Levantar a receita de locação de 2026 dos clientes pessoa física com vários imóveis, para avaliar o enquadramento no regime regular em 2027.",
+  "Acompanhar o resultado da votação da CAE e atualizar a alíquota da CBS nos cadastros e nas simulações de preço de 2027.",
+  "Escrever a política de uso de IA do escritório (ferramentas aprovadas, dados proibidos, revisão humana) e rodar a consulta SQL de certidões para criar o primeiro painel de regularidade no Power BI."
+ ],
+ "glossario": [
+  {
+   "termo": "Habilitação",
+   "def": "Ato da Receita que autoriza a empresa a usar um regime especial ou benefício fiscal."
+  },
+  {
+   "termo": "Coabilitação",
+   "def": "Habilitação de quem participa do projeto de uma empresa já habilitada, quando a lei permite."
+  },
+  {
+   "termo": "DTE",
+   "def": "Domicílio Tributário Eletrônico: caixa postal oficial da Receita para intimações e avisos."
+  },
+  {
+   "termo": "Cadin",
+   "def": "Cadastro de créditos não quitados com órgãos e entidades federais."
+  },
+  {
+   "termo": "CNEP",
+   "def": "Cadastro Nacional de Empresas Punidas, com sanções da Lei Anticorrupção."
+  },
+  {
+   "termo": "Ato declaratório",
+   "def": "Publicação da Receita que formaliza a habilitação ou o cancelamento."
+  },
+  {
+   "termo": "Calculadora de Tributos",
+   "def": "Serviço da Receita que calcula IBS e CBS para documentos fiscais eletrônicos."
+  },
+  {
+   "termo": "Shadow AI",
+   "def": "Uso de ferramentas de IA no trabalho sem autorização ou fora da política da empresa."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/todas-as-noticias",
+   "titulo": "Todas as notícias"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026",
+   "titulo": "Notícias de 2026"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "http://normas.receita.fazenda.gov.br/",
+   "titulo": "Normas da Receita Federal (Sijut)"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao",
+   "titulo": "Legislação"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/reforma-tributaria",
+   "titulo": "Reforma Tributária"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
+   "titulo": "Reforma Tributária do Consumo"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais",
+   "titulo": "IN RFB nº 2.352: padronização da habilitação"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+   "titulo": "NFS-e nacional: novo modelo"
+  },
+  {
+   "nome": "Imprensa Nacional",
+   "data": "08/12/2026",
+   "url": "https://www.in.gov.br/",
+   "titulo": "Diário Oficial da União"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "08/12/2026",
+   "url": "https://taxpratico.com.br/",
+   "titulo": "Atos do dia"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "08/12/2026",
+   "url": "https://www.cgibs.gov.br/atos-conjuntos",
+   "titulo": "Atos conjuntos"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "08/12/2026",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf",
+   "titulo": "Ato Técnico Conjunto nº 14"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "08/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-define-regras-para-pedidos-de-habilitacao-108020",
+   "titulo": "IN RFB nº 2.352/2026"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "08/12/2026",
+   "url": "https://atlaspublico.com.br/regulacao/dou/ato-declaratorio-n-31-de-4-de-dezembro-de-2026-973960",
+   "titulo": "Ato Declaratório CONFAZ nº 31/2026"
+  },
+  {
+   "nome": "Fenacon",
+   "data": "08/12/2026",
+   "url": "https://fenacon.org.br/noticias/instrucao-normativa-reune-regras-para-pedidos-de-beneficios-fiscais-e-regimes-especiais/",
+   "titulo": "IN reúne regras de benefícios fiscais"
+  },
+  {
+   "nome": "Planalto",
+   "data": "08/12/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/_decretos2026.htm",
+   "titulo": "Decretos de 2026"
+  },
+  {
+   "nome": "Agência Senado",
+   "data": "08/12/2026",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+   "titulo": "Alíquota da CBS na pauta da CAE"
+  },
+  {
+   "nome": "CBIC",
+   "data": "08/12/2026",
+   "url": "https://cbic.org.br/reforma-tributaria-definicao-da-aliquota-da-cbs-entra-na-pauta-do-senado/",
+   "titulo": "CBS na pauta do Senado"
+  },
+  {
+   "nome": "eixos",
+   "data": "08/12/2026",
+   "url": "https://eixos.com.br/politica/congresso/relator-nao-deve-mudar-mp-que-zera-imposto-seletivo-do-petroleo-em-2027/",
+   "titulo": "Relator da MP do Imposto Seletivo"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "08/12/2026",
+   "url": "https://atlaspublico.com.br/stf/noticias/toffoli-pede-informacoes-em-cinco-dias-sobre-acao-que-quer-107391",
+   "titulo": "ADI 8053"
+  },
+  {
+   "nome": "CFC",
+   "data": "08/12/2026",
+   "url": "https://cfc.org.br/noticias/dezembro-e-o-ultimo-mes-para-o-cumprimento-da-pontuacao-do-pepc/",
+   "titulo": "PEPC: prazo final"
+  },
+  {
+   "nome": "O Povo",
+   "data": "08/12/2026",
+   "url": "https://mais.opovo.com.br/jornal/economia/2026/12/04/ceara-descarta-aumento-de-impostos-em-2027-afirma-fabrizio.html",
+   "titulo": "Ceará descarta aumento de impostos em 2027"
+  },
+  {
+   "nome": "O Povo",
+   "data": "08/12/2026",
+   "url": "https://mais.opovo.com.br/jornal/dom/2026/12/06/elmano-confirma-nova-edicao-do-decreto-papai-noel-em-breve.html",
+   "titulo": "Decreto Papai Noel"
+  },
+  {
+   "nome": "Diário do Nordeste",
+   "data": "08/12/2026",
+   "url": "https://diariodonordeste.verdesmares.com.br/negocios/arrecadacao-do-ceara-chega-a-r-22-bilhoes-em-2026-e-e-a-maior-em-cinco-anos-1.3809931",
+   "titulo": "Arrecadação do Ceará em 2026"
+  },
+  {
+   "nome": "Transmissão Política",
+   "data": "08/12/2026",
+   "url": "https://transmissaopolitica.com.br/cidades/2026/12/08/nota-fiscal-aluguel-condominio-2027/",
+   "titulo": "Nota fiscal em aluguel e condomínio"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/shadow-ai-o-risco-de-usar-ia-no-trabalho-sem-regras-e-como-estruturar-o-uso-na-sua-equipe/",
+   "titulo": "Shadow AI"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/87-dos-executivos-esperam-redefinir-equipes-com-ia-em-2027-o-que-isso-muda-para-o-seu-cargo/",
+   "titulo": "IBM: equipes redesenhadas com IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/negocios/startup-que-usa-dados-para-reduzir-despesas-de-planos-de-saude-capta-r-3-milhoes/",
+   "titulo": "Suridata capta R$ 3 milhões"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/negocios/renner-investe-r-352-milhoes-em-tecnologia-e-usa-ia-para-montar-looks-a-partir-de-fotos/",
+   "titulo": "Renner e IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/vagas-de-negocios-pedem-ia-veja-as-5-habilidades-que-aparecem-com-mais-forca-nos-anuncios/",
+   "titulo": "Vagas de negócios pedem IA"
+  },
+  {
+   "nome": "iMasters",
+   "data": "08/12/2026",
+   "url": "https://imasters.com.br/noticia/nvidia-microsoft-e-openai-se-unem-para-padronizar-interoperabilidade-entre-agent",
+   "titulo": "Padronização de agentes de IA"
+  }
+ ]
+}

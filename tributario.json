@@ -1,6 +1,97 @@
 {
  "temas": [
   {
+   "id": "habilitacao-beneficios",
+   "titulo": "Rito único para regimes especiais e benefícios fiscais federais (IN RFB nº 2.352/2026)",
+   "sub": "Habilitação, coabilitação e cancelamento de regimes como Reidi, Reporto e Recap passam a seguir requisitos gerais, prazo preferencial de 60 dias e devolução do benefício usado após cancelamento.",
+   "atualizado": "2026-12-08",
+   "norma": "Instrução Normativa RFB nº 2.352, de 23/11/2026, publicada no DOU de 04/12/2026 (edição extra)",
+   "ementa": "Estabelece diretrizes para os pedidos de habilitação, coabilitação, concessão, reconhecimento e opção relativos a regimes especiais de tributação, benefícios fiscais e créditos financeiros administrados pela Receita Federal.",
+   "literal": "",
+   "literalRef": "Texto oficial no DOU de 04/12/2026 (edição extra); trecho literal pendente de conferência na fonte oficial.",
+   "oQueDiz": "A Receita passa a ter um rito único para todos os pedidos de regime especial e benefício fiscal: formulário digital, requisitos gerais iguais para todos (DTE, certidões, FGTS, Cadin e ausência de sanções), análise por risco, decisão preferencial em 60 dias e cancelamento com devolução do benefício usado indevidamente.",
+   "pontos": [
+    "Abrangência: padroniza habilitação, coabilitação, concessão, reconhecimento e opção em regimes especiais, benefícios fiscais e créditos financeiros administrados pela Receita, inclusive os que forem criados por leis futuras (fundamento: art. 43, § 2º, da Lei nº 14.973/2024).",
+    "Pedido: feito em formulário digital próprio de cada regime no site da Receita; sem formulário, excepcionalmente por processo digital. A análise pode ser manual ou automatizada, por critérios de risco.",
+    "Requisitos gerais: cadastro regular, adesão ao Domicílio Tributário Eletrônico (DTE), certidão negativa ou positiva com efeito de negativa, ausência de pendência no Cadin, regularidade no FGTS e ausência de sanções registradas no CNCIAI, no CNEP e em cadastros ambientais. A comprovação vale por 30 dias.",
+    "Prazo: decisão preferencialmente em até 60 dias do protocolo; o prazo é interrompido se o pedido estiver incompleto e suspenso enquanto se aguarda manifestação de ministério, órgão setorial ou ente federativo. Participantes de programas de conformidade da Receita têm prioridade.",
+    "Coabilitação: só quando a lei do regime permitir, vinculada a uma habilitação válida. Recurso segue a Lei nº 9.784/1999, com última instância no titular da unidade; os atos declaratórios saem no site da Receita.",
+    "Cancelamento: a pedido ou de ofício (requisito descumprido, declaração falsa, omissão relevante, irregularidade não sanada). Cancelada a habilitação, caem as coabilitações; o benefício usado indevidamente é devolvido com acréscimos legais. Revoga dispositivos da IN RFB nº 2.121/2022 e da IN RFB nº 1.370/2013 (Reporto)."
+   ],
+   "porQue": "O art. 43, § 2º, da Lei nº 14.973/2024 autorizou a Receita a uniformizar esses procedimentos, que estavam espalhados em instruções de cada regime. Interpretação: com a reforma tributária, regimes como Reidi, Reporto e ZPE continuam previstos na LC nº 214/2025 para IBS e CBS, e o rito único tende a servir de base também para eles, já que o ato alcança benefícios criados por leis futuras.",
+   "datas": [
+    {
+     "data": "23/11/2026",
+     "quem": "Assinatura da IN"
+    },
+    {
+     "data": "04/12/2026",
+     "quem": "Publicação no DOU (edição extra) e início da vigência"
+    },
+    {
+     "data": "07/12/2026",
+     "quem": "Divulgação pela Receita Federal"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: indústria do Pecém que pede regime especial para compra de máquina (números ilustrativos)",
+    "passos": [
+     "A Metalúrgica Jangada (fictícia), instalada no Complexo do Pecém, planeja comprar um equipamento de R$ 2.000.000 com suspensão de tributos federais por regime especial.",
+     "Antes do pedido, confere a adesão ao DTE, a certidão de regularidade federal, o FGTS e o Cadin. As comprovações valem por 30 dias; uma certidão vencida no meio da análise pode travar o processo.",
+     "Protocola o pedido no formulário digital do regime. A decisão sai preferencialmente em até 60 dias; se faltar documento, o prazo é interrompido e recomeça quando o pedido for completado.",
+     "A compra com suspensão só deve ser feita depois do ato declaratório publicado no site da Receita. Se a suspensão representasse 9,25% do valor (ilustrativo), o benefício seria de R$ 185.000.",
+     "Se a habilitação for cancelada, por exemplo por pendência no FGTS não sanada, o uso do benefício a partir do cancelamento é indevido e os R$ 185.000 (ilustrativos) voltam como débito com acréscimos legais."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Pontos em aberto",
+     "itens": [
+      "A numeração dos artigos e a lista exata de dispositivos revogados da IN RFB nº 2.121/2022 precisam ser conferidas no DOU; fontes especializadas divergem.",
+      "O tratamento dos pedidos protocolados antes de 04/12/2026 depende das regras de transição do texto oficial."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Listar os clientes com regimes especiais ou benefícios administrados pela Receita e a data de cada habilitação.",
+    "Montar controle mensal de DTE, certidões federais, FGTS e Cadin, já que a comprovação vale por 30 dias.",
+    "Programar compras com benefício só depois da publicação do ato declaratório de habilitação.",
+    "Conferir no texto do DOU os dispositivos revogados da IN RFB nº 2.121/2022 e da IN RFB nº 1.370/2013 que afetam processos em andamento."
+   ],
+   "cuidado": "Fontes especializadas apontam que regras revogadas previam habilitação provisória quando a Receita não respondia no prazo; o novo texto fala em decisão preferencial em 60 dias, sem efeito automático do silêncio. Os pontos desta edição seguem a ordem temática do ato; antes de citar artigo em defesa ou parecer, conferir a numeração no DOU de 04/12/2026 (edição extra).",
+   "fonte": "Atlas Público (síntese do DOU); Receita Federal (divulgação); Fenacon",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-define-regras-para-pedidos-de-habilitacao-108020",
+   "cadeia": {
+    "titulo": "Da IN RFB nº 2.352 ao caixa de quem usa benefício fiscal",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "A IN cria um rito único e requisitos gerais para habilitar e cancelar regimes especiais."
+     },
+     {
+      "etapa": "Processo",
+      "texto": "O pedido passa a ser digital, analisado por risco, com decisão preferencial em 60 dias."
+     },
+     {
+      "etapa": "Cadastro/dado",
+      "texto": "DTE, certidões, FGTS e Cadin precisam estar regulares, com prova válida por 30 dias."
+     },
+     {
+      "etapa": "Preço ou crédito",
+      "texto": "A suspensão de tributos reduz o custo do equipamento só depois do ato declaratório."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "Cancelamento transforma o benefício usado em débito com multa e juros."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Investimentos com benefício entram no cronograma só com regularidade monitorada todo mês."
+     }
+    ]
+   }
+  },
+  {
    "id": "regulamento-cbs-ibs",
    "titulo": "Revisão dos regulamentos da CBS e do IBS (dezembro de 2026)",
    "sub": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 mudam pagamento antecipado, correção de notas, estoque de abertura e regimes específicos a um mês da cobrança efetiva.",
