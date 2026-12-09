@@ -1,0 +1,831 @@
+{
+ "date": "2026-12-09",
+ "titulo": "Transação com novo piso, crédito de CBS na devolução e alíquota da CBS adiada",
+ "periodo": "De terça-feira, 08/12/2026, dia inteiro, até a manhã de quarta-feira, 09/12/2026 (8h30). Sem fim de semana nem feriado nacional no intervalo; 08/12 foi Dia da Justiça, com expediente suspenso nos tribunais.",
+ "tags": [
+  "Transação tributária",
+  "CBS 2027",
+  "NF-e",
+  "Simples Nacional",
+  "Ceará",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "Quem negocia débito em contencioso administrativo precisa reler o plano: pela Portaria RFB nº 767/2026, débitos de R$ 1 milhão a menos de R$ 10 milhões vão para a transação simplificada, e o uso de prejuízo fiscal e base negativa só é aceito em hipótese excepcional, com revisão da Receita por cinco anos. Se a Receita glosar o crédito, o saldo vira pagamento à vista em 30 dias. Os editais de adesão vigentes vão até 30/12.",
+ "destaques": [
+  "Transação tributária: Portaria RFB nº 767/2026 leva a via simplificada a débitos de até R$ 10 milhões e restringe o uso de prejuízo fiscal.",
+  "CBS 2027: CAE adia para hoje, 12h, o relatório da alíquota; relator fala em cerca de 10%, contra 11,3% do TCU.",
+  "Tax Tech: NT 2026.011 cria 14 eventos da NF-e, inclusive o crédito de CBS na devolução de venda anterior a 2027.",
+  "Simples 2027: 376 mil opções deferidas de 657 mil pedidos; cancelamento da opção pelo regime regular vai até 20/12.",
+  "IA: só 15% das pequenas empresas usam IA com frequência, enquanto cresce a procura por quem automatiza processos."
+ ],
+ "conexao": {
+  "texto": "A Portaria RFB nº 767 e a NT 2026.011 tratam do mesmo ativo: o crédito tributário que a empresa diz ter. Na transação, prejuízo fiscal só vira pagamento se resistir a cinco anos de conferência; na NF-e, o crédito de CBS da devolução precisa de um evento próprio, ligado ao item e à nota de origem. Nos dois casos, crédito sem rastro documental é risco de caixa, e é exatamente esse rastreamento que a automação com IA, citada nas vagas e no caso Taxcel, se propõe a fazer.",
+  "liga": [
+   "Portaria RFB nº 767/2026 (transação tributária)",
+   "NT 2026.011 (eventos da NF-e para IBS e CBS)",
+   "Automação fiscal com IA (Taxcel e vagas de automação)"
+  ]
+ },
+ "ceara": {
+  "novidade": "A Assembleia Legislativa aprovou em 08/12, por aclamação, o projeto do Governo do Estado que define como o Ceará vai repartir com os municípios a cota do IBS (25% do que couber ao Estado) e do Imposto Seletivo: 80% pela população (IBGE), 5% por indicadores de aprendizagem, 5% pelo Índice de Qualidade do Meio Ambiente e 5% em partes iguais. Os municípios terão acesso aos dados e 30 dias para contestar os coeficientes. O texto segue para sanção, e os efeitos começam em 2029, conforme o cronograma da reforma; os critérios de educação e meio ambiente serão regulamentados por decreto. O Decreto Papai Noel, anunciado pelo governador em 05/12 para parcelar o ICMS das vendas a prazo de dezembro, segue sem publicação. Sem norma nova da Sefaz-CE nem da Prefeitura de Fortaleza no período.",
+  "olho": "Para as empresas cearenses, o efeito imediato vem de Brasília: com o fim da desoneração da gasolina e do etanol hoje, postos e frotas de Fortaleza podem ter custo maior a partir de 10/12, e o comércio ainda aguarda as condições do Decreto Papai Noel. Refis-CE segue com adesão até 30/12/2026."
+ },
+ "normaExplicada": {
+  "norma": "Portaria RFB nº 767, de 03/12/2026, publicada no DOU de 04/12/2026 (edição extra)",
+  "ementa": "Altera a Portaria RFB nº 555, de 1º de julho de 2025, que regulamenta a transação de créditos tributários em contencioso administrativo fiscal.",
+  "pontos": [
+   "Art. 7º da Portaria RFB nº 555/2025 (modalidades): passa a admitir precatórios e direitos creditórios reconhecidos por decisão judicial transitada em julgado para amortizar principal, multa e juros; créditos de prejuízo fiscal e base negativa da CSLL só em hipóteses excepcionais, a pedido do contribuinte e a critério exclusivo da Receita, para liquidar até 70% do saldo remanescente, usando primeiro os créditos próprios.",
+   "Faixas de valor: transação individual só para débitos a partir de R$ 10 milhões (antes, R$ 5 milhões); de R$ 1 milhão a menos de R$ 10 milhões, transação individual simplificada pelo e-CAC ou Portal de Serviços; abaixo de R$ 1 milhão, apenas adesão a edital. Cai a exigência de relação de bens em garantia.",
+   "Prejuízo fiscal em reorganizações: vedado o uso após mudança de controle e de ramo de atividade; sucessoras por incorporação, fusão ou cisão não usam prejuízos da sucedida; empresa fora do lucro real só usa créditos cedidos por cedente do lucro real.",
+   "Verificação: a Receita tem cinco anos, contados da adesão, para analisar os créditos usados; havendo insuficiência, o contribuinte tem 30 dias da intimação para pagar à vista o saldo com juros de mora ou recorrer, mantendo as prestações durante o recurso.",
+   "Processo: a proposta suspende o andamento administrativo da parte transacionada, mas não os prazos processuais; é vedado somar reduções do edital com outras previstas em lei; depósitos vinculados são convertidos em renda da União e os descontos incidem sobre o saldo.",
+   "Recurso e assinatura: indeferimento comporta recurso em 10 dias, com reconsideração em 5 dias e última instância no Delegado; termos até R$ 500 milhões são assinados por dois Auditores-Fiscais. Revoga dispositivos da Portaria RFB nº 555/2025, entre eles o art. 38. Vigência na data da publicação."
+  ],
+  "literal": "",
+  "oQueDiz": "Reorganiza a transação de débitos em discussão administrativa na Receita: cria faixas de valor (edital abaixo de R$ 1 milhão, simplificada de R$ 1 milhão a menos de R$ 10 milhões, individual a partir de R$ 10 milhões), aceita precatórios e créditos judiciais definitivos como pagamento e torna excepcional o uso de prejuízo fiscal e base negativa, com conferência posterior por cinco anos.",
+  "porQue": "Segundo a Receita, a mudança simplifica o acesso para débitos médios e incorpora deliberações do TCU sobre governança e controle dos créditos usados nas transações, depois de casos de créditos insuficientes ou inconsistentes.",
+  "datas": [
+   {
+    "data": "03/12/2026",
+    "quem": "Assinatura da portaria"
+   },
+   {
+    "data": "04/12/2026",
+    "quem": "Publicação no DOU (edição extra) e início da vigência"
+   },
+   {
+    "data": "08/12/2026",
+    "quem": "Divulgação pela Receita Federal"
+   },
+   {
+    "data": "30/12/2026",
+    "quem": "Fim do prazo de adesão aos editais de transação da Receita"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: distribuidora de Fortaleza com débito em contencioso (números ilustrativos)",
+   "passos": [
+    "A Distribuidora Mucuripe (fictícia), de Fortaleza, tem R$ 7.000.000 em autos de infração em discussão na DRJ.",
+    "Antes da Portaria RFB nº 767, o valor exigia transação individual (piso de R$ 5 milhões), com relação de bens em garantia. Agora, por estar abaixo de R$ 10 milhões, a proposta vai pela transação individual simplificada no e-CAC, sem essa exigência.",
+    "Suponha que, após os descontos, o saldo fique em R$ 4.000.000. A empresa tem créditos de prejuízo fiscal e base negativa já convertidos em R$ 2.800.000 (70% do saldo).",
+    "Pela nova regra, esse uso só é aceito em hipótese excepcional e a critério da Receita. Se aceito, restam R$ 1.200.000 a pagar nas condições do acordo.",
+    "Se em 2029 a Receita concluir que R$ 500.000 desses créditos não existiam, a empresa tem 30 dias da intimação para pagar esse valor à vista, com juros de mora, ou recorrer, mantendo as parcelas.",
+    "Se a distribuidora tiver mudado de controle e de ramo depois de apurar o prejuízo, ou se não estiver no lucro real, não pode usar os créditos próprios."
+   ]
+  },
+  "oQueFazer": [
+   "Classificar os débitos em contencioso por faixa (menos de R$ 1 milhão, de R$ 1 milhão a R$ 10 milhões, a partir de R$ 10 milhões) para saber a via disponível.",
+   "Conferir no Lalur/Lacs e na ECF o saldo de prejuízo fiscal e base negativa, com a documentação que o sustenta por pelo menos cinco anos.",
+   "Verificar se houve mudança de controle e de ramo, incorporação, fusão ou cisão que impeça o uso dos créditos.",
+   "Mapear precatórios e créditos judiciais transitados em julgado que possam entrar como pagamento.",
+   "Reservar caixa para eventual glosa: o saldo glosado é cobrado à vista em 30 dias."
+  ],
+  "cuidado": "A numeração dos artigos alterados deve ser conferida no texto oficial do DOU de 04/12/2026, que não estava disponível para transcrição; os pontos acima seguem os temas da portaria. A proposta não suspende prazos processuais: a defesa no contencioso precisa continuar em dia enquanto a transação é analisada.",
+  "fonte": "Receita Federal (notícia de 08/12/2026); Atlas Público; Rota da Jurisprudência",
+  "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"
+ },
+ "cadeia": {
+  "titulo": "Da Portaria RFB nº 767 ao caixa de quem negocia débito em contencioso",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A portaria cria faixas de valor e torna excepcional o uso de prejuízo fiscal na transação."
+   },
+   {
+    "etapa": "Processo",
+    "texto": "Débitos de R$ 1 milhão a R$ 10 milhões passam à via simplificada no e-CAC, sem relação de bens."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "Saldo de prejuízo no Lalur, histórico societário e regime de tributação decidem se o crédito pode ser usado."
+   },
+   {
+    "etapa": "Crédito",
+    "texto": "Prejuízo fiscal só liquida até 70% do saldo e fica sob conferência por cinco anos."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Crédito glosado vira pagamento à vista em 30 dias, com juros de mora."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Negociar até 30/12 com base no crédito comprovável, não no crédito contábil."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Triagem de débitos em contencioso pelas novas faixas da transação",
+  "texto": "Com três vias definidas por valor, a primeira análise é separar os débitos de cada cliente por faixa e cruzar com o saldo de prejuízo fiscal disponível. Uma consulta simples mostra quem pode ir à via simplificada e quanto do saldo dependeria de crédito sujeito a conferência.",
+  "checklist": [
+   "Cada débito em contencioso está classificado na faixa correta (edital, simplificada ou individual)?",
+   "O saldo de prejuízo fiscal e base negativa bate entre Lalur, Lacs e ECF?",
+   "Houve mudança de controle e de ramo, ou reorganização societária, desde a apuração do prejuízo?",
+   "Há precatório ou crédito judicial transitado em julgado que possa entrar como pagamento?",
+   "Os prazos processuais seguem controlados enquanto a proposta é analisada?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabelas fictícias)",
+  "sql": "-- Classifica débitos em contencioso pelas faixas da Portaria RFB nº 767/2026\n-- Tabelas fictícias: debito_contencioso(cnpj, processo, valor)\n--                   saldo_prejuizo(cnpj, credito_convertido)\nSELECT d.cnpj,\n       SUM(d.valor) AS total_debito,\n       CASE WHEN SUM(d.valor) < 1000000 THEN 'EDITAL'\n            WHEN SUM(d.valor) < 10000000 THEN 'SIMPLIFICADA'\n            ELSE 'INDIVIDUAL' END AS via,\n       COALESCE(MAX(s.credito_convertido), 0) AS credito_prejuizo\nFROM debito_contencioso d\nLEFT JOIN saldo_prejuizo s ON s.cnpj = d.cnpj\nGROUP BY d.cnpj\nORDER BY total_debito DESC;",
+  "ferramenta": "Transação tributária na Receita Federal",
+  "ferramentaUrl": "https://www.gov.br/pt-br/servicos/aderir-a-transacao-tributaria-individual-simplificada"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Transação tributária: Portaria RFB nº 767/2026 sobe o piso da transação individual para R$ 10 milhões e restringe o uso de prejuízo fiscal",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Portaria RFB nº 767, de 03/12/2026, publicada no DOU de 04/12/2026 (edição extra) e divulgada pela Receita em 08/12. Altera a Portaria RFB nº 555/2025, que regula a transação de débitos em contencioso administrativo fiscal. Amplia a via simplificada (débitos de R$ 1 milhão a menos de R$ 10 milhões), admite precatórios e créditos judiciais transitados em julgado como forma de pagamento e endurece as regras para usar prejuízo fiscal e base negativa da CSLL. Os pontos abaixo seguem a ordem dos temas; a numeração exata dos artigos alterados deve ser conferida no texto do DOU.",
+     "pontos": [
+      "Art. 7º da Portaria RFB nº 555/2025 (modalidades): passa a admitir precatórios e direitos creditórios reconhecidos por decisão judicial transitada em julgado para amortizar principal, multa e juros; créditos de prejuízo fiscal e base negativa da CSLL só em hipóteses excepcionais, a pedido do contribuinte e a critério exclusivo da Receita, para liquidar até 70% do saldo remanescente, usando primeiro os créditos próprios.",
+      "Faixas de valor: transação individual só para débitos a partir de R$ 10 milhões (antes, R$ 5 milhões); de R$ 1 milhão a menos de R$ 10 milhões, transação individual simplificada pelo e-CAC ou Portal de Serviços; abaixo de R$ 1 milhão, apenas adesão a edital. Cai a exigência de relação de bens em garantia.",
+      "Prejuízo fiscal em reorganizações: vedado o uso após mudança de controle e de ramo de atividade; sucessoras por incorporação, fusão ou cisão não usam prejuízos da sucedida; empresa fora do lucro real só usa créditos cedidos por cedente do lucro real.",
+      "Verificação: a Receita tem cinco anos, contados da adesão, para analisar os créditos usados; havendo insuficiência, o contribuinte tem 30 dias da intimação para pagar à vista o saldo com juros de mora ou recorrer, mantendo as prestações durante o recurso.",
+      "Processo: a proposta suspende o andamento administrativo da parte transacionada, mas não os prazos processuais; é vedado somar reduções do edital com outras previstas em lei; depósitos vinculados são convertidos em renda da União e os descontos incidem sobre o saldo.",
+      "Recurso e assinatura: indeferimento comporta recurso em 10 dias, com reconsideração em 5 dias e última instância no Delegado; termos até R$ 500 milhões são assinados por dois Auditores-Fiscais. Revoga dispositivos da Portaria RFB nº 555/2025, entre eles o art. 38. Vigência na data da publicação."
+     ],
+     "literal": "",
+     "impacto": "Empresas com débitos em discussão administrativa entre R$ 1 milhão e R$ 10 milhões ganham via digital sem garantia; quem planejava pagar com prejuízo fiscal precisa provar situação excepcional e fica sujeito a revisão por cinco anos. Vale desde 04/12/2026. O prazo dos editais de adesão vigentes vai até 30/12/2026.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "08/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "08/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-muda-regras-da-transacao-tributaria-e-fixa-108007"
+      },
+      {
+       "nome": "Rota da Jurisprudência",
+       "data": "08/12/2026",
+       "url": "https://rotadajurisprudencia.com.br/2026/12/receita-federal-modifica-regras-de-transacao-tributaria-e-estabelece-novas-restricoes-a-utilizacao-de-prejuizo-fiscal-e-base-negativa-da-csll/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita prorroga as consultas públicas sobre altas rendas (até 13/12) e sobre o IPI da Zona Franca de Manaus (até 14/12)",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Em 08/12, a Receita estendeu duas consultas que terminavam em 09/12. A minuta de instrução normativa que regulamenta a Lei nº 15.270/2025 (tributação mínima do IRPF sobre rendas acima de R$ 600 mil por ano e tributação de lucros e dividendos no Brasil e no exterior) recebe contribuições até 13/12. As listas preliminares de produtos que seguirão com alíquota positiva de IPI a partir de 01/01/2027, por causa do tratamento da Zona Franca de Manaus, recebem contribuições até 14/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sócios que recebem dividendos e indústrias que concorrem com produtos da ZFM ganham alguns dias para apontar problemas na regra antes da versão final, que vale para 2027.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "08/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
+      },
+      {
+       "nome": "Receita Federal",
+       "data": "08/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-para-definicao-das-aliquotas-do-ipi-a-partir-de-2027"
+      },
+      {
+       "nome": "Rota da Jurisprudência",
+       "data": "08/12/2026",
+       "url": "https://rotadajurisprudencia.com.br/2026/12/receita-federal-prorroga-consultas-publicas-sobre-tributacao-das-altas-rendas-e-ipi-da-zona-franca-de-manaus/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: outras publicações do período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Em 08/12, a Receita informou parada programada do Compartilha Receita (serviço de compartilhamento de dados fiscais com órgãos conveniados) para manutenção do Serpro e avanço com o Japão no reconhecimento mútuo dos programas de Operador Econômico Autorizado. As notícias de 08/12 sobre mercadorias apreendidas não têm efeito tributário e ficam de fora. Sem nova instrução normativa, ato declaratório interpretativo ou solução de consulta Cosit de destaque na janela; sem ato novo do CGSN, do CGIBS ou do Confaz. O DOU de 09/12 não trazia, até 8h30, ato tributário relevante da RFB.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Órgãos e entes que consomem dados pelo Compartilha Receita devem prever a indisponibilidade; exportadores certificados no OEA acompanham o acordo com o Japão.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "08/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/parada-programada-do-servicos-de-compartilhamento-de-dados-fiscais-compartilha-receita"
+      },
+      {
+       "nome": "Receita Federal",
+       "data": "08/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/brasil-e-japao-avancam-na-cooperacao-aduaneira-para-reconhecimento-mutuo-dos-programas-operador-economico-autorizado-oea"
+      },
+      {
+       "nome": "Atlas Público (DOU)",
+       "data": "08/12/2026",
+       "url": "https://atlaspublico.com.br/edicao/diario-oficial"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "CBS 2027: CAE adia para hoje (09/12, 12h) o relatório da alíquota de referência; relator fala em cerca de 10%",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "Na terça (08/12), o presidente da CAE, Renan Calheiros, anunciou o adiamento pedido pelo relator, Eduardo Braga (MDB-AM), que negociou durante o dia com o Ministério da Fazenda, o Planejamento e a Receita. O TCU calculou 11,3%, percentual defendido pelo governo; segundo a imprensa, o relator propõe cerca de 10% e contesta o índice de inadimplência e sonegação (compliance gap) de 15,9% usado no cálculo, pedindo medição trimestral. Se a CAE aprovar, um projeto de resolução segue ao Plenário. Há divergência sobre o prazo: fontes citam 15/12 e uma reportagem fala em 22/12; sem resolução no prazo, vale o percentual do TCU.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A alíquota parametriza emissores de nota, preços e contratos a partir de 01/01/2027. Ponto de diferença: um ponto percentual na alíquota de referência muda o destaque de CBS em todas as notas.",
+     "fontes": [
+      {
+       "nome": "PNBA",
+       "data": "08/12/2026",
+       "url": "https://pnba.com.br/politica/reforma-tributaria-cae-adia-aliquota-cbs-eduardo-braga/"
+      },
+      {
+       "nome": "Tribuna do Sertão",
+       "data": "09/12/2026",
+       "url": "https://tribunadosertao.com.br/financas/2026/12/09/1040281-reforma-tributaria-comissao-do-senado-analisa-aliquota-da-cbs-apos-negociacoes"
+      }
+     ]
+    },
+    {
+     "titulo": "Imposto Seletivo: MP nº 1.399/2026 segue sem parecer na comissão mista; urgência a partir de 19/12",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "A página do Congresso registra a MP com o relator, deputado Reginaldo Lopes, sem parecer aprovado até a manhã de 09/12. O regime de urgência começa em 19/12 e o prazo de deliberação vai até 12/02/2027. A MP trata do Imposto Seletivo para o exercício de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Fabricantes e importadores de bens sujeitos ao IS ainda não têm o texto final que vale em janeiro; manter cenários de preço com e sem alteração.",
+     "fontes": [
+      {
+       "nome": "Congresso Nacional",
+       "data": "09/12/2026",
+       "url": "https://www.congressonacional.leg.br/pt_BR/materias/medidas-provisorias/-/mpv/176208"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "",
+     "relevancia": "",
+     "resumo": "Em 08/12 (Dia da Justiça), STF, STJ, TRF1 e outros tribunais suspenderam o expediente; o expediente ordinário volta hoje. Prazos com vencimento no feriado seguem a regra de cada tribunal.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Conferir no aviso do tribunal se algum prazo vencido em 07 ou 08/12 foi prorrogado.",
+     "fontes": [
+      {
+       "nome": "Arquipeljus",
+       "data": "08/12/2026",
+       "url": "https://arquipeljus.com.br/noticias/dia-da-justica-feriado-7-8-dezembro-2026-expediente-plantao-tribunais"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "",
+     "relevancia": "",
+     "resumo": "Sem norma ou comunicado novo do CFC na janela. Segue o prazo do PEPC até 31/12/2026, já tratado na edição anterior.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Simples Nacional 2027: 376 mil pedidos de opção deferidos de 657 mil; cancelamento da opção vai até 20/12 e é irreversível",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "A Tax Prático reproduz balanço divulgado pelo Sebrae: cerca de 57% dos pedidos de ME e EPP foram deferidos; o regime regular de IBS e CBS teve mais de 1 milhão de pedidos deferidos. Foram 399 cancelamentos no Simples e 30.370 no regime regular até o levantamento. As opções valem a partir de 01/01/2027; nova escolha da forma de recolher IBS e CBS abre em 01/03/2027 para o segundo semestre. Os números ainda não constam de comunicado oficial da Receita no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Escritórios precisam conferir, cliente a cliente, se o pedido foi deferido e decidir até 20/12 sobre o cancelamento da opção pelo regime regular, que não pode ser revertido depois.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "08/12/2026",
+       "url": "https://taxpratico.com.br/detalhes-artigo/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027"
+      }
+     ]
+    },
+    {
+     "titulo": "IOF sobre LCI, LCA e debêntures incentivadas: governo anuncia decreto na segunda fase do pacote fiscal",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Segundo a Agência iNFRA, o Ministério da Fazenda anunciou em 07/12 a intenção de cobrar IOF sobre novas emissões de títulos hoje isentos de IR, como LCI e LCA, possivelmente incluindo debêntures incentivadas. Por ser IOF, a mudança pode sair por decreto, sem passar pelo Congresso. Alíquota, arrecadação e data não foram oficializadas; outras reportagens citam estimativa de R$ 4 bilhões por ano, sem confirmação em ato.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas e pessoas que usam esses papéis como aplicação de caixa devem esperar o texto do decreto antes de mudar a estratégia; aplicações já feitas, pela reportagem, não seriam atingidas.",
+     "fontes": [
+      {
+       "nome": "Agência iNFRA",
+       "data": "07/12/2026",
+       "url": "https://agenciainfra.com/blog/governo-preve-decreto-para-cobrar-iof-sobre-novos-titulos-incentivados/"
+      }
+     ]
+    },
+    {
+     "titulo": "Gasolina e etanol: desoneração de PIS/Cofins e Cide termina hoje (09/12), sem renovação anunciada",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "O Decreto nº 13.159, de 09/11/2026 (DOU extra da mesma data), zerou PIS/Cofins e Cide sobre gasolina e PIS/Cofins sobre etanol hidratado até 09/12/2026. A imprensa informa que o governo não confirmou a renovação e que o Ministério da Fazenda pode estendê-la por ato próprio. Sem renovação, a volta dos tributos representa cerca de R$ 0,89 por litro de gasolina, segundo a reportagem.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Postos, transportadoras e empresas com frota devem revisar o custo de combustível a partir de 10/12; distribuidoras ajustam preço e destaque dos tributos.",
+     "fontes": [
+      {
+       "nome": "TV SIM Brasil",
+       "data": "07/12/2026",
+       "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/07/desoneracao-gasolina-vale-ate-quarta-pode-nao-ser-renovada"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "09/11/2026",
+       "url": "https://atlaspublico.com.br/noticias/decreto-prorroga-ate-9-de-dezembro-reducao-a-zero-de-100048"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: NT 2026.011 cria 14 eventos da NF-e para IBS e CBS, incluindo o crédito de CBS na devolução de venda anterior a 2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "A Nota Técnica 2026.011 v1.00 (Eventos RTC), aprovada pelo Ato Técnico Conjunto RFB/SUFIS/CGIBS nº 14, de 03/12/2026, foi detalhada pela imprensa especializada em 07 e 08/12. Ela cria eventos para estorno de crédito, consórcios, desembaraço em área incentivada e pagamento antecipado. O evento 211122 permite pedir crédito de CBS equivalente ao PIS e à Cofins da venda original quando a mercadoria vendida antes de 2027 volta em devolução, tema sem orientação técnica até então.",
+     "pontos": [
+      "1ª etapa (testes em 11/01/2027, produção em 18/01/2027): eventos 211122 (crédito de CBS em devolução de venda anterior a 2027), 211134 (aceite de crédito por nota de débito), 412150 e 412154 (desembaraço em área incentivada).",
+      "Evento 211122: registrado pelo emitente da NF-e de entrada ou pelo destinatário da NF-e de saída, informa o item devolvido (nItem) e o valor do crédito (vCredCBS); base no art. 379 da LC nº 214/2025.",
+      "Regras do 211122: autorização só no Ambiente Nacional, um evento ativo por NF-e (pode ser cancelado), nota de devolução ou recusa, nota original emitida antes de 2027 e há no máximo cinco anos.",
+      "2ª etapa (testes em 08/03/2027, produção em 05/04/2027): dez eventos, entre eles estorno de crédito presumido (211114 e 211118), de combustível (211144), genérico (211190), pagamento antecipado (112160) e participação em consórcio (211180)."
+     ],
+     "literal": "",
+     "impacto": "Sistemas de emissão e de escrituração precisam incorporar os eventos; empresas com devoluções na virada do ano passam a ter caminho técnico para o crédito de CBS a partir de 2027. A disponibilização não torna cada evento obrigatório por si só.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "07/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
+      },
+      {
+       "nome": "Tax Prático",
+       "data": "08/12/2026",
+       "url": "https://taxpratico.com.br/detalhes-artigo/reforma-tributaria-novo-evento-da-nf-e-permitira-a-aprapriacao-de-credito-de-cbs-sobre-devolucoes-de-vendas-anteriores-a-2027"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Taxcel usa agente de IA para revisar e retificar arquivos SPED",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Caso publicado pela Exame (09/05/2026): software paulistano que automatiza revisão e retificação de EFD, ECD e ECF, com agente que responde perguntas sobre os arquivos do próprio cliente e simulador da reforma. Receita bruta de R$ 8,2 milhões, cerca de 750 clientes e 27 funcionários, segundo a matéria.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mostra que IA treinada em regra fiscal e aplicada ao dado do cliente é produto vendável; para escritórios, a revisão de obrigações acessórias é o primeiro candidato à automação.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "09/05/2026",
+       "url": "https://exame.com/negocios/a-empresa-que-quer-usar-ia-para-resolver-o-maior-pesadelo-tributario-das-empresas/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Decade passa a executar investimentos com IA e faz diagnóstico de tributos e taxas",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Fintech de gestão patrimonial fundada por ex-CTO do Nubank conecta R$ 25 bilhões em patrimônio, cobra assinatura sem comissão e agora executa ordens para clientes do BTG Pactual após confirmação no app, segundo o Startups (08/12).",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Modelo de assinatura sobre diagnóstico de dados consolidados (incluindo tributos) pode inspirar serviços recorrentes de escritórios.",
+     "fontes": [
+      {
+       "nome": "Startups",
+       "data": "08/12/2026",
+       "url": "https://startups.com.br/negocios/fintech/mais-do-que-consultor-com-ia-decade-vira-agente-de-investimentos"
+      }
+     ]
+    },
+    {
+     "titulo": "IA nas pequenas empresas: 96% conhecem, só 15% usam com frequência",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Pesquisa Sebrae, FGV Ibre e Google com cerca de 5 mil empresas, retomada pela Exame em 08/12 em conteúdo de marca da Saint Paul. A principal barreira é não saber aplicar a IA ao próprio negócio.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Abre espaço para o contador atuar como orientador de uso da IA em finanças e rotinas do cliente pequeno.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "08/12/2026",
+       "url": "https://exame.com/carreira/96-dos-pequenos-empresarios-conhecem-a-ia-so-15-usam-esses-foram-aprender-da-melhor-forma/"
+      }
+     ]
+    },
+    {
+     "titulo": "Ferramentas: Google lança Nano Banana 3, com edição localizada de imagens no Gemini",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Lançado em 08/12, inclusive no plano gratuito: edita só a área escolhida, separa camadas, aceita cor e fonte exatas e marca a origem das imagens com SynthID e C2PA.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Produção de peças de comunicação sem designer fica mais acessível a escritórios; a revisão de dados (preços, datas, nomes) continua humana.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "08/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/google-lanca-nano-banana-3-ia-que-edita-partes-da-imagem-veja-como-usar/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: empresas procuram especialistas em automação de processos com IA; nos EUA, agentes já preparam declarações revisadas por contadores",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "A Exame (09/12, com patrocínio da TOTVS) descreve demanda por analistas de automação que conheçam o processo e ferramentas como Power Automate, n8n e APIs. No mesmo dia, a CPA Practice Advisor relatou que a plataforma Byron abriu a escritórios dos EUA o preparo de declarações de pessoa física com agentes que extraem valores dos informes, ligam cada número ao documento de origem e deixam a revisão e a aprovação ao contador.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A vaga que une dado e fiscal é a de quem automatiza a rotina tributária e audita o resultado; rastrear cada número até a fonte é o padrão que tende a chegar às declarações no Brasil.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "09/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/empresas-buscam-especialistas-em-automacao-de-processos-com-ia-veja-como-se-preparar/"
+      },
+      {
+       "nome": "CPA Practice Advisor",
+       "data": "08/12/2026",
+       "url": "https://www.cpapracticeadvisor.com/2026/12/08/byron-opens-ai-1040-preparation-to-cpa-firms-before-tax-season/195442/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "09/12/2026",
+   "obrigacao": "Leitura do relatório da alíquota de referência da CBS na CAE (12h); fim da desoneração de PIS/Cofins e Cide sobre gasolina e etanol",
+   "afetados": "Empresas em geral; postos, transportadoras e frotas",
+   "fonte": "PNBA; TV SIM Brasil",
+   "url": "https://pnba.com.br/politica/reforma-tributaria-cae-adia-aliquota-cbs-eduardo-braga/"
+  },
+  {
+   "data": "13/12/2026",
+   "obrigacao": "Fim da consulta pública sobre tributação mínima de altas rendas e de lucros e dividendos",
+   "afetados": "Sócios e pessoas físicas de alta renda",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
+  },
+  {
+   "data": "14/12/2026",
+   "obrigacao": "Fim da consulta pública sobre produtos da ZFM e alíquotas do IPI de 2027",
+   "afetados": "Indústrias",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-para-definicao-das-aliquotas-do-ipi-a-partir-de-2027"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "DeRE de novembro/2026; opção das cooperativas pelo regime específico; prazo citado para o Senado fixar a alíquota da CBS (há fonte que cita 22/12)",
+   "afetados": "Instituições financeiras, operadoras de saúde, cooperativas, empresas em geral",
+   "fonte": "Receita Federal; Tribuna do Sertão",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+  },
+  {
+   "data": "19/12/2026",
+   "obrigacao": "MP nº 1.399/2026 (Imposto Seletivo) entra em regime de urgência",
+   "afetados": "Fabricantes e importadores de bens sujeitos ao IS",
+   "fonte": "Congresso Nacional",
+   "url": "https://www.congressonacional.leg.br/pt_BR/materias/medidas-provisorias/-/mpv/176208"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Simples: último dia para cancelar a opção pelo regime regular de IBS e CBS (irreversível) e revisar a receita pré-preenchida no PGDAS-D",
+   "afetados": "Optantes e ingressantes do Simples em 2027",
+   "fonte": "Tax Prático; Resolução CGSN nº 194/2026",
+   "url": "https://taxpratico.com.br/detalhes-artigo/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão aos editais de transação tributária da Receita; adesão ao Refis-CE (ICMS, IPVA, ITCD)",
+   "afetados": "Contribuintes com débitos federais em contencioso; contribuintes do Ceará",
+   "fonte": "Receita Federal; LegisWeb",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Fim do prazo para cumprir a pontuação do PEPC",
+   "afetados": "Contadores obrigados ao PEPC",
+   "fonte": "CFC",
+   "url": "https://cfc.org.br/noticias/dezembro-e-o-ultimo-mes-para-o-cumprimento-da-pontuacao-do-pepc/"
+  },
+  {
+   "data": "01/01/2027",
+   "obrigacao": "Início da CBS e do IBS; vigência das opções do Simples para 2027",
+   "afetados": "Empresas em geral",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+  },
+  {
+   "data": "11/01/2027 e 18/01/2027",
+   "obrigacao": "Testes e produção da 1ª etapa dos eventos da NT 2026.011 (inclui crédito de CBS em devolução)",
+   "afetados": "Emitentes de NF-e e fornecedores de sistemas",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
+  }
+ ],
+ "acoes": [
+  "Classificar os débitos em contencioso dos clientes pelas faixas da Portaria RFB nº 767/2026 e decidir até 30/12 a adesão aos editais ou a proposta simplificada.",
+  "Conferir o saldo de prejuízo fiscal e base negativa no Lalur, no Lacs e na ECF, com a documentação guardada por cinco anos, antes de oferecê-lo em transação.",
+  "Pedir ao fornecedor do sistema o cronograma de implantação do evento 211122 da NF-e e listar as vendas de 2026 com risco de devolução em 2027.",
+  "Confirmar, cliente a cliente, o deferimento da opção do Simples para 2027 e decidir até 20/12 sobre o cancelamento da opção pelo regime regular.",
+  "Montar em SQL a triagem de débitos por faixa (consulta desta edição) e levá-la a um painel no Power BI; testar um assistente de IA para resumir autos de infração, sempre com revisão humana."
+ ],
+ "glossario": [
+  {
+   "termo": "Transação tributária",
+   "def": "Acordo com o Fisco para encerrar litígio ou dívida com descontos, prazo e formas especiais de pagamento."
+  },
+  {
+   "termo": "Contencioso administrativo",
+   "def": "Discussão de autuação dentro da própria administração, nas DRJ e no Carf, antes da via judicial."
+  },
+  {
+   "termo": "Transação individual simplificada",
+   "def": "Proposta digital, pelo e-CAC, para débitos de R$ 1 milhão a menos de R$ 10 milhões."
+  },
+  {
+   "termo": "Prejuízo fiscal",
+   "def": "Resultado negativo apurado no Lalur que pode reduzir o IRPJ de períodos futuros, dentro dos limites legais."
+  },
+  {
+   "termo": "Base negativa da CSLL",
+   "def": "Equivalente do prejuízo fiscal para a CSLL, controlado no Lacs."
+  },
+  {
+   "termo": "Precatório",
+   "def": "Ordem de pagamento de dívida da União reconhecida em decisão judicial definitiva."
+  },
+  {
+   "termo": "Evento da NF-e",
+   "def": "Registro posterior à autorização da nota, que informa fatos como cancelamento, crédito ou estorno."
+  },
+  {
+   "termo": "Compliance gap",
+   "def": "Parcela da arrecadação potencial que se perde por inadimplência e sonegação; entra no cálculo da alíquota da CBS."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/todas-as-noticias",
+   "titulo": "Todas as notícias"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026",
+   "titulo": "Notícias de 2026"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos",
+   "titulo": "Transação tributária amplia opções de negociação"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+   "titulo": "Prorrogação da consulta sobre altas rendas"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-para-definicao-das-aliquotas-do-ipi-a-partir-de-2027",
+   "titulo": "Prorrogação da consulta sobre IPI da ZFM"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/parada-programada-do-servicos-de-compartilhamento-de-dados-fiscais-compartilha-receita",
+   "titulo": "Parada programada do Compartilha Receita"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "08/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/brasil-e-japao-avancam-na-cooperacao-aduaneira-para-reconhecimento-mutuo-dos-programas-operador-economico-autorizado-oea",
+   "titulo": "Brasil e Japão no programa OEA"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "11/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro",
+   "titulo": "Editais de transação prorrogados até 30/12"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "08/12/2026",
+   "url": "https://atlaspublico.com.br/edicao/diario-oficial",
+   "titulo": "Diário Oficial da União, seleção editorial de 08/12"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "08/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-muda-regras-da-transacao-tributaria-e-fixa-108007",
+   "titulo": "Portaria RFB nº 767/2026"
+  },
+  {
+   "nome": "Rota da Jurisprudência",
+   "data": "08/12/2026",
+   "url": "https://rotadajurisprudencia.com.br/2026/12/receita-federal-modifica-regras-de-transacao-tributaria-e-estabelece-novas-restricoes-a-utilizacao-de-prejuizo-fiscal-e-base-negativa-da-csll/",
+   "titulo": "Novas regras da transação e do prejuízo fiscal"
+  },
+  {
+   "nome": "Fenacon",
+   "data": "08/12/2026",
+   "url": "https://fenacon.org.br/noticias/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria/",
+   "titulo": "Receita amplia opções da transação"
+  },
+  {
+   "nome": "Rota da Jurisprudência",
+   "data": "08/12/2026",
+   "url": "https://rotadajurisprudencia.com.br/2026/12/receita-federal-prorroga-consultas-publicas-sobre-tributacao-das-altas-rendas-e-ipi-da-zona-franca-de-manaus/",
+   "titulo": "Consultas públicas prorrogadas"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "09/12/2026",
+   "url": "https://taxpratico.com.br/",
+   "titulo": "Página inicial e atos do dia"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "08/12/2026",
+   "url": "https://taxpratico.com.br/detalhes-artigo/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027",
+   "titulo": "Simples Nacional: opções deferidas para 2027"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "08/12/2026",
+   "url": "https://taxpratico.com.br/detalhes-artigo/reforma-tributaria-novo-evento-da-nf-e-permitira-a-aprapriacao-de-credito-de-cbs-sobre-devolucoes-de-vendas-anteriores-a-2027",
+   "titulo": "Evento da NF-e para crédito de CBS em devoluções"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "07/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/",
+   "titulo": "NF-e terá 14 novos eventos para IBS e CBS"
+  },
+  {
+   "nome": "PNBA",
+   "data": "08/12/2026",
+   "url": "https://pnba.com.br/politica/reforma-tributaria-cae-adia-aliquota-cbs-eduardo-braga/",
+   "titulo": "CAE adia relatório da CBS"
+  },
+  {
+   "nome": "Tribuna do Sertão",
+   "data": "09/12/2026",
+   "url": "https://tribunadosertao.com.br/financas/2026/12/09/1040281-reforma-tributaria-comissao-do-senado-analisa-aliquota-da-cbs-apos-negociacoes",
+   "titulo": "Comissão do Senado analisa alíquota da CBS"
+  },
+  {
+   "nome": "Congresso Nacional",
+   "data": "09/12/2026",
+   "url": "https://www.congressonacional.leg.br/pt_BR/materias/medidas-provisorias/-/mpv/176208",
+   "titulo": "MPV 1.399/2026"
+  },
+  {
+   "nome": "Diário do Nordeste",
+   "data": "08/12/2026",
+   "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/alece-aprova-novos-criterios-do-governo-elmano-para-repasse-de-impostos-aos-municipios-do-ceara-1.3810523",
+   "titulo": "Alece aprova critérios de repasse de IBS e IS"
+  },
+  {
+   "nome": "Sobral em Revista",
+   "data": "07/12/2026",
+   "url": "https://sobralemrevista.com.br/2026/12/07/elmano-anuncia-novo-decreto-papai-noel-para-parcelar-icms-do-comercio-cearense/",
+   "titulo": "Decreto Papai Noel anunciado"
+  },
+  {
+   "nome": "Arquipeljus",
+   "data": "08/12/2026",
+   "url": "https://arquipeljus.com.br/noticias/dia-da-justica-feriado-7-8-dezembro-2026-expediente-plantao-tribunais",
+   "titulo": "Dia da Justiça: expediente suspenso"
+  },
+  {
+   "nome": "Agência iNFRA",
+   "data": "07/12/2026",
+   "url": "https://agenciainfra.com/blog/governo-preve-decreto-para-cobrar-iof-sobre-novos-titulos-incentivados/",
+   "titulo": "IOF sobre títulos incentivados"
+  },
+  {
+   "nome": "TV SIM Brasil",
+   "data": "07/12/2026",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/07/desoneracao-gasolina-vale-ate-quarta-pode-nao-ser-renovada",
+   "titulo": "Desoneração da gasolina vale até 09/12"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "09/11/2026",
+   "url": "https://atlaspublico.com.br/noticias/decreto-prorroga-ate-9-de-dezembro-reducao-a-zero-de-100048",
+   "titulo": "Decreto nº 13.159/2026"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/google-lanca-nano-banana-3-ia-que-edita-partes-da-imagem-veja-como-usar/",
+   "titulo": "Google lança Nano Banana 3, que edita só a parte escolhida da imagem"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/carreira/96-dos-pequenos-empresarios-conhecem-a-ia-so-15-usam-esses-foram-aprender-da-melhor-forma/",
+   "titulo": "96% dos pequenos empresários conhecem a IA, mas só 15% a usam com frequência"
+  },
+  {
+   "nome": "Exame",
+   "data": "09/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/empresas-buscam-especialistas-em-automacao-de-processos-com-ia-veja-como-se-preparar/",
+   "titulo": "Cresce a procura por especialistas em automação de processos com IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/carreira/quase-metade-das-empresas-nao-acha-a-habilidade-que-mais-falta-nos-iniciantes-e-ela-nao-e-ia/",
+   "titulo": "Empregadores valorizam pensamento crítico e conferência das respostas da IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/slopaganda-porque-o-conteudo-de-ia-cria-risco-para-as-marcas/",
+   "titulo": "Slopaganda: conteúdo feito por IA engaja, mas expõe a marca"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/anthropic-proibe-uso-do-claude-para-criar-novas-formas-de-quebrar-criptografia/",
+   "titulo": "Anthropic veda uso do Claude para criar formas de quebrar criptografia"
+  },
+  {
+   "nome": "Agência Câmara de Notícias",
+   "data": "08/12/2026",
+   "url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
+   "titulo": "Câmara debate regulação da IA e o PL 2338/2023 em audiência pública"
+  },
+  {
+   "nome": "Exame",
+   "data": "08/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/eua-acusam-executivo-de-desviar-servidores-com-chips-da-nvidia-para-a-china/",
+   "titulo": "EUA acusam executivo de desviar servidores com chips da Nvidia para a China"
+  },
+  {
+   "nome": "Startups",
+   "data": "08/12/2026",
+   "url": "https://startups.com.br/negocios/fintech/mais-do-que-consultor-com-ia-decade-vira-agente-de-investimentos",
+   "titulo": "Caso: Decade"
+  },
+  {
+   "nome": "Exame",
+   "data": "09/05/2026",
+   "url": "https://exame.com/negocios/a-empresa-que-quer-usar-ia-para-resolver-o-maior-pesadelo-tributario-das-empresas/",
+   "titulo": "Caso: Taxcel"
+  },
+  {
+   "nome": "Exame",
+   "data": "26/08/2026",
+   "url": "https://exame.com/revista-exame/de-2-milhoes-a-5-milhoes-de-reais-2/",
+   "titulo": "Caso: Guardian RH"
+  },
+  {
+   "nome": "Exame",
+   "data": "17/11/2026",
+   "url": "https://exame.com/tecnologia/comp-zivo-ia-rh-nubank-receita-cinco-vezes/",
+   "titulo": "Caso: Zivo (antiga Comp)"
+  },
+  {
+   "nome": "CPA Practice Advisor",
+   "data": "08/12/2026",
+   "url": "https://www.cpapracticeadvisor.com/2026/12/08/byron-opens-ai-1040-preparation-to-cpa-firms-before-tax-season/195442/",
+   "titulo": "Byron e agentes de IA nas declarações"
+  }
+ ]
+}

@@ -1,6 +1,135 @@
 {
  "dias": [
   {
+   "date": "2026-12-09",
+   "titulo": "Pequenas empresas ainda longe da IA, enquanto cresce a procura por quem automatiza",
+   "resumo": "A pesquisa do Sebrae mostra que quase todas as pequenas empresas conhecem a IA, mas só 15% a usam com frequência; ao mesmo tempo, empresas procuram profissionais que saibam transformar processos em automação e empregadores valorizam quem confere as respostas da IA. Os casos do dia (Decade, Taxcel, Guardian RH e Zivo) mostram o mesmo caminho: dados do cliente, regras claras e revisão humana viram serviço recorrente.",
+   "negocios": [
+    {
+     "nome": "Decade",
+     "quem": "Vitor Olivier (cofundador e CEO, ex-CTO do Nubank) e Felipe Meneses (fundador da Hyperplane)",
+     "local": "Brasil",
+     "fonte": "Startups",
+     "data": "08/12/2026",
+     "url": "https://startups.com.br/negocios/fintech/mais-do-que-consultor-com-ia-decade-vira-agente-de-investimentos",
+     "negocio": "Fintech regulada de gestão patrimonial que consolida, monitora e recomenda investimentos por assinatura, sem comissão.",
+     "comoUsaIA": "A IA recomenda alocações com dados de mercado, análise fundo a fundo e Open Finance, e faz diagnóstico de risco, tributos e taxas; agora também executa ordens para clientes do BTG Pactual, após confirmação no app do banco.",
+     "numeros": "R$ 25 bilhões em patrimônio conectado (média acima de R$ 2 milhões por cliente); rodada seed de US$ 85 milhões em agosto; fila de espera de cerca de 7 mil pessoas; planos de R$ 50 e R$ 200 por mês.",
+     "licao": "Um diagnóstico de tributos e custos feito com dados consolidados do cliente pode virar serviço recorrente por assinatura, com a decisão final sempre confirmada pelo cliente."
+    },
+    {
+     "nome": "Taxcel",
+     "quem": "Pedro Lima (CEO, advogado tributarista) e Leonardo Souza (CTO)",
+     "local": "São Paulo (SP)",
+     "fonte": "Exame",
+     "data": "09/05/2026",
+     "url": "https://exame.com/negocios/a-empresa-que-quer-usar-ia-para-resolver-o-maior-pesadelo-tributario-das-empresas/",
+     "negocio": "Software que automatiza revisão, correção e retificação de arquivos SPED (EFD ICMS/IPI, EFD Contribuições, ECD, ECF).",
+     "comoUsaIA": "O agente Olyve AI responde perguntas e gera análises a partir dos arquivos fiscais da própria empresa; a plataforma inclui painéis de carga tributária e simulador da reforma tributária.",
+     "numeros": "Receita operacional líquida de R$ 6,7 milhões em 2024 e receita bruta de R$ 8,2 milhões no ano seguinte; cerca de 750 clientes; 27 funcionários; R$ 1,6 milhão investido em produto em 2025. Clientes relatam até 90% menos tempo em revisões (dado da empresa).",
+     "licao": "IA especializada em regras fiscais e aplicada aos dados do próprio cliente rende mais que ferramenta genérica; o especialista sai do trabalho repetitivo e fica com a análise."
+    },
+    {
+     "nome": "Guardian RH",
+     "quem": "Empresa de software de RH de Nova Lima (MG)",
+     "local": "Nova Lima (MG)",
+     "fonte": "Exame",
+     "data": "26/08/2026",
+     "url": "https://exame.com/revista-exame/de-2-milhoes-a-5-milhoes-de-reais-2/",
+     "negocio": "Software por assinatura que automatiza a conferência da folha de pagamento e se integra a SAP, Totvs, Senior e Sankhya.",
+     "comoUsaIA": "Agentes identificam e corrigem dados nos sistemas de RH; a empresa usa ainda um SDR digital na pré-venda e painéis de gestão comercial.",
+     "numeros": "Receita de R$ 2,02 milhões para R$ 3,71 milhões (alta de 83,2%); mais de 120 empresas clientes; destaque da faixa de R$ 2 milhões a R$ 5 milhões do ranking Negócios em Expansão 2026.",
+     "licao": "Conferir a folha com regras automáticas e agentes que apontam inconsistências pode virar serviço especializado e recorrente para escritórios com departamento pessoal."
+    },
+    {
+     "nome": "Zivo (antiga Comp)",
+     "quem": "Pedro Bobrow e Christophe Gerlach (fundadores)",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "17/11/2026",
+     "url": "https://exame.com/tecnologia/comp-zivo-ia-rh-nubank-receita-cinco-vezes/",
+     "negocio": "Startup de RH que começou como base de dados de salários e benefícios e hoje oferece ferramentas de IA em 11 áreas de gestão de pessoas.",
+     "comoUsaIA": "Agentes preparam propostas de emprego conforme as regras de cada empresa (no Nubank, mais de 90% das ofertas saem da ferramenta) e apoiam a avaliação de desempenho; a decisão de contratar segue com pessoas.",
+     "numeros": "Receita recorrente anual multiplicada por cinco em 12 meses; oferta de IA para RH acima de US$ 10 milhões em receita recorrente anual (cerca de 85% da receita); cerca de 100 clientes; Série A de R$ 100 milhões em fevereiro de 2026.",
+     "licao": "Um produto de dados vira negócio maior quando a IA executa o processo inteiro com as regras do cliente e revisão humana; o modelo serve para pacotes de serviço trabalhista e de folha."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Google lança Nano Banana 3, que edita só a parte escolhida da imagem",
+     "fonte": "Exame",
+     "data": "08/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/google-lanca-nano-banana-3-ia-que-edita-partes-da-imagem-veja-como-usar/",
+     "tema": "Ferramentas",
+     "resumo": "O Google lançou em 08/12 o Nano Banana 3, modelo de imagem do Gemini que altera apenas o trecho selecionado e preserva o restante da cena. Gera fundo transparente, separa camadas de fundo, objeto e texto, aceita fonte e código de cor exatos e salva estilos para reutilização. A liberação é global, inclusive no plano gratuito, com limites por plano. As imagens recebem a marca invisível SynthID e credenciais C2PA, que indicam a origem do arquivo, mas não atestam a veracidade do conteúdo.",
+     "porQueImporta": "Escritórios e pequenas empresas passam a produzir peças e ajustes de material sem designer, mas precisam revisar nomes, preços e datas gerados pela IA antes de publicar."
+    },
+    {
+     "titulo": "96% dos pequenos empresários conhecem a IA, mas só 15% a usam com frequência",
+     "fonte": "Exame",
+     "data": "08/12/2026",
+     "url": "https://exame.com/carreira/96-dos-pequenos-empresarios-conhecem-a-ia-so-15-usam-esses-foram-aprender-da-melhor-forma/",
+     "tema": "Negócios",
+     "resumo": "Pesquisa do Sebrae com FGV Ibre e Google, com cerca de 5 mil empresas, mostra que 96% das micro e pequenas empresas conhecem a IA generativa e só 15% a usam com frequência; a barreira mais citada é não saber aplicá-la ao próprio negócio. A matéria relata um programa da Saint Paul para revendedores da rede Ipiranga (cerca de 6 mil postos) que combinou finanças, sucessão e IA. É conteúdo de marca (Branded Marketing, Saint Paul) e não traz resultados numéricos do programa.",
+     "porQueImporta": "A distância entre conhecer e usar a IA abre espaço para o contador orientar o cliente pequeno com aplicações concretas em finanças e rotinas internas."
+    },
+    {
+     "titulo": "Cresce a procura por especialistas em automação de processos com IA",
+     "fonte": "Exame",
+     "data": "09/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/empresas-buscam-especialistas-em-automacao-de-processos-com-ia-veja-como-se-preparar/",
+     "tema": "Trabalho",
+     "resumo": "Empresas buscam analistas de automação, especialistas em RPA e consultores de automação inteligente para mapear processos, decidir onde a IA entra e acompanhar falhas em triagem de documentos, cadastros e atendimento. Estudo do McKinsey Global Institute (maio de 2026), com anúncios de vagas em nove países europeus, aponta mais demanda por análise de negócios, melhoria de processos e controle de qualidade em funções ligadas à IA. A matéria cita Power Automate, Make, n8n, RPA e APIs. A página traz marcação de conteúdo de marca e patrocínio da TOTVS.",
+     "porQueImporta": "O perfil que une conhecimento do processo com automação é o de quem domina rotinas fiscais e contábeis; automatizar uma rotina conhecida e medir tempo e erro antes e depois é um caminho direto de carreira."
+    },
+    {
+     "titulo": "Empregadores valorizam pensamento crítico e conferência das respostas da IA",
+     "fonte": "Exame",
+     "data": "08/12/2026",
+     "url": "https://exame.com/carreira/quase-metade-das-empresas-nao-acha-a-habilidade-que-mais-falta-nos-iniciantes-e-ela-nao-e-ia/",
+     "tema": "Trabalho",
+     "resumo": "O estudo What Employers Value, do Gallup com a Lumina Foundation, ouviu 2.500 empregadores nos EUA. Comunicação lidera as habilidades valorizadas (83%) e o uso de IA fica em último entre as oito avaliadas (30%). Para 48%, pensamento crítico é a habilidade mais difícil de achar em iniciantes; para 68%, a IA mudou o que se espera do recém-contratado, sobretudo a capacidade de conferir as respostas. A matéria traz marcação de conteúdo de marca da Na Prática.",
+     "porQueImporta": "Em escritórios contábeis, revisar e validar o que a IA produz pesa mais do que apenas operar a ferramenta, e isso deve orientar o treinamento das equipes."
+    },
+    {
+     "titulo": "Slopaganda: conteúdo feito por IA engaja, mas expõe a marca",
+     "fonte": "Exame",
+     "data": "08/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/slopaganda-porque-o-conteudo-de-ia-cria-risco-para-as-marcas/",
+     "tema": "Mercado",
+     "resumo": "Artigo da professora Lilian Carvalho (Saint Paul) discute o conteúdo de baixa qualidade gerado por IA, termo eleito palavra de 2026 pela Oxford University Press. Um preprint com 995.629 posts de 420.288 autores no LinkedIn associa mais uso de IA a mais engajamento (1,5% a cada 0,1 no índice), em estudo observacional que não prova causa. Para a autora, o rótulo de IA pode reduzir a confiança, sobretudo em temas de saúde e finanças.",
+     "porQueImporta": "Quem produz conteúdo sobre finanças e tributos com apoio de IA precisa revisar o texto e assumir a autoria para não perder credibilidade."
+    },
+    {
+     "titulo": "Anthropic veda uso do Claude para criar formas de quebrar criptografia",
+     "fonte": "Exame",
+     "data": "08/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/anthropic-proibe-uso-do-claude-para-criar-novas-formas-de-quebrar-criptografia/",
+     "tema": "Regulação",
+     "resumo": "Desde 08/12, a política de uso da Anthropic proíbe usar o Claude para criar ou aperfeiçoar métodos de quebra de criptografia de uso amplo, inclusive dos padrões pós-quânticos. A empresa estima efeito em menos de 0,006% das sessões e admite bloqueios indevidos de pesquisa legítima; seguem permitidos a proteção de dados em aplicativos e a correção de código de segurança. A regra é continuação do episódio de 05/12, quando OpenAI e Anthropic relataram falhas na criptografia da internet.",
+     "porQueImporta": "Fornecedores de IA fixam limites de uso que valem também para clientes corporativos; quem integra modelos em sistemas precisa conhecer essas políticas."
+    },
+    {
+     "titulo": "Câmara debate regulação da IA e o PL 2338/2023 em audiência pública",
+     "fonte": "Agência Câmara de Notícias",
+     "data": "08/12/2026",
+     "url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
+     "tema": "Regulação",
+     "resumo": "A Comissão de Direitos Humanos, Minorias e Igualdade Racial da Câmara marcou para 08/12 audiência pública sobre a regulação da IA, a pedido da deputada Alice Portugal (PCdoB-BA). O PL 2338/2023, que cria regras para o uso de IA no país, está em comissão especial da Câmara. A pauta inclui transparência, fiscalização, responsabilização, discriminação algorítmica e uso de sistemas automatizados em crédito e relações de trabalho.",
+     "porQueImporta": "O marco legal da IA segue sem texto aprovado na Câmara; empresas que usam IA em crédito, seleção de pessoas ou atendimento devem acompanhar as obrigações de transparência em discussão."
+    },
+    {
+     "titulo": "EUA acusam executivo de desviar servidores com chips da Nvidia para a China",
+     "fonte": "Exame",
+     "data": "08/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/eua-acusam-executivo-de-desviar-servidores-com-chips-da-nvidia-para-a-china/",
+     "tema": "Mercado",
+     "resumo": "O Departamento de Justiça dos EUA tornou pública em 08/12 uma acusação contra o executivo Shuwei Shao por ajudar a enviar à China servidores com chips Nvidia sujeitos a restrição de exportação. Ele responde com dois executivos ligados à Supermicro, acusados em março num esquema de US$ 2,5 bilhões. As acusações ainda não foram julgadas.",
+     "porQueImporta": "O controle sobre chips de IA acirra a disputa por infraestrutura de computação, o que pode afetar oferta e custo dos serviços de IA em nuvem contratados pelas empresas."
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "titulo": "Shadow AI, equipes redesenhadas e dados que viram negócio",
    "resumo": "Quase metade dos trabalhadores usa IA fora das regras da empresa, enquanto 87% dos executivos esperam redesenhar equipes com agentes até 2027: a adoção avança mais rápido que a governança. Os casos de Suridata e Renner mostram que o valor vem de dados organizados antes da IA. Para profissionais, vagas que exigem IA quase triplicaram, com dados e automação no topo da lista.",

@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-09",
+  "titulo": "Transação com novo piso, crédito de CBS na devolução e alíquota da CBS adiada",
+  "atencao": "Quem negocia débito em contencioso administrativo precisa reler o plano: pela Portaria RFB nº 767/2026, débitos de R$ 1 milhão a menos de R$ 10 milhões vão para a transação simplificada, e o uso de prejuízo fiscal e base negativa só é aceito em hipótese excepcional, com revisão da Receita por cinco anos. Se a Receita glosar o crédito, o saldo vira pagamento à vista em 30 dias. Os editais de adesão vigentes vão até 30/12.",
+  "norma": "Portaria RFB nº 767/2026 (transação tributária no contencioso administrativo)",
+  "conexao": "A Portaria RFB nº 767 e a NT 2026.011 tratam do mesmo ativo: o crédito tributário que a empresa diz ter. Na transação, prejuízo fiscal só vira pagamento se resistir a cinco anos de conferência; na NF-e, o crédito de CBS da devolução precisa de um evento próprio, ligado ao item e à nota de origem. Nos dois casos, crédito sem rastro documental é risco de caixa, e é exatamente esse rastreamento que a automação com IA, citada nas vagas e no caso Taxcel, se propõe a fazer.",
+  "tags": [
+   "Transação tributária",
+   "CBS 2027",
+   "NF-e",
+   "Simples Nacional",
+   "Ceará",
+   "IA",
+   "Dados"
+  ]
+ },
+ {
   "date": "2026-12-08",
   "titulo": "Regras únicas para benefício fiscal, NFS-e com IBS e CBS e CBS em votação na CAE",
   "atencao": "Quem usa ou pretende pedir regime especial federal precisa tratar regularidade fiscal como rotina mensal. Pela IN RFB nº 2.352/2026, a comprovação de DTE, certidões, FGTS e Cadin vale por 30 dias, a decisão é preferencial em 60 dias e o benefício usado após cancelamento volta como débito com acréscimos. Na mesma semana, a NFS-e sem IBS e CBS já é tratada como inconformidade, e a CAE vota hoje a alíquota de referência da CBS.",
