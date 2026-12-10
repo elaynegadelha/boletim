@@ -1,6 +1,126 @@
 {
  "dias": [
   {
+   "date": "2026-12-10",
+   "titulo": "Agentes de IA ganham revisores, travas e regras de privacidade",
+   "resumo": "O dia trouxe a mesma mensagem por caminhos diferentes: a Anthropic lançou agentes que revisam código antes de ir ao ar, a HP criou isolamento para agentes no PC e a brasileira KonaSense captou para mascarar dados enviados à IA, enquanto o Muse, da Meta, levanta dúvidas sobre o que um agente lê. Nos casos do dia (Goshen Land, Omie, Canva e KonaSense), o valor vem de juntar dados do cliente com controle humano sobre o que a IA executa.",
+   "negocios": [
+    {
+     "nome": "Goshen Land",
+     "quem": "Dema Oliveira (fundador e CEO)",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "09/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/mais-de-150-vestidos-de-noiva-encalharam-em-uma-loja-e-a-ia-apontou-uma-saida/",
+     "negocio": "Consultoria de gestão que usa a plataforma RocketAI para analisar dados de pequenas e médias empresas.",
+     "comoUsaIA": "O assistente Atlas e o agente de operações Flux cruzam estoque, histórico de locação, finanças e vendas para comparar alternativas; em uma loja de noivas premium, apontaram demanda em outra cidade para vestidos nunca alugados. O dono e o consultor tomam a decisão final.",
+     "numeros": "Mais de 150 vestidos parados em uma loja; 120 empresas clientes pagantes; 10 novos projetos em novembro; um consultor passou de 10 a 12 para mais de 20 projetos. Dados da própria empresa.",
+     "licao": "Um escritório pode vender diagnóstico de dinheiro parado (estoque, recebíveis, margem) cruzando dados que o cliente já tem, sem tirar dele a decisão."
+    },
+    {
+     "nome": "Omie",
+     "quem": "Marcelo Lombardo (cofundador e CEO)",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "18/11/2026",
+     "url": "https://exame.com/negocios/ele-ia-deixar-o-comando-da-propria-empresa-mas-a-ia-o-fez-ficar-e-agora-vai-faturar-r-850-milhoes/",
+     "negocio": "Software de gestão para pequenas e médias empresas, com serviços financeiros e rede de contadores parceiros.",
+     "comoUsaIA": "Agentes executam tarefas por texto ou voz, como cobrar clientes, gerar boletos e acompanhar estoque, e criam rotinas recorrentes que só rodam depois de aprovadas por uma pessoa; especialistas virtuais cobrem finanças, vendas, suprimentos e fiscal.",
+     "numeros": "Previsão de R$ 850 milhões de faturamento em 2026; mais de 200 mil clientes; 1.600 funcionários; mais de 25 mil contadores parceiros; IA resolve cerca de 8 em cada 10 demandas de suporte; espera por atendimento humano caiu de 20 a 30 minutos para cerca de 7.",
+     "licao": "Automação que roda sozinha precisa de aprovação humana no desenho do fluxo; é esse o papel que o contador pode assumir nos sistemas dos clientes."
+    },
+    {
+     "nome": "Canva (agente Cora)",
+     "quem": "Melanie Perkins (cofundadora e CEO)",
+     "local": "Austrália",
+     "fonte": "Exame",
+     "data": "08/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/essa-gigante-do-design-teve-de-refazer-sua-ia-do-zero-e-gastou-95-menos-para-opera-la/",
+     "negocio": "Plataforma de design online usada por empresas e profissionais.",
+     "comoUsaIA": "Trocou agentes separados de vídeo, documentos e apresentações por um agente único, o Cora, que pesquisa, analisa dados e cria ou edita materiais com modelos próprios; na demonstração, transformou uma planilha em apresentação de 13 slides com gráficos editáveis.",
+     "numeros": "Redução de 95% no custo de operar a IA, segundo a empresa; oito meses de reconstrução; uso de IA triplicou no ano; mais de 250 milhões de usuários mensais.",
+     "licao": "Antes de multiplicar ferramentas de IA, vale ter um fluxo único e barato; um relatório de planilha para apresentação já é tarefa automatizável num escritório."
+    },
+    {
+     "nome": "KonaSense",
+     "quem": "Cristiano Lincoln Mattos e executivos com histórico em Tempest, AllowMe e ModSecurity",
+     "local": "Brasil",
+     "fonte": "Brasil Inovador",
+     "data": "08/12/2026",
+     "url": "https://brasilinovador.com.br/konasense-capta-us-5-mi-para-expandir-governanca-e-seguranca-de-ia-corporativa/",
+     "negocio": "Startup de governança e segurança de IA para empresas.",
+     "comoUsaIA": "Monitora o uso de modelos de linguagem, mascara informações confidenciais antes de saírem da empresa e aplica travas sobre comandos emitidos por agentes autônomos.",
+     "numeros": "Rodada seed de US$ 5 milhões liderada pela 14B, com Google AI Futures Fund e Monashees; total captado de US$ 6,3 milhões.",
+     "licao": "Quem lida com dados fiscais e de folha precisa de regra técnica, e não só de política escrita, para o que pode ser enviado à IA."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Anthropic lança o Claude Ship, agentes que revisam, corrigem e aprovam código",
+     "fonte": "Exame",
+     "data": "09/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/claude-ship-anthropic-lanca-ia-que-revisa-corrige-e-aprova-codigo-antes-de-ele-ir-ao-ar/",
+     "tema": "Ferramentas",
+     "resumo": "O Claude Ship reúne o Code Review, já disponível, e o PR Steward e o Claude Approvals, em beta, para planos Team e Enterprise com código no GitHub. Segundo a Anthropic, a fatia de pedidos de mudança com comentários substantivos subiu de 16% para 54%. A cobrança é por consumo, com teto mensal definido pela equipe.",
+     "porQueImporta": "Empresas que mantêm automações e integrações fiscais ganham revisão automática de código, mas a política do que pode ser aprovado continua sendo decisão humana."
+    },
+    {
+     "titulo": "HP cria isolamento para limitar o que agentes de IA fazem no computador",
+     "fonte": "Exame",
+     "data": "09/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/hp-cria-ferramenta-para-limitar-o-que-agentes-de-ia-podem-fazer-no-computador/",
+     "tema": "Empresas",
+     "resumo": "O HP Wolf for AI roda cada agente em uma máquina virtual isolada, detecta apps de IA não autorizados e impede o envio de dados pessoais em prompts. O lançamento comercial está previsto para 2027, sem preço; uma versão gratuita para desenvolvedores sai em dezembro. A HP estima, em simulação, até 150 milhões de tokens de nuvem evitados por usuário ao ano com processamento local.",
+     "porQueImporta": "Para escritórios com dados sigilosos de clientes, controlar o acesso do agente ao computador passa a ser configuração de TI, e não só orientação à equipe."
+    },
+    {
+     "titulo": "HP e OpenAI criam agente que orienta vendedores durante reuniões",
+     "fonte": "Exame",
+     "data": "09/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/hp-e-openai-criam-agente-de-ia-para-orientar-vendedores-em-tempo-real/",
+     "tema": "Empresas",
+     "resumo": "O HP Nexus Seller, feito com a OpenAI, sugere produtos conforme a necessidade do comprador e dá apoio em tempo real em reuniões de venda; o assistente HP Nexus responde sobre produtos, preços e cotações no portal de revendas. Não há data de lançamento do Nexus Seller; o HP Nexus deve chegar ao mercado nos próximos meses.",
+     "porQueImporta": "Agentes de apoio à venda chegam aos canais de revenda; a qualidade da resposta depende de cadastro de produto e tabela de preço corretos, inclusive com os tributos de 2027."
+    },
+    {
+     "titulo": "Muse, agente da Meta, levanta dúvidas sobre leitura de conversas e uso para treino",
+     "fonte": "Exame",
+     "data": "09/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/o-muse-vai-ler-suas-conversas-o-que-a-meta-diz-o-que-os-testes-mostram-e-o-que-fazer-agora/",
+     "tema": "Regulação",
+     "resumo": "O Muse pesquisa preços, faz reservas e executa tarefas com acesso a e-mail, apps e contas, inclusive pelo WhatsApp. A Meta diz que conversas não servem para anúncios e que pede aprovação antes de ações sensíveis, mas na Europa o uso para treino vem ligado por padrão, e testes mostraram leitura de mensagens do Signal por permissões dadas na instalação.",
+     "porQueImporta": "Empresas que atendem clientes pelo WhatsApp devem evitar conectar e-mail corporativo e contas bancárias ao agente e revisar a opção de treino antes de usar."
+    },
+    {
+     "titulo": "OIT: mulheres têm o dobro da exposição dos homens à automação por IA",
+     "fonte": "Exame",
+     "data": "09/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/mulheres-e-jovens-estao-entre-os-mais-expostos-a-automacao-por-ia-o-que-os-estudos-dizem/",
+     "tema": "Trabalho",
+     "resumo": "Segundo a OIT, 4,7% das mulheres empregadas estão no nível mais alto de exposição à automação por IA, contra 2,4% dos homens, pela concentração em funções administrativas. Estudo do FMI com dados do Brasil e do Reino Unido mostra jovens com ensino superior migrando para funções em que a IA complementa o trabalho, com salários maiores, mas com risco de sumirem tarefas de entrada.",
+     "porQueImporta": "Rotinas administrativas de escritórios contábeis estão entre as mais expostas; requalificar a equipe para conferência e análise vale mais do que cortar a função."
+    },
+    {
+     "titulo": "ChatGPT é o app gratuito mais baixado no iPhone no Brasil pelo segundo ano",
+     "fonte": "Exame",
+     "data": "10/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/chatgpt-e-o-app-gratuito-mais-baixado-no-iphone-no-brasil-pelo-segundo-ano-seguido/",
+     "tema": "Mercado",
+     "resumo": "No ranking de 2026 da App Store no Brasil, o ChatGPT ficou em 1º lugar, o WhatsApp subiu do 7º para o 2º e o Gemini ficou em 6º. Nos EUA, o Gemini ficou em 2º. A Apple não divulga volumes, e a lista não inclui Android nem uso pelo navegador.",
+     "porQueImporta": "O cliente já chega usando assistente de IA no celular; o diferencial do profissional está em conferir e contextualizar a resposta."
+    },
+    {
+     "titulo": "CBS de 10,5% aposta em split payment e apuração assistida para reduzir sonegação",
+     "fonte": "Senado Notícias",
+     "data": "09/12/2026",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+     "tema": "Fisco",
+     "resumo": "O Senado aprovou a alíquota de referência da CBS de 2027 em 10,5%, abaixo dos 11,3% do TCU, ao adotar hiato de conformidade de 12,5% em vez de 15,9%. O relator atribuiu a diferença a mecanismos tecnológicos da reforma: split payment, apuração assistida com dados preenchidos pela Receita, fiscalização entre empresas via documento fiscal e responsabilização de plataformas.",
+     "porQueImporta": "A alíquota menor depende de o Fisco enxergar mais e em tempo real; dados fiscais inconsistentes passam a ser detectados mais cedo."
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "titulo": "Pequenas empresas ainda longe da IA, enquanto cresce a procura por quem automatiza",
    "resumo": "A pesquisa do Sebrae mostra que quase todas as pequenas empresas conhecem a IA, mas só 15% a usam com frequência; ao mesmo tempo, empresas procuram profissionais que saibam transformar processos em automação e empregadores valorizam quem confere as respostas da IA. Os casos do dia (Decade, Taxcel, Guardian RH e Zivo) mostram o mesmo caminho: dados do cliente, regras claras e revisão humana viram serviço recorrente.",

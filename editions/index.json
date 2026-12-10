@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-10",
+  "titulo": "CBS de 10,5% aprovada, ajuste fiscal na Câmara e Dirbi com 38 novos benefícios",
+  "atencao": "A alíquota de referência da CBS de 2027 foi aprovada pelo Senado em 10,5% (10,4% efetivos com o IBS-teste de 0,1%), mas o texto ainda depende de promulgação e publicação no DOU, e a alíquota de 2027 será fixada em lei com base nela. Quem está fechando tabela de preço e contrato para janeiro deve simular a nova alíquota, deixar cláusula de revisão para o caso de a lei mudar o número e não repassar ao cliente um percentual que ainda não foi publicado.",
+  "norma": "IN RFB nº 2.353/2026 (Dirbi com 38 novos benefícios)",
+  "conexao": "A CBS de 10,5% só fecha a conta porque o Senado apostou que o hiato de conformidade cai de 15,9% para 12,5%, graças a split payment, apuração assistida e cruzamento de documentos. A Dirbi ampliada pela IN RFB nº 2.353 segue a mesma lógica do lado dos benefícios: o que antes aparecia uma vez por ano na ECF passa a ser informado todo mês. A alíquota menor vem acompanhada de um Fisco que enxerga mais e mais cedo, e a empresa que não organizar seus dados fiscais paga a diferença em autuação, não em alíquota.",
+  "tags": [
+   "CBS 2027",
+   "Ajuste fiscal",
+   "Dirbi",
+   "Simples Nacional",
+   "Ceará",
+   "IA",
+   "Dados"
+  ]
+ },
+ {
   "date": "2026-12-09",
   "titulo": "Transação com novo piso, crédito de CBS na devolução e alíquota da CBS adiada",
   "atencao": "Quem negocia débito em contencioso administrativo precisa reler o plano: pela Portaria RFB nº 767/2026, débitos de R$ 1 milhão a menos de R$ 10 milhões vão para a transação simplificada, e o uso de prejuízo fiscal e base negativa só é aceito em hipótese excepcional, com revisão da Receita por cinco anos. Se a Receita glosar o crédito, o saldo vira pagamento à vista em 30 dias. Os editais de adesão vigentes vão até 30/12.",

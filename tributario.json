@@ -1,6 +1,111 @@
 {
  "temas": [
   {
+   "id": "aliquota-cbs-2027",
+   "titulo": "CBS de 2027: a alíquota de 10,5% explicada",
+   "sub": "O Senado fixou a alíquota de referência da CBS em 10,5% para 2027, abaixo dos 11,3% do TCU: o que muda no preço, no crédito e nas vendas ao governo.",
+   "atualizado": "2026-12-10",
+   "norma": "Projeto de Resolução do Senado nº 76/2026, aprovado pela CAE e pelo Plenário em 09/12/2026; aguarda promulgação e publicação no DOU",
+   "ementa": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) para 2027 e o redutor aplicável às compras da administração pública, nos termos da Lei Complementar nº 214/2025, a partir do cálculo encaminhado pelo TCU (Aviso nº 1/2026).",
+   "literal": "",
+   "literalRef": "Texto oficial ainda não publicado no DOU; os pontos seguem o texto aprovado, conforme a Agência Senado",
+   "oQueDiz": "A resolução define o número que a CBS precisa ter em 2027 para repor a arrecadação de PIS e Cofins (e do IPI, zerado em 2027 fora da Zona Franca): 10,5%. Como em 2027 e 2028 o IBS é cobrado a 0,1% em caráter de teste, a CBS efetiva fica em 10,4%. A resolução também fixa em 39,7% o redutor das alíquotas nas compras da administração pública. A alíquota de 2027 propriamente dita será fixada em lei, tendo a resolução como referência; sem lei, vale a resolução.",
+   "pontos": [
+    "Alíquota de referência da CBS para 2027: 10,5%, 0,8 ponto abaixo dos 11,3% calculados pelo TCU.",
+    "Alíquota-padrão efetiva em 2027: 10,4%, porque em 2027 e 2028 a CBS é reduzida em 0,1 ponto para compensar o IBS de 0,1% cobrado no período.",
+    "Premissas do cálculo: hiato de conformidade de 12,5% (TCU: 15,9%) e ano-base 2024 (TCU: 2023 e 2024); a meta continua sendo a média da arrecadação federal sobre consumo de 2012 a 2021 em proporção do PIB.",
+    "Redutor das compras públicas: 39,7% (TCU: 44,2%) para administração direta, autarquias e fundações, inclusive importações; ficam fora compras presenciais com dispensa de licitação, aquisições de optantes do Simples e de MEI e as estatais.",
+    "Acompanhamento: previsão de relatórios trimestrais da Receita à CAE a partir de março de 2028 sobre hiato de conformidade e carga em relação ao PIB.",
+    "Efeito: a resolução serve de referência para a lei que fixará a alíquota de 2027; sem lei, vale a alíquota da resolução. Pelo prazo informado pelo Senado, sem resolução até 22/12 valeria o percentual do TCU."
+   ],
+   "porQue": "A LC 214/2025 manda o Senado fixar todo ano, até 2033, a alíquota de referência que mantém a carga dos tributos substituídos. O TCU calculou 11,3%. O relator, senador Eduardo Braga, chegou a 10,5% ao usar hiato de conformidade de 12,5% (o TCU usou 15,9%) e apenas 2024 como ano-base, argumentando que split payment, apuração assistida, fiscalização entre empresas e responsabilização das plataformas reduzem a sonegação.",
+   "datas": [
+    {
+     "data": "09/12/2026",
+     "quem": "Aprovação na CAE (manhã) e no Plenário do Senado (urgência)"
+    },
+    {
+     "data": "22/12/2026",
+     "quem": "Prazo informado pelo Senado: sem resolução, valeria o percentual do TCU (uma reportagem cita 15/12)"
+    },
+    {
+     "data": "1º/1/2027",
+     "quem": "Início da cobrança da CBS, em substituição a PIS e Cofins; IBS de 0,1% em teste"
+    },
+    {
+     "data": "03/2028",
+     "quem": "Início previsto dos relatórios trimestrais da Receita à CAE sobre hiato de conformidade e carga"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: distribuidora de Fortaleza no regime regular (números ilustrativos, sem considerar diferenças de base de cálculo)",
+    "passos": [
+     "A Distribuidora Benfica (fictícia), de Fortaleza, vende R$ 1.000.000 por mês a outras empresas em 2027.",
+     "Com a alíquota aprovada: CBS de 10,4% (R$ 104.000) mais IBS de 0,1% (R$ 1.000), total de R$ 105.000 sobre a venda.",
+     "Se valesse o cálculo do TCU (11,3%, ou 11,2% de CBS mais 0,1% de IBS), o total seria R$ 113.000: diferença de R$ 8.000 por mês, ou R$ 96.000 no ano.",
+     "O cliente do regime regular toma crédito do mesmo valor destacado; o efeito da alíquota menor aparece no preço final e no capital de giro, já que o débito sai no split payment e o crédito depende do documento fiscal.",
+     "Em uma venda de R$ 100.000 a uma autarquia federal, o redutor de 39,7% baixa a CBS de R$ 10.400 para cerca de R$ 6.271."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Pontos em aberto",
+     "itens": [
+      "A resolução ainda precisa ser promulgada e publicada no DOU; a alíquota de 2027 será fixada em lei, que pode adotar outro número.",
+      "As fontes divergem sobre o prazo final da resolução (15/12 ou 22/12); com a aprovação em 09/12, a divergência perde efeito prático.",
+      "A emenda que tornava obrigatórios os relatórios trimestrais não entrou; o relator defendeu que o acompanhamento seja previsto em lei."
+     ]
+    },
+    {
+     "titulo": "O argumento do relator",
+     "itens": [
+      "Os estudos do TCU e da Receita não consideraram os mecanismos da reforma que reduzem sonegação, como split payment e apuração assistida.",
+      "A alíquota pode ser revista para baixo nos próximos anos, conforme a arrecadação se comportar.",
+      "A média efetiva para a cesta de consumo das famílias fica em 7,1%, por causa de alíquotas zeradas e reduzidas."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Refazer a formação de preço de 2027 com 10,4% de CBS e 0,1% de IBS, lembrando que a CBS é calculada por fora.",
+    "Incluir em contratos e propostas de 2027 cláusula de revisão para o caso de a lei fixar alíquota diferente.",
+    "Para quem vende ao governo federal, parametrizar no ERP o redutor de 39,7% e as exceções (Simples, MEI, dispensa presencial, estatais).",
+    "Revisar com clientes do Simples a decisão sobre o regime híbrido até 20/12, com o novo número em mãos.",
+    "Acompanhar a publicação da resolução no DOU e o projeto de lei da alíquota de 2027."
+   ],
+   "cuidado": "O texto oficial da resolução ainda não foi publicado; a numeração dos dispositivos e o literal devem ser conferidos no DOU. Os valores do exemplo são ilustrativos e não consideram diferenças de base de cálculo entre PIS/Cofins e CBS nem regimes diferenciados.",
+   "fonte": "Senado Notícias (09/12/2026); Casa do Contabilista (10/12/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+   "cadeia": {
+    "titulo": "Da resolução da CBS ao caixa de 2027",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "O PRS 76/2026 fixa a alíquota de referência da CBS de 2027 em 10,5%."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "ERP e emissores de nota precisam vir parametrizados com 10,4% de CBS e 0,1% de IBS em 1º/1/2027."
+     },
+     {
+      "etapa": "Cadastro/dado",
+      "texto": "Cada produto e cliente precisa da classificação certa (padrão, reduzida, zero, compra pública)."
+     },
+     {
+      "etapa": "Preço ou crédito",
+      "texto": "A alíquota menor que a do TCU reduz o tributo destacado e o crédito do comprador na mesma medida."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "Com split payment, o débito sai na liquidação; preço errado vira margem perdida no ato."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Fechar tabelas de 2027 com o número aprovado e cláusula de revisão até a lei."
+     }
+    ]
+   }
+  },
+  {
    "id": "habilitacao-beneficios",
    "titulo": "Rito único para regimes especiais e benefícios fiscais federais (IN RFB nº 2.352/2026)",
    "sub": "Habilitação, coabilitação e cancelamento de regimes como Reidi, Reporto e Recap passam a seguir requisitos gerais, prazo preferencial de 60 dias e devolução do benefício usado após cancelamento.",

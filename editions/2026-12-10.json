@@ -1,0 +1,764 @@
+{
+ "date": "2026-12-10",
+ "titulo": "CBS de 10,5% aprovada, ajuste fiscal na Câmara e Dirbi com 38 novos benefícios",
+ "periodo": "De quarta-feira, 09/12/2026, dia inteiro, até a manhã de quinta-feira, 10/12/2026 (8h30). Sem fim de semana nem feriado no intervalo.",
+ "tags": [
+  "CBS 2027",
+  "Ajuste fiscal",
+  "Dirbi",
+  "Simples Nacional",
+  "Ceará",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "A alíquota de referência da CBS de 2027 foi aprovada pelo Senado em 10,5% (10,4% efetivos com o IBS-teste de 0,1%), mas o texto ainda depende de promulgação e publicação no DOU, e a alíquota de 2027 será fixada em lei com base nela. Quem está fechando tabela de preço e contrato para janeiro deve simular a nova alíquota, deixar cláusula de revisão para o caso de a lei mudar o número e não repassar ao cliente um percentual que ainda não foi publicado.",
+ "destaques": [
+  "CBS 2027: Senado aprova alíquota de referência de 10,5% (10,4% efetivos em 2027), abaixo dos 11,3% do TCU; texto segue para promulgação.",
+  "Ajuste fiscal: Câmara aprova o PL 6.155/2026, com Cide-Digital de 5%, CSLL de bancos a 25% e IRRF de 5% em LCI e LCA novas; texto vai ao Senado.",
+  "Dirbi: IN RFB nº 2.353/2026 inclui 38 benefícios, como Sudene, planos de saúde de empregados e inovação, a declarar a partir de janeiro de 2027.",
+  "Receita: soluções de consulta no DOU de hoje tratam de retenção de IRRF em serviço com materiais e PIS/Cofins cumulativo no monitoramento eletrônico.",
+  "IA: Anthropic lança o Claude Ship para revisar código e a HP cria trava para agentes no PC; governança de IA vira produto."
+ ],
+ "conexao": {
+  "texto": "A CBS de 10,5% só fecha a conta porque o Senado apostou que o hiato de conformidade cai de 15,9% para 12,5%, graças a split payment, apuração assistida e cruzamento de documentos. A Dirbi ampliada pela IN RFB nº 2.353 segue a mesma lógica do lado dos benefícios: o que antes aparecia uma vez por ano na ECF passa a ser informado todo mês. A alíquota menor vem acompanhada de um Fisco que enxerga mais e mais cedo, e a empresa que não organizar seus dados fiscais paga a diferença em autuação, não em alíquota.",
+  "liga": [
+   "PRS 76/2026 (CBS de 10,5% em 2027)",
+   "IN RFB nº 2.353/2026 (Dirbi com 38 novos itens)",
+   "Governança de dados e agentes de IA (Claude Ship, HP Wolf for AI)"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza, da Assembleia Legislativa ou do TJCE no período. O Decreto Papai Noel, anunciado pelo governador em 05/12 para parcelar o ICMS das vendas a prazo de dezembro, ainda aguarda publicação, e o Refis-CE segue com adesão até 30/12/2026.",
+  "olho": "Duas novidades nacionais pesam no Ceará. A IN RFB nº 2.353 obriga as empresas com redução de 75% do IRPJ ou reinvestimento de 30% da Sudene, comuns na indústria cearense, a informar o benefício na Dirbi mensal a partir de janeiro de 2027, com primeira entrega em 20/03/2027. E a CBS de 10,5% (10,4% efetivos) passa a ser o número de referência para as tabelas de preço de 2027 de comércio e serviços de Fortaleza, ainda sujeito à lei que fixará a alíquota do ano."
+ },
+ "normaExplicada": {
+  "norma": "Instrução Normativa RFB nº 2.353, de 30/11/2026, publicada no DOU de 07/12/2026 (edição extra)",
+  "ementa": "Substitui o Anexo Único da Instrução Normativa RFB nº 2.198, de 17 de junho de 2024, que trata da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi).",
+  "pontos": [
+   "Anexo Único (substituição integral): troca o Anexo Único da IN RFB nº 2.198/2024, que lista os benefícios a informar na Dirbi, com nome, descrição, base legal, tributos e períodos inicial e final de preenchimento de cada item.",
+   "Art. 2º: os itens 174 a 211 (38 benefícios novos) devem ser informados nas Dirbi dos períodos de apuração a partir de janeiro de 2027; a primeira entrega com esses itens vence em 20/03/2027.",
+   "Novos itens de IRPJ e CSLL: redução de 75% e reinvestimento de 30% de Sudene e Sudam (linhas separadas por superintendência), deduções com planos de saúde, seguros e previdência complementar de empregados e dirigentes, inovação tecnológica, audiovisual, reciclagem, RET Construções e PPP.",
+   "Novos itens de IRRF, II, IPI e AFRMM: abatimento de 70% do IRRF em remessas do audiovisual, IRRF zero em registros de inovação, isenções na importação científica e benefícios da indústria naval (REB).",
+   "CBS no anexo: PIS/Cofins passam a ter 12/2026 como último período de preenchimento; a partir de janeiro de 2027, incentivos da CBS (como Reidi e Reporto) são informados nos itens próprios, entre eles 3, 4, 92, 93 e 98 a 100.",
+   "Vigência: na data da publicação. O prazo geral de entrega segue o art. 5º da IN RFB nº 2.198/2024 (dia 20 do segundo mês seguinte ao período de apuração), e a entrega é centralizada na matriz."
+  ],
+  "literal": "",
+  "oQueDiz": "A Receita refez a lista de benefícios fiscais que as empresas precisam declarar todo mês na Dirbi. Entram 38 itens novos, de 174 a 211, quase todos de IRPJ e CSLL, que até agora só apareciam na ECF anual: incentivos regionais da Sudene e da Sudam, deduções com plano de saúde e previdência de empregados, inovação tecnológica, audiovisual, entre outros. Os novos itens valem a partir do período de janeiro de 2027. Ao mesmo tempo, os benefícios de PIS/Cofins têm dezembro de 2026 como último mês, e os incentivos da CBS ganham linhas próprias.",
+  "porQue": "A Dirbi, criada pela Lei nº 14.973/2024, serve para o governo medir o custo de cada benefício fiscal quase em tempo real. Com o corte linear de benefícios da LC 224/2025 e da LC 239/2026 e a troca de PIS/Cofins pela CBS em 2027, a Receita precisa saber, mês a mês, quem usa cada incentivo e quanto ele vale.",
+  "datas": [
+   {
+    "data": "30/11/2026",
+    "quem": "Assinatura da instrução normativa"
+   },
+   {
+    "data": "07/12/2026",
+    "quem": "Publicação no DOU (edição extra) e início da vigência"
+   },
+   {
+    "data": "12/2026",
+    "quem": "Último período de preenchimento dos benefícios de PIS/Cofins"
+   },
+   {
+    "data": "01/2027",
+    "quem": "Primeiro período de apuração com os itens 174 a 211 e com os incentivos da CBS"
+   },
+   {
+    "data": "20/03/2027",
+    "quem": "Prazo da primeira Dirbi com os novos itens (período de janeiro de 2027)"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: indústria de Fortaleza com incentivo da Sudene e plano de saúde para empregados (números ilustrativos)",
+   "passos": [
+    "A Indústria Praia de Iracema (fictícia), do lucro real, tem laudo da Sudene para redução de 75% do IRPJ e paga plano de saúde aos 120 empregados.",
+    "Suponha IRPJ mais adicional sobre o lucro da exploração de R$ 480.000 no ano; a redução de 75% vale R$ 360.000, ou R$ 30.000 por mês em média.",
+    "Até 2026, esse valor aparecia apenas na ECF. A partir de janeiro de 2027, entra todo mês na Dirbi, na linha da Sudene entre os itens 174 a 177.",
+    "A despesa com o plano de saúde, digamos R$ 60.000 por mês, também passa a ser informada nos itens 192 a 194.",
+    "A Dirbi de janeiro de 2027 vence em 20/03/2027. Se o valor informado não bater com a ECF de 2027, a divergência fica visível para a Receita no cruzamento das duas declarações."
+   ]
+  },
+  "oQueFazer": [
+   "Levantar, cliente a cliente, quais dos itens 174 a 211 são usados hoje e em que contas contábeis o valor aparece.",
+   "Criar no plano de contas ou no ERP a marcação que permita extrair o valor mensal de cada benefício, sem esperar o fechamento anual.",
+   "Conferir se o laudo da Sudene ou da Sudam está vigente e se a linha usada é a da superintendência correta.",
+   "Encerrar em dezembro de 2026 a declaração dos benefícios de PIS/Cofins e preparar os itens da CBS a partir de janeiro de 2027.",
+   "Incluir 20/03/2027 no calendário de obrigações e definir quem responde pela entrega centralizada na matriz."
+  ],
+  "cuidado": "Uma reprodução da norma registra o DOU de 08/12/2026; as demais fontes, inclusive o link do DOU citado pela imprensa, indicam a edição extra de 07/12/2026. A Lei nº 14.973/2024 prevê multa por atraso, omissão ou erro na Dirbi; vale conferir os valores na lei antes de orientar o cliente. A transcrição literal dos artigos depende do texto oficial do DOU.",
+  "fonte": "Atlas Público (09/12/2026); MRS Advogados; Mix Vale",
+  "url": "https://atlaspublico.com.br/noticias/receita-federal-substitui-anexo-da-dirbi-e-fixa-janeiro-de-108628"
+ },
+ "cadeia": {
+  "titulo": "Da IN RFB nº 2.353 ao caixa de quem usa incentivo fiscal",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A Dirbi passa a exigir 38 benefícios de IRPJ, CSLL e IRRF a partir de janeiro de 2027."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O ERP precisa gerar o valor mensal de cada benefício, e não só o anual da ECF."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "Contas contábeis e laudos (Sudene, Sudam, inovação) precisam estar ligados a cada item da Dirbi."
+   },
+   {
+    "etapa": "Crédito",
+    "texto": "Benefício declarado de forma diferente da ECF vira divergência visível para a Receita."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Divergência pode virar multa da Lei nº 14.973/2024 e questionamento do próprio benefício."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Mapear os benefícios ainda em dezembro e decidir quem fecha a Dirbi todo mês."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Mapa mensal dos benefícios que entram na Dirbi em 2027",
+  "texto": "A Dirbi ampliada pede um valor por benefício e por mês. O primeiro passo é ligar as contas contábeis a cada item da declaração e somar por competência; com isso, a diferença entre o que vai para a Dirbi e o que vai para a ECF aparece antes de a Receita apontá-la.",
+  "checklist": [
+   "Cada benefício usado pelo cliente está ligado a um item da Dirbi (174 a 211 ou itens da CBS)?",
+   "O valor mensal pode ser extraído direto do razão contábil, sem planilha paralela?",
+   "O laudo da Sudene ou da Sudam está vigente e cobre o período?",
+   "A soma dos 12 meses da Dirbi de 2027 vai bater com a ECF de 2027?",
+   "Quem é o responsável pela entrega centralizada na matriz?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabelas fictícias)",
+  "sql": "-- Soma mensal por item da Dirbi a partir do razão contábil\n-- Tabelas fictícias: lancamento(cnpj, conta, competencia, valor)\n--                   de_para_dirbi(conta, item_dirbi)\nSELECT l.cnpj,\n       l.competencia,\n       m.item_dirbi,\n       SUM(l.valor) AS valor_beneficio\nFROM lancamento l\nJOIN de_para_dirbi m ON m.conta = l.conta\nWHERE l.competencia >= '2027-01'\nGROUP BY l.cnpj, l.competencia, m.item_dirbi\nORDER BY l.cnpj, l.competencia, m.item_dirbi;"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Dirbi: IN RFB nº 2.353/2026 inclui 38 benefícios a declarar a partir de janeiro de 2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Instrução Normativa RFB nº 2.353, de 30/11/2026, publicada no DOU de 07/12/2026 (edição extra). Substitui o anexo da IN RFB nº 2.198/2024 e amplia a lista de benefícios informados mensalmente na Dirbi com os itens 174 a 211, quase todos de IRPJ e CSLL antes informados só na ECF. Detalhada na Norma explicada desta edição.",
+     "pontos": [
+      "Anexo Único (substituição integral): troca o Anexo Único da IN RFB nº 2.198/2024, que lista os benefícios a informar na Dirbi, com nome, descrição, base legal, tributos e períodos inicial e final de preenchimento de cada item.",
+      "Art. 2º: os itens 174 a 211 (38 benefícios novos) devem ser informados nas Dirbi dos períodos de apuração a partir de janeiro de 2027; a primeira entrega com esses itens vence em 20/03/2027.",
+      "Novos itens de IRPJ e CSLL: redução de 75% e reinvestimento de 30% de Sudene e Sudam (linhas separadas por superintendência), deduções com planos de saúde, seguros e previdência complementar de empregados e dirigentes, inovação tecnológica, audiovisual, reciclagem, RET Construções e PPP.",
+      "Novos itens de IRRF, II, IPI e AFRMM: abatimento de 70% do IRRF em remessas do audiovisual, IRRF zero em registros de inovação, isenções na importação científica e benefícios da indústria naval (REB).",
+      "CBS no anexo: PIS/Cofins passam a ter 12/2026 como último período de preenchimento; a partir de janeiro de 2027, incentivos da CBS (como Reidi e Reporto) são informados nos itens próprios, entre eles 3, 4, 92, 93 e 98 a 100.",
+      "Vigência: na data da publicação. O prazo geral de entrega segue o art. 5º da IN RFB nº 2.198/2024 (dia 20 do segundo mês seguinte ao período de apuração), e a entrega é centralizada na matriz."
+     ],
+     "literal": "",
+     "impacto": "Empresas do lucro real com incentivos (Sudene, Sudam, inovação, audiovisual) ou com plano de saúde e previdência para empregados passam a declarar esses valores todo mês a partir do período de janeiro de 2027; primeira entrega em 20/03/2027.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "09/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-substitui-anexo-da-dirbi-e-fixa-janeiro-de-108628"
+      },
+      {
+       "nome": "MRS Advogados",
+       "data": "09/12/2026",
+       "url": "https://mrsadvogados.com/dirbi-in-rfb-no-2-353-2026-inclui-38-novos-beneficios-a-declarar-a-partir-de-2027"
+      },
+      {
+       "nome": "Mix Vale",
+       "data": "09/12/2026",
+       "url": "https://www.mixvale.com.br/2026/12/09/dirbi-ganha-38-novos-itens-e-empresas-passam-a-informar-a-partir-de-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "IRRF: Solução de Consulta nº 8.039 define quando o serviço é 'prestado com emprego de materiais'",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Solução de Consulta nº 8.039, de 25/09/2026, publicada no DOU de 10/12/2026. Trata da retenção de IRRF nos pagamentos feitos por órgãos públicos federais (art. 64 da Lei nº 9.430/1996), em que o percentual muda quando o serviço é prestado com materiais.",
+     "pontos": [
+      "Serviço 'prestado com emprego de materiais', para a retenção de IRRF, exige fornecimento efetivo de materiais inerentes à execução do serviço.",
+      "Os materiais devem estar discriminados no contrato e, no pagamento, nas notas fiscais ou faturas.",
+      "Se o custo dos materiais compõe o preço só em parte do contrato, a classificação vale apenas nesse período.",
+      "Vinculada à Solução de Consulta Cosit nº 210/2015; fundamentos: art. 64 da Lei nº 9.430/1996, art. 2º, § 7º, I, e Anexo I da IN RFB nº 1.234/2012 e art. 34 da IN RFB nº 2.058/2021."
+     ],
+     "literal": "",
+     "impacto": "Prestadores de serviço para órgãos federais e os próprios órgãos: a alíquota menor de serviço com materiais só se sustenta se os materiais estiverem no contrato e na nota. Contratos e modelos de nota devem discriminar os materiais.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "10/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-define-quando-servico-com-fornecimento-de-109612"
+      }
+     ]
+    },
+    {
+     "titulo": "PIS/Cofins: Solução de Consulta nº 6.030 leva o monitoramento eletrônico ao regime cumulativo desde a Lei nº 14.967/2024",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Solução de Consulta nº 6.030, de 03/12/2026, publicada no DOU de 10/12/2026. Define o regime de PIS/Cofins das empresas que prestam apenas monitoramento de sistemas eletrônicos de segurança.",
+     "pontos": [
+      "Antes da Lei nº 14.967/2024, empresa do lucro real que só prestava monitoramento eletrônico de segurança ficava no regime não cumulativo de PIS/Cofins, por não ser empresa de vigilância autorizada.",
+      "A Lei nº 14.967/2024 tem caráter inovador, não interpretativo: as receitas de monitoramento eletrônico passam ao regime cumulativo a partir da vigência da lei, sem efeito retroativo.",
+      "Vinculada à Solução de Divergência Cosit nº 1, de 17/10/2025."
+     ],
+     "literal": "",
+     "impacto": "Empresas de monitoramento eletrônico no lucro real devem revisar a apuração a partir da vigência da Lei nº 14.967/2024: receitas no cumulativo (3,65%) e sem créditos; períodos anteriores seguem no não cumulativo.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "10/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-monitoramento-eletronico-de-seguranca-109629"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem outros atos normativos relevantes no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "As notícias da Receita de 09/12 trataram do prêmio do Painel Receita no Prêmio Tesouro Nacional e do Dia Internacional de Combate à Corrupção, sem efeito sobre tributos ou obrigações. Seguem valendo os prazos já divulgados: opção das cooperativas pelo regime específico de IBS e CBS até 15/12 e adesão aos editais de transação até 30/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Nenhuma providência nova; manter os prazos de 15/12 e 30/12 no calendário.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "09/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+       "titulo": "Últimas notícias"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "CBS 2027: Senado aprova alíquota de referência de 10,5% (PRS 76/2026)",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "A CAE aprovou na manhã de 09/12 o parecer do senador Eduardo Braga ao Aviso nº 1/2026 (cálculo do TCU), e o Plenário aprovou no mesmo dia, em regime de urgência, o Projeto de Resolução do Senado nº 76/2026. O texto segue para promulgação. A alíquota foi acertada com o Ministério da Fazenda e a Receita. Divergência: uma reportagem cita 15/12 como prazo para a resolução; o Senado informa 22/12.",
+     "pontos": [
+      "Alíquota de referência da CBS para 2027: 10,5%, 0,8 ponto abaixo dos 11,3% calculados pelo TCU.",
+      "Alíquota-padrão efetiva em 2027: 10,4%, porque em 2027 e 2028 a CBS é reduzida em 0,1 ponto para compensar o IBS de 0,1% cobrado no período.",
+      "Premissas do cálculo: hiato de conformidade de 12,5% (TCU: 15,9%) e ano-base 2024 (TCU: 2023 e 2024); a meta continua sendo a média da arrecadação federal sobre consumo de 2012 a 2021 em proporção do PIB.",
+      "Redutor das compras públicas: 39,7% (TCU: 44,2%) para administração direta, autarquias e fundações, inclusive importações; ficam fora compras presenciais com dispensa de licitação, aquisições de optantes do Simples e de MEI e as estatais.",
+      "Acompanhamento: previsão de relatórios trimestrais da Receita à CAE a partir de março de 2028 sobre hiato de conformidade e carga em relação ao PIB.",
+      "Efeito: a resolução serve de referência para a lei que fixará a alíquota de 2027; sem lei, vale a alíquota da resolução. Pelo prazo informado pelo Senado, sem resolução até 22/12 valeria o percentual do TCU."
+     ],
+     "literal": "",
+     "impacto": "Para todas as empresas do regime regular: o número de referência de 2027 passa a ser 10,5% (10,4% de CBS mais 0,1% de IBS), contra 11,3% do TCU. Preços, contratos e simulações de margem para janeiro devem usar esse número, com cláusula de revisão até a publicação da lei de 2027. Quem vende à administração pública aplica redutor de 39,7%.",
+     "fontes": [
+      {
+       "nome": "Senado Notícias",
+       "data": "09/12/2026",
+       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+      },
+      {
+       "nome": "Senado Notícias",
+       "data": "09/12/2026",
+       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
+      },
+      {
+       "nome": "Casa do Contabilista",
+       "data": "10/12/2026",
+       "url": "https://casadocontabilista.org.br/2026/12/10/senado-aprova-aliquota-de-105-para-a-cbs/"
+      }
+     ]
+    },
+    {
+     "titulo": "Ajuste fiscal: Câmara aprova o PL 6.155/2026, com Cide-Digital, CSLL de bancos a 25% e IRRF sobre letras isentas",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "A Câmara aprovou em 09/12, na forma do substitutivo do relator Claudio Cajado, o projeto do governo que integra a segunda fase do ajuste fiscal (economia estimada de cerca de R$ 78 bilhões por ano a partir de 2027). O texto segue para o Senado. Divergência: a Agência Câmara registra a CSLL dos bancos subindo 'de 0%' para 25%, enquanto outras fontes indicam a alta de 20% para 25%. A votação da PEC 26/2026, prevista para 10/12, foi adiada com o cancelamento da sessão do Congresso.",
+     "pontos": [
+      "Cide-Digital: 5% mensais sobre a receita bruta obtida no Brasil com exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos e exploração econômica de dados; receita publicitária saiu da base no substitutivo.",
+      "Contribuintes da Cide-Digital: grupos com receita global de pelo menos 750 milhões de euros e receita de pelo menos R$ 100 milhões com serviços digitais tributáveis no Brasil no ano anterior; empresas do grupo no país respondem solidariamente; vigência a partir de abril de 2027.",
+      "Retenção: a pessoa jurídica no Brasil que pagar ou remeter valores ao exterior atua como substituta tributária, e o valor retido é antecipação deduzida no mês.",
+      "CSLL dos bancos: alíquota sobe para 25% a partir de abril de 2027.",
+      "Letras (LCA, LCI, RCA, RCI e LIG): retenção de 5% de IRRF para pessoas físicas; títulos emitidos e integralizados até 31/12/2026 continuam isentos.",
+      "Outros pontos: a MP nº 1.399/2026 (Imposto Seletivo) foi incorporada ao projeto; a taxa de administração da Receita sobre as contribuições do Sistema S sobe de 3,5% para 7%; caíram a alíquota mínima de 10% do IRPF para produtores rurais e a liberação de cigarros eletrônicos."
+     ],
+     "literal": "",
+     "impacto": "Plataformas digitais de grande porte e quem remete pagamentos a elas (retenção como substituto) a partir de abril de 2027; bancos, com CSLL maior no mesmo prazo; investidores pessoa física em LCI, LCA e similares emitidas a partir de 2027. Empresas que dependiam da MP do Imposto Seletivo passam a acompanhar o tema neste projeto.",
+     "fontes": [
+      {
+       "nome": "Agência Câmara",
+       "data": "09/12/2026",
+       "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos"
+      },
+      {
+       "nome": "Portal Mato Grosso",
+       "data": "10/12/2026",
+       "url": "https://portalmatogrosso.com.br/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado/"
+      },
+      {
+       "nome": "JOTA",
+       "data": "10/12/2026",
+       "url": "https://www.jota.info/tributos/camara-conclui-votacao-do-pl-do-ajuste-fiscal-que-segue-ao-senado"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "",
+     "relevancia": "",
+     "resumo": "Sem julgamento tributário de repercussão nacional concluído no STF ou no STJ no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Nenhuma providência.",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "",
+     "relevancia": "",
+     "resumo": "Sem norma nova do CFC ou do CPC no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Nenhuma providência.",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Simples Nacional: vendas a receber em 31/12 entram no PGDAS-D de dezembro",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "O Portal Contábeis detalhou em 09/12 a regra de transição da Resolução CGSN nº 196, de 16/11/2026, publicada no DOU de 24/11/2026, que acaba com o regime de caixa no Simples a partir de 2027. Quem apurou por caixa em 2026 precisa levar ao PGDAS-D de dezembro tudo o que vendeu e ainda não recebeu.",
+     "pontos": [
+      "Art. 144-C da Resolução CGSN nº 140/2018 (incluído pela Resolução CGSN nº 196/2026, DOU de 24/11/2026): vendas de mercadorias e serviços feitas até 31/12/2026 e não recebidas, inclusive parcelas a vencer, entram na base de cálculo de dezembro de 2026.",
+      "Recebimentos em 2027 dessas vendas não voltam a compor a receita bruta mensal nem o cálculo do DAS.",
+      "Devoluções, cancelamentos ou desfazimentos a partir de 1º/1/2027 sobre receitas já tributadas até 31/12/2026 são ajustados no período de apuração original.",
+      "A partir de janeiro de 2027, todo optante apura pelo regime de competência; no PGDAS-D de novembro e dezembro de 2026, a escolha de regime sai da tela e a folha de salários dos 12 meses passa a ser obrigatória para todas as atividades."
+     ],
+     "literal": "",
+     "impacto": "Optantes do Simples que usaram o regime de caixa em 2026: o DAS de dezembro, com vencimento em 20/01/2027, inclui as vendas a receber, o que antecipa o desembolso. Levantar em 31/12 contas a receber, cheques e parcelas de cartão a vencer.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "09/12/2026",
+       "url": "https://contabeis.com.br/noticias/81630/simples-valores-nao-recebidos-entram-no-pgdas-d-de-dezembro"
+      }
+     ]
+    },
+    {
+     "titulo": "Simples híbrido: desistência da opção pelo IBS e pela CBS no regime regular vai até 20/12",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Reportagem de 10/12 lembra que a empresa do Simples que optou por recolher IBS e CBS pelo regime regular no primeiro semestre de 2027 pode desistir até 20/12/2026, e que a desistência é irretratável para esse período. A próxima janela de opção abre em março de 2027, com efeitos a partir de julho.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Distribuidores, atacadistas e fornecedores do Simples que vendem a empresas tendem a ganhar com a opção (o cliente toma crédito); quem vende a consumidor final ou tem custo concentrado em folha tende a ganhar menos. Revisar a decisão com a CBS de 10,5% em mãos.",
+     "fontes": [
+      {
+       "nome": "O Brasilianista",
+       "data": "10/12/2026",
+       "url": "https://obrasilianista.com.br/2026/12/10/economia/simples-hibrido-tem-prazo-final"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: Anthropic lança o Claude Ship, conjunto de agentes que revisa, corrige e aprova código",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Lançado em 09/12 para os planos Team e Enterprise com código no GitHub. O Code Review (disponível) usa vários agentes que conferem os achados uns dos outros; o PR Steward (beta) corrige falhas de teste e conflitos; o Claude Approvals (beta) confere mudanças contra uma política de aprovação escrita em linguagem natural. Segundo a empresa, os pedidos de mudança com comentários substantivos passaram de 16% para 54%; os dados não têm avaliação independente. Cobrança por consumo, com teto mensal definido pela equipe.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Equipes que desenvolvem sistemas fiscais ou automações internas ganham uma camada de revisão automática, mas a política de aprovação continua sendo decisão humana; o próprio fornecedor recomenda começar em modo de observação.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "09/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/claude-ship-anthropic-lanca-ia-que-revisa-corrige-e-aprova-codigo-antes-de-ele-ir-ao-ar/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: NFS-e nacional opera releases da reforma desde 08/12; NF-e entra na primeira etapa da NT 2025.002 v1.60 em 14/12",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Os releases 1 a 3 da NT 009 da NFS-e nacional, com leiautes, schemas, APIs e endpoints v2 para os fatos geradores da reforma, entraram em produção em 08/12/2026. Na NF-e e na NFC-e, a NT 2025.002 v1.60 (campos e validações de IBS, CBS e IS) tem produção escalonada em 14/12/2026, 22/03/2027 e 26/04/2027.",
+     "pontos": [
+      "NT 009 da NFS-e nacional, releases 1 a 3: novos leiautes, schemas, APIs e endpoints v2 para os fatos geradores da reforma, em produção desde 08/12/2026.",
+      "NT 2025.002 v1.60 da NF-e e NFC-e: campos de IBS, CBS e Imposto Seletivo, alterações estruturais e novas validações.",
+      "Produção da NT 2025.002 v1.60 em três etapas: 14/12/2026, 22/03/2027 e 26/04/2027."
+     ],
+     "literal": "",
+     "impacto": "Emissores de NFS-e e NF-e: confirmar com o fornecedor do sistema que a versão em uso já trata as novas regras antes de 14/12, para evitar rejeição de nota na virada do ano.",
+     "fontes": [
+      {
+       "nome": "Nota Gateway (Radar NG)",
+       "data": "09/12/2026",
+       "url": "https://notagateway.com.br/blog/radar-ng-noticias-fiscais-09-12-2026/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: consultoria Goshen Land usa IA para cruzar estoque e vendas e achar demanda para 150 vestidos de noiva parados",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "A Goshen Land, de Dema Oliveira, usa a plataforma RocketAI (assistente Atlas e agente Flux) para reunir dados de estoque, histórico de locação, finanças e vendas dos clientes e comparar alternativas. Em uma loja de noivas premium, mais de 150 vestidos nunca alugados tinham demanda em outra cidade. A consultoria tem 120 empresas clientes pagantes. Os números são da própria empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mostra o tipo de serviço que um escritório pode oferecer: juntar estoque, vendas e financeiro do cliente para achar dinheiro parado, com a decisão final do dono do negócio.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "09/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/mais-de-150-vestidos-de-noiva-encalharam-em-uma-loja-e-a-ia-apontou-uma-saida/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Omie põe agentes de IA para cobrar, emitir boleto e acompanhar estoque e mira R$ 850 milhões",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "A Omie, de software de gestão para pequenas e médias empresas, com mais de 25 mil contadores parceiros, colocou agentes que executam tarefas por texto ou voz e criam rotinas, sempre com aprovação humana antes de rodar. No suporte, a IA resolve cerca de oito em cada dez demandas. A previsão de faturamento para 2026 é de R$ 850 milhões. Matéria de 18/11/2026, com dados da empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Os sistemas de gestão usados pelos clientes dos escritórios já trazem agentes; o contador precisa saber o que o agente faz sozinho e o que depende de aprovação.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "18/11/2026",
+       "url": "https://exame.com/negocios/ele-ia-deixar-o-comando-da-propria-empresa-mas-a-ia-o-fez-ficar-e-agora-vai-faturar-r-850-milhoes/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: governança de agentes vira produto, com HP Wolf for AI e captação de US$ 5 milhões da KonaSense",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "A HP apresentou em 09/12 o HP Wolf for AI, que roda cada agente em uma máquina virtual isolada, detecta apps de IA não autorizados e impede o envio de dados pessoais em prompts; lançamento comercial em 2027. Em 08/12, a brasileira KonaSense captou US$ 5 milhões para mascarar dados confidenciais e travar comandos de agentes em empresas.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas e escritórios que lidam com dados fiscais e de folha passam a ter ferramentas para controlar o que a IA acessa; a política de uso de IA deixa de ser só documento e vira configuração.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "09/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/hp-cria-ferramenta-para-limitar-o-que-agentes-de-ia-podem-fazer-no-computador/"
+      },
+      {
+       "nome": "Brasil Inovador",
+       "data": "08/12/2026",
+       "url": "https://brasilinovador.com.br/konasense-capta-us-5-mi-para-expandir-governanca-e-seguranca-de-ia-corporativa/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: vagas fiscais e tributárias crescem 138,5% e pedem ERP, documentos eletrônicos e automação",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Levantamento da Assigna (Talenses Group), divulgado em outubro, mostra alta de 138,5% nas vagas fiscais e tributárias entre os primeiros semestres de 2025 e 2026. Os perfis pedidos combinam direito tributário, contabilidade, finanças e TI: parametrização fiscal de ERP, documentos fiscais eletrônicos, split payment, integração de dados e automação tributária.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Quem une conhecimento fiscal a dados e sistemas encontra demanda crescente na transição da reforma.",
+     "fontes": [
+      {
+       "nome": "TAGD Advogados",
+       "data": "13/10/2026",
+       "url": "https://tagdlaw.com.br/reforma-tributaria-impulsiona-contratacoes-e-aumenta-em-1385-a-demanda-por-profissionais-fiscais-e-tributarios/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "14/12/2026",
+   "obrigacao": "Produção da primeira etapa da NT 2025.002 v1.60 (IBS, CBS e IS na NF-e e NFC-e)",
+   "afetados": "Emissores de NF-e e NFC-e",
+   "fonte": "Nota Gateway",
+   "url": "https://notagateway.com.br/blog/radar-ng-noticias-fiscais-09-12-2026/"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "Opção das cooperativas pelo regime específico de IBS e CBS",
+   "afetados": "Cooperativas",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Desistência da opção pelo IBS e pela CBS no regime regular (Simples híbrido) para o 1º semestre de 2027",
+   "afetados": "Optantes do Simples Nacional",
+   "fonte": "O Brasilianista",
+   "url": "https://obrasilianista.com.br/2026/12/10/economia/simples-hibrido-tem-prazo-final"
+  },
+  {
+   "data": "22/12/2026",
+   "obrigacao": "Prazo informado pelo Senado para a resolução da alíquota de referência da CBS (aprovada em 09/12; falta promulgação)",
+   "afetados": "Empresas em geral",
+   "fonte": "Senado Notícias",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão aos editais de transação da Receita Federal; adesão ao Refis-CE",
+   "afetados": "Empresas com débitos federais; contribuintes do ICMS e do IPVA no Ceará",
+   "fonte": "Receita Federal; Blog Cariri",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"
+  },
+  {
+   "data": "20/01/2027",
+   "obrigacao": "PGDAS-D e DAS de dezembro de 2026, com as vendas a receber de quem apurava por caixa",
+   "afetados": "Optantes do Simples Nacional",
+   "fonte": "Portal Contábeis",
+   "url": "https://contabeis.com.br/noticias/81630/simples-valores-nao-recebidos-entram-no-pgdas-d-de-dezembro"
+  },
+  {
+   "data": "20/03/2027",
+   "obrigacao": "Primeira Dirbi com os itens 174 a 211 (período de janeiro de 2027)",
+   "afetados": "Empresas que usam os benefícios listados, sobretudo do lucro real",
+   "fonte": "MRS Advogados",
+   "url": "https://mrsadvogados.com/dirbi-in-rfb-no-2-353-2026-inclui-38-novos-beneficios-a-declarar-a-partir-de-2027"
+  }
+ ],
+ "acoes": [
+  "Simular preços e margens de janeiro com a CBS de 10,4% mais IBS de 0,1% e incluir cláusula de revisão nos contratos até a publicação da lei de 2027.",
+  "Mapear, cliente a cliente, os benefícios dos itens 174 a 211 da Dirbi (Sudene, planos de saúde de empregados, inovação) e definir a extração mensal a partir de janeiro de 2027.",
+  "Levantar em 31/12 as vendas a receber dos clientes do Simples que apuravam por caixa, para o PGDAS-D de dezembro.",
+  "Revisar contratos com órgãos federais para discriminar materiais, conforme a Solução de Consulta nº 8.039.",
+  "Montar em SQL o de-para entre contas contábeis e itens da Dirbi (consulta desta edição), levar o resultado ao Power BI e, depois, automatizar a conferência mensal com Python; usar um assistente de IA só para classificar contas novas, com revisão humana."
+ ],
+ "glossario": [
+  {
+   "termo": "Alíquota de referência",
+   "def": "Percentual fixado pelo Senado que repõe a arrecadação dos tributos substituídos e orienta a alíquota fixada em lei."
+  },
+  {
+   "termo": "Hiato de conformidade",
+   "def": "Diferença entre o tributo devido e o efetivamente arrecadado, por sonegação, erro ou inadimplência."
+  },
+  {
+   "termo": "Redutor de compras públicas",
+   "def": "Redução da CBS e do IBS nas compras da administração pública durante a transição."
+  },
+  {
+   "termo": "Dirbi",
+   "def": "Declaração mensal dos incentivos, renúncias, benefícios e imunidades tributárias usados pela empresa."
+  },
+  {
+   "termo": "ECF",
+   "def": "Escrituração Contábil Fiscal, entrega anual com a apuração de IRPJ e CSLL."
+  },
+  {
+   "termo": "Cide-Digital",
+   "def": "Contribuição de 5% sobre receitas de grandes plataformas digitais prevista no PL 6.155/2026."
+  },
+  {
+   "termo": "Regime cumulativo",
+   "def": "Apuração de PIS/Cofins a 3,65% sobre a receita, sem créditos."
+  },
+  {
+   "termo": "Regime de competência",
+   "def": "Receita reconhecida quando a venda ocorre, e não quando o dinheiro entra."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "09/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+   "titulo": "Últimas notícias"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+   "titulo": "Prazo de opção das cooperativas pelo regime específico"
+  },
+  {
+   "nome": "Senado Notícias",
+   "data": "09/12/2026",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+   "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS"
+  },
+  {
+   "nome": "Senado Notícias",
+   "data": "09/12/2026",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027",
+   "titulo": "Comissão aprova CBS de 10,5% para 2027"
+  },
+  {
+   "nome": "Casa do Contabilista",
+   "data": "10/12/2026",
+   "url": "https://casadocontabilista.org.br/2026/12/10/senado-aprova-aliquota-de-105-para-a-cbs/",
+   "titulo": "Senado aprova alíquota de 10,5% para a CBS"
+  },
+  {
+   "nome": "Agência Câmara",
+   "data": "09/12/2026",
+   "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos",
+   "titulo": "Câmara aprova projeto do ajuste fiscal"
+  },
+  {
+   "nome": "Portal Mato Grosso",
+   "data": "10/12/2026",
+   "url": "https://portalmatogrosso.com.br/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado/",
+   "titulo": "Projeto com medidas fiscais chega ao Senado"
+  },
+  {
+   "nome": "JOTA",
+   "data": "10/12/2026",
+   "url": "https://www.jota.info/tributos/camara-conclui-votacao-do-pl-do-ajuste-fiscal-que-segue-ao-senado",
+   "titulo": "Câmara conclui votação do PL do ajuste fiscal"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "09/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-substitui-anexo-da-dirbi-e-fixa-janeiro-de-108628",
+   "titulo": "IN RFB nº 2.353 substitui anexo da Dirbi"
+  },
+  {
+   "nome": "MRS Advogados",
+   "data": "09/12/2026",
+   "url": "https://mrsadvogados.com/dirbi-in-rfb-no-2-353-2026-inclui-38-novos-beneficios-a-declarar-a-partir-de-2027",
+   "titulo": "Dirbi: 38 novos benefícios"
+  },
+  {
+   "nome": "Mix Vale",
+   "data": "09/12/2026",
+   "url": "https://www.mixvale.com.br/2026/12/09/dirbi-ganha-38-novos-itens-e-empresas-passam-a-informar-a-partir-de-2027/",
+   "titulo": "Dirbi ganha 38 novos itens"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "10/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-define-quando-servico-com-fornecimento-de-109612",
+   "titulo": "Solução de Consulta nº 8.039"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "10/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-monitoramento-eletronico-de-seguranca-109629",
+   "titulo": "Solução de Consulta nº 6.030"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "09/12/2026",
+   "url": "https://contabeis.com.br/noticias/81630/simples-valores-nao-recebidos-entram-no-pgdas-d-de-dezembro",
+   "titulo": "Vendas a receber no PGDAS-D de dezembro"
+  },
+  {
+   "nome": "O Brasilianista",
+   "data": "10/12/2026",
+   "url": "https://obrasilianista.com.br/2026/12/10/economia/simples-hibrido-tem-prazo-final",
+   "titulo": "Simples híbrido tem prazo final"
+  },
+  {
+   "nome": "Nota Gateway",
+   "data": "09/12/2026",
+   "url": "https://notagateway.com.br/blog/radar-ng-noticias-fiscais-09-12-2026/",
+   "titulo": "Radar NG de 09/12/2026"
+  },
+  {
+   "nome": "O Povo",
+   "data": "05/12/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/05/elmano-confirma-nova-edicao-do-decreto-papai-noel-em-breve.html",
+   "titulo": "Decreto Papai Noel"
+  },
+  {
+   "nome": "Blog Cariri",
+   "data": "12/2026",
+   "url": "https://www.blogcariri.com.br/2026/12/governo-do-ceara-oferece-descontos-de.html",
+   "titulo": "Refis-CE com descontos até dezembro"
+  },
+  {
+   "nome": "Exame",
+   "data": "10/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ultimas-noticias/1/",
+   "titulo": "Inteligência Artificial: últimas notícias"
+  },
+  {
+   "nome": "Exame",
+   "data": "09/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/claude-ship-anthropic-lanca-ia-que-revisa-corrige-e-aprova-codigo-antes-de-ele-ir-ao-ar/",
+   "titulo": "Claude Ship"
+  },
+  {
+   "nome": "Exame",
+   "data": "09/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/hp-cria-ferramenta-para-limitar-o-que-agentes-de-ia-podem-fazer-no-computador/",
+   "titulo": "HP Wolf for AI"
+  },
+  {
+   "nome": "Exame",
+   "data": "09/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/hp-e-openai-criam-agente-de-ia-para-orientar-vendedores-em-tempo-real/",
+   "titulo": "HP e OpenAI: Nexus Seller"
+  },
+  {
+   "nome": "Exame",
+   "data": "09/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/o-muse-vai-ler-suas-conversas-o-que-a-meta-diz-o-que-os-testes-mostram-e-o-que-fazer-agora/",
+   "titulo": "Muse, da Meta"
+  },
+  {
+   "nome": "Exame",
+   "data": "09/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/mulheres-e-jovens-estao-entre-os-mais-expostos-a-automacao-por-ia-o-que-os-estudos-dizem/",
+   "titulo": "Exposição de mulheres e jovens à automação"
+  },
+  {
+   "nome": "Exame",
+   "data": "10/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/chatgpt-e-o-app-gratuito-mais-baixado-no-iphone-no-brasil-pelo-segundo-ano-seguido/",
+   "titulo": "ChatGPT lidera downloads no iPhone"
+  },
+  {
+   "nome": "Exame",
+   "data": "09/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/mais-de-150-vestidos-de-noiva-encalharam-em-uma-loja-e-a-ia-apontou-uma-saida/",
+   "titulo": "Goshen Land e os vestidos de noiva"
+  },
+  {
+   "nome": "Exame",
+   "data": "09/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/essa-gigante-do-design-teve-de-refazer-sua-ia-do-zero-e-gastou-95-menos-para-opera-la/",
+   "titulo": "Canva refaz sua IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "18/11/2026",
+   "url": "https://exame.com/negocios/ele-ia-deixar-o-comando-da-propria-empresa-mas-a-ia-o-fez-ficar-e-agora-vai-faturar-r-850-milhoes/",
+   "titulo": "Omie e os agentes de IA"
+  },
+  {
+   "nome": "Brasil Inovador",
+   "data": "08/12/2026",
+   "url": "https://brasilinovador.com.br/konasense-capta-us-5-mi-para-expandir-governanca-e-seguranca-de-ia-corporativa/",
+   "titulo": "KonaSense capta US$ 5 milhões"
+  },
+  {
+   "nome": "TAGD Advogados",
+   "data": "13/10/2026",
+   "url": "https://tagdlaw.com.br/reforma-tributaria-impulsiona-contratacoes-e-aumenta-em-1385-a-demanda-por-profissionais-fiscais-e-tributarios/",
+   "titulo": "Demanda por profissionais fiscais"
+  }
+ ]
+}
