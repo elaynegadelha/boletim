@@ -1,40 +1,159 @@
 {
  "temas": [
   {
+   "id": "ajuste-fiscal-pl-6155",
+   "titulo": "Ajuste fiscal, segunda fase: o PL 6.155/2026 explicado",
+   "sub": "Congresso aprova Cide-Digital de 5%, CSLL de 25% para bancos, IRRF de 5% em LCI e LCA novas e Imposto Seletivo sobre apostas; texto vai à sanção.",
+   "atualizado": "2026-12-11",
+   "norma": "Projeto de Lei nº 6.155/2026, aprovado pela Câmara, pelo Senado (10/12/2026, 47 a 25) e de novo pela Câmara (madrugada de 11/12/2026); aguarda sanção",
+   "ementa": "Segunda etapa do ajuste fiscal do governo federal: cria a Cide-Digital, eleva a CSLL de instituições financeiras, tributa na fonte rendimentos de títulos hoje isentos, inicia o Imposto Seletivo sobre apostas e loterias e altera a remuneração da Receita sobre contribuições de terceiros.",
+   "literal": "",
+   "literalRef": "Texto final ainda não sancionado nem publicado no DOU; os pontos seguem o texto aprovado, conforme Agência Câmara, Atlas Público e imprensa",
+   "oQueDiz": "O projeto reúne medidas de receita para 2027. Cria uma contribuição de 5% sobre a receita de grandes plataformas digitais, sobe a CSLL de bancos de 20% para 25%, passa a cobrar 5% de IRRF de pessoas físicas em LCI, LCA, CRI, CRA e LIG emitidos a partir de 2027, antecipa o Imposto Seletivo para apostas e loterias com 0,5% a partir de 02/02/2027 e dobra a fatia que a Receita retém pela arrecadação do Sistema S. A Câmara rejeitou as flexibilizações do Senado para bancos e para a redução da Cide-Digital por essencialidade.",
+   "pontos": [
+    "Cide-Digital: 5% sobre a receita bruta de serviços digitais (publicidade e conteúdo patrocinado, intermediação digital e exploração de dados) de grupos com receita global de ao menos € 750 milhões e R$ 100 milhões no Brasil; multa por omissão de R$ 100 mil por mês mais 3% do valor omitido.",
+    "CSLL do setor financeiro: alíquota de determinadas instituições sobe de 20% para 25%, a partir de abril de 2027 (noventena).",
+    "IRRF de 5% para pessoas físicas em LCI, LCA, CRI, CRA e LIG emitidos a partir de 1º/01/2027; títulos emitidos e integralizados até 31/12/2026 mantêm a isenção, mesmo negociados depois.",
+    "Imposto Seletivo: 0,5% sobre a receita de concursos de prognósticos (apostas e loterias), a partir de 02/02/2027; o Executivo deve enviar até 31/05/2027 o projeto com as alíquotas do IS a partir de 2028.",
+    "Créditos de bancos: conversão facultativa e irrevogável de ativos fiscais diferidos de perdas de crédito em crédito compensável, com uso limitado a 5% do estoque por ano de 2027 a 2030 e 8% de 2031 a 2040.",
+    "Sistema S: a remuneração da Receita pela arrecadação das contribuições de terceiros sobe de 3,5% para 7% a partir de 2027 (Sebrae fora).",
+    "Bebidas: créditos de PIS/Cofins sobre bebidas compradas até 31/12/2026 e revendidas a partir de 1º/01/2027 podem ser aproveitados, segundo o texto aprovado.",
+    "Divergência: as fontes discordam sobre a extensão do IRRF de 5% a FII e Fiagro e sobre a redução de até 75% da Cide-Digital para empresas com uso intensivo de mão de obra no Brasil; conferir na lei sancionada."
+   ],
+   "porQue": "O governo precisa de receita adicional para cumprir a meta fiscal de 2027. A Agência Câmara cita cerca de R$ 20 bilhões de arrecadação, que, somados a R$ 80 bilhões de corte de despesa da PEC 26/2026, levariam a melhora fiscal de cerca de R$ 100 bilhões. O argumento central é cobrar de setores com baixa tributação relativa: plataformas digitais, bancos e aplicações isentas.",
+   "datas": [
+    {
+     "data": "10/12/2026",
+     "quem": "Aprovação no Senado, com emendas (47 a 25)"
+    },
+    {
+     "data": "11/12/2026",
+     "quem": "Conclusão na Câmara; texto segue para sanção"
+    },
+    {
+     "data": "31/12/2026",
+     "quem": "Último dia para emissão e integralização de títulos com isenção preservada"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "IRRF de 5% para títulos novos; Sistema S com retenção de 7%"
+    },
+    {
+     "data": "02/02/2027",
+     "quem": "Início da cobrança do Imposto Seletivo de 0,5% sobre apostas e loterias"
+    },
+    {
+     "data": "04/2027",
+     "quem": "CSLL de 25% para instituições financeiras"
+    },
+    {
+     "data": "31/05/2027",
+     "quem": "Prazo para o Executivo enviar as alíquotas do IS a partir de 2028"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: comerciante de Fortaleza com reserva em LCA (números ilustrativos)",
+    "passos": [
+     "O sócio da Mercearia Aldeota (fictícia) tem R$ 200.000 para aplicar e compara uma LCA a 10% ao ano.",
+     "Aplicando até 31/12/2026, a LCA mantém a isenção: rendimento de R$ 20.000 no ano, sem IR.",
+     "Aplicando em janeiro de 2027, o IRRF de 5% retém R$ 1.000: rendimento líquido de R$ 19.000.",
+     "Num CDB com IR de 15% (alíquota regressiva para prazos acima de dois anos), seriam necessários cerca de 11,2% brutos para chegar aos mesmos R$ 19.000, o que mostra que a LCA continua vantajosa, só que menos.",
+     "Para a empresa, a decisão de caixa de dezembro muda: antecipar a aplicação pode valer R$ 1.000 por ano a cada R$ 200.000."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "Cide-Digital pode ser repassada a anunciantes e lojistas que vendem por marketplaces.",
+      "Taxar LCA e CRA eleva o custo de captação do agronegócio e do setor imobiliário a partir de 2027.",
+      "Vetos na sanção podem mudar pontos aprovados; a redação final só se confirma no DOU."
+     ]
+    },
+    {
+     "titulo": "O argumento do governo",
+     "itens": [
+      "Arrecadação estimada de cerca de R$ 20 bilhões em 2027.",
+      "Correção de distorções: plataformas digitais e aplicações isentas tinham tributação relativa baixa.",
+      "Recursos da Cide-Digital vinculados a proteção de crianças, dados pessoais, saúde e jornalismo."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Avisar clientes com caixa aplicado sobre a janela de isenção até 31/12/2026.",
+    "Para operadoras de apostas e loterias, preparar base de cálculo e apuração do IS para 02/02/2027.",
+    "Para quem anuncia em grandes plataformas, prever possível repasse da Cide-Digital no orçamento de marketing de 2027.",
+    "Acompanhar a sanção e eventuais vetos antes de aplicar qualquer regra."
+   ],
+   "cuidado": "Texto ainda não sancionado; vetos podem alterar o conteúdo. As fontes divergem em pontos específicos (FII, Fiagro e redução da Cide-Digital). O exemplo é ilustrativo.",
+   "fonte": "Agência Câmara (10/12/2026); Money Times (11/12/2026); Atlas Público (10/12/2026)",
+   "url": "https://www.camara.leg.br/noticias/1328496-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+   "cadeia": {
+    "titulo": "Do PL 6.155 ao caixa de 2027",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "O PL 6.155 cria IRRF de 5% em LCI e LCA novas e IS sobre apostas."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "Bancos e operadoras ajustam retenção e apuração a partir de janeiro e fevereiro."
+     },
+     {
+      "etapa": "Cadastro/dado",
+      "texto": "Data de emissão e integralização do título define se há isenção."
+     },
+     {
+      "etapa": "Preço",
+      "texto": "Rendimento líquido menor reprecifica LCA, CRA e o funding do agro."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "Aplicações feitas até 31/12/2026 preservam rendimento isento."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Antecipar aplicações e revisar orçamento de marketing digital de 2027."
+     }
+    ]
+   }
+  },
+  {
    "id": "aliquota-cbs-2027",
    "titulo": "CBS de 2027: a alíquota de 10,5% explicada",
-   "sub": "O Senado fixou a alíquota de referência da CBS em 10,5% para 2027, abaixo dos 11,3% do TCU: o que muda no preço, no crédito e nas vendas ao governo.",
-   "atualizado": "2026-12-10",
-   "norma": "Projeto de Resolução do Senado nº 76/2026, aprovado pela CAE e pelo Plenário em 09/12/2026; aguarda promulgação e publicação no DOU",
+   "sub": "A Resolução do Senado nº 61/2026, publicada no DOU de 11/12, fixou a alíquota de referência da CBS em 10,5% para 2027 e o redutor de compras públicas em 39,7%: o que muda no preço, no crédito e nas vendas ao governo.",
+   "atualizado": "2026-12-11",
+   "norma": "Resolução do Senado Federal nº 61, de 10/12/2026, publicada no DOU de 11/12/2026 (origem: PRS 76/2026)",
    "ementa": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) para 2027 e o redutor aplicável às compras da administração pública, nos termos da Lei Complementar nº 214/2025, a partir do cálculo encaminhado pelo TCU (Aviso nº 1/2026).",
    "literal": "",
-   "literalRef": "Texto oficial ainda não publicado no DOU; os pontos seguem o texto aprovado, conforme a Agência Senado",
+   "literalRef": "Texto oficial publicado no DOU de 11/12/2026 (Seção 1, p. 4); os pontos seguem as sínteses publicadas a partir do DOU, e a numeração dos artigos deve ser conferida na publicação oficial",
    "oQueDiz": "A resolução define o número que a CBS precisa ter em 2027 para repor a arrecadação de PIS e Cofins (e do IPI, zerado em 2027 fora da Zona Franca): 10,5%. Como em 2027 e 2028 o IBS é cobrado a 0,1% em caráter de teste, a CBS efetiva fica em 10,4%. A resolução também fixa em 39,7% o redutor das alíquotas nas compras da administração pública. A alíquota de 2027 propriamente dita será fixada em lei, tendo a resolução como referência; sem lei, vale a resolução.",
    "pontos": [
-    "Alíquota de referência da CBS para 2027: 10,5%, 0,8 ponto abaixo dos 11,3% calculados pelo TCU.",
-    "Alíquota-padrão efetiva em 2027: 10,4%, porque em 2027 e 2028 a CBS é reduzida em 0,1 ponto para compensar o IBS de 0,1% cobrado no período.",
-    "Premissas do cálculo: hiato de conformidade de 12,5% (TCU: 15,9%) e ano-base 2024 (TCU: 2023 e 2024); a meta continua sendo a média da arrecadação federal sobre consumo de 2012 a 2021 em proporção do PIB.",
-    "Redutor das compras públicas: 39,7% (TCU: 44,2%) para administração direta, autarquias e fundações, inclusive importações; ficam fora compras presenciais com dispensa de licitação, aquisições de optantes do Simples e de MEI e as estatais.",
-    "Acompanhamento: previsão de relatórios trimestrais da Receita à CAE a partir de março de 2028 sobre hiato de conformidade e carga em relação ao PIB.",
-    "Efeito: a resolução serve de referência para a lei que fixará a alíquota de 2027; sem lei, vale a alíquota da resolução. Pelo prazo informado pelo Senado, sem resolução até 22/12 valeria o percentual do TCU."
+    "Alíquota de referência: fixa em 10,5% a alíquota de referência da CBS para 2027, abaixo dos 11,3% calculados pelo TCU; vale como referência até que lei fixe a alíquota do ano.",
+    "Ajuste do IBS-teste: em 2027 e 2028 a CBS é reduzida em 0,1 ponto por causa da cobrança experimental do IBS de 0,1%, o que leva a alíquota efetiva a 10,4%.",
+    "Redutor das compras públicas: 39,7% (TCU: 44,2%) sobre a CBS nas operações contratadas pela administração pública direta, autarquias e fundações públicas, inclusive importações.",
+    "Exceções ao redutor: seguem o parágrafo único do art. 472 da LC 214/2025; ficam fora, entre outras, compras presenciais com dispensa de licitação, aquisições de optantes do Simples Nacional e de MEI e as empresas estatais.",
+    "Premissa do cálculo: hiato de conformidade de 12,5% (TCU: 15,9%), considerando crédito amplo, split payment e apuração assistida.",
+    "Vigência: entra em vigor na data de publicação (11/12/2026); por ser resolução, não depende de sanção. A cobrança da CBS começa em 1º/01/2027.",
+    "Acompanhamento: a Receita deve apurar o hiato de conformidade efetivo e informar a CAE; a primeira avaliação está prevista para o fim de 2027."
    ],
    "porQue": "A LC 214/2025 manda o Senado fixar todo ano, até 2033, a alíquota de referência que mantém a carga dos tributos substituídos. O TCU calculou 11,3%. O relator, senador Eduardo Braga, chegou a 10,5% ao usar hiato de conformidade de 12,5% (o TCU usou 15,9%) e apenas 2024 como ano-base, argumentando que split payment, apuração assistida, fiscalização entre empresas e responsabilização das plataformas reduzem a sonegação.",
    "datas": [
     {
      "data": "09/12/2026",
-     "quem": "Aprovação na CAE (manhã) e no Plenário do Senado (urgência)"
+     "quem": "Aprovação do PRS 76/2026 na CAE e no Plenário do Senado"
     },
     {
-     "data": "22/12/2026",
-     "quem": "Prazo informado pelo Senado: sem resolução, valeria o percentual do TCU (uma reportagem cita 15/12)"
+     "data": "11/12/2026",
+     "quem": "Publicação no DOU e início de vigência da Resolução nº 61/2026"
     },
     {
      "data": "1º/1/2027",
      "quem": "Início da cobrança da CBS, em substituição a PIS e Cofins; IBS de 0,1% em teste"
     },
     {
-     "data": "03/2028",
-     "quem": "Início previsto dos relatórios trimestrais da Receita à CAE sobre hiato de conformidade e carga"
+     "data": "Fim de 2027",
+     "quem": "Primeira avaliação do hiato de conformidade efetivo pela Receita"
     }
    ],
    "exemplo": {
@@ -51,9 +170,9 @@
     {
      "titulo": "Pontos em aberto",
      "itens": [
-      "A resolução ainda precisa ser promulgada e publicada no DOU; a alíquota de 2027 será fixada em lei, que pode adotar outro número.",
-      "As fontes divergem sobre o prazo final da resolução (15/12 ou 22/12); com a aprovação em 09/12, a divergência perde efeito prático.",
-      "A emenda que tornava obrigatórios os relatórios trimestrais não entrou; o relator defendeu que o acompanhamento seja previsto em lei."
+      "A resolução está em vigor desde 11/12/2026; a alíquota de 2027 ainda pode ser fixada em lei, que pode adotar outro número.",
+      "A divergência sobre o prazo final (15/12 ou 22/12) perdeu efeito com a publicação.",
+      "O acompanhamento do hiato de conformidade depende de relatórios da Receita, sem revisão automática da alíquota."
      ]
     },
     {
@@ -70,17 +189,17 @@
     "Incluir em contratos e propostas de 2027 cláusula de revisão para o caso de a lei fixar alíquota diferente.",
     "Para quem vende ao governo federal, parametrizar no ERP o redutor de 39,7% e as exceções (Simples, MEI, dispensa presencial, estatais).",
     "Revisar com clientes do Simples a decisão sobre o regime híbrido até 20/12, com o novo número em mãos.",
-    "Acompanhar a publicação da resolução no DOU e o projeto de lei da alíquota de 2027."
+    "Conferir o texto integral da Resolução nº 61/2026 no DOU e acompanhar eventual lei que fixe a alíquota de 2027."
    ],
-   "cuidado": "O texto oficial da resolução ainda não foi publicado; a numeração dos dispositivos e o literal devem ser conferidos no DOU. Os valores do exemplo são ilustrativos e não consideram diferenças de base de cálculo entre PIS/Cofins e CBS nem regimes diferenciados.",
-   "fonte": "Senado Notícias (09/12/2026); Casa do Contabilista (10/12/2026)",
-   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+   "cuidado": "Os pontos seguem as sínteses publicadas a partir do DOU de 11/12/2026; o literal não foi reproduzido. Os valores do exemplo são ilustrativos e não consideram diferenças de base de cálculo entre PIS/Cofins e CBS nem regimes diferenciados.",
+   "fonte": "Atlas Público, a partir do DOU de 11/12/2026; Senado Notícias (09/12/2026)",
+   "url": "https://atlaspublico.com.br/noticias/senado-fixa-aliquota-de-referencia-da-cbs-em-10-5pct-e-109934",
    "cadeia": {
     "titulo": "Da resolução da CBS ao caixa de 2027",
     "elos": [
      {
       "etapa": "Norma",
-      "texto": "O PRS 76/2026 fixa a alíquota de referência da CBS de 2027 em 10,5%."
+      "texto": "A Resolução nº 61/2026 fixa a alíquota de referência da CBS de 2027 em 10,5%."
      },
      {
       "etapa": "Sistema",

@@ -1,6 +1,111 @@
 {
  "dias": [
   {
+   "date": "2026-12-11",
+   "titulo": "IA entra na nota fiscal e no RH, enquanto o mercado questiona quem paga a conta",
+   "resumo": "Os casos do dia mostram IA saindo do teste e entrando em processos que geram documento e decisão: a OMA Labs prepara notas fiscais a partir do histórico do cliente e a Gupy conduz pré-entrevistas pelo WhatsApp. O Google leva agentes ao Workspace corporativo, e um estudo do JPMorgan liga uso consistente de IA a receita maior em pequenas empresas. No mercado, a queda da Nvidia e das bolsas lembra que a infraestrutura da IA ainda busca retorno, e quem depende dela deve evitar concentrar processos críticos em um só fornecedor.",
+   "negocios": [
+    {
+     "nome": "OMA Labs (Minha Nota no Zap)",
+     "quem": "Fabio Xavier (fundador, ex-Ambev)",
+     "local": "Paraná (operação inicial)",
+     "fonte": "Exame",
+     "data": "10/12/2026",
+     "url": "https://exame.com/negocios/o-plano-desta-startup-para-chegar-a-3-mil-clientes-vendendo-notas-fiscais-via-contadores/",
+     "negocio": "Emite notas fiscais de serviço e de produtor rural pelo WhatsApp, vendidas em pacotes a escritórios de contabilidade.",
+     "comoUsaIA": "A IA interpreta pedidos por texto, áudio ou imagem e usa um 'DNA fiscal' montado com notas anteriores para preparar uma pré-nota, que o usuário confere e autoriza.",
+     "numeros": "806 documentos autorizados em seis meses, somando R$ 11 milhões em operações (R$ 7,7 milhões de produtores rurais); pacote de até 100 notas por R$ 150; meta de 700 clientes no 1º trimestre de 2027 e 3.000 até dezembro de 2027. Dados do fundador.",
+     "licao": "O escritório contábil pode ser canal de venda de tecnologia para o próprio cliente, desde que mantenha a conferência final e o cadastro tributário em ordem."
+    },
+    {
+     "nome": "Gupy",
+     "quem": "Plataforma de recrutamento criada em 2015; Guilherme Dias, cofundador",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "10/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/gupy-contratacao-whatsapp-ia/",
+     "negocio": "Software de recrutamento e admissão que passou a conduzir processos seletivos pelo WhatsApp.",
+     "comoUsaIA": "Agentes de IA fazem pré-entrevistas, pedem detalhes e analisam respostas pelos critérios do empregador; o recrutador decide quem avança.",
+     "numeros": "Adesão de clientes ao modelo +154% de janeiro a setembro de 2026; 57% das contratações pelo canal em cargos operacionais; Panvel reduziu de 18 para 10 dias o intervalo entre triagem e entrevista; mais de 4.000 empresas clientes. Dados da empresa.",
+     "licao": "Levar o processo ao canal que o cliente já usa e deixar a IA na triagem, com a decisão humana no fim, é um desenho que serve também para atendimento e coleta de documentos em escritórios."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Google põe agentes 'minis' do Gemini no Gmail, Docs e Planilhas",
+     "fonte": "Exame",
+     "data": "10/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/google-poe-agentes-de-ia-para-trabalhar-no-gmail-docs-e-planilhas/",
+     "tema": "Ferramentas",
+     "resumo": "Os minis são agentes para tarefas recorrentes no Google Workspace, em versão pessoal e de equipe, esta com identidade e e-mail próprios. Reúnem informações de Gmail, Docs e Planilhas. Liberação gradual desde 09/12 para organizações, conforme plano e permissões; não vale para o Gmail pessoal.",
+     "porQueImporta": "Escritórios no Workspace podem delegar rotinas de conferência e atualização de planilhas, desde que limitem o acesso do agente a dados de clientes."
+    },
+    {
+     "titulo": "Dario Amodei, CEO da Anthropic, é a Pessoa do Ano de 2026 da TIME",
+     "fonte": "Exame",
+     "data": "10/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/dario-amodei-criador-do-claude-e-eleito-pessoa-do-ano-de-2026-pela-time/",
+     "tema": "Empresas",
+     "resumo": "A TIME escolheu Dario Amodei, cofundador da Anthropic, criadora do Claude. A revista citou a disputa com o Pentágono sobre limites de uso (vigilância em massa e armas autônomas) e a abertura de capital na Nasdaq em 19/11, que movimentou US$ 93,5 bilhões brutos.",
+     "porQueImporta": "A escolha coloca governança e limites de uso da IA no centro do debate, tema que chega às empresas na forma de políticas internas de uso."
+    },
+    {
+     "titulo": "Nvidia vai manter a posse de servidores no exterior para rastrear chips de IA",
+     "fonte": "Exame",
+     "data": "10/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/nvidia-vai-manter-a-posse-de-servidores-no-exterior-para-rastrear-chips-de-ia/",
+     "tema": "Regulação",
+     "resumo": "Jensen Huang apresentou ao Congresso dos EUA plano para fornecer sistemas Vera Rubin a nuvens regionais sem transferir a propriedade, com identificação de usuários finais, inspeções e software de localização das GPUs. O plano responde a caso de desvio de servidores para a China via a Megaspeed, de Singapura.",
+     "porQueImporta": "Controle de exportação passa a afetar a oferta de capacidade de IA fora dos EUA, com efeito em custo e disponibilidade de nuvem."
+    },
+    {
+     "titulo": "Assinar várias IAs pode sair mais caro do que parece",
+     "fonte": "Exame",
+     "data": "10/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/assinar-um-pacote-de-ias-pode-sair-mais-caro-do-que-parece-saiba-como-fazer-essa-conta/",
+     "tema": "Negócios",
+     "resumo": "A matéria orienta como calcular o custo de manter várias assinaturas de IA. Pela TIC Empresas 2025, do Cetic.br, 17% das empresas brasileiras usaram IA (13% em 2024), e 80% delas adotaram soluções prontas.",
+     "porQueImporta": "Para pequenos negócios e escritórios, o custo da IA precisa entrar no preço do serviço e na análise de retorno, como qualquer outro insumo."
+    },
+    {
+     "titulo": "Dúvida sobre financiamento da IA derruba Nvidia e Ibovespa",
+     "fonte": "TV SIM",
+     "data": "11/12/2026",
+     "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/11/por-que-bolha-ia-derrubou-ibovespa-bolsas",
+     "tema": "Mercado",
+     "resumo": "A Nvidia caiu 5,5% em 10/12, após adiar o relatório trimestral e alertar para multas ligadas a exportação de chips; o Ibovespa recuou 1,51%, aos 165.566 pontos. Adiamento de 18 projetos de data centers no Texas reforçou a dúvida sobre o retorno dos investimentos em IA.",
+     "porQueImporta": "Volatilidade dos fornecedores de IA é risco operacional para quem depende de uma só ferramenta em processos críticos."
+    },
+    {
+     "titulo": "Estudos ligam uso consistente de IA a crescimento de pequenas empresas",
+     "fonte": "Forbes Brasil",
+     "data": "11/12/2026",
+     "url": "https://forbes.com.br/forbes-tech/2026/12/ia-ajuda-a-criar-100-mil-novos-negocios-e-impulsiona-geracao-de-empreendedores",
+     "tema": "Negócios",
+     "resumo": "O JPMorgan Chase Institute analisou 124 mil contas de pequenas empresas e viu receita crescer 7% mais rápido entre as que usam IA de forma consistente, com ganho maior nas mais jovens. A Visa estima 100 mil negócios abertos com ajuda de plataformas de IA.",
+     "porQueImporta": "O ganho aparece quando a IA vira rotina; uso esporádico não muda o resultado, o que orienta como escritórios devem implantar a tecnologia em clientes."
+    },
+    {
+     "titulo": "Vaga de analista fiscal sênior pede reforma tributária e domínio avançado de IA",
+     "fonte": "Freehire",
+     "data": "08/12/2026",
+     "url": "https://freehire.me/jobs/analista-fiscal-senior-foco-em-reforma-tributaria-ia-estrategia-educacional-nvbzpyjh",
+     "tema": "Trabalho",
+     "resumo": "A Estratégia Educacional (Barueri-SP) busca analista fiscal sênior com conhecimento de IBS e CBS, ERP e SPED e uso avançado do Claude para analisar legislação e automatizar rotinas, com 5 a 10 anos de experiência.",
+     "porQueImporta": "O mercado fiscal começa a exigir IA como competência explícita, ao lado da reforma tributária."
+    },
+    {
+     "titulo": "Receita cria Subsecretaria de Tecnologia, Dados e Gestão Corporativa",
+     "fonte": "Atlas Público",
+     "data": "10/12/2026",
+     "url": "https://atlaspublico.com.br/noticias/decreto-altera-estrutura-da-receita-federal-e-remaneja-109871",
+     "tema": "Fisco",
+     "resumo": "O Decreto nº 13.202/2026, publicado em edição extra do DOU de 10/12, reorganiza a Receita em seis subsecretarias, uma delas dedicada a tecnologia e dados. Vigência em 30/12/2026.",
+     "porQueImporta": "A fiscalização da CBS e do IBS será cada vez mais orientada por dados; empresas com cadastro e documentos inconsistentes ficam mais visíveis."
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "titulo": "Agentes de IA ganham revisores, travas e regras de privacidade",
    "resumo": "O dia trouxe a mesma mensagem por caminhos diferentes: a Anthropic lançou agentes que revisam código antes de ir ao ar, a HP criou isolamento para agentes no PC e a brasileira KonaSense captou para mascarar dados enviados à IA, enquanto o Muse, da Meta, levanta dúvidas sobre o que um agente lê. Nos casos do dia (Goshen Land, Omie, Canva e KonaSense), o valor vem de juntar dados do cliente com controle humano sobre o que a IA executa.",

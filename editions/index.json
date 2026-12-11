@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-11",
+  "titulo": "CBS de 10,5% publicada, ajuste fiscal vai à sanção e Perse esclarecido",
+  "atencao": "A Resolução do Senado nº 61/2026, publicada no DOU de 11/12, já está em vigor: 10,5% de alíquota de referência da CBS (10,4% efetivos em 2027) e redutor de 39,7% nas vendas à administração pública federal direta, autarquias e fundações. Quem vende ao governo federal precisa parametrizar o redutor e suas exceções no ERP antes de 1º/01/2027; erro de parametrização vira destaque a maior (preço fora da licitação) ou a menor (débito a recolher).",
+  "norma": "Resolução do Senado nº 61/2026 (CBS de 10,5% e redutor de compras públicas)",
+  "conexao": "A CBS de 10,5% publicada hoje depende de um Fisco que enxergue mais, e o Decreto nº 13.202 dá a esse olhar uma estrutura própria: a Receita passa a ter uma subsecretaria só para tecnologia e dados. Do lado das empresas, a OMA Labs mostra o movimento inverso, com IA preenchendo a nota a partir do histórico fiscal do cliente. Quando a emissão é automática e a fiscalização é por dados, o que decide o caixa é o cadastro: alíquota, redutor de compra pública e classificação de cada item precisam estar certos antes de a primeira nota de 2027 sair.",
+  "tags": [
+   "CBS 2027",
+   "Ajuste fiscal",
+   "Imposto Seletivo",
+   "Perse",
+   "Ceará",
+   "IA",
+   "Dados"
+  ]
+ },
+ {
   "date": "2026-12-10",
   "titulo": "CBS de 10,5% aprovada, ajuste fiscal na Câmara e Dirbi com 38 novos benefícios",
   "atencao": "A alíquota de referência da CBS de 2027 foi aprovada pelo Senado em 10,5% (10,4% efetivos com o IBS-teste de 0,1%), mas o texto ainda depende de promulgação e publicação no DOU, e a alíquota de 2027 será fixada em lei com base nela. Quem está fechando tabela de preço e contrato para janeiro deve simular a nova alíquota, deixar cláusula de revisão para o caso de a lei mudar o número e não repassar ao cliente um percentual que ainda não foi publicado.",

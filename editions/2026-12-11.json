@@ -1,0 +1,789 @@
+{
+ "date": "2026-12-11",
+ "titulo": "CBS de 10,5% publicada, ajuste fiscal vai à sanção e Perse esclarecido",
+ "periodo": "De quinta-feira, 10/12/2026, dia inteiro, até a manhã de sexta-feira, 11/12/2026 (8h30). Sem fim de semana nem feriado no intervalo.",
+ "tags": [
+  "CBS 2027",
+  "Ajuste fiscal",
+  "Imposto Seletivo",
+  "Perse",
+  "Ceará",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "A Resolução do Senado nº 61/2026, publicada no DOU de 11/12, já está em vigor: 10,5% de alíquota de referência da CBS (10,4% efetivos em 2027) e redutor de 39,7% nas vendas à administração pública federal direta, autarquias e fundações. Quem vende ao governo federal precisa parametrizar o redutor e suas exceções no ERP antes de 1º/01/2027; erro de parametrização vira destaque a maior (preço fora da licitação) ou a menor (débito a recolher).",
+ "destaques": [
+  "CBS 2027: Resolução do Senado nº 61/2026 publicada no DOU de 11/12 fixa a alíquota de referência em 10,5% e o redutor de compras públicas em 39,7%.",
+  "Ajuste fiscal: Congresso conclui o PL 6.155/2026 (Cide-Digital de 5%, CSLL de 25% para bancos, IRRF de 5% em LCI e LCA novas, IS de 0,5% sobre apostas); texto vai à sanção.",
+  "Perse: Solução de Consulta nº 8.041, no DOU de hoje, consolida períodos, CNAEs e exigência do Cadastur para a alíquota zero.",
+  "Receita: Decreto nº 13.202 cria subsecretaria de Tecnologia, Dados e Gestão Corporativa a partir de 30/12.",
+  "IA: OMA Labs emite notas pelo WhatsApp com IA vendendo por escritórios contábeis; Google leva agentes ao Workspace."
+ ],
+ "conexao": {
+  "texto": "A CBS de 10,5% publicada hoje depende de um Fisco que enxergue mais, e o Decreto nº 13.202 dá a esse olhar uma estrutura própria: a Receita passa a ter uma subsecretaria só para tecnologia e dados. Do lado das empresas, a OMA Labs mostra o movimento inverso, com IA preenchendo a nota a partir do histórico fiscal do cliente. Quando a emissão é automática e a fiscalização é por dados, o que decide o caixa é o cadastro: alíquota, redutor de compra pública e classificação de cada item precisam estar certos antes de a primeira nota de 2027 sair.",
+  "liga": [
+   "Resolução do Senado nº 61/2026 (CBS de 10,5%)",
+   "Decreto nº 13.202/2026 (Subsecretaria de Tecnologia e Dados)",
+   "OMA Labs (notas fiscais com IA)"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza, da Assembleia Legislativa ou do TJCE no período. A Prefeitura de Fortaleza lançou o portal Fortaleza Mais Transparente, sem efeito tributário. O Decreto Papai Noel, anunciado em 05/12 para parcelar o ICMS das vendas a prazo de dezembro, segue sem publicação no Diário Oficial do Estado até a manhã de 11/12, e o Refis-CE mantém adesão até 30/12/2026.",
+  "olho": "O redutor de 39,7% da Resolução do Senado nº 61/2026 alcança quem vende a órgãos federais com sede no Ceará, como a UFC, o IFCE e o DNOCS (autarquias): numa venda de R$ 100.000 em 2027, a CBS cai de R$ 10.400 para cerca de R$ 6.271. Fornecedores cearenses do Simples ficam fora do redutor, e vendas ao Banco do Nordeste, empresa estatal, também. Já o IRRF de 5% sobre LCA e CRA novos, se sancionado, pesa no funding do agronegócio e da fruticultura do estado a partir de 2027."
+ },
+ "normaExplicada": {
+  "norma": "Resolução do Senado Federal nº 61, de 10/12/2026, publicada no DOU de 11/12/2026",
+  "ementa": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) e o redutor aplicável às operações contratadas pela administração pública direta, autarquias e fundações públicas, inclusive importações, para o exercício de 2027.",
+  "pontos": [
+   "Alíquota de referência: fixa em 10,5% a alíquota de referência da CBS para 2027, abaixo dos 11,3% calculados pelo TCU; vale como referência até que lei fixe a alíquota do ano.",
+   "Ajuste do IBS-teste: em 2027 e 2028 a CBS é reduzida em 0,1 ponto por causa da cobrança experimental do IBS de 0,1%, o que leva a alíquota efetiva a 10,4%.",
+   "Redutor das compras públicas: 39,7% (TCU: 44,2%) sobre a CBS nas operações contratadas pela administração pública direta, autarquias e fundações públicas, inclusive importações.",
+   "Exceções ao redutor: seguem o parágrafo único do art. 472 da LC 214/2025; ficam fora, entre outras, compras presenciais com dispensa de licitação, aquisições de optantes do Simples Nacional e de MEI e as empresas estatais.",
+   "Premissa do cálculo: hiato de conformidade de 12,5% (TCU: 15,9%), considerando crédito amplo, split payment e apuração assistida.",
+   "Vigência: entra em vigor na data de publicação (11/12/2026); por ser resolução, não depende de sanção. A cobrança da CBS começa em 1º/01/2027."
+  ],
+  "literal": "",
+  "oQueDiz": "A resolução transforma em norma o número aprovado pelo Senado em 09/12: a CBS de 2027 tem alíquota de referência de 10,5%, que, descontado o 0,1 ponto do IBS cobrado em teste, resulta em 10,4% na prática. Também fixa em 39,7% o redutor da CBS nas compras da administração pública federal direta, autarquias e fundações, inclusive importações, com as exceções da LC 214/2025. A alíquota de 2027 propriamente dita pode ser fixada em lei; enquanto isso, vale a da resolução.",
+  "porQue": "A LC 214/2025 determina que o Senado fixe, a cada ano da transição, a alíquota que mantém a carga dos tributos substituídos (PIS, Cofins e IPI). O TCU calculou 11,3%; o Senado chegou a 10,5% ao adotar hiato de conformidade de 12,5%, apostando que split payment, crédito amplo e apuração assistida reduzem sonegação. O redutor existe porque, nas compras públicas, a arrecadação da CBS volta ao próprio ente comprador.",
+  "datas": [
+   {
+    "data": "09/12/2026",
+    "quem": "Aprovação do PRS 76/2026 na CAE e no Plenário do Senado"
+   },
+   {
+    "data": "11/12/2026",
+    "quem": "Publicação no DOU e início de vigência da Resolução nº 61/2026"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "Início da cobrança da CBS, em substituição a PIS e Cofins, com IBS de 0,1% em teste"
+   },
+   {
+    "data": "Fim de 2027",
+    "quem": "Primeira avaliação do hiato de conformidade efetivo pela Receita"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: fornecedora de Fortaleza que vende a uma universidade federal (números ilustrativos)",
+   "passos": [
+    "A Lab Iracema (fictícia), de Fortaleza, no lucro presumido e no regime regular da CBS, vende R$ 200.000 em reagentes a uma universidade federal (autarquia) em fevereiro de 2027.",
+    "Sem redutor, a CBS seria de 10,4% sobre R$ 200.000: R$ 20.800.",
+    "Com o redutor de 39,7%, a alíquota efetiva cai para 10,4% × 60,3% = 6,27%: CBS de R$ 12.542,40.",
+    "Se a mesma venda fosse a uma empresa estatal federal, o redutor não se aplicaria e a CBS seria de R$ 20.800; se a Lab Iracema fosse do Simples, também ficaria fora do redutor.",
+    "Diferença de R$ 8.257,60 por nota: proposta de licitação montada sem o redutor sai mais cara que a do concorrente; nota emitida com redutor para cliente que não tem direito gera CBS a recolher com acréscimos."
+   ]
+  },
+  "oQueFazer": [
+   "Classificar no cadastro de clientes quem é administração direta, autarquia, fundação, estatal ou empresa privada.",
+   "Parametrizar no ERP 10,4% de CBS, 0,1% de IBS e o redutor de 39,7% com as exceções da LC 214/2025.",
+   "Revisar propostas de licitação e contratos públicos com entrega em 2027.",
+   "Incluir cláusula de revisão em contratos de 2027 para o caso de lei fixar alíquota diferente.",
+   "Conferir o texto integral da Resolução nº 61/2026 no DOU antes de citar artigos em pareceres."
+  ],
+  "cuidado": "Os pontos seguem as sínteses publicadas a partir do DOU; o texto literal não foi reproduzido aqui e a numeração dos artigos deve ser conferida na publicação oficial. O exemplo é ilustrativo e ignora diferenças de base de cálculo e regimes diferenciados.",
+  "fonte": "Atlas Público, a partir do DOU de 11/12/2026; Mattos Filho (10/12/2026)",
+  "url": "https://atlaspublico.com.br/noticias/senado-fixa-aliquota-de-referencia-da-cbs-em-10-5pct-e-109934"
+ },
+ "cadeia": {
+  "titulo": "Da Resolução nº 61 ao caixa de quem vende ao governo",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A Resolução nº 61/2026 fixa CBS de 10,5% e redutor de 39,7% nas compras públicas."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O ERP precisa aplicar o redutor só para administração direta, autarquias e fundações."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "Cada cliente público precisa estar classificado pela natureza jurídica, com estatais à parte."
+   },
+   {
+    "etapa": "Preço",
+    "texto": "Com redutor, a CBS efetiva cai para 6,27%, e o preço da proposta pode cair junto."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Redutor aplicado errado vira débito de CBS a recolher ou proposta perdida."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Revisar cadastro e propostas de licitação antes de 1º/01/2027."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Conferência do redutor de compras públicas no cadastro de clientes",
+  "texto": "O redutor de 39,7% depende de um dado que muitos ERPs não guardam: a natureza jurídica do cliente público. Cruzar o cadastro com o tipo de ente e com o regime do próprio emitente mostra, antes de janeiro, quais clientes vão receber CBS com redutor e quais ficam fora.",
+  "checklist": [
+   "O cadastro de clientes tem campo de natureza jurídica (administração direta, autarquia, fundação, estatal)?",
+   "Estatais estão marcadas para não receber o redutor?",
+   "A empresa emitente é do Simples ou MEI, caso em que o redutor não se aplica?",
+   "Há contratos públicos assinados em 2026 com entregas em 2027 e preço sem cláusula de revisão?",
+   "A NF-e de teste já sai com 10,4% de CBS e 0,1% de IBS?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabelas fictícias)",
+  "sql": "-- Clientes públicos com tratamento de redutor a revisar\n-- Tabelas fictícias: cliente(cnpj, nome, natureza_juridica)\n--                   pedido_2027(id, cnpj_cliente, valor, aplica_redutor)\nSELECT c.cnpj, c.nome, c.natureza_juridica,\n       COUNT(p.id) AS pedidos, SUM(p.valor) AS valor_total,\n       CASE WHEN c.natureza_juridica IN ('ADM_DIRETA','AUTARQUIA','FUNDACAO')\n            THEN 'S' ELSE 'N' END AS redutor_esperado\nFROM cliente c\nJOIN pedido_2027 p ON p.cnpj_cliente = c.cnpj\nGROUP BY c.cnpj, c.nome, c.natureza_juridica\nHAVING MAX(p.aplica_redutor) <> CASE WHEN c.natureza_juridica IN ('ADM_DIRETA','AUTARQUIA','FUNDACAO') THEN 'S' ELSE 'N' END;"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "CBS 2027: Resolução do Senado nº 61/2026 é publicada e fixa a alíquota de referência em 10,5%",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Resolução do Senado Federal nº 61, de 10/12/2026, publicada no DOU de 11/12/2026, resultante do PRS 76/2026. Fixa a alíquota de referência da CBS de 2027 em 10,5% e o redutor de 39,7% para compras da administração pública. Com a publicação, o número deixa de ser projeto e passa a ser a referência oficial para preços e contratos de 2027. Detalhada na Norma explicada desta edição. O texto integral do DOU não foi reproduzido pelas fontes de imprensa; a numeração dos artigos deve ser conferida na publicação oficial.",
+     "pontos": [
+      "Alíquota de referência: fixa em 10,5% a alíquota de referência da CBS para 2027, abaixo dos 11,3% calculados pelo TCU; vale como referência até que lei fixe a alíquota do ano.",
+      "Ajuste do IBS-teste: em 2027 e 2028 a CBS é reduzida em 0,1 ponto por causa da cobrança experimental do IBS de 0,1%, o que leva a alíquota efetiva a 10,4%.",
+      "Redutor das compras públicas: 39,7% (TCU: 44,2%) sobre a CBS nas operações contratadas pela administração pública direta, autarquias e fundações públicas, inclusive importações.",
+      "Exceções ao redutor: seguem o parágrafo único do art. 472 da LC 214/2025; ficam fora, entre outras, compras presenciais com dispensa de licitação, aquisições de optantes do Simples Nacional e de MEI e as empresas estatais.",
+      "Premissa do cálculo: hiato de conformidade de 12,5% (TCU: 15,9%), considerando crédito amplo, split payment e apuração assistida.",
+      "Vigência: entra em vigor na data de publicação (11/12/2026); por ser resolução, não depende de sanção. A cobrança da CBS começa em 1º/01/2027."
+     ],
+     "literal": "",
+     "impacto": "Empresas do regime regular passam a ter uma alíquota oficial de referência para fechar tabelas de 2027 (10,4% de CBS mais 0,1% de IBS). Fornecedores de órgãos federais, autarquias e fundações precisam parametrizar o redutor de 39,7% e suas exceções antes de 1º/01/2027.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "11/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/senado-fixa-aliquota-de-referencia-da-cbs-em-10-5pct-e-109934"
+      },
+      {
+       "nome": "Mattos Filho",
+       "data": "10/12/2026",
+       "url": "https://www.mattosfilho.com.br/unico/aliquota-cbs-2027-aprovada-senado/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: Decreto nº 13.202/2026 reorganiza a estrutura em seis subsecretarias, incluindo Tecnologia, Dados e Gestão Corporativa",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Decreto nº 13.202, de 10/12/2026, publicado no DOU de 10/12/2026 (edição extra), altera o Decreto nº 11.907/2024 (estrutura do Ministério da Fazenda). A Receita passa a ter seis subsecretarias: Governança, Planejamento e Integridade; Arrecadação, Cadastros e Atendimento; Tributação e Contencioso; Fiscalização; Administração Aduaneira; e Tecnologia, Dados e Gestão Corporativa. A PGFN tem competências atualizadas. Vigência em 30/12/2026.",
+     "pontos": [
+      "Estrutura da RFB: seis subsecretarias com competências redefinidas, entre elas uma dedicada a Tecnologia, Dados e Gestão Corporativa.",
+      "Arrecadação, cobrança, cadastros e atendimento passam a ficar sob a Subsecretaria de Arrecadação, Cadastros e Atendimento.",
+      "Cargos: com base na Lei nº 15.367/2026, 1.821 funções gratificadas e 1.821 funções comissionadas executivas são trocadas entre a Fazenda e a Secretaria de Gestão e Inovação.",
+      "PGFN: competências da procuradoria e das procuradorias adjuntas atualizadas.",
+      "Vigência: 30/12/2026."
+     ],
+     "literal": "",
+     "impacto": "Sem mudança em prazos, obrigações ou procedimentos do contribuinte. O sinal é de gestão: dados e tecnologia ganham uma subsecretaria própria às vésperas da CBS, do split payment e da apuração assistida.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "10/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/decreto-altera-estrutura-da-receita-federal-e-remaneja-109871"
+      }
+     ]
+    },
+    {
+     "titulo": "Perse: Solução de Consulta nº 8.041 detalha períodos, CNAEs e exigência do Cadastur para a alíquota zero",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Solução de Consulta nº 8.041, de 05/10/2026, publicada no DOU de 11/12/2026, vinculada à Solução de Consulta Cosit nº 255/2024. Consolida a leitura da Receita sobre a alíquota zero de PIS/Pasep, Cofins, CSLL e IRPJ do art. 4º da Lei nº 14.148/2021 (Perse) entre março de 2022 e fevereiro de 2027. Os pontos seguem a síntese publicada pela imprensa especializada a partir do DOU.",
+     "pontos": [
+      "Período: alíquota zero de março de 2022 a fevereiro de 2027, com marcos próprios para cada tributo, portaria e lei.",
+      "CNAEs: anexos da Portaria ME nº 7.163/2021 valem até abril de 2023 (PIS/Pasep, Cofins e CSLL) e até dezembro de 2023 (IRPJ) para CNAEs fora da Portaria nº 11.266/2022 e do art. 4º alterado; a lista do art. 4º alterado vale a partir de maio de 2023.",
+      "Art. 4º-B (Lei nº 14.859/2024): sem a habilitação exigida, a alíquota zero acaba em agosto de 2024 (PIS/Pasep, Cofins e CSLL) ou dezembro de 2024 (IRPJ).",
+      "Cadastur: atividades do Anexo II e do § 5º do art. 4º exigem cadastro regular em 18/03/2022, prazo estendido até 30/05/2023 pela Lei nº 14.859/2024.",
+      "Alcance: só a pessoa jurídica que já exercia a atividade em 18/03/2022; a solução interpreta a lei e não concede o benefício."
+     ],
+     "literal": "",
+     "impacto": "Empresas de eventos e turismo que usaram o Perse precisam revisar, competência por competência, CNAE, data de início da atividade, Cadastur e habilitação do art. 4º-B. Crédito ou benefício tomado fora dessas janelas é risco de autuação.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "11/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-detalha-periodos-cnaes-e-exigencia-de-cadastur-para-109935"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem outros atos normativos relevantes no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "As notícias da Receita Federal de 10/12 trataram de apreensões e operações aduaneiras, sem efeito tributário. Sem instrução normativa, portaria ou ato declaratório relevante nem novidade nas páginas da Reforma Tributária da Receita no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Os prazos já anunciados seguem valendo, como a opção das cooperativas pelo regime específico até 15/12 e os editais de transação até 30/12.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "10/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Ajuste fiscal: Congresso conclui o PL 6.155/2026, com Cide-Digital, CSLL de 25% para bancos e IRRF em LCI e LCA; texto vai à sanção",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "O Senado aprovou o PL 6.155/2026 em 10/12, por 47 a 25, com mudanças. Na madrugada de 11/12, a Câmara concluiu a votação, rejeitou as flexibilizações do Senado para bancos e para a redução da Cide-Digital por essencialidade do serviço e manteve a cobrança de 5% sobre Fiagro. O texto segue para sanção. Divergência: as fontes discordam sobre a extensão do IRRF a FII e Fiagro e sobre a permanência da redução de até 75% da Cide-Digital para empresas com uso intensivo de mão de obra no Brasil; a redação final deve ser conferida na lei sancionada.",
+     "pontos": [
+      "Cide-Digital: 5% sobre a receita bruta de serviços digitais (publicidade e conteúdo patrocinado, intermediação digital e exploração de dados) de grupos com receita global de ao menos € 750 milhões e R$ 100 milhões no Brasil; multa por omissão de R$ 100 mil por mês mais 3% do valor omitido.",
+      "CSLL do setor financeiro: alíquota de determinadas instituições sobe de 20% para 25%, a partir de abril de 2027 (noventena).",
+      "IRRF de 5% para pessoas físicas em LCI, LCA, CRI, CRA e LIG emitidos a partir de 1º/01/2027; títulos emitidos e integralizados até 31/12/2026 mantêm a isenção, mesmo negociados depois.",
+      "Imposto Seletivo: 0,5% sobre a receita de concursos de prognósticos (apostas e loterias), a partir de 02/02/2027; o Executivo deve enviar até 31/05/2027 o projeto com as alíquotas do IS a partir de 2028.",
+      "Créditos de bancos: conversão facultativa e irrevogável de ativos fiscais diferidos de perdas de crédito em crédito compensável, com uso limitado a 5% do estoque por ano de 2027 a 2030 e 8% de 2031 a 2040.",
+      "Sistema S: a remuneração da Receita pela arrecadação das contribuições de terceiros sobe de 3,5% para 7% a partir de 2027 (Sebrae fora)."
+     ],
+     "literal": "",
+     "impacto": "Bancos e grandes plataformas digitais têm custo tributário maior em 2027; investidores pessoas físicas que querem manter a isenção em LCI e LCA têm até 31/12/2026 para aplicar; operadoras de apostas e loterias precisam preparar a apuração do IS para 02/02/2027. A sanção pode trazer vetos.",
+     "fontes": [
+      {
+       "nome": "Money Times",
+       "data": "11/12/2026",
+       "url": "https://moneytimes.com.br/camara-rejeita-flexibilizacoes-do-senado-e-projeto-de-lei-do-ajuste-fiscal-vai-para-sancao-de-lula-fets"
+      },
+      {
+       "nome": "Agência Câmara",
+       "data": "10/12/2026",
+       "url": "https://www.camara.leg.br/noticias/1328496-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "10/12/2026",
+       "url": "https://atlaspublico.com.br/senado/noticias/senado-aprova-cide-digital-de-5pct-e-envia-pl-6155-2026-com-109901"
+      }
+     ]
+    },
+    {
+     "titulo": "PEC do ajuste fiscal: Senado aprova em dois turnos e Câmara aprova o 1º turno; votação continua nesta sexta",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "O Senado aprovou a PEC 26/2026 em 10/12 (68 a 7 e 66 a 8). Na Câmara, o texto-base passou em 1º turno por 356 a 116; faltam destaques e o 2º turno (mínimo de 308 votos). Se não houver mudança de mérito, segue à promulgação.",
+     "pontos": [
+      "Despesas: se a dívida crescer em relação ao PIB, o limite de crescimento real dos gastos cai de 2,5% para 1,8% ao ano.",
+      "Custeio: corte de 30% nas despesas de custeio previstas na LDO, exceto saúde e educação.",
+      "Emendas e fundo eleitoral: corte de 10% nas emendas parlamentares e de 30% no Fundo Eleitoral.",
+      "Benefícios tributários: previsão de redução de benefícios e de programa de gestão contra fraudes, com habilitação prévia, limites quantitativos e contrapartidas.",
+      "Economia estimada pelo governo: pelo menos R$ 78,4 bilhões por ano."
+     ],
+     "literal": "",
+     "impacto": "Para empresas, o ponto sensível é a gestão de benefícios fiscais com habilitação prévia e limites, na mesma linha da IN RFB nº 2.352/2026: benefício sem cadastro e contrapartida comprovada tende a ser cortado.",
+     "fontes": [
+      {
+       "nome": "Agência Brasil",
+       "data": "10/12/2026",
+       "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara"
+      },
+      {
+       "nome": "GPS Brasília",
+       "data": "11/12/2026",
+       "url": "https://gpsbrasilia.com.br/camara-retoma-votacao-do-ajuste-fiscal-hoje/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Imposto Seletivo sobre apostas começa em 02/02/2027 e exige lei ainda em 2026",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Análise da BNLData detalha que o IS de 0,5% sobre concursos de prognósticos, vindo da MP nº 1.399/2026 e incorporado ao PL 6.155, alcança loterias, bets, turfe e fantasy sport, e incide sobre a receita da operadora depois de prêmios e repasses legais. Com a aprovação final na madrugada de 11/12, a cobrança depende só da sanção.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Operadoras e casas lotéricas que repassam produtos precisam definir base de cálculo, sistema de apuração e efeito no preço antes de fevereiro.",
+     "fontes": [
+      {
+       "nome": "BNLData",
+       "data": "10/12/2026",
+       "url": "https://bnldata.com.br/imposto-do-pecado-cbs-e-bets-entenda-o-que-o-congresso-decidiu-e-o-que-ainda-falta/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Prático: Fortaleza lança portal Fortaleza Mais Transparente; sem efeito tributário",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "A Prefeitura de Fortaleza apresentou o portal Fortaleza Mais Transparente, com receitas, despesas, licitações, contratos e obras, e recebeu o Selo Prata da Atricon (82,8%). A Tax Prático registrou ainda a CBS de 10,5% e o ajuste fiscal entre os destaques do dia.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Fornecedores do município ganham uma base pública para acompanhar contratos e pagamentos; não há mudança em ISS, IPTU ou obrigação acessória.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "10/12/2026",
+       "url": "https://taxpratico.com.br/detalhes-artigo/ceara-prefeitura-de-fortaleza-apresenta-portal-fortaleza-mais-transparente-e-destaca-avancos-no-controle-interno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: Google leva agentes 'minis' do Gemini ao Gmail, Docs e Planilhas do Workspace corporativo",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Os minis são agentes para tarefas recorrentes dentro do Workspace, em versão pessoal e de equipe (esta com identidade e e-mail próprios), capazes de reunir informações de Gmail, Docs e Planilhas. A liberação é gradual desde 09/12, depende do plano e das permissões definidas pela empresa e não inclui o Gmail pessoal. Preço não divulgado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Escritórios que já usam Workspace podem testar rotinas como conferir e-mails de clientes com notas e guias e atualizar planilhas de controle, desde que definam o que o agente pode acessar.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "10/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/google-poe-agentes-de-ia-para-trabalhar-no-gmail-docs-e-planilhas/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: Receita cria Subsecretaria de Tecnologia, Dados e Gestão Corporativa; NF-e do Simples com IBS e CBS entra em produção em 14/12",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "O Decreto nº 13.202/2026 dá a tecnologia e dados uma subsecretaria própria na Receita a partir de 30/12. No calendário técnico, o leiaute da NT 2026.005 (campos de IBS e CBS do optante do Simples na NF-e e NFC-e) entra em produção em 14/12, e a Release 4 da NFS-e nacional, também voltada ao Simples, está prevista para 24/12.",
+     "pontos": [
+      "NT 2026.005: grupo gTribSN com alíquota efetiva e valor de IBS e CBS por item e no total; código de atividade cAtivSN por item.",
+      "Validações: rejeições 1275, 1276, 1277 e 1284 conferem totais contra a soma dos itens.",
+      "Evento 412140 (Tributação do Simples Nacional): gerado pela administração tributária, sem data de implantação.",
+      "MEI não preenche os campos."
+     ],
+     "literal": "",
+     "impacto": "Software houses e escritórios com clientes do Simples precisam testar emissão com os novos campos antes da produção; a obrigatoriedade do preenchimento pelo optante segue a legislação, com leitura apontada para 2027.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "10/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/decreto-altera-estrutura-da-receita-federal-e-remaneja-109871"
+      },
+      {
+       "nome": "Migrate",
+       "data": "09/12/2026",
+       "url": "https://migrate.info/blog/brasil/nt-2026-005-nfe-simples-nacional-ibs-cbs"
+      },
+      {
+       "nome": "NFS-e Nacional",
+       "data": "12/2026",
+       "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: OMA Labs emite notas fiscais pelo WhatsApp com IA e vende por meio de escritórios de contabilidade",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "Criada em maio de 2026 por Fabio Xavier, a OMA Labs oferece o Minha Nota no Zap: a IA interpreta texto, áudio ou imagem, consulta um 'DNA fiscal' montado com notas anteriores e prepara uma pré-nota que o usuário confere e autoriza. Foram 806 documentos em seis meses (R$ 11 milhões em operações), com pacote de 100 notas a R$ 150 vendido a escritórios. Meta de 3.000 clientes até dezembro de 2027. Números informados pelo fundador.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mostra um canal comercial em que o escritório contábil revende tecnologia ao próprio cliente, e um risco: emissão facilitada exige cadastro tributário correto, sobretudo com IBS e CBS a partir de 2027.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "10/12/2026",
+       "url": "https://exame.com/negocios/o-plano-desta-startup-para-chegar-a-3-mil-clientes-vendendo-notas-fiscais-via-contadores/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Gupy leva seleção ao WhatsApp com agentes de IA e vê adesão de clientes subir 154%",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Agentes de IA da Gupy conduzem pré-entrevistas pelo WhatsApp e analisam respostas segundo critérios do empregador; o recrutador decide quem avança. A adesão de clientes ao modelo cresceu 154% de janeiro a setembro de 2026, e 57% das contratações pelo canal são de cargos operacionais. Na Panvel, o tempo entre triagem e entrevista caiu de 18 para 10 dias. Dados da própria empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "RH e departamento pessoal de clientes com alta rotatividade (varejo, saúde, agro) podem ganhar velocidade na admissão; cabe ao escritório garantir que os dados colhidos no canal sigam a LGPD e alimentem o eSocial sem retrabalho.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "10/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/gupy-contratacao-whatsapp-ia/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: vaga de analista fiscal sênior pede reforma tributária e 'domínio avançado' de IA; estudo liga uso consistente de IA a receita 7% maior em pequenas empresas",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Vaga da Estratégia Educacional (Barueri-SP, publicada em 08/12) para analista fiscal sênior exige IBS e CBS, ERP e SPED e uso avançado do Claude para analisar legislação e automatizar rotinas. Em paralelo, o JPMorgan Chase Institute, com 124 mil contas de pequenas empresas, mediu receita crescendo 7% mais rápido entre as que usam IA de forma consistente, e a Visa estima 100 mil negócios abertos com ajuda de plataformas de IA.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O perfil fiscal valorizado em 2027 junta legislação da reforma, sistemas e IA aplicada; para escritórios, o ganho aparece quando a IA vira rotina, não teste isolado.",
+     "fontes": [
+      {
+       "nome": "Freehire (vaga)",
+       "data": "08/12/2026",
+       "url": "https://freehire.me/jobs/analista-fiscal-senior-foco-em-reforma-tributaria-ia-estrategia-educacional-nvbzpyjh"
+      },
+      {
+       "nome": "Forbes Brasil",
+       "data": "11/12/2026",
+       "url": "https://forbes.com.br/forbes-tech/2026/12/ia-ajuda-a-criar-100-mil-novos-negocios-e-impulsiona-geracao-de-empreendedores"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: dúvida sobre o financiamento da IA derruba Nvidia e Ibovespa; Dario Amodei, da Anthropic, é a Pessoa do Ano da TIME",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Em 10/12, a Nvidia caiu 5,5% após adiar o relatório trimestral e alertar para possíveis multas ligadas a regras de exportação de chips, e o Ibovespa fechou em baixa de 1,51%. Projetos de data centers adiados reforçaram a dúvida sobre o retorno do investimento em IA. No mesmo dia, a TIME escolheu Dario Amodei, CEO da Anthropic, como Pessoa do Ano de 2026.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para empresas usuárias, a volatilidade não muda o uso imediato das ferramentas, mas reforça a necessidade de não depender de um único fornecedor de IA em processos críticos.",
+     "fontes": [
+      {
+       "nome": "TV SIM",
+       "data": "11/12/2026",
+       "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/11/por-que-bolha-ia-derrubou-ibovespa-bolsas"
+      },
+      {
+       "nome": "Exame",
+       "data": "10/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/dario-amodei-criador-do-claude-e-eleito-pessoa-do-ano-de-2026-pela-time/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "14/12/2026",
+   "obrigacao": "Produção do leiaute da NT 2026.005 (IBS e CBS do Simples Nacional na NF-e e NFC-e)",
+   "afetados": "Optantes do Simples que emitem NF-e e NFC-e; software houses",
+   "fonte": "Migrate",
+   "url": "https://migrate.info/blog/brasil/nt-2026-005-nfe-simples-nacional-ibs-cbs"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "Opção das cooperativas pelo regime específico de IBS e CBS",
+   "afetados": "Cooperativas",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Desistência da opção pelo IBS e pela CBS no regime regular (Simples híbrido) para o 1º semestre de 2027",
+   "afetados": "Optantes do Simples Nacional",
+   "fonte": "O Brasilianista",
+   "url": "https://obrasilianista.com.br/2026/12/10/economia/simples-hibrido-tem-prazo-final"
+  },
+  {
+   "data": "24/12/2026",
+   "obrigacao": "Release 4 da NFS-e nacional (Simples Nacional), prevista",
+   "afetados": "Prestadores de serviço do Simples; emissores de NFS-e",
+   "fonte": "NFS-e Nacional",
+   "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão aos editais de transação da Receita Federal; adesão ao Refis-CE; vigência do Decreto nº 13.202",
+   "afetados": "Empresas com débitos federais; contribuintes do ICMS e do IPVA no Ceará",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Último dia para aplicar em LCI, LCA, CRI, CRA e LIG com isenção preservada, se o PL 6.155 for sancionado",
+   "afetados": "Investidores pessoas físicas",
+   "fonte": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1328496-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
+  },
+  {
+   "data": "20/01/2027",
+   "obrigacao": "PGDAS-D e DAS de dezembro de 2026, com as vendas a receber de quem apurava por caixa",
+   "afetados": "Optantes do Simples Nacional",
+   "fonte": "Portal Contábeis",
+   "url": "https://contabeis.com.br/noticias/81630/simples-valores-nao-recebidos-entram-no-pgdas-d-de-dezembro"
+  },
+  {
+   "data": "02/02/2027",
+   "obrigacao": "Início da cobrança do Imposto Seletivo de 0,5% sobre apostas e loterias, se sancionado",
+   "afetados": "Operadoras de apostas e loterias",
+   "fonte": "Money Times",
+   "url": "https://moneytimes.com.br/camara-rejeita-flexibilizacoes-do-senado-e-projeto-de-lei-do-ajuste-fiscal-vai-para-sancao-de-lula-fets"
+  }
+ ],
+ "acoes": [
+  "Classificar os clientes públicos por natureza jurídica e parametrizar o redutor de 39,7% da CBS, com as exceções, antes de 1º/01/2027.",
+  "Revisar propostas de licitação e contratos com órgãos federais com entrega em 2027 usando 10,4% de CBS e o redutor.",
+  "Avisar clientes pessoas físicas e empresas com caixa aplicado que LCI e LCA emitidas até 31/12/2026 mantêm a isenção, se o PL 6.155 for sancionado.",
+  "Revisar, competência por competência, o uso do Perse por clientes de eventos e turismo à luz da Solução de Consulta nº 8.041.",
+  "Montar em SQL a conferência de natureza jurídica x redutor do cadastro de clientes e levar o resultado a um painel no Power BI, como na seção Fiscal e dados."
+ ],
+ "glossario": [
+  {
+   "termo": "Resolução do Senado",
+   "def": "Norma do Senado que, por não depender de sanção, vigora a partir da publicação no DOU."
+  },
+  {
+   "termo": "Alíquota de referência",
+   "def": "Percentual fixado pelo Senado que repõe a arrecadação dos tributos substituídos e orienta a alíquota do ano."
+  },
+  {
+   "termo": "Redutor de compras públicas",
+   "def": "Redução da CBS e do IBS nas compras da administração direta, autarquias e fundações."
+  },
+  {
+   "termo": "Natureza jurídica",
+   "def": "Classificação do CNPJ (órgão público, autarquia, fundação, estatal, empresa privada) que define se o redutor se aplica."
+  },
+  {
+   "termo": "Cide-Digital",
+   "def": "Contribuição de 5% sobre a receita de grandes serviços digitais prevista no PL 6.155/2026."
+  },
+  {
+   "termo": "Imposto Seletivo",
+   "def": "Tributo da reforma sobre bens e serviços prejudiciais à saúde ou ao meio ambiente, como apostas, bebidas e cigarros."
+  },
+  {
+   "termo": "Concurso de prognósticos",
+   "def": "Categoria que reúne loterias, apostas esportivas, turfe e fantasy sport."
+  },
+  {
+   "termo": "Perse",
+   "def": "Programa emergencial do setor de eventos que zerou PIS, Cofins, CSLL e IRPJ para atividades listadas até fevereiro de 2027."
+  },
+  {
+   "termo": "Cadastur",
+   "def": "Cadastro do Ministério do Turismo exigido de parte das atividades para usar o Perse."
+  },
+  {
+   "termo": "Agente de IA",
+   "def": "Sistema de IA que executa tarefas em sequência dentro de regras e permissões definidas pela empresa."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "10/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+   "titulo": "Últimas notícias"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+   "titulo": "Prazo de opção das cooperativas pelo regime específico"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos",
+   "titulo": "Transação tributária: editais até 30/12"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "11/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/senado-fixa-aliquota-de-referencia-da-cbs-em-10-5pct-e-109934",
+   "titulo": "Resolução do Senado nº 61/2026 publicada"
+  },
+  {
+   "nome": "Senado Federal",
+   "data": "09/12/2026",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176876",
+   "titulo": "PRS 76/2026: tramitação"
+  },
+  {
+   "nome": "Mattos Filho",
+   "data": "10/12/2026",
+   "url": "https://www.mattosfilho.com.br/unico/aliquota-cbs-2027-aprovada-senado/",
+   "titulo": "Alíquota da CBS de 2027 aprovada"
+  },
+  {
+   "nome": "Francês News",
+   "data": "11/12/2026",
+   "url": "https://francesnews.com.br/post/2026/12/11/49179-cbs-tera-aliquota-de-105-em-2027-resolucao-do-senado-e-publicada-e-ja-esta-em-vigor",
+   "titulo": "Resolução da CBS publicada e em vigor"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "10/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/decreto-altera-estrutura-da-receita-federal-e-remaneja-109871",
+   "titulo": "Decreto nº 13.202/2026"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "11/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-detalha-periodos-cnaes-e-exigencia-de-cadastur-para-109935",
+   "titulo": "Solução de Consulta nº 8.041 (Perse)"
+  },
+  {
+   "nome": "Agência Câmara",
+   "data": "10/12/2026",
+   "url": "https://www.camara.leg.br/noticias/1328496-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+   "titulo": "PL 6.155 volta à Câmara"
+  },
+  {
+   "nome": "Money Times",
+   "data": "11/12/2026",
+   "url": "https://moneytimes.com.br/camara-rejeita-flexibilizacoes-do-senado-e-projeto-de-lei-do-ajuste-fiscal-vai-para-sancao-de-lula-fets",
+   "titulo": "Câmara conclui PL do ajuste fiscal; texto vai à sanção"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "10/12/2026",
+   "url": "https://atlaspublico.com.br/senado/noticias/senado-aprova-cide-digital-de-5pct-e-envia-pl-6155-2026-com-109901",
+   "titulo": "Senado aprova Cide-Digital de 5%"
+  },
+  {
+   "nome": "Jovem Pan",
+   "data": "11/12/2026",
+   "url": "https://jovempan.com.br/politica/camara-valida-mudancas-feitas-pelo-senado-no-pl-do-ajuste-fiscal/",
+   "titulo": "Câmara valida mudanças do Senado"
+  },
+  {
+   "nome": "Agência Brasil",
+   "data": "10/12/2026",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara",
+   "titulo": "Senado aprova PEC do ajuste fiscal"
+  },
+  {
+   "nome": "GPS Brasília",
+   "data": "11/12/2026",
+   "url": "https://gpsbrasilia.com.br/camara-retoma-votacao-do-ajuste-fiscal-hoje/",
+   "titulo": "Câmara retoma votação da PEC"
+  },
+  {
+   "nome": "BNLData",
+   "data": "10/12/2026",
+   "url": "https://bnldata.com.br/imposto-do-pecado-cbs-e-bets-entenda-o-que-o-congresso-decidiu-e-o-que-ainda-falta/",
+   "titulo": "Imposto Seletivo e apostas"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "10/12/2026",
+   "url": "https://taxpratico.com.br/",
+   "titulo": "Página inicial (atos e notícias do dia)"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "10/12/2026",
+   "url": "https://taxpratico.com.br/detalhes-artigo/ceara-prefeitura-de-fortaleza-apresenta-portal-fortaleza-mais-transparente-e-destaca-avancos-no-controle-interno",
+   "titulo": "Fortaleza Mais Transparente"
+  },
+  {
+   "nome": "O Povo",
+   "data": "05/12/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/05/elmano-confirma-nova-edicao-do-decreto-papai-noel-em-breve.html",
+   "titulo": "Decreto Papai Noel anunciado"
+  },
+  {
+   "nome": "DPC",
+   "data": "10/12/2026",
+   "url": "https://www.dpc.com.br/reforma-tributaria-boletim-semanal-de-05-12-a-11-12/",
+   "titulo": "Boletim semanal da reforma tributária"
+  },
+  {
+   "nome": "Migrate",
+   "data": "09/12/2026",
+   "url": "https://migrate.info/blog/brasil/nt-2026-005-nfe-simples-nacional-ibs-cbs",
+   "titulo": "NT 2026.005 em produção em 14/12"
+  },
+  {
+   "nome": "NFS-e Nacional",
+   "data": "12/2026",
+   "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009",
+   "titulo": "Cronograma das releases da NT 009"
+  },
+  {
+   "nome": "Exame",
+   "data": "11/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ultimas-noticias/1/",
+   "titulo": "Últimas notícias de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "10/12/2026",
+   "url": "https://exame.com/negocios/o-plano-desta-startup-para-chegar-a-3-mil-clientes-vendendo-notas-fiscais-via-contadores/",
+   "titulo": "OMA Labs e notas fiscais via contadores"
+  },
+  {
+   "nome": "Exame",
+   "data": "10/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/gupy-contratacao-whatsapp-ia/",
+   "titulo": "Gupy leva seleção ao WhatsApp"
+  },
+  {
+   "nome": "Exame",
+   "data": "10/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/google-poe-agentes-de-ia-para-trabalhar-no-gmail-docs-e-planilhas/",
+   "titulo": "Google põe agentes no Workspace"
+  },
+  {
+   "nome": "Exame",
+   "data": "10/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/dario-amodei-criador-do-claude-e-eleito-pessoa-do-ano-de-2026-pela-time/",
+   "titulo": "Dario Amodei é Pessoa do Ano da TIME"
+  },
+  {
+   "nome": "Exame",
+   "data": "10/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/nvidia-vai-manter-a-posse-de-servidores-no-exterior-para-rastrear-chips-de-ia/",
+   "titulo": "Nvidia vai rastrear chips de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "10/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/assinar-um-pacote-de-ias-pode-sair-mais-caro-do-que-parece-saiba-como-fazer-essa-conta/",
+   "titulo": "Custo de assinar várias IAs"
+  },
+  {
+   "nome": "TV SIM",
+   "data": "11/12/2026",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/11/por-que-bolha-ia-derrubou-ibovespa-bolsas",
+   "titulo": "Bolha de IA derruba bolsas"
+  },
+  {
+   "nome": "Forbes Brasil",
+   "data": "11/12/2026",
+   "url": "https://forbes.com.br/forbes-tech/2026/12/ia-ajuda-a-criar-100-mil-novos-negocios-e-impulsiona-geracao-de-empreendedores",
+   "titulo": "IA e 100 mil novos negócios"
+  },
+  {
+   "nome": "Freehire",
+   "data": "08/12/2026",
+   "url": "https://freehire.me/jobs/analista-fiscal-senior-foco-em-reforma-tributaria-ia-estrategia-educacional-nvbzpyjh",
+   "titulo": "Vaga de analista fiscal sênior com IA"
+  }
+ ]
+}
