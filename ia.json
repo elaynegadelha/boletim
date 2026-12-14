@@ -1,6 +1,141 @@
 {
  "dias": [
   {
+   "date": "2026-12-14",
+   "titulo": "IA que trabalha por horas, polo de IA no interior e política de uso que vira prova",
+   "resumo": "O lançamento do GPT-6.3 Astra e a fatia de 56% da Anthropic nos gastos com IA de clientes da Clara mostram empresas pagando por IA que executa tarefas, não só conversa. Os casos de Sauter Digital, Opportunity Translations e Syhus indicam o modelo de negócio que acompanha essa mudança: automação na base e especialista cobrando pela revisão. A decisão trabalhista sobre o ChatGPT e as políticas de dados de Meta AI e das IAs chinesas lembram que, sem regra interna de uso, o ganho vira risco.",
+   "negocios": [
+    {
+     "nome": "Sauter Digital",
+     "quem": "Emerson Lima, fundador",
+     "local": "Garanhuns (PE)",
+     "fonte": "Exame",
+     "data": "12/12/2026",
+     "url": "https://exame.com/negocios/como-uma-cidade-de-150-mil-habitantes-virou-o-polo-de-ia-da-primeira-parceira-da-anthropic-no-brasil/",
+     "negocio": "Empresa de migração para nuvem, segurança de dados e IA aplicada, primeira parceira brasileira da Anthropic.",
+     "comoUsaIA": "Desenvolve assistentes com Claude e Gemini, sistemas que convertem perguntas em português em consultas a bancos de dados e agentes para CRM, ERP, suprimentos e jurídico; o Prism AI entrevista funcionários de clientes em conversas de cerca de 8 minutos.",
+     "numeros": "Receita líquida de R$ 99,4 milhões em 2025 (+20%); cerca de 200 funcionários, 120 a 140 em Garanhuns; mais de 450 clientes e mais de 1.000 projetos; meta de faturamento bruto de R$ 107 milhões para R$ 300 milhões e de margem Ebitda de 7% para 20% entre 2025 e 2028; mais de 160 alunos formados na Sauter University até março de 2025, 70 contratados.",
+     "licao": "Sem mão de obra pronta no mercado local, a empresa formou a própria equipe e reaproveitou soluções para crescer sem contratar na mesma proporção. Um escritório do interior pode seguir a mesma lógica para competir com custo menor."
+    },
+    {
+     "nome": "Opportunity Translations (plataforma Braivix)",
+     "quem": "Empresa brasileira de serviços de tradução",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "13/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/uma-empresa-de-traducao-investiu-r-2-milhoes-em-ia-onde-ainda-precisa-de-tradutores/",
+     "negocio": "Empresa de tradução que passou a vender software próprio de tradução automatizada para empresas.",
+     "comoUsaIA": "A Braivix traduz arquivos, transcreve áudios e gera legendas por assinatura; a revisão por tradutor especialista é vendida à parte, e a tradução juramentada segue com profissional habilitado.",
+     "numeros": "Mais de R$ 2 milhões investidos com recursos próprios desde 2021; lançamento em setembro de 2026; capacidade declarada de mais de 1 milhão de palavras por minuto; meta de tecnologia responder por 1/4 da receita até 2030.",
+     "licao": "Um prestador de serviços pode transformar o próprio know-how em produto por assinatura e cobrar à parte pela revisão especializada, modelo aplicável a rotinas contábeis."
+    },
+    {
+     "nome": "Syhus",
+     "quem": "Cristiano Freitas, fundador; Elinton Varalda, sócio e CTO",
+     "local": "Brasil",
+     "fonte": "Startups.com.br (conteúdo de marca)",
+     "data": "16/09/2026",
+     "url": "https://startups.com.br/branded-content/syhus-redesenha-operacao-com-ia-para-criar-um-novo-modelo-de-contabilidade-para-empresas-de-tecnologia/",
+     "negocio": "Escritório de contabilidade especializado em startups, SaaS, fintechs e negócios digitais.",
+     "comoUsaIA": "Usa 14 agentes de IA para triagem de atendimento, categorização de documentos, revisão de balancetes, análise de guias e monitoramento de notas, além de 17 robôs de RPA; funcionários de negócio são treinados para criar soluções de IA.",
+     "numeros": "Receita +25% em 2025 sem aumentar a equipe; margem Ebitda +10 pontos percentuais; 660 horas por mês liberadas pelo agente de conciliação de notas; análise de CNAE e regime tributário de 6 h para 2,5 h por projeto. Números declarados pela própria empresa em conteúdo de marca.",
+     "licao": "É o caso mais próximo da rotina contábil: começar por tarefas repetitivas e mensuráveis, como conciliação de notas e análise de enquadramento, gera ganho de horas e de margem."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "OpenAI lança GPT-6.3 Astra, que analisa áudio e vídeo e trabalha em tarefas por horas",
+     "fonte": "Exame",
+     "data": "11/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/openai-lanca-gpt-6-3-astra-que-analisa-audio-e-video-e-pode-trabalhar-por-horas/",
+     "tema": "Ferramentas",
+     "resumo": "O modelo interpreta áudio e vídeo diretamente, sem depender só de transcrição, e ganhou um 'modo persistente' no Codex e na API para tarefas longas, em alguns casos por mais de um dia. A liberação é gradual nos planos Plus, Pro, Business, Edu e Enterprise. Num teste interno de matemática, o acerto subiu de 67,3% para 78,5% com até 24 horas por problema.",
+     "porQueImporta": "Reuniões gravadas e vídeos de treinamento podem ser analisados sem transcrição prévia, e revisões de grandes volumes de documentos podem rodar sozinhas, com conferência humana do resultado."
+    },
+    {
+     "titulo": "Anthropic passa a responder por 56% dos gastos com IA de clientes brasileiros da Clara",
+     "fonte": "Exame",
+     "data": "12/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/claude-cresce-no-brasil-o-que-a-ia-da-anthropic-faz-de-diferente/",
+     "tema": "Empresas",
+     "resumo": "Dados de cartões corporativos da fintech Clara mostram a Anthropic com 56% das despesas com IA de clientes brasileiros em outubro de 2026, contra 8,2% um ano antes; 70,9% dos clientes que pagaram alguma IA no mês pagaram a Anthropic. A matéria atribui o avanço a recursos que executam tarefas, como o Claude Cowork e o Claude Code. O recorte vale só para a base da Clara.",
+     "porQueImporta": "O orçamento de IA das empresas migra para ferramentas que executam tarefas em várias etapas. Medir tempo economizado e correções necessárias numa tarefa recorrente é o teste prático sugerido."
+    },
+    {
+     "titulo": "Justiça valida justa causa de empregada após empresa achar no ChatGPT pedido para adulterar atestado",
+     "fonte": "Exame",
+     "data": "12/12/2026",
+     "url": "https://exame.com/carreira/a-empresa-pode-olhar-seu-chatgpt-entenda-a-justa-causa-da-gestante-e-o-que-diz-a-lei/",
+     "tema": "Trabalho",
+     "resumo": "A 4ª Vara do Trabalho de Diadema (SP) manteve, em sentença de 6 de dezembro, a justa causa de uma empregada gestante que usou conta pessoal do ChatGPT em computador da empresa para pedir alteração de atestado. A prova foi aceita porque havia política de segurança da informação assinada, que proibia contas pessoais e previa monitoramento. Cabe recurso ao TRT-2. Pesquisa citada indica que 86% dos profissionais que usam IA no trabalho recorrem a ferramentas não fornecidas pela empresa.",
+     "porQueImporta": "Política formal de uso de TI e de IA assinada pelo empregado foi o que tornou a prova válida. Empresas e escritórios sem essa regra ficam expostos a vazamentos e a disputas trabalhistas."
+    },
+    {
+     "titulo": "IAs chinesas Dola, Kimi e Qwen ganham usuários no Brasil e exigem cuidado com dados da empresa",
+     "fonte": "Exame",
+     "data": "13/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/ias-chinesas-ganham-espaco-no-brasil-dola-kimi-e-qwen-sao-confiaveis/",
+     "tema": "Ferramentas",
+     "resumo": "Dola (ByteDance), Kimi (Moonshot AI) e Qwen (Alibaba) aparecem como alternativas para redação, pesquisa, tradução e resumo. As políticas de privacidade preveem uso das conversas para melhorar serviços ou treinar modelos, com opção de desativar em alguns casos, e podem permitir transferência internacional de dados. A Qwen oferece modelos abertos que rodam na infraestrutura da própria empresa.",
+     "porQueImporta": "Contratos, dados financeiros e dados pessoais de clientes não devem ir para versões gratuitas dessas ferramentas; planos corporativos com termos de proteção de dados são a alternativa."
+    },
+    {
+     "titulo": "Meta AI no WhatsApp: o que a ferramenta acessa e quais cuidados tomar com dados de trabalho",
+     "fonte": "Exame",
+     "data": "14/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/meta-ai-no-whatsapp-o-que-ela-ve-o-que-ela-faz-e-como-lidar/",
+     "tema": "Ferramentas",
+     "resumo": "As conversas pessoais seguem com criptografia de ponta a ponta, mas perguntas, fotos e áudios enviados diretamente à Meta AI chegam à Meta e podem ser usados para aprimorar os sistemas. Em grupos, a IA só recebe mensagens que a mencionam e as respostas a elas. Há modo anônimo e o 'Processamento Privado' nos resumos de mensagens.",
+     "porQueImporta": "Escritórios que atendem pelo WhatsApp devem orientar a equipe a não enviar documentos, senhas ou dados de clientes à Meta AI e registrar isso nas regras internas."
+    },
+    {
+     "titulo": "Pesquisadores da Anthropic veem mais de 50% de chance de a IA superar especialistas até o fim de 2028",
+     "fonte": "Exame",
+     "data": "11/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/ia-pode-superar-especialistas-ate-2028-estima-anthropic/",
+     "tema": "Mercado",
+     "resumo": "Seis pesquisadores publicaram em 10/12 um working paper com 219 trajetórias simuladas de sistemas de IA ajudando a construir sucessores mais capazes. Sem medidas para desacelerar, os autores avaliam haver mais de 50% de chance de a IA superar os melhores especialistas na maioria das tarefas cognitivas até o fim de 2028. A matéria ressalta que se trata de julgamento dos autores, não de posição oficial da empresa.",
+     "porQueImporta": "O horizonte de mudança no trabalho intelectual, inclusive em contabilidade e consultoria, pode ser de poucos anos, o que pede planejamento de requalificação desde já."
+    },
+    {
+     "titulo": "Modo IA do Google reduz cliques em sites e muda a estratégia de presença digital",
+     "fonte": "Exame",
+     "data": "11/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/modo-ia-do-google-o-que-muda-na-busca-e-o-que-sobra-para-os-sites/",
+     "tema": "Negócios",
+     "resumo": "O Modo IA do Google entrega respostas organizadas e divide cada pergunta em subconsultas, em vez de listar links. Um experimento de 2026 com 1.100 usuários nos EUA, sem revisão por pares, mediu queda de 18,8 pontos percentuais nos cliques para sites externos. Páginas apenas informativas tendem a perder mais visitas do que conteúdos com análise e dados próprios.",
+     "porQueImporta": "Escritórios e PMEs que atraem clientes por blog ou páginas de dúvidas devem medir contatos e cadastros, não só tráfego, e investir em conteúdo próprio e específico."
+    },
+    {
+     "titulo": "Estudo indica que a entrada de herdeiros na gestão pode frear investimento em IA",
+     "fonte": "Exame",
+     "data": "13/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/por-que-os-herdeiros-podem-frear-a-adocao-de-ia-nas-empresas-da-familia/",
+     "tema": "Empresas",
+     "resumo": "Pesquisa no China Journal of Accounting Research analisou 12.420 registros anuais de empresas familiares listadas na China entre 2010 e 2023. A atenção à IA caiu quando um herdeiro de segunda geração entrou na gestão, subiu quando ele dividia o comando e voltou a cair quando passou a comandar sozinho. O indicador usa ativos de IA informados em notas explicativas e menções a tecnologia nos relatórios da administração.",
+     "porQueImporta": "Para quem assessora empresas familiares, a pauta de tecnologia passa a fazer parte do planejamento sucessório, e notas explicativas viram fonte para medir adoção de IA."
+    },
+    {
+     "titulo": "XP lança Expert AI, assistente de investimentos dentro do app",
+     "fonte": "Mobile Time",
+     "data": "11/12/2026",
+     "url": "https://www.mobiletime.com.br/noticias/11/12/2026/xp-lanca-expert-ai/",
+     "tema": "Mercado",
+     "resumo": "Em versão beta, o assistente funciona 24 horas, analisa carteiras, faz recomendações conforme o perfil do cliente, com consentimento, e repassa visões da equipe de alocação. A liberação começa pelos clientes digitais sem assessor e depois chega aos assessorados. Segundo a empresa, a ferramenta amplia o alcance dos assessores sem substituí-los.",
+     "porQueImporta": "Orientação personalizada em escala por IA já chega ao varejo financeiro; o mesmo desenho pode servir ao atendimento consultivo de escritórios contábeis, com revisão humana."
+    },
+    {
+     "titulo": "IA começa a criar cargos como gestor de agentes e auditor de IA (conteúdo de marca)",
+     "fonte": "Exame (conteúdo de marca)",
+     "data": "11/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/a-inteligencia-artificial-comeca-a-redesenhar-cargos-e-profissoes-dentro-das-empresas/",
+     "tema": "Trabalho",
+     "resumo": "Artigo de opinião marcado como conteúdo de marca reúne pesquisas: IBM aponta Chief AI Officer em 76% das organizações em 2026 (26% em 2025); Deloitte indica que cerca de 75% dos líderes de tecnologia esperam mudar o modelo operacional em 12 a 18 meses; EY registra incidentes relevantes com IA em 36% das empresas. O texto promove um MBA.",
+     "porQueImporta": "Governança e auditoria de IA usam competências de controle e conformidade próximas às de profissionais contábeis, o que abre espaço para novas funções."
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "titulo": "IA entra na nota fiscal e no RH, enquanto o mercado questiona quem paga a conta",
    "resumo": "Os casos do dia mostram IA saindo do teste e entrando em processos que geram documento e decisão: a OMA Labs prepara notas fiscais a partir do histórico do cliente e a Gupy conduz pré-entrevistas pelo WhatsApp. O Google leva agentes ao Workspace corporativo, e um estudo do JPMorgan liga uso consistente de IA a receita maior em pequenas empresas. No mercado, a queda da Nvidia e das bolsas lembra que a infraestrutura da IA ainda busca retorno, e quem depende dela deve evitar concentrar processos críticos em um só fornecedor.",

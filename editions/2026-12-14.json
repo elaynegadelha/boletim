@@ -1,0 +1,732 @@
+{
+ "date": "2026-12-14",
+ "titulo": "EC 143 publicada, regras dos documentos fiscais da reforma e Beta da CBS fechado",
+ "periodo": "De sexta-feira, 11/12/2026, dia inteiro, até a manhã de segunda-feira, 14/12/2026 (8h30), incluindo o fim de semana de 12 e 13/12 (o DOU extra de 13/12 trouxe a EC 143). Sem feriado no intervalo.",
+ "tags": [
+  "EC 143",
+  "Ajuste fiscal",
+  "Documentos fiscais",
+  "CBS 2027",
+  "IPI e Imposto Seletivo",
+  "Ceará",
+  "IA"
+ ],
+ "atencao": "A EC 143/2026 está em vigor desde 13/12 e muda o IPI de 2027: a alíquota vai a zero, exceto para produtos da Zona Franca de Manaus e para bens que estarão no Imposto Seletivo, que continuam com IPI até o IS produzir efeitos. Parametrizar IPI zero para todo o catálogo em janeiro gera débito a recolher; antecipar alíquotas do IS antes da sanção do PL 6.155 também.",
+ "destaques": [
+  "Ajuste fiscal: EC 143/2026, publicada no DOU extra de 13/12, exige compensação para novos benefícios fiscais e prevê vedar compensação cruzada com contribuições se a dívida crescer.",
+  "IPI 2027: pela EC 143, a alíquota zero não alcança bens do futuro Imposto Seletivo nem os incentivados da Zona Franca.",
+  "Documentos fiscais: Ato Conjunto RFB/CGIBS nº 12, no DOU de hoje, fixa regras de emissão, cancelamento e eventos de 18 documentos da CBS e do IBS.",
+  "Tax Tech: Receita fecha o Beta da CBS a partir de hoje e libera APIs que emitem DARF da CBS (PCONT e RAD).",
+  "IA: OpenAI lança o GPT-6.3 Astra; Sauter Digital, de Garanhuns (PE), mostra polo de IA fora das capitais."
+ ],
+ "conexao": {
+  "texto": "A EC 143 permite, quando a dívida crescer, vedar que créditos de outros tributos quitem contribuições como PIS/Cofins, CSLL e CBS; no mesmo fim de semana, a Receita fechou o Beta da CBS e liberou APIs que emitem o DARF da CBS direto do sistema, enquanto o Ato Conjunto nº 12 fixa quando cada documento nasce, muda ou é cancelado. Juntas, as novidades apontam para uma CBS paga em dinheiro, nota a nota, e menos por compensação (interpretação; o gatilho depende do Banco Central e da LOA). Para o caixa de 2027, prever impostos deixa de ser um cálculo de fim de mês e passa a ser um problema de dados em tempo real.",
+  "liga": [
+   "EC 143/2026 (vedação de compensação cruzada)",
+   "APIs de DARF da CBS e fechamento do Beta",
+   "Ato Conjunto RFB/CGIBS nº 12/2026 (documentos fiscais)"
+  ]
+ },
+ "ceara": {
+  "novidade": "O governador anunciou em 12/12, no Circuito Cearense de Exposições, a renovação do decreto que isenta de ICMS derivados do leite produzidos no Ceará (leite em pó, bebidas lácteas, leite condensado, creme de leite, compostos lácteos) e derivados de café; número e vigência do decreto ainda dependem de publicação no Diário Oficial do Estado. Sem outra norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza, da Assembleia ou do TJCE no período. O parcelamento do ICMS de dezembro (Decreto Papai Noel) deve ser conferido no DOE antes de ser aplicado, e o Refis-CE mantém adesão até 30/12/2026.",
+  "olho": "A EC 143 alcança também o Ceará: o art. 164-B exige estimativa de impacto e compensação para benefício fiscal concedido ou ampliado por estados. Hipótese: uma renovação de isenção de ICMS publicada depois de 13/12, como a dos laticínios, pode ter de vir acompanhada dessa demonstração, conforme a interpretação que o Estado der ao art. 7º, que só ressalva atos aprovados até a promulgação. Indústrias cearenses de bebidas seguem com IPI em 2027 até o Imposto Seletivo produzir efeitos, enquanto calçados e têxteis vão a IPI zero."
+ },
+ "normaExplicada": {
+  "norma": "Emenda Constitucional nº 143, de 11/12/2026, publicada no DOU de 13/12/2026 (edição extra)",
+  "ementa": "Altera a Constituição e o ADCT para tratar, entre outros temas, de contribuição sobre serviços digitais de grandes agentes econômicos, gestão de benefícios, Conselho Federal de Governança Fiscal, contenção de despesas diante do crescimento da dívida pública e transição do IPI para o Imposto Seletivo.",
+  "pontos": [
+   "Art. 1º (art. 164-B da CF): proposição legislativa ou ato normativo que conceda ou amplie benefício fiscal ou implique renúncia de receita passa a exigir estimativa de impacto para o ano de início e os dois seguintes, com medidas de compensação; a regra alcança União, estados, DF e municípios.",
+   "Art. 1º (art. 164-C da CF): a União mantém programa permanente de gestão e revisão de benefícios fiscais, com habilitação prévia, teto global e contrapartidas das empresas beneficiadas.",
+   "Art. 1º (art. 166, §§ 21 e 22, da CF): se o Banco Central apurar alta interanual da dívida bruta do governo geral em relação ao PIB, o orçamento limita os gastos tributários a 80% do total previsto em demonstrativo e veda a compensação de débitos das contribuições do art. 195 (contribuições previdenciárias, PIS/Cofins, CSLL e CBS) com créditos de outros tributos.",
+   "Art. 1º (art. 149, § 5º, da CF): dá base constitucional à contribuição de intervenção no domínio econômico sobre agentes econômicos de grande porte de serviços digitais (a Cide-Digital do PL 6.155/2026, ainda pendente de sanção).",
+   "Art. 5º (arts. 126 e 126-A do ADCT): o IPI vai a zero em 2027, exceto para produtos com industrialização incentivada na Zona Franca de Manaus e para bens prejudiciais à saúde ou ao meio ambiente; sobre estes, o IPI só deixa de incidir quando as alíquotas do Imposto Seletivo começarem a produzir efeitos.",
+   "Arts. 7º e 9º: atos e proposições aprovados até a promulgação ficam fora da exigência de compensação do art. 164-B, § 1º; a emenda entra em vigor na data da publicação (13/12/2026)."
+  ],
+  "literal": "Art. 166, § 21 (incisos III e V): \"III – 80% (oitenta por cento) do valor total previsto em demonstrativo de gastos tributários\"; \"V – vedação de compensação de débitos de tributos de que trata o art. 195 desta Constituição\" (trechos do texto publicado no Planalto; conferir a redação completa dos incisos no DOU de 13/12/2026, edição extra). Art. 9º: \"Esta Emenda Constitucional entra em vigor na data de sua publicação.\"",
+  "oQueDiz": "A emenda transforma em regra constitucional o ajuste fiscal. Para a área tributária, três efeitos se destacam: (1) todo novo benefício fiscal, em qualquer ente, precisa de estimativa de impacto e compensação, sob pena de nulidade; (2) se o Banco Central apurar alta da dívida bruta em relação ao PIB, o orçamento limita os gastos tributários a 80% do total previsto e veda que créditos de outros tributos quitem débitos de contribuições sociais; (3) em 2027 o IPI vai a zero, mas os bens que estarão no Imposto Seletivo continuam com IPI até o IS produzir efeitos.",
+  "porQue": "O governo precisa conter a trajetória da dívida e sustentar a meta fiscal de 2027; o ministro do Planejamento estima o conjunto do ajuste em até R$ 92 bilhões em 2027. A regra de compensação mira a criação de benefícios sem fonte de receita, e a mudança no IPI evita um vazio de tributação entre o fim do IPI e o início do Imposto Seletivo, cuja lei ainda aguarda sanção.",
+  "datas": [
+   {
+    "data": "11/12/2026",
+    "quem": "2º turno na Câmara (362 a 121) e promulgação pelo Congresso"
+   },
+   {
+    "data": "13/12/2026",
+    "quem": "Publicação no DOU (edição extra) e início de vigência"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "IPI zero, exceto Zona Franca de Manaus e bens do futuro Imposto Seletivo"
+   },
+   {
+    "data": "02/02/2027",
+    "quem": "Início previsto do Imposto Seletivo, se o PL 6.155/2026 for sancionado em 2026"
+   },
+   {
+    "data": "LOA 2027",
+    "quem": "Gatilho de gastos tributários e vedação de compensação, se o Banco Central apurar alta da dívida/PIB"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: indústria de Fortaleza que compensa saldo negativo de IRPJ com contribuições (números ilustrativos)",
+   "passos": [
+    "A Indústria Jangada (fictícia), de Fortaleza, no lucro real, tem R$ 240.000 de saldo negativo de IRPJ de 2026 e paga R$ 80.000 por mês de contribuição previdenciária patronal.",
+    "Hoje, via PER/DCOMP, ela usa o crédito de IRPJ para quitar três meses de contribuição: R$ 240.000 que não saem do caixa entre fevereiro e abril.",
+    "Se o gatilho da EC 143 for acionado, débitos de contribuições do art. 195 deixam de poder ser compensados com créditos de outros tributos: os R$ 240.000 de contribuição precisam ser pagos em dinheiro no período.",
+    "O crédito de IRPJ continua existindo, mas só pode abater tributos fora do art. 195 (como o próprio IRPJ) ou ser restituído, com prazo mais longo.",
+    "Efeito no capital de giro: necessidade adicional de R$ 240.000 no trimestre, que a empresa precisa prever no fluxo de caixa de 2027."
+   ]
+  },
+  "oQueFazer": [
+   "Mapear, por cliente, créditos de IRPJ, IPI e outros tributos usados hoje para quitar contribuições via PER/DCOMP.",
+   "Simular o fluxo de caixa de 2027 com e sem a vedação de compensação cruzada.",
+   "Separar o catálogo por NCM: IPI zero, IPI mantido (bens do futuro Imposto Seletivo) e Zona Franca de Manaus.",
+   "Revisar benefícios federais em uso e documentar contrapartidas, já que a revisão passa a ser permanente.",
+   "Acompanhar a sanção do PL 6.155/2026 e a regulamentação do gatilho antes de mudar parametrizações."
+  ],
+  "cuidado": "O gatilho não é automático: depende de apuração do Banco Central e se aplica na lei orçamentária. O alcance exato da vedação de compensação (por exemplo, a manutenção da compensação de PIS/Cofins com a CBS citada pela Adial) depende de regulamentação. Os pontos seguem o texto publicado no Planalto; conferir a redação integral no DOU. O exemplo é ilustrativo.",
+  "fonte": "Planalto, texto da EC 143/2026 (DOU de 13/12/2026, edição extra); Adial; Carmelitas Contabilidade",
+  "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"
+ },
+ "cadeia": {
+  "titulo": "Da EC 143 ao caixa de quem compensa créditos",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A EC 143 prevê vedar compensação cruzada com contribuições quando a dívida cresce."
+   },
+   {
+    "etapa": "Processo",
+    "texto": "PER/DCOMP que hoje usa crédito de IRPJ ou IPI para pagar contribuições pode ser barrado."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "É preciso saber, por cliente, a origem de cada crédito e o débito que ele quita."
+   },
+   {
+    "etapa": "Crédito",
+    "texto": "Crédito de outros tributos fica para restituição ou para tributos fora do art. 195."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Contribuições passam a ser pagas em dinheiro, pressionando o capital de giro."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Simular 2027 com e sem o gatilho e antecipar o uso de créditos ainda permitido."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Quanto do caixa depende de compensação cruzada",
+  "texto": "A vedação prevista no art. 166, § 21, V, da Constituição atinge quem paga contribuições com créditos de outros tributos. Medir esse volume por cliente mostra quem sentiria o gatilho primeiro e quanto de caixa precisaria ser reservado.",
+  "checklist": [
+   "Quais clientes usaram PER/DCOMP em 2026 para quitar contribuições previdenciárias, PIS/Cofins ou CSLL?",
+   "Qual a origem desses créditos (saldo negativo de IRPJ, IPI, pagamento indevido)?",
+   "Quantos meses de contribuição o estoque de créditos cobre hoje?",
+   "Há tributos fora do art. 195 em que o crédito possa ser usado se o gatilho for acionado?",
+   "O fluxo de caixa de 2027 já tem um cenário sem compensação cruzada?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Compensações cruzadas de 2026 que a EC 143 pode vedar\n-- Tabela fictícia: dcomp(cnpj, competencia, tributo_credito, tributo_debito, valor)\nSELECT cnpj,\n       tributo_credito,\n       SUM(valor) AS valor_compensado_2026,\n       COUNT(DISTINCT competencia) AS meses_cobertos\nFROM dcomp\nWHERE competencia BETWEEN '2026-01' AND '2026-12'\n  AND tributo_debito IN ('CP_PATRONAL','PIS','COFINS','CSLL','CBS')\n  AND tributo_credito NOT IN ('CP_PATRONAL','PIS','COFINS','CSLL','CBS')\nGROUP BY cnpj, tributo_credito\nORDER BY valor_compensado_2026 DESC;",
+  "ferramenta": "Documentação das APIs de apuração da CBS",
+  "ferramentaUrl": "https://docs.receitafederal.gov.br/apuracao-cbs"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Ajuste fiscal: Emenda Constitucional nº 143/2026 é publicada e muda benefícios fiscais, compensação e IPI de 2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Resultado da PEC 26/2026, aprovada em 2º turno na Câmara em 11/12 (362 a 121) e promulgada no mesmo dia. A EC 143, de 11/12/2026, publicada no DOU de 13/12/2026 (edição extra), já está em vigor. Além das regras de despesa, traz três frentes tributárias: exigência de compensação para novos benefícios fiscais em todos os entes, gatilho que limita gastos tributários e veda compensação cruzada com contribuições quando a dívida cresce, e nova regra de transição do IPI para o Imposto Seletivo. Detalhada na Norma explicada. Divergência: parte da imprensa descreve 'corte de 20% em cada benefício'; o texto fala em limite de 80% do total de gastos tributários, cuja forma de aplicação depende do Executivo.",
+     "pontos": [
+      "Art. 1º (art. 164-B da CF): proposição legislativa ou ato normativo que conceda ou amplie benefício fiscal ou implique renúncia de receita passa a exigir estimativa de impacto para o ano de início e os dois seguintes, com medidas de compensação; a regra alcança União, estados, DF e municípios.",
+      "Art. 1º (art. 164-C da CF): a União mantém programa permanente de gestão e revisão de benefícios fiscais, com habilitação prévia, teto global e contrapartidas das empresas beneficiadas.",
+      "Art. 1º (art. 166, §§ 21 e 22, da CF): se o Banco Central apurar alta interanual da dívida bruta do governo geral em relação ao PIB, o orçamento limita os gastos tributários a 80% do total previsto em demonstrativo e veda a compensação de débitos das contribuições do art. 195 (contribuições previdenciárias, PIS/Cofins, CSLL e CBS) com créditos de outros tributos.",
+      "Art. 1º (art. 149, § 5º, da CF): dá base constitucional à contribuição de intervenção no domínio econômico sobre agentes econômicos de grande porte de serviços digitais (a Cide-Digital do PL 6.155/2026, ainda pendente de sanção).",
+      "Art. 5º (arts. 126 e 126-A do ADCT): o IPI vai a zero em 2027, exceto para produtos com industrialização incentivada na Zona Franca de Manaus e para bens prejudiciais à saúde ou ao meio ambiente; sobre estes, o IPI só deixa de incidir quando as alíquotas do Imposto Seletivo começarem a produzir efeitos.",
+      "Arts. 7º e 9º: atos e proposições aprovados até a promulgação ficam fora da exigência de compensação do art. 164-B, § 1º; a emenda entra em vigor na data da publicação (13/12/2026)."
+     ],
+     "literal": "Art. 166, § 21 (incisos III e V): \"III – 80% (oitenta por cento) do valor total previsto em demonstrativo de gastos tributários\"; \"V – vedação de compensação de débitos de tributos de que trata o art. 195 desta Constituição\" (trechos do texto publicado no Planalto; conferir a redação completa dos incisos no DOU de 13/12/2026, edição extra). Art. 9º: \"Esta Emenda Constitucional entra em vigor na data de sua publicação.\"",
+     "impacto": "Empresas com benefício fiscal federal, indústrias sujeitas ao futuro Imposto Seletivo (bebidas, cigarros, veículos) e quem compensa créditos de IRPJ ou IPI com contribuições via PER/DCOMP. O gatilho depende de apuração do Banco Central e vale a partir da LOA de 2027.",
+     "fontes": [
+      {
+       "nome": "Planalto (texto da EC 143)",
+       "data": "13/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"
+      },
+      {
+       "nome": "Adial",
+       "data": "12/2026",
+       "url": "https://www.adial.com.br/post/ajuste-fiscal-ec-143-incentivos-fiscais-gastos-tributarios-industria"
+      },
+      {
+       "nome": "WSCOM",
+       "data": "11/12/2026",
+       "url": "https://wscom.com.br/economia/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-2o-turno-por-362-votos-a-121-promulgacao-ocorre-as-17h-no-senado/"
+      }
+     ]
+    },
+    {
+     "titulo": "Reforma tributária: Ato Conjunto RFB/CGIBS nº 12/2026 fixa regras de emissão de 18 documentos fiscais da CBS e do IBS",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 12, de 09/12/2026, publicado no DOU de 14/12/2026, assinado pela Receita Federal e pelo Comitê Gestor do IBS. Consolida o 'manual jurídico' dos documentos fiscais da reforma: quando emitir, substituir, cancelar e registrar eventos em NF-e, NFC-e, NFS-e, CT-e OS, BP-e e outros, com regras transitórias para produtor rural, transporte e apostas. O texto integral não foi reproduzido pelas fontes de imprensa; os artigos devem ser conferidos no DOU de 14/12 (pág. 65, segundo o Atlas Público).",
+     "pontos": [
+      "Objeto: disciplina emissão, substituição, cancelamento e eventos de 18 documentos fiscais eletrônicos ligados à CBS e ao IBS, da NF-e à NF-e ABI, incluindo regras de NFC-e sobre identificação do adquirente e vedações de emissão.",
+      "Art. 32: no ônibus urbano intramunicipal com catraca ou contador, a DPS pode ser transmitida de forma consolidada ao fim do ciclo diário de viagens para emissão da NFS-e.",
+      "Arts. 62 a 69 (CT-e OS, fretamento): fretamento contínuo com emissão até o 5º dia do mês seguinte; eventual, antes do início do transporte; CT-e OS substituto com prazos de 45 dias (adquirente) e 60 dias (transportadora) para correções que reduzam valor.",
+      "Arts. 70 a 76 (BP-e): um BP-e por passageiro e assento, BP-e substituto em remarcação e eventos de cancelamento, não embarque, excesso de bagagem e alteração de poltrona; o art. 73 cria o BP-e TM para linhas metropolitanas e semiurbanas com catraca.",
+      "Art. 203: a obrigação de emitir documento fiscal vale também em operações com imunidade, isenção, alíquota zero ou suspensão; o ato cria ainda o evento periódico de concursos de prognósticos (apostas, prêmios e apostadores, com o município da aposta).",
+      "Art. 208 e transitórias: vigência na publicação (14/12/2026); dispensas de NF-e a produtores rurais e da NFS-e de condomínios até 31/12/2028, emissão consolidada de NF-e até 31/12/2027 e prazos de cancelamento específicos só a partir de 1º/01/2028."
+     ],
+     "literal": "",
+     "impacto": "Emissores de documentos fiscais de todos os setores e software houses, com efeito imediato nas regras e calendários próprios para obrigatoriedade. Transporte de passageiros, fretamento, produtores rurais, condomínios e operadoras de apostas têm regras específicas.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "14/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-define-regras-para-emissao-de-documentos-110391"
+      },
+      {
+       "nome": "Diário do Transporte",
+       "data": "14/12/2026",
+       "url": "https://diariodotransporte.com.br/2026/12/14/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-regulamentam-emissao-de-passagens-e-documentos-fiscais-de-onibus-urbanos-metropolitanos-rodoviarios-e-fretamento/"
+      },
+      {
+       "nome": "BNLData",
+       "data": "14/12/2026",
+       "url": "https://bnldata.com.br/receita-e-comite-gestor-do-ibs-criam-registro-fiscal-de-apostas-premios-e-apostadores-das-loterias/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: ambiente Beta da CBS é fechado a partir de 14/12 para preparar a produção de janeiro de 2027",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Comunicado da Receita de 11/12/2026 (16h21, atualizado às 17h46). O Ambiente de Produção Beta da CBS, aberto em 12/01/2026, fecha a partir de hoje para limpeza das bases e reconstrução das estruturas da operação oficial, prevista para janeiro de 2027. DeRE e documentos fiscais transmitidos seguem sendo recebidos, mas as empresas deixam de ver as atualizações até a virada do ano. O ambiente de Produção Restrita (piloto), com simulador, pagamentos e APIs, continua disponível.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Quem acompanhava a apuração assistida da CBS pelo Beta perde a visualização até janeiro. Testes de integração devem migrar para a Produção Restrita.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "11/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem outros atos normativos de efeito tributário amplo no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Além dos itens acima e das APIs de apuração da CBS (seção Dados, IA e tecnologia), as notícias da Receita de 11/12 a 14/12 tratam de apreensões, aduana e eventos institucionais, sem efeito tributário. O PL 6.155/2026 segue aguardando sanção.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem ação adicional.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "11/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Ajuste fiscal: PL 6.155/2026 aguarda sanção; Imposto Seletivo de 02/02/2027 depende de lei ainda em 2026",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Concluído pela Câmara na madrugada de 11/12, o projeto (Cide-Digital de 5%, CSLL de 25% para bancos, IR de 5% em LCI, LCA, CRI e CRA novos, IS sobre apostas e alíquotas iniciais do IS da MP 1.399/2026) não foi sancionado até a manhã de 14/12. A EC 143 deu base constitucional à Cide-Digital (art. 149, § 5º). Vetos ainda podem alterar o texto.",
+     "pontos": [
+      "Cide-Digital: 5% sobre receita de grandes plataformas digitais, com redução possível até 1,25%, a partir de abril de 2027.",
+      "CSLL: de 20% para 25% para instituições financeiras, a partir de abril de 2027.",
+      "IR de 5% para pessoa física em LCI, LCA, CRI e CRA emitidos a partir de 2027; estoque até 31/12/2026 preservado.",
+      "Imposto Seletivo: alíquotas iniciais da MP 1.399/2026 (bebidas, cigarros, veículos, embarcações, aeronaves) e 0,5% sobre apostas, com cobrança a partir de 02/02/2027.",
+      "Sistema S: retenção da Receita pela arrecadação sobe de 3,5% para 7%."
+     ],
+     "literal": "",
+     "impacto": "Sem sanção em 2026, o início do Imposto Seletivo em 02/02/2027 fica comprometido. Títulos emitidos e integralizados até 31/12/2026 mantêm a isenção, se a lei sair como aprovada.",
+     "fontes": [
+      {
+       "nome": "Olhar Digital",
+       "data": "11/12/2026",
+       "url": "https://olhardigital.com.br/2026/12/11/pro/camara-aprova-taxacao-de-big-techs-e-projeto-segue-para-sancao-de-lula/"
+      },
+      {
+       "nome": "A Tarde",
+       "data": "12/12/2026",
+       "url": "https://atarde.com.br/politica/apos-promulgacao-entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal-1412459"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF: plenário virtual analisa súmula vinculante sobre normas que concedem benefício fiscal sem compensação",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Proposta de súmula vinculante do ministro Gilmar Mendes sobre normas que criam despesa obrigatória, concedem benefício fiscal ou geram renúncia de receita sem compensação, em sessão virtual de 11/12 a 18/12/2026; aprovação exige oito votos. A AGU defende estender a vedação a projetos sem indicação de recursos. Fonte de imprensa; o enunciado proposto deve ser conferido no portal do STF.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Se aprovada, a súmula soma-se ao art. 164-B da EC 143 e aumenta o risco de questionamento de benefícios concedidos sem estimativa de impacto, inclusive estaduais e municipais.",
+     "fontes": [
+      {
+       "nome": "A Folha Hoje",
+       "data": "11/2026",
+       "url": "https://afolhahoje.com/stf-pautas-bomba-julgamento-11-dezembro-28-novembro-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "IPI em 2027: EC 143 tira bens do futuro Imposto Seletivo da alíquota zero e exige revisão de NCM",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Análise publicada em 14/12 por escritório de contabilidade: a regra geral de IPI zero em 2027 continua, mas bens classificados como prejudiciais à saúde ou ao meio ambiente seguem com IPI até as alíquotas do IS produzirem efeitos. A recomendação é não parametrizar IPI zero para todo o catálogo nem antecipar alíquotas do IS ainda dependentes da sanção do PL 6.155.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Indústrias e atacadistas equiparados precisam separar, por NCM, o que vai a zero, o que segue com IPI e o que tem disciplina da Zona Franca de Manaus.",
+     "fontes": [
+      {
+       "nome": "Carmelitas Contabilidade",
+       "data": "14/12/2026",
+       "url": "https://carmelitas.com.br/2026/12/14/ipi-em-2027-emenda-constitucional-143-altera-a-transicao-da-reforma-tributaria/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: Receita libera APIs que emitem DARF da CBS para pagamento do contribuinte (PCONT) e recolhimento pelo adquirente (RAD)",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Comunicado de 11/12/2026 (16h27). As APIs da apuração assistida da CBS passam a consultar débitos, créditos, pagamentos e recolhimentos como adquirente e, como novidade, a emitir DARF nas modalidades PCONT e RAD, em produção restrita e produção beta. A mudança mais sensível é o novo leiaute de entrada de dados para gerar os DARFs.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "ERPs e escritórios que integram a apuração da CBS precisam ajustar o leiaute antes de janeiro de 2027; o pagamento da CBS passa a sair do próprio sistema, documento a documento.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "11/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs"
+      },
+      {
+       "nome": "Documentação técnica",
+       "data": "12/2026",
+       "url": "https://docs.receitafederal.gov.br/apuracao-cbs"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: OpenAI lança GPT-6.3 Astra, que analisa áudio e vídeo e trabalha em tarefas por horas",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "O modelo interpreta áudio e vídeo diretamente e ganhou um 'modo persistente' no Codex e na API para tarefas longas, em alguns casos por mais de um dia. A liberação é gradual nos planos Plus, Pro, Business, Edu e Enterprise; num teste interno de matemática, o acerto subiu de 67,3% para 78,5% com até 24 horas por problema.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Reuniões gravadas e vídeos de treinamento podem ser analisados sem transcrição prévia, e revisões de grandes volumes de documentos podem rodar sem acompanhamento contínuo, com conferência humana do resultado.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "11/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/openai-lanca-gpt-6-3-astra-que-analisa-audio-e-video-e-pode-trabalhar-por-horas/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Sauter Digital, de Garanhuns (PE), fatura R$ 99,4 milhões como primeira parceira da Anthropic no Brasil",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Fundada por Emerson Lima, a empresa de nuvem, segurança e IA aplicada desenvolve assistentes com Claude e Gemini, sistemas que convertem perguntas em português em consultas a bancos de dados e agentes para ERP, CRM e jurídico. Teve receita líquida de R$ 99,4 milhões em 2025 (+20%), cerca de 200 funcionários e mais de 450 clientes, e mira R$ 300 milhões de faturamento bruto em 2028. Sem profissionais no mercado local, formou a própria equipe.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mostra que consultoria de IA pode crescer fora das capitais, formando talentos locais e reaproveitando soluções. Para escritórios do Nordeste, o caminho de transformar dados de ERP em consultas em linguagem natural é diretamente aplicável.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "12/12/2026",
+       "url": "https://exame.com/negocios/como-uma-cidade-de-150-mil-habitantes-virou-o-polo-de-ia-da-primeira-parceira-da-anthropic-no-brasil/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Opportunity Translations investe R$ 2 milhões em IA e transforma serviço de tradução em software por assinatura",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "A empresa lançou em setembro a plataforma Braivix, que traduz arquivos, transcreve áudios e gera legendas por assinatura, com revisão por tradutor especialista vendida à parte. O investimento, com recursos próprios, passa de R$ 2 milhões desde 2021; a meta é que tecnologia responda por um quarto da receita até 2030.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Modelo replicável em serviços profissionais: automação na base e revisão especializada cobrada como adicional, como pode ocorrer com rotinas contábeis.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "13/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/uma-empresa-de-traducao-investiu-r-2-milhoes-em-ia-onde-ainda-precisa-de-tradutores/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: Anthropic passa a 56% dos gastos com IA de clientes brasileiros da Clara; Justiça valida justa causa com prova do ChatGPT",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Dados de cartões corporativos da fintech Clara mostram a Anthropic com 56% das despesas com IA de clientes brasileiros em outubro de 2026, contra 8,2% um ano antes; o recorte vale só para a base da Clara. Em outra frente, a 4ª Vara do Trabalho de Diadema (SP) manteve justa causa de empregada que usou o ChatGPT pessoal em computador da empresa para tentar alterar atestado; a prova foi aceita porque havia política de segurança da informação assinada. Cabe recurso.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas pagam cada vez mais por IA que executa tarefas, e precisam de política formal de uso de IA e de equipamentos: sem ela, sobra risco de vazamento e de prova inválida.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "12/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/claude-cresce-no-brasil-o-que-a-ia-da-anthropic-faz-de-diferente/"
+      },
+      {
+       "nome": "Exame",
+       "data": "12/12/2026",
+       "url": "https://exame.com/carreira/a-empresa-pode-olhar-seu-chatgpt-entenda-a-justa-causa-da-gestante-e-o-que-diz-a-lei/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado e carreira: governança e auditoria de IA viram funções dentro das empresas (conteúdo de marca)",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Artigo de opinião marcado como conteúdo de marca reúne pesquisas: IBM aponta Chief AI Officer em 76% das organizações em 2026 (26% em 2025), Deloitte indica que cerca de 75% dos líderes de tecnologia esperam mudar o modelo operacional em 12 a 18 meses e EY registra incidentes relevantes com IA em 36% das empresas. Entre as funções citadas: gestor de agentes, especialista em governança e auditor de IA.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Controle, conformidade e auditoria de IA usam competências próximas às de contadores e profissionais fiscais; a combinação de dados fiscais e governança de IA tende a abrir vagas.",
+     "fontes": [
+      {
+       "nome": "Exame (conteúdo de marca)",
+       "data": "11/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/a-inteligencia-artificial-comeca-a-redesenhar-cargos-e-profissoes-dentro-das-empresas/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "14/12/2026",
+   "obrigacao": "Fechamento do ambiente Beta da CBS; vigência do Ato Conjunto RFB/CGIBS nº 12",
+   "afetados": "Contribuintes do regime regular, emissores de documentos fiscais e software houses",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "Opção das cooperativas pelo regime específico de IBS e CBS",
+   "afetados": "Cooperativas",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+  },
+  {
+   "data": "18/12/2026",
+   "obrigacao": "Fim da sessão virtual do STF sobre súmula vinculante de benefício fiscal sem compensação",
+   "afetados": "Entes públicos e empresas com benefícios fiscais",
+   "fonte": "A Folha Hoje",
+   "url": "https://afolhahoje.com/stf-pautas-bomba-julgamento-11-dezembro-28-novembro-2026/"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Desistência da opção pelo IBS e pela CBS no regime regular (Simples híbrido) para o 1º semestre de 2027",
+   "afetados": "Optantes do Simples Nacional",
+   "fonte": "O Brasilianista",
+   "url": "https://obrasilianista.com.br/2026/12/10/economia/simples-hibrido-tem-prazo-final"
+  },
+  {
+   "data": "24/12/2026",
+   "obrigacao": "Release 4 da NFS-e nacional (Simples Nacional), prevista",
+   "afetados": "Prestadores de serviço do Simples; emissores de NFS-e",
+   "fonte": "NFS-e Nacional",
+   "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão aos editais de transação da Receita Federal; adesão ao Refis-CE",
+   "afetados": "Empresas com débitos federais; contribuintes do ICMS e do IPVA no Ceará",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Último dia para aplicar em LCI, LCA, CRI e CRA com isenção preservada, se o PL 6.155 for sancionado",
+   "afetados": "Investidores pessoas físicas",
+   "fonte": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/11/pro/camara-aprova-taxacao-de-big-techs-e-projeto-segue-para-sancao-de-lula/"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "IPI zero, exceto Zona Franca de Manaus e bens do futuro Imposto Seletivo (EC 143); início da produção da CBS",
+   "afetados": "Indústrias e equiparados; contribuintes da CBS",
+   "fonte": "Planalto",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"
+  },
+  {
+   "data": "02/02/2027",
+   "obrigacao": "Início previsto do Imposto Seletivo, se o PL 6.155 for sancionado em 2026",
+   "afetados": "Fabricantes de bebidas, cigarros, veículos; operadoras de apostas",
+   "fonte": "Olhar Digital",
+   "url": "https://olhardigital.com.br/2026/12/11/pro/camara-aprova-taxacao-de-big-techs-e-projeto-segue-para-sancao-de-lula/"
+  }
+ ],
+ "acoes": [
+  "Levantar, por cliente, as compensações via PER/DCOMP que usam créditos de IRPJ ou IPI para quitar contribuições e simular 2027 sem elas.",
+  "Separar o catálogo por NCM entre IPI zero, IPI mantido (bens do futuro Imposto Seletivo) e Zona Franca de Manaus antes de 1º/01/2027.",
+  "Revisar com a software house as regras do Ato Conjunto RFB/CGIBS nº 12 para os documentos que o cliente emite (cancelamento, substituição e eventos).",
+  "Migrar os testes de apuração da CBS para a Produção Restrita e ajustar o leiaute de entrada dos DARFs PCONT e RAD.",
+  "Montar em SQL a consulta de compensações cruzadas da seção Fiscal e dados e levar o resultado a um painel no Power BI por cliente."
+ ],
+ "glossario": [
+  {
+   "termo": "Emenda Constitucional",
+   "def": "Alteração do texto da Constituição promulgada pelo Congresso, sem sanção presidencial."
+  },
+  {
+   "termo": "Gastos tributários",
+   "def": "Receita que o governo deixa de arrecadar por benefícios fiscais, como isenções e reduções de alíquota."
+  },
+  {
+   "termo": "Compensação cruzada",
+   "def": "Uso de crédito de um tributo (como IRPJ) para quitar débito de outro (como contribuição previdenciária)."
+  },
+  {
+   "termo": "PER/DCOMP",
+   "def": "Sistema da Receita para pedir restituição e declarar compensação de créditos tributários."
+  },
+  {
+   "termo": "Imposto Seletivo",
+   "def": "Tributo da reforma sobre bens prejudiciais à saúde ou ao meio ambiente, que substitui parte do IPI."
+  },
+  {
+   "termo": "Ato Conjunto RFB/CGIBS",
+   "def": "Norma assinada pela Receita e pelo Comitê Gestor do IBS que regula obrigações comuns da CBS e do IBS."
+  },
+  {
+   "termo": "BP-e",
+   "def": "Bilhete de Passagem Eletrônico, documento fiscal do transporte de passageiros (modelo 63)."
+  },
+  {
+   "termo": "DARF PCONT e RAD",
+   "def": "Modalidades de DARF da CBS para pagamento pelo contribuinte e recolhimento pelo adquirente."
+  },
+  {
+   "termo": "Ambiente Beta da CBS",
+   "def": "Versão de testes com dados reais da apuração assistida, fechada em 14/12/2026 para a produção de 2027."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "11/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+   "titulo": "Notícias da Receita Federal (11/12 a 14/12)"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "11/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+   "titulo": "Ambiente Beta da CBS fechado a partir de 14/12"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "11/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
+   "titulo": "Liberadas novas APIs para apuração de CBS"
+  },
+  {
+   "nome": "Planalto",
+   "data": "13/12/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
+   "titulo": "Emenda Constitucional nº 143/2026"
+  },
+  {
+   "nome": "Planalto",
+   "data": "12/2026",
+   "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/quadro_emc.htm",
+   "titulo": "Quadro de emendas constitucionais"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "14/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-define-regras-para-emissao-de-documentos-110391",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 12/2026"
+  },
+  {
+   "nome": "Diário do Transporte",
+   "data": "14/12/2026",
+   "url": "https://diariodotransporte.com.br/2026/12/14/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-regulamentam-emissao-de-passagens-e-documentos-fiscais-de-onibus-urbanos-metropolitanos-rodoviarios-e-fretamento/",
+   "titulo": "Ato Conjunto nº 12: transporte de passageiros e fretamento"
+  },
+  {
+   "nome": "BNLData",
+   "data": "14/12/2026",
+   "url": "https://bnldata.com.br/receita-e-comite-gestor-do-ibs-criam-registro-fiscal-de-apostas-premios-e-apostadores-das-loterias/",
+   "titulo": "Ato Conjunto nº 12: registro fiscal de apostas"
+  },
+  {
+   "nome": "Adial",
+   "data": "12/2026",
+   "url": "https://www.adial.com.br/post/ajuste-fiscal-ec-143-incentivos-fiscais-gastos-tributarios-industria",
+   "titulo": "EC 143: incentivos fiscais e gastos tributários"
+  },
+  {
+   "nome": "Carmelitas Contabilidade",
+   "data": "14/12/2026",
+   "url": "https://carmelitas.com.br/2026/12/14/ipi-em-2027-emenda-constitucional-143-altera-a-transicao-da-reforma-tributaria/",
+   "titulo": "IPI em 2027 e a EC 143"
+  },
+  {
+   "nome": "WSCOM",
+   "data": "11/12/2026",
+   "url": "https://wscom.com.br/economia/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-2o-turno-por-362-votos-a-121-promulgacao-ocorre-as-17h-no-senado/",
+   "titulo": "PEC do ajuste fiscal aprovada em 2º turno"
+  },
+  {
+   "nome": "A Tarde",
+   "data": "12/12/2026",
+   "url": "https://atarde.com.br/politica/apos-promulgacao-entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal-1412459",
+   "titulo": "O que muda com o pacote de ajuste fiscal"
+  },
+  {
+   "nome": "Olhar Digital",
+   "data": "11/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/11/pro/camara-aprova-taxacao-de-big-techs-e-projeto-segue-para-sancao-de-lula/",
+   "titulo": "PL 6.155 segue para sanção"
+  },
+  {
+   "nome": "Sindicomis",
+   "data": "11/12/2026",
+   "url": "https://sindicomis.com.br/diario-oficial-da-uniao-dou-11-12-2026/",
+   "titulo": "Atos do DOU de 11/12/2026"
+  },
+  {
+   "nome": "A Folha Hoje",
+   "data": "11/2026",
+   "url": "https://afolhahoje.com/stf-pautas-bomba-julgamento-11-dezembro-28-novembro-2026/",
+   "titulo": "STF pauta súmula sobre benefício sem compensação"
+  },
+  {
+   "nome": "OpiniãoCE",
+   "data": "12/12/2026",
+   "url": "https://www.opiniaoce.com.br/economia/2026/12/12/elmano-anuncia-renovacao-de-decreto-que-isenta-icms-sobre-produtos-derivados-do-leite-no-ceara/",
+   "titulo": "Renovação da isenção de ICMS de derivados do leite no Ceará"
+  },
+  {
+   "nome": "Exame",
+   "data": "11/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/openai-lanca-gpt-6-3-astra-que-analisa-audio-e-video-e-pode-trabalhar-por-horas/",
+   "titulo": "OpenAI lança GPT-6.3 Astra"
+  },
+  {
+   "nome": "Exame",
+   "data": "12/12/2026",
+   "url": "https://exame.com/negocios/como-uma-cidade-de-150-mil-habitantes-virou-o-polo-de-ia-da-primeira-parceira-da-anthropic-no-brasil/",
+   "titulo": "Sauter Digital, polo de IA em Garanhuns"
+  },
+  {
+   "nome": "Exame",
+   "data": "13/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/uma-empresa-de-traducao-investiu-r-2-milhoes-em-ia-onde-ainda-precisa-de-tradutores/",
+   "titulo": "Opportunity Translations e a plataforma Braivix"
+  },
+  {
+   "nome": "Exame",
+   "data": "12/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/claude-cresce-no-brasil-o-que-a-ia-da-anthropic-faz-de-diferente/",
+   "titulo": "Claude cresce no Brasil (dados da Clara)"
+  },
+  {
+   "nome": "Exame",
+   "data": "12/12/2026",
+   "url": "https://exame.com/carreira/a-empresa-pode-olhar-seu-chatgpt-entenda-a-justa-causa-da-gestante-e-o-que-diz-a-lei/",
+   "titulo": "Justa causa com prova do ChatGPT"
+  },
+  {
+   "nome": "Exame",
+   "data": "11/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/a-inteligencia-artificial-comeca-a-redesenhar-cargos-e-profissoes-dentro-das-empresas/",
+   "titulo": "IA redesenha cargos (conteúdo de marca)"
+  },
+  {
+   "nome": "Exame",
+   "data": "13/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ias-chinesas-ganham-espaco-no-brasil-dola-kimi-e-qwen-sao-confiaveis/",
+   "titulo": "IAs chinesas no Brasil"
+  },
+  {
+   "nome": "Exame",
+   "data": "13/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/por-que-os-herdeiros-podem-frear-a-adocao-de-ia-nas-empresas-da-familia/",
+   "titulo": "Sucessão familiar e adoção de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "11/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ia-pode-superar-especialistas-ate-2028-estima-anthropic/",
+   "titulo": "IA pode superar especialistas até 2028"
+  },
+  {
+   "nome": "Exame",
+   "data": "11/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/modo-ia-do-google-o-que-muda-na-busca-e-o-que-sobra-para-os-sites/",
+   "titulo": "Modo IA do Google e os sites"
+  },
+  {
+   "nome": "Exame",
+   "data": "14/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/meta-ai-no-whatsapp-o-que-ela-ve-o-que-ela-faz-e-como-lidar/",
+   "titulo": "Meta AI no WhatsApp"
+  },
+  {
+   "nome": "Mobile Time",
+   "data": "11/12/2026",
+   "url": "https://www.mobiletime.com.br/noticias/11/12/2026/xp-lanca-expert-ai/",
+   "titulo": "XP lança Expert AI"
+  },
+  {
+   "nome": "Startups.com.br (conteúdo de marca)",
+   "data": "16/09/2026",
+   "url": "https://startups.com.br/branded-content/syhus-redesenha-operacao-com-ia-para-criar-um-novo-modelo-de-contabilidade-para-empresas-de-tecnologia/",
+   "titulo": "Syhus e a contabilidade com agentes de IA"
+  }
+ ]
+}

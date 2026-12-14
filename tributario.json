@@ -1,6 +1,116 @@
 {
  "temas": [
   {
+   "id": "ec-143",
+   "titulo": "EC 143/2026: benefícios fiscais, compensação cruzada e IPI de 2027",
+   "sub": "Emenda do ajuste fiscal exige compensação para novos benefícios, prevê limite de gastos tributários e vedação de compensação cruzada com contribuições e mantém IPI sobre bens do futuro Imposto Seletivo.",
+   "atualizado": "2026-12-14",
+   "norma": "Emenda Constitucional nº 143, de 11/12/2026, publicada no DOU de 13/12/2026 (edição extra)",
+   "ementa": "Altera a Constituição e o ADCT para tratar, entre outros temas, de contribuição sobre serviços digitais de grandes agentes econômicos, gestão de benefícios, Conselho Federal de Governança Fiscal, contenção de despesas diante do crescimento da dívida pública e transição do IPI para o Imposto Seletivo.",
+   "literal": "Art. 166, § 21 (incisos III e V): \"III – 80% (oitenta por cento) do valor total previsto em demonstrativo de gastos tributários\"; \"V – vedação de compensação de débitos de tributos de que trata o art. 195 desta Constituição\" (trechos do texto publicado no Planalto; conferir a redação completa dos incisos no DOU de 13/12/2026, edição extra). Art. 9º: \"Esta Emenda Constitucional entra em vigor na data de sua publicação.\"",
+   "literalRef": "Constituição Federal, art. 166, § 21, incisos III e V, e art. 9º da EC 143/2026, conforme texto publicado no Planalto (DOU de 13/12/2026, edição extra)",
+   "oQueDiz": "A emenda transforma em regra constitucional o ajuste fiscal. Para a área tributária, três efeitos se destacam: (1) todo novo benefício fiscal, em qualquer ente, precisa de estimativa de impacto e compensação, sob pena de nulidade; (2) se o Banco Central apurar alta da dívida bruta em relação ao PIB, o orçamento limita os gastos tributários a 80% do total previsto e veda que créditos de outros tributos quitem débitos de contribuições sociais; (3) em 2027 o IPI vai a zero, mas os bens que estarão no Imposto Seletivo continuam com IPI até o IS produzir efeitos.",
+   "pontos": [
+    "Art. 1º (art. 164-B da CF): proposição legislativa ou ato normativo que conceda ou amplie benefício fiscal ou implique renúncia de receita passa a exigir estimativa de impacto para o ano de início e os dois seguintes, com medidas de compensação; a regra alcança União, estados, DF e municípios.",
+    "Art. 1º (art. 164-C da CF): a União mantém programa permanente de gestão e revisão de benefícios fiscais, com habilitação prévia, teto global e contrapartidas das empresas beneficiadas.",
+    "Art. 1º (art. 166, §§ 21 e 22, da CF): se o Banco Central apurar alta interanual da dívida bruta do governo geral em relação ao PIB, o orçamento limita os gastos tributários a 80% do total previsto em demonstrativo e veda a compensação de débitos das contribuições do art. 195 (contribuições previdenciárias, PIS/Cofins, CSLL e CBS) com créditos de outros tributos.",
+    "Art. 1º (art. 149, § 5º, da CF): dá base constitucional à contribuição de intervenção no domínio econômico sobre agentes econômicos de grande porte de serviços digitais (a Cide-Digital do PL 6.155/2026, ainda pendente de sanção).",
+    "Art. 5º (arts. 126 e 126-A do ADCT): o IPI vai a zero em 2027, exceto para produtos com industrialização incentivada na Zona Franca de Manaus e para bens prejudiciais à saúde ou ao meio ambiente; sobre estes, o IPI só deixa de incidir quando as alíquotas do Imposto Seletivo começarem a produzir efeitos.",
+    "Arts. 7º e 9º: atos e proposições aprovados até a promulgação ficam fora da exigência de compensação do art. 164-B, § 1º; a emenda entra em vigor na data da publicação (13/12/2026).",
+    "Art. 1º (art. 166, § 21, da CF): com o gatilho, também valem limites de 70% para custeio administrativo e 90% para emendas não impositivas; saúde e educação ficam fora do limite de custeio (§ 22)."
+   ],
+   "porQue": "O governo precisa conter a trajetória da dívida e sustentar a meta fiscal de 2027; o ministro do Planejamento estima o conjunto do ajuste em até R$ 92 bilhões em 2027. A regra de compensação mira a criação de benefícios sem fonte de receita, e a mudança no IPI evita um vazio de tributação entre o fim do IPI e o início do Imposto Seletivo, cuja lei ainda aguarda sanção.",
+   "datas": [
+    {
+     "data": "11/12/2026",
+     "quem": "2º turno na Câmara (362 a 121) e promulgação pelo Congresso"
+    },
+    {
+     "data": "13/12/2026",
+     "quem": "Publicação no DOU (edição extra) e início de vigência"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "IPI zero, exceto Zona Franca de Manaus e bens do futuro Imposto Seletivo"
+    },
+    {
+     "data": "02/02/2027",
+     "quem": "Início previsto do Imposto Seletivo, se o PL 6.155/2026 for sancionado em 2026"
+    },
+    {
+     "data": "LOA 2027",
+     "quem": "Gatilho de gastos tributários e vedação de compensação, se o Banco Central apurar alta da dívida/PIB"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: indústria de Fortaleza que compensa saldo negativo de IRPJ com contribuições (números ilustrativos)",
+    "passos": [
+     "A Indústria Jangada (fictícia), de Fortaleza, no lucro real, tem R$ 240.000 de saldo negativo de IRPJ de 2026 e paga R$ 80.000 por mês de contribuição previdenciária patronal.",
+     "Hoje, via PER/DCOMP, ela usa o crédito de IRPJ para quitar três meses de contribuição: R$ 240.000 que não saem do caixa entre fevereiro e abril.",
+     "Se o gatilho da EC 143 for acionado, débitos de contribuições do art. 195 deixam de poder ser compensados com créditos de outros tributos: os R$ 240.000 de contribuição precisam ser pagos em dinheiro no período.",
+     "O crédito de IRPJ continua existindo, mas só pode abater tributos fora do art. 195 (como o próprio IRPJ) ou ser restituído, com prazo mais longo.",
+     "Efeito no capital de giro: necessidade adicional de R$ 240.000 no trimestre, que a empresa precisa prever no fluxo de caixa de 2027."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "A vedação de compensação cruzada pode transformar créditos de IRPJ e IPI em necessidade de caixa para pagar contribuições.",
+      "A forma de aplicar o limite de 80% dos gastos tributários depende do Executivo e pode atingir benefícios de forma desigual.",
+      "Benefícios estaduais e municipais concedidos sem estimativa de impacto ficam sujeitos a questionamento, tema também em julgamento no STF até 18/12."
+     ]
+    },
+    {
+     "titulo": "O argumento do governo",
+     "itens": [
+      "Conter a trajetória da dívida pública com mecanismos automáticos acionados pelo próprio indicador de dívida/PIB.",
+      "Impedir a criação de renúncias sem fonte de receita, em todos os entes.",
+      "Evitar vazio de tributação entre o fim do IPI e o início do Imposto Seletivo."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Mapear, por cliente, créditos de IRPJ, IPI e outros tributos usados hoje para quitar contribuições via PER/DCOMP.",
+    "Simular o fluxo de caixa de 2027 com e sem a vedação de compensação cruzada.",
+    "Separar o catálogo por NCM: IPI zero, IPI mantido (bens do futuro Imposto Seletivo) e Zona Franca de Manaus.",
+    "Revisar benefícios federais em uso e documentar contrapartidas, já que a revisão passa a ser permanente.",
+    "Acompanhar a sanção do PL 6.155/2026 e a regulamentação do gatilho antes de mudar parametrizações."
+   ],
+   "cuidado": "O gatilho não é automático: depende de apuração do Banco Central e se aplica na lei orçamentária. O alcance exato da vedação de compensação (por exemplo, a manutenção da compensação de PIS/Cofins com a CBS citada pela Adial) depende de regulamentação. Os pontos seguem o texto publicado no Planalto; conferir a redação integral no DOU. O exemplo é ilustrativo.",
+   "fonte": "Planalto, texto da EC 143/2026 (DOU de 13/12/2026, edição extra); Adial; Carmelitas Contabilidade",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
+   "cadeia": {
+    "titulo": "Da EC 143 ao caixa de quem compensa créditos",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "A EC 143 prevê vedar compensação cruzada com contribuições quando a dívida cresce."
+     },
+     {
+      "etapa": "Processo",
+      "texto": "PER/DCOMP que hoje usa crédito de IRPJ ou IPI para pagar contribuições pode ser barrado."
+     },
+     {
+      "etapa": "Cadastro/dado",
+      "texto": "É preciso saber, por cliente, a origem de cada crédito e o débito que ele quita."
+     },
+     {
+      "etapa": "Crédito",
+      "texto": "Crédito de outros tributos fica para restituição ou para tributos fora do art. 195."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "Contribuições passam a ser pagas em dinheiro, pressionando o capital de giro."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Simular 2027 com e sem o gatilho e antecipar o uso de créditos ainda permitido."
+     }
+    ]
+   }
+  },
+  {
    "id": "ajuste-fiscal-pl-6155",
    "titulo": "Ajuste fiscal, segunda fase: o PL 6.155/2026 explicado",
    "sub": "Congresso aprova Cide-Digital de 5%, CSLL de 25% para bancos, IRRF de 5% em LCI e LCA novas e Imposto Seletivo sobre apostas; texto vai à sanção.",
