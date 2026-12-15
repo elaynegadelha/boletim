@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-15",
+  "titulo": "Créditos de PIS/Cofins vão quitar a CBS, mas só com pedido; cashback na conta começa em janeiro",
+  "atencao": "O saldo credor de PIS/Cofins tem validade de cinco anos contados do fim do trimestre de apuração, e o PUC só abre depois da EFD-Contribuições de dezembro de 2026. Duas datas pedem ação: os créditos do 4º trimestre de 2021 vencem em 31/12/2026, antes de o pedido ser possível (interpretação), e os do 1º trimestre de 2022 vencem em 31/03/2027, poucas semanas depois da abertura. Além disso, o pedido não suspende a cobrança: a CBS dos primeiros meses de 2027 deve ser prevista em dinheiro.",
+  "norma": "Instrução Normativa RFB nº 2.355/2026 (PUC: créditos de PIS/Cofins na CBS)",
+  "conexao": "O PUC e o Cashback Desconto da CBS parecem assuntos distantes: um trata do crédito acumulado pela empresa, o outro do desconto na conta de luz da família de baixa renda. Os dois dependem do mesmo mecanismo: o valor só existe se o dado estiver certo numa base que o sistema consulta, a EFD-Contribuições num caso, o CPF e o município no outro. Para os negócios, a consequência é direta: em 2027, erro de cadastro deixa de ser problema de escrituração e passa a ser dinheiro que não abate, não desconta ou demora a chegar.",
+  "tags": [
+   "Créditos de PIS/Cofins",
+   "CBS 2027",
+   "PUC",
+   "Cashback",
+   "Simples Nacional",
+   "Ceará",
+   "IA"
+  ]
+ },
+ {
   "date": "2026-12-14",
   "titulo": "EC 143 publicada, regras dos documentos fiscais da reforma e Beta da CBS fechado",
   "atencao": "A EC 143/2026 está em vigor desde 13/12 e muda o IPI de 2027: a alíquota vai a zero, exceto para produtos da Zona Franca de Manaus e para bens que estarão no Imposto Seletivo, que continuam com IPI até o IS produzir efeitos. Parametrizar IPI zero para todo o catálogo em janeiro gera débito a recolher; antecipar alíquotas do IS antes da sanção do PL 6.155 também.",

@@ -1,0 +1,774 @@
+{
+ "date": "2026-12-15",
+ "titulo": "Créditos de PIS/Cofins vão quitar a CBS, mas só com pedido; cashback na conta começa em janeiro",
+ "periodo": "De segunda-feira, 14/12/2026, dia inteiro, até a manhã de terça-feira, 15/12/2026 (8h30). Sem feriado no intervalo. Inclui a IN RFB nº 2.355, publicada na edição extra do DOU de 11/12 e divulgada pela Receita em 14/12.",
+ "tags": [
+  "Créditos de PIS/Cofins",
+  "CBS 2027",
+  "PUC",
+  "Cashback",
+  "Simples Nacional",
+  "Ceará",
+  "IA"
+ ],
+ "atencao": "O saldo credor de PIS/Cofins tem validade de cinco anos contados do fim do trimestre de apuração, e o PUC só abre depois da EFD-Contribuições de dezembro de 2026. Duas datas pedem ação: os créditos do 4º trimestre de 2021 vencem em 31/12/2026, antes de o pedido ser possível (interpretação), e os do 1º trimestre de 2022 vencem em 31/03/2027, poucas semanas depois da abertura. Além disso, o pedido não suspende a cobrança: a CBS dos primeiros meses de 2027 deve ser prevista em dinheiro.",
+ "destaques": [
+  "Créditos: IN RFB nº 2.355/2026 cria o PUC, pedido obrigatório para usar saldo credor de PIS/Cofins contra a CBS.",
+  "Cashback: contas de energia, água, gás e telecom emitidas a partir de 1º/01/2027 terão desconto da CBS para famílias de baixa renda.",
+  "Simples Nacional: Solução de Consulta nº 231 tira da receita bruta recursos culturais vinculados ao projeto.",
+  "Ajuste fiscal: PL 6.155/2026 tem prazo de sanção até 04/01/2027, o que põe em dúvida o Imposto Seletivo em fevereiro.",
+  "IA: ChatGPT passa a operar o computador por voz; 66% dos conselheiros veem suas empresas no início do controle de riscos de IA."
+ ],
+ "conexao": {
+  "texto": "O PUC e o Cashback Desconto da CBS parecem assuntos distantes: um trata do crédito acumulado pela empresa, o outro do desconto na conta de luz da família de baixa renda. Os dois dependem do mesmo mecanismo: o valor só existe se o dado estiver certo numa base que o sistema consulta, a EFD-Contribuições num caso, o CPF e o município no outro. Para os negócios, a consequência é direta: em 2027, erro de cadastro deixa de ser problema de escrituração e passa a ser dinheiro que não abate, não desconta ou demora a chegar.",
+  "liga": [
+   "IN RFB nº 2.355/2026 (PUC)",
+   "Comunicado do Cashback Desconto da CBS"
+  ]
+ },
+ "ceara": {
+  "novidade": "A Sefaz-CE reforçou em 14/12 que o Refis 2026 termina em 30/12/2026. O programa (Lei nº 19.915, de 28/10/2026) dá descontos de até 100% em multas e juros de ICMS, IPVA e ITCD, com débitos de referência até 30/04/2026 e parcela mínima de R$ 200. A adesão só vale com o pagamento da cota única ou da primeira parcela até 30/12. Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza, da Assembleia ou do TJCE divulgada no período.",
+  "olho": "Atacadistas, indústrias e redes de varejo cearenses no lucro real são os que mais tendem a ter saldo credor de PIS/Cofins, por comprarem mais com crédito do que vendem com débito em alguns meses. Para eles, dezembro junta duas contas: a primeira parcela do Refis sai do caixa até 30/12, e a CBS do início de 2027 será paga em dinheiro até o PUC ser deferido. Concessionárias de energia, água e gás que atendem o Estado precisam ter a consulta de cashback pronta para as faturas de janeiro."
+ },
+ "normaExplicada": {
+  "norma": "Instrução Normativa RFB nº 2.355, de 04/12/2026, publicada no DOU de 11/12/2026 (edição extra)",
+  "ementa": "Altera a IN RFB nº 2.055/2021 e cria o Pedido de Utilização de Créditos (PUC) da Contribuição para o PIS/Pasep e da Cofins para compensação com débitos da CBS, conforme o art. 378 da Lei Complementar nº 214/2025.",
+  "pontos": [
+   "Art. 56-A: entram no PUC os créditos da não cumulatividade de PIS/Pasep e Cofins, inclusive presumidos, válidos na data de extinção das contribuições, registrados na EFD-Contribuições, ainda não usados e disponíveis na data do pedido. Valem também créditos que não poderiam ser ressarcidos em dinheiro.",
+   "Art. 56-A, § 3º: ficam fora pagamento indevido ou a maior, crédito de terceiros, crédito já incluído em ressarcimento ou compensação, crédito prescrito e uso vedado em lei. A empresa sucessora pode pedir os créditos da sucedida.",
+   "Arts. 56-B e 56-C: o pedido é feito pela matriz, no PER/DCOMP (ou no Requerimentos Web, se o sistema não permitir), um por trimestre-calendário, com PIS e Cofins identificados em separado. Somado ao ressarcimento do mesmo crédito, deve cobrir todo o saldo credor remanescente do trimestre.",
+   "Art. 56-D: o PUC só pode ser apresentado depois da transmissão da EFD-Contribuições de dezembro de 2026. O pedido não extingue o débito da CBS nem suspende sua cobrança; depois do deferimento, o crédito é usado automaticamente na apuração assistida da CBS.",
+   "Art. 56-F: crédito cujo valor possa mudar por decisão definitiva em processo judicial ou administrativo não entra no PUC, e o representante legal declara essa condição sob as penas da lei.",
+   "Arts. 118, 146 e 154-A da IN RFB nº 2.055/2021: ajustam retificação e cancelamento, que dependem de o pedido estar pendente de decisão, e tratam da cobrança de valores restituídos ou ressarcidos indevidamente."
+  ],
+  "literal": "permanecerão válidos e utilizáveis na forma deste Capítulo",
+  "literalRef": "LC nº 214/2025, art. 378, inciso I (trecho), base legal da IN RFB nº 2.355/2026, conforme texto publicado pela Câmara dos Deputados. A redação da IN deve ser conferida no DOU de 11/12/2026, edição extra, p. 15.",
+  "oQueDiz": "O saldo credor de PIS e Cofins que sobrar em 31/12/2026 não se perde com o fim dessas contribuições, mas também não passa sozinho para a CBS. Para usá-lo, a empresa precisa apresentar o PUC, trimestre a trimestre, depois de entregar a EFD-Contribuições de dezembro de 2026. Deferido o pedido, o crédito abate a CBS automaticamente na apuração assistida. A parcela levada ao PUC só serve para a CBS: não volta em dinheiro nem quita outros tributos.",
+  "porQue": "PIS e Cofins dão lugar à CBS em 1º/01/2027, e a LC nº 214/2025 garantiu o uso dos créditos acumulados. Faltava o procedimento. A Receita optou por partir do saldo declarado na EFD-Contribuições e por analisar o pedido antes de liberar o crédito, o que reduz compensações com créditos inexistentes.",
+  "datas": [
+   {
+    "data": "11/12/2026",
+    "quem": "Publicação no DOU (edição extra) e início de vigência"
+   },
+   {
+    "data": "31/12/2026",
+    "quem": "Data de referência dos saldos; também fim do prazo de cinco anos dos créditos do 4º trimestre de 2021"
+   },
+   {
+    "data": "Após a EFD-Contribuições de dezembro de 2026",
+    "quem": "Abertura do PUC para cada empresa"
+   },
+   {
+    "data": "31/03/2027",
+    "quem": "Fim do prazo de cinco anos dos créditos do 1º trimestre de 2022"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: distribuidora de Fortaleza com saldo credor em dois trimestres (números ilustrativos)",
+   "passos": [
+    "A Distribuidora Mucuripe (fictícia), de Fortaleza, no lucro real, chega a 31/12/2026 com saldo credor de dois trimestres: R$ 92.500 do 1º trimestre de 2023 (R$ 16.500 de PIS e R$ 76.000 de Cofins) e R$ 46.250 do 2º trimestre de 2026 (R$ 8.250 de PIS e R$ 38.000 de Cofins). Total: R$ 138.750.",
+    "Como o pedido separa trimestre e tributo, são quatro PUC: dois trimestres × duas contribuições.",
+    "Os pedidos só podem ser transmitidos depois da EFD-Contribuições de dezembro. Supondo CBS de R$ 50.000 por mês e deferimento a tempo da apuração de março de 2027, janeiro e fevereiro são pagos em dinheiro: R$ 100.000.",
+    "A partir de março, o crédito abate R$ 50.000 em março, R$ 50.000 em abril e R$ 38.750 em maio, quando restam R$ 11.250 a pagar.",
+    "O crédito é integralmente aproveitado, mas a empresa precisa de R$ 100.000 de caixa no primeiro bimestre. O prazo do saldo do 1º trimestre de 2023 vai até 31/03/2028."
+   ]
+  },
+  "oQueFazer": [
+   "Conciliar, na EFD-Contribuições, os registros 1100 (PIS) e 1500 (Cofins), porque o PUC puxa o saldo desses campos e não permite editá-lo.",
+   "Listar o saldo por trimestre de origem, com a data em que cada um completa cinco anos.",
+   "Tratar ainda em dezembro os créditos do 4º trimestre de 2021, que vencem antes de o PUC poder ser apresentado.",
+   "Decidir, por trimestre, quanto vai para ressarcimento (quando a lei permite) e quanto vai para a CBS.",
+   "Separar créditos em discussão judicial ou administrativa, que não entram no pedido.",
+   "Projetar o caixa do primeiro trimestre de 2027 sem contar com o crédito."
+  ],
+  "cuidado": "Protocolar o PUC não quita nem suspende a CBS: até o deferimento, o débito é devido. O comunicado da Receita não informa prazo para a decisão do pedido. Os pontos por artigo seguem resumos especializados e o comunicado da Receita; a redação deve ser conferida no DOU. O vencimento do 4º trimestre de 2021 antes da abertura do PUC é interpretação, a partir da regra de cinco anos contados do fim do trimestre de apuração. O exemplo é ilustrativo.",
+  "fonte": "Receita Federal (comunicado de 14/12/2026); Mattos Filho; Rota da Jurisprudência; Portal Contábeis; BMA Advogados (manual do PUC)",
+  "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
+ },
+ "cadeia": {
+  "titulo": "Do saldo credor de PIS/Cofins ao caixa de 2027",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A IN RFB nº 2.355 exige um pedido prévio, o PUC, para usar saldo de PIS/Cofins contra a CBS."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O PER/DCOMP Web recupera o saldo da EFD-Contribuições de dezembro de 2026, sem edição."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "Erro nos registros 1100 e 1500 vira saldo errado e obriga a retificar a escrituração."
+   },
+   {
+    "etapa": "Crédito",
+    "texto": "Cada trimestre tem seu pedido e seu prazo de cinco anos; o mais antigo vence primeiro."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Até o deferimento, a CBS é paga em dinheiro."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Escolher, por trimestre, entre ressarcimento e CBS e reservar caixa para o início de 2027."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Quanto crédito vence antes de virar CBS",
+  "texto": "O PUC é feito por trimestre, e cada trimestre tem seu próprio vencimento. Uma consulta simples sobre os saldos dos registros 1100 e 1500 mostra o que vence antes da abertura do pedido, o que vence em 2027 e o que tem folga. É a lista que define a ordem dos pedidos.",
+  "checklist": [
+   "O saldo dos registros 1100 e 1500 bate com o controle interno de créditos?",
+   "Quais trimestres completam cinco anos até 31/12/2026? E até 31/12/2027?",
+   "Há crédito já usado em PER/DCOMP que ainda aparece como disponível na escrituração?",
+   "Algum crédito está em discussão judicial ou administrativa?",
+   "O fluxo de caixa de 2027 tem um cenário sem o crédito no primeiro trimestre?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Saldo credor de PIS/Cofins por trimestre e data de vencimento\n-- Tabela fictícia: saldo_credor(cnpj, tributo, fim_trimestre, saldo)\n-- Sintaxe PostgreSQL\nSELECT cnpj,\n       tributo,\n       fim_trimestre,\n       SUM(saldo) AS saldo_disponivel,\n       (date_trunc('month', fim_trimestre) + INTERVAL '5 years 1 month - 1 day')::date AS vence_em,\n       CASE\n         WHEN fim_trimestre <= DATE '2021-12-31' THEN 'vence antes do PUC'\n         WHEN fim_trimestre <= DATE '2022-12-31' THEN 'vence em 2027'\n         ELSE 'com folga'\n       END AS prioridade\nFROM saldo_credor\nWHERE saldo > 0\nGROUP BY cnpj, tributo, fim_trimestre\nORDER BY fim_trimestre, cnpj;",
+  "ferramenta": "Resumo do manual do PUC (BMA Advogados)",
+  "ferramentaUrl": "https://www.bmalaw.com.br/conteudo/direito-tributario/informativos-e-newsletters/reforma-tributaria-manual-puc-creditos-pis-cofins-compensacao-cbs-lc-214-2025"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Reforma tributária: IN RFB nº 2.355/2026 cria o pedido para usar créditos de PIS/Cofins contra a CBS (PUC)",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Instrução Normativa RFB nº 2.355, de 04/12/2026, publicada no DOU de 11/12/2026 (edição extra) e em vigor desde então; a Receita divulgou a norma em 14/12. O saldo credor de PIS/Cofins existente em 31/12/2026 poderá quitar a CBS, desde que a empresa apresente o Pedido de Utilização de Créditos (PUC). Contra o indeferimento cabe manifestação de inconformidade em 30 dias. Detalhada na Norma explicada.",
+     "pontos": [
+      "Art. 56-A: entram no PUC os créditos da não cumulatividade de PIS/Pasep e Cofins, inclusive presumidos, válidos na data de extinção das contribuições, registrados na EFD-Contribuições, ainda não usados e disponíveis na data do pedido. Valem também créditos que não poderiam ser ressarcidos em dinheiro.",
+      "Art. 56-A, § 3º: ficam fora pagamento indevido ou a maior, crédito de terceiros, crédito já incluído em ressarcimento ou compensação, crédito prescrito e uso vedado em lei. A empresa sucessora pode pedir os créditos da sucedida.",
+      "Arts. 56-B e 56-C: o pedido é feito pela matriz, no PER/DCOMP (ou no Requerimentos Web, se o sistema não permitir), um por trimestre-calendário, com PIS e Cofins identificados em separado. Somado ao ressarcimento do mesmo crédito, deve cobrir todo o saldo credor remanescente do trimestre.",
+      "Art. 56-D: o PUC só pode ser apresentado depois da transmissão da EFD-Contribuições de dezembro de 2026. O pedido não extingue o débito da CBS nem suspende sua cobrança; depois do deferimento, o crédito é usado automaticamente na apuração assistida da CBS.",
+      "Art. 56-F: crédito cujo valor possa mudar por decisão definitiva em processo judicial ou administrativo não entra no PUC, e o representante legal declara essa condição sob as penas da lei.",
+      "Arts. 118, 146 e 154-A da IN RFB nº 2.055/2021: ajustam retificação e cancelamento, que dependem de o pedido estar pendente de decisão, e tratam da cobrança de valores restituídos ou ressarcidos indevidamente."
+     ],
+     "literal": "",
+     "impacto": "Empresas do regime não cumulativo com saldo credor, a partir da entrega da EFD-Contribuições de dezembro de 2026. O crédito deixa de ser automático: sem pedido deferido, a CBS é paga em dinheiro.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "14/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
+      },
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "14/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-pedido-para-usar-creditos-de-pis-e-110214"
+      },
+      {
+       "nome": "Mattos Filho",
+       "data": "14/12/2026",
+       "url": "https://www.mattosfilho.com.br/unico/creditos-pis-cofins-cbs/"
+      }
+     ]
+    },
+    {
+     "titulo": "CBS: comunicado define como concessionárias darão o Cashback Desconto nas contas a partir de 1º/01/2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Comunicado da Receita de 14/12/2026 para prestadores de energia elétrica, água, esgoto, gás canalizado e telecomunicações com fornecimento domiciliar. O desconto da CBS sai na própria fatura de famílias de baixa renda identificadas pela Receita. A base legal é a LC nº 214/2025 e o Decreto nº 12.955/2026 (arts. 494 e 495).",
+     "pontos": [
+      "Item 1.2: vale para faturas emitidas a partir de 1º/01/2027.",
+      "Item 3: alcança energia, água, esgoto, gás canalizado e telecom domiciliar; telefonia pré-paga fica fora.",
+      "Item 5: exige CPF elegível, documento em nome de integrante da família, uso residencial e município igual ao da base da Receita; um desconto por família, mês e tipo de serviço, com exceções.",
+      "Item 6: limite de R$ 37,00 por documento fiscal e por serviço, sem superar a CBS líquida dos itens elegíveis.",
+      "Item 8: desconto igual à CBS líquida multiplicada pelo percentual informado pela Receita, destacado no documento fiscal.",
+      "Item 9: valor não concedido por falha operacional segue para o Cashback Devolução; desconto dado de boa-fé não é cobrado do prestador."
+     ],
+     "literal": "",
+     "impacto": "Concessionárias e operadoras precisam integrar o faturamento à API da Receita antes das faturas de janeiro. Famílias elegíveis devem manter CPF, endereço e titularidade da conta corretos: se o município da unidade não coincidir com o da base, não há desconto na fatura.",
+     "fontes": [
+      {
+       "nome": "Ministério da Fazenda / Receita Federal",
+       "data": "14/12/2026",
+       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
+      }
+     ]
+    },
+    {
+     "titulo": "Simples Nacional: recursos culturais vinculados ao projeto ficam fora da receita bruta (Solução de Consulta Cosit nº 231/2026)",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Solução de Consulta nº 231, de 11/12/2026, publicada no DOU de 14/12/2026. Recursos recebidos por Termo de Execução Cultural (Lei nº 14.903/2024) e doações ou patrocínios incentivados da Lei Rouanet não compõem a receita bruta do Simples, enquanto vinculados à execução da ação cultural. Reforma em parte a Solução de Consulta Cosit nº 83/2025.",
+     "pontos": [
+      "Termo de Execução Cultural (Lei nº 14.903/2024): o recurso não integra a receita bruta do art. 3º, § 1º, da LC nº 123/2006.",
+      "Lei Rouanet (Lei nº 8.313/1991): doações e patrocínios incentivados seguem a mesma regra.",
+      "Condição: a exclusão só vale enquanto o valor estiver vinculado à execução da ação cultural.",
+      "Limite: contraprestação por venda de bens ou serviços e exploração econômica da atividade continuam na receita bruta."
+     ],
+     "literal": "",
+     "impacto": "Produtoras, artistas e agentes culturais optantes do Simples podem separar esses valores da base do DAS, com controle por projeto. Venda de ingressos, produtos e serviços continua tributada. Vale rever apurações feitas com base no entendimento de 2025.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "14/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-recursos-de-projetos-culturais-vinculados-110450"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem outros atos de efeito tributário amplo divulgados no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "As demais notícias da Receita de 14/12 tratam de aduana, apreensões e eventos institucionais. Os atos do DOU de 15/12 entram na próxima edição.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem ação adicional.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "14/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Ajuste fiscal: prazo de sanção do PL 6.155/2026 vai até 04/01/2027 e pode atrasar o Imposto Seletivo",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "O Senado registra o envio à sanção em 11/12 e o prazo de sanção ou veto de 11/12/2026 a 04/01/2027. O projeto reúne Cide-Digital, CSLL maior para bancos, IR sobre letras hoje isentas e as alíquotas do Imposto Seletivo. Interpretação: o prazo atravessa a virada do ano, e o início do seletivo em 02/02/2027 depende de lei publicada ainda em 2026, pela regra da anterioridade.",
+     "pontos": [
+      "Cide-Digital: 5% sobre a receita de grandes plataformas digitais, a partir de abril de 2027.",
+      "CSLL: de 20% para 25% para instituições financeiras, a partir de abril de 2027.",
+      "IR de 5% para pessoa física em LCI, LCA, CRI e CRA emitidos a partir de 2027.",
+      "Imposto Seletivo: alíquotas iniciais da MP nº 1.399/2026 e 0,5% sobre apostas, com cobrança prevista para 02/02/2027."
+     ],
+     "literal": "",
+     "impacto": "Indústrias de bebidas, cigarros e veículos e operadoras de apostas devem manter dois cenários de preço para fevereiro. Enquanto o seletivo não produzir efeitos, o IPI continua sobre esses bens, conforme a EC 143.",
+     "fontes": [
+      {
+       "nome": "Senado Federal",
+       "data": "11/12/2026",
+       "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914"
+      }
+     ]
+    },
+    {
+     "titulo": "IRPF: comissão da Câmara aprova isenção maior para aposentados a partir dos 70 anos (PL 1819/26)",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "BAIXA",
+     "resumo": "A Comissão de Defesa dos Direitos da Pessoa Idosa aprovou o projeto, que aumenta a parcela isenta de aposentadorias e pensões a cada cinco anos de idade. Hoje o acréscimo é de R$ 1.903,98 por mês a partir dos 65 anos.",
+     "pontos": [
+      "65 anos: mantém a parcela isenta de R$ 1.903,98 por mês.",
+      "70 anos ou mais: acrescenta múltiplos dessa parcela a cada faixa de cinco anos.",
+      "100 anos ou mais: a isenção pode chegar a R$ 15.231,84 por mês."
+     ],
+     "literal": "",
+     "impacto": "Nada muda na declaração de 2027. O texto ainda passa por Finanças e Tributação, por Constituição e Justiça e pelo Senado; a EC 143 passou a exigir compensação para novo benefício fiscal.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "14/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Créditos de PIS/Cofins: escritórios recomendam revisar a EFD-Contribuições antes de janeiro",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "Análises de Mattos Filho, BMA e Portal Contábeis apontam o mesmo risco: o PUC puxa o saldo final dos registros 1100 e 1500 da EFD-Contribuições de dezembro, e o campo não pode ser alterado no pedido. Saldo errado exige retificar a escrituração e esperar o processamento. Os créditos de 2022 completam cinco anos ao longo de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A qualidade da escrituração de 2026 define quanto crédito chega à CBS e em que mês. Escritórios com muitos clientes no lucro real devem distribuir essa conciliação entre dezembro e janeiro.",
+     "fontes": [
+      {
+       "nome": "Mattos Filho",
+       "data": "14/12/2026",
+       "url": "https://www.mattosfilho.com.br/unico/creditos-pis-cofins-cbs/"
+      },
+      {
+       "nome": "BMA Advogados",
+       "data": "10/12/2026",
+       "url": "https://www.bmalaw.com.br/conteudo/direito-tributario/informativos-e-newsletters/reforma-tributaria-manual-puc-creditos-pis-cofins-compensacao-cbs-lc-214-2025"
+      },
+      {
+       "nome": "Portal Contábeis",
+       "data": "14/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Prático: sem ato federal novo com data de publicação posterior à EC 143",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Na lista de legislação federal, o ato mais recente é a EC nº 143, publicada em 13/12 e tratada na edição anterior.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem ação adicional.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "14/12/2026",
+       "url": "https://www.taxpratico.com.br/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: API da Receita vai dizer quais CPFs têm direito ao cashback da CBS",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "O anexo técnico do comunicado de 14/12 descreve a consulta: até 100 mil CPFs por requisição, resposta em CSV, acesso com credencial vinculada ao CNPJ no portal Integra e base mensal disponível a partir do dia 20. O arquivo fica disponível para download por 3 dias.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Concessionárias e fornecedores de software de faturamento precisam de rotina mensal de carga, cruzamento por CPF e município e registro do desconto no documento fiscal. A lista envolve dado pessoal de baixa renda e pede controle de acesso pela LGPD.",
+     "fontes": [
+      {
+       "nome": "Ministério da Fazenda / Receita Federal",
+       "data": "14/12/2026",
+       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: ChatGPT ganha o Skydive, que opera programas do computador por voz",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "O recurso da OpenAI acompanha a tela e executa tarefas em aplicativos. Começa no Mac, para assinantes Pro (com exceção de parte da Europa) e clientes Business Premium; a versão para Windows não tem data. Pede revisão antes de enviar mensagens ou excluir arquivos de vez.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Abre caminho para automatizar sistemas sem API, comuns na rotina fiscal. Antes de testar com dados de clientes, é preciso definir quais telas o recurso pode ver.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "14/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/chatgpt-skydive-controle-computador-voz/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Dobra troca carteiras de papel por software e IA e prevê mais de R$ 2 milhões em 2026",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A empresa de Montenegro (RS) encerrou a produção física e virou a Dobra Labs, com quatro sócios e nenhum funcionário além deles. Vende software sob medida, automações e treinamentos, e usa agentes para tarefas como transformar uma reunião em proposta comercial. Faturou R$ 1,2 milhão até setembro de 2026.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O ganho vem de reunir documentos, atas e dados de clientes num só lugar antes de automatizar. Escritórios pequenos podem começar pela mesma etapa.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "29/09/2026",
+       "url": "https://exame.com/negocios/com-ia-marca-que-fazia-r-25-mi-com-carteiras-de-papel-renasce-como-laboratorio-de-tecnologia/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: HappyRobot, avaliada em US$ 1,2 bilhão, quer triplicar a equipe no Brasil",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A empresa cria agentes que atendem por telefone, WhatsApp e e-mail, consultam sistemas e executam tarefas. Tem mais de 150 clientes, como DHL e Uber, e pretende passar de 10 para 30 funcionários no Brasil no primeiro trimestre de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Atendimento, cobrança e agendamento por voz ficam mais acessíveis a empresas brasileiras. O ganho depende de integração com o sistema de gestão e de regra clara para passar a conversa a uma pessoa.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "15/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/happyrobot-unicornio-ia-expansao-brasil/"
+      }
+     ]
+    },
+    {
+     "titulo": "Governança: 66% dos conselheiros veem suas empresas no início do controle de riscos de IA",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Pesquisa da EXEC com 266 integrantes de conselhos no Brasil mostra 66% das organizações nos níveis 0 ou 1 de monitoramento de riscos de IA, e só 38% com matriz de riscos acompanhada com regularidade. A matéria promove um curso da própria Exame.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Há espaço para contadores e auditores na montagem de controles: inventário de ferramentas, responsáveis, dados usados e registro de erros.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "14/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/conselhos-brasileiros-ainda-monitoram-pouco-os-riscos-da-ia-mostra-pesquisa/"
+      }
+     ]
+    },
+    {
+     "titulo": "Vagas: ROIT contrata para tributos e dados; Jump Group pede SQL, Power BI e Python em vaga tributária",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A ROIT, de tecnologia tributária, abriu vagas de gerente de operações tributárias, tax managers e líder técnico de dados (conteúdo da plataforma Bússola). No Jump Group, a vaga sênior de analista de dados e transformação digital tributários, em São Paulo, pede SQL avançado, Power BI, Python e Copilot, com reforma tributária como diferencial.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A combinação de conhecimento fiscal com SQL, Power BI e Python já aparece como requisito de uma mesma vaga, e não em perfis separados.",
+     "fontes": [
+      {
+       "nome": "Exame / Bússola",
+       "data": "15/12/2026",
+       "url": "https://exame.com/bussola/taxtech-abre-contratacoes-com-foco-na-reforma-tributaria-de-2027/"
+      },
+      {
+       "nome": "freehire (Jump Group)",
+       "data": "24/11/2026",
+       "url": "https://freehire.me/jobs/analista-de-dados-e-transformacao-digital-tributarios-jump-group-55wscs34"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "15/12/2026",
+   "obrigacao": "Opção das cooperativas pelo regime específico de IBS e CBS",
+   "afetados": "Cooperativas",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+  },
+  {
+   "data": "15/12/2026",
+   "obrigacao": "DeRE de novembro/2026 (D-1101, D-1199 e, quando exigíveis, D-1106 e D-2101)",
+   "afetados": "Instituições financeiras, operadoras de saúde e concursos de prognósticos",
+   "fonte": "Receita Federal e CGIBS",
+   "url": "https://fenacon.org.br/?p=56894"
+  },
+  {
+   "data": "18/12/2026",
+   "obrigacao": "Fim da sessão virtual do STF sobre súmula vinculante de benefício fiscal sem compensação",
+   "afetados": "Entes públicos e empresas com benefícios fiscais",
+   "fonte": "A Folha Hoje",
+   "url": "https://afolhahoje.com/stf-pautas-bomba-julgamento-11-dezembro-28-novembro-2026/"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Desistência da opção pelo IBS e pela CBS no regime regular (Simples híbrido) para o 1º semestre de 2027",
+   "afetados": "Optantes do Simples Nacional",
+   "fonte": "O Brasilianista",
+   "url": "https://obrasilianista.com.br/2026/12/10/economia/simples-hibrido-tem-prazo-final"
+  },
+  {
+   "data": "24/12/2026",
+   "obrigacao": "Release 4 da NFS-e nacional (Simples Nacional), prevista",
+   "afetados": "Prestadores de serviço do Simples; emissores de NFS-e",
+   "fonte": "NFS-e Nacional",
+   "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE com pagamento da cota única ou da primeira parcela",
+   "afetados": "Contribuintes de ICMS, IPVA e ITCD no Ceará",
+   "fonte": "COAD",
+   "url": "https://coad.com.br/home/noticias-detalhe/140963/refis-2026-do-ceara-dezembro-e-o-ultimo-mes-para-regularizacao-de-debitos"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão aos editais de transação da Receita Federal",
+   "afetados": "Empresas com débitos federais",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Entrega do e-BEF (beneficiários finais)",
+   "afetados": "S.A. fechadas, limitadas com sócio pessoa jurídica e entidades estrangeiras com CNPJ",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81362/e-bef-empresas-tem-ate-31-de-dezembro-para-enviar-formulario/"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Fim do prazo de cinco anos dos créditos de PIS/Cofins do 4º trimestre de 2021",
+   "afetados": "Empresas do regime não cumulativo com saldo credor",
+   "fonte": "BMA Advogados (regra do prazo)",
+   "url": "https://www.bmalaw.com.br/conteudo/direito-tributario/informativos-e-newsletters/reforma-tributaria-manual-puc-creditos-pis-cofins-compensacao-cbs-lc-214-2025"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Início da CBS e do Cashback Desconto nas faturas",
+   "afetados": "Contribuintes da CBS; energia, água, gás e telecom",
+   "fonte": "Ministério da Fazenda",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
+  },
+  {
+   "data": "04/01/2027",
+   "obrigacao": "Fim do prazo de sanção ou veto do PL 6.155/2026",
+   "afetados": "Bancos, plataformas digitais, setores do Imposto Seletivo, investidores",
+   "fonte": "Senado Federal",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914"
+  },
+  {
+   "data": "31/03/2027",
+   "obrigacao": "Fim do prazo de cinco anos dos créditos de PIS/Cofins do 1º trimestre de 2022",
+   "afetados": "Empresas com saldo credor, via PUC ou ressarcimento",
+   "fonte": "BMA Advogados (regra do prazo)",
+   "url": "https://www.bmalaw.com.br/conteudo/direito-tributario/informativos-e-newsletters/reforma-tributaria-manual-puc-creditos-pis-cofins-compensacao-cbs-lc-214-2025"
+  }
+ ],
+ "acoes": [
+  "Conciliar os registros 1100 e 1500 da EFD-Contribuições dos clientes no lucro real e listar o saldo por trimestre de origem.",
+  "Definir ainda em dezembro o destino dos créditos de PIS/Cofins do 4º trimestre de 2021, que completam cinco anos em 31/12/2026.",
+  "Incluir no fluxo de caixa de 2027 um cenário com a CBS do primeiro trimestre paga em dinheiro.",
+  "Revisar a receita bruta de clientes culturais do Simples à luz da Solução de Consulta nº 231 e separar recursos por projeto.",
+  "Rodar em SQL a consulta de vencimento de créditos da seção Fiscal e dados e montar no Power BI um painel por cliente e trimestre."
+ ],
+ "glossario": [
+  {
+   "termo": "PUC",
+   "def": "Pedido de Utilização de Créditos: solicitação à Receita para usar saldo de PIS/Cofins contra a CBS."
+  },
+  {
+   "termo": "Saldo credor",
+   "def": "Crédito que sobra quando os créditos do período superam os débitos do tributo."
+  },
+  {
+   "termo": "Não cumulatividade",
+   "def": "Regime em que a empresa desconta, do tributo devido, o crédito das compras."
+  },
+  {
+   "termo": "EFD-Contribuições",
+   "def": "Escrituração digital de PIS e Cofins entregue mensalmente à Receita."
+  },
+  {
+   "termo": "Registros 1100 e 1500",
+   "def": "Campos da EFD-Contribuições que controlam o saldo de créditos de PIS e de Cofins."
+  },
+  {
+   "termo": "Ressarcimento",
+   "def": "Devolução em dinheiro de crédito tributário, quando a lei permite."
+  },
+  {
+   "termo": "Apuração assistida",
+   "def": "Cálculo da CBS montado pela Receita a partir dos documentos fiscais."
+  },
+  {
+   "termo": "Cashback Desconto",
+   "def": "Devolução da CBS a famílias de baixa renda feita como desconto na própria conta."
+  },
+  {
+   "termo": "Manifestação de inconformidade",
+   "def": "Recurso contra decisão da Receita que nega um crédito, em 30 dias."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "14/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+   "titulo": "Últimas notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "14/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+   "titulo": "Uso de saldos credores de PIS/Cofins na compensação com a CBS"
+  },
+  {
+   "nome": "Ministério da Fazenda / Receita Federal",
+   "data": "14/12/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+   "titulo": "Comunicado do Cashback Desconto da CBS"
+  },
+  {
+   "nome": "Câmara dos Deputados",
+   "data": "16/01/2025",
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-publicacaooriginal-174141-pl.html",
+   "titulo": "Lei Complementar nº 214/2025 (art. 378)"
+  },
+  {
+   "nome": "Senado Federal",
+   "data": "11/12/2026",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914",
+   "titulo": "Tramitação do PL 6.155/2026"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "14/12/2026",
+   "url": "https://www.taxpratico.com.br/",
+   "titulo": "Atos e notícias do período"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "14/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos",
+   "titulo": "Isenção do IR para aposentados a partir dos 70 anos"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "14/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-pedido-para-usar-creditos-de-pis-e-110214",
+   "titulo": "IN RFB nº 2.355/2026"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "14/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-recursos-de-projetos-culturais-vinculados-110450",
+   "titulo": "Solução de Consulta nº 231/2026"
+  },
+  {
+   "nome": "Rota da Jurisprudência",
+   "data": "12/2026",
+   "url": "https://rotadajurisprudencia.com.br/2026/12/receita-federal-disciplina-uso-de-creditos-de-pis-e-cofins-para-compensar-debitos-da-cbs-em-nova-instrucao-normativa/",
+   "titulo": "IN RFB nº 2.355/2026 artigo por artigo"
+  },
+  {
+   "nome": "Mattos Filho",
+   "data": "14/12/2026",
+   "url": "https://www.mattosfilho.com.br/unico/creditos-pis-cofins-cbs/",
+   "titulo": "Créditos de PIS/Cofins e CBS"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "14/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
+   "titulo": "Créditos de PIS/Cofins poderão quitar CBS em 2027"
+  },
+  {
+   "nome": "BMA Advogados",
+   "data": "10/12/2026",
+   "url": "https://www.bmalaw.com.br/conteudo/direito-tributario/informativos-e-newsletters/reforma-tributaria-manual-puc-creditos-pis-cofins-compensacao-cbs-lc-214-2025",
+   "titulo": "Manual do PUC"
+  },
+  {
+   "nome": "COAD",
+   "data": "12/2026",
+   "url": "https://coad.com.br/home/noticias-detalhe/140963/refis-2026-do-ceara-dezembro-e-o-ultimo-mes-para-regularizacao-de-debitos",
+   "titulo": "Refis 2026 do Ceará"
+  },
+  {
+   "nome": "Mix Vale",
+   "data": "13/12/2026",
+   "url": "https://www.mixvale.com.br/2026/12/13/sefaz-ce-recebe-adesoes-ao-refis-2026-com-descontos-de-100-em-multas/",
+   "titulo": "Adesões ao Refis 2026 da Sefaz-CE"
+  },
+  {
+   "nome": "Exame",
+   "data": "14/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/chatgpt-skydive-controle-computador-voz/",
+   "titulo": "ChatGPT ganha comandos de voz para controlar o computador"
+  },
+  {
+   "nome": "Exame",
+   "data": "14/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/google-gemini-agente-muse/",
+   "titulo": "Agente do Gemini estreia em quatro países"
+  },
+  {
+   "nome": "Exame",
+   "data": "15/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/openai-defende-frear-ia-avaliacao-humana/",
+   "titulo": "OpenAI defende ritmo de IA condicionado à avaliação humana"
+  },
+  {
+   "nome": "Exame",
+   "data": "14/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/conselhos-brasileiros-ainda-monitoram-pouco-os-riscos-da-ia-mostra-pesquisa/",
+   "titulo": "Conselhos brasileiros e riscos da IA"
+  },
+  {
+   "nome": "Exame (conteúdo de marca)",
+   "data": "14/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/o-que-o-erro-da-pizza-hut-ensina-sobre-inteligencia-artificial-e-o-que-fazer-para-evita-lo-2/",
+   "titulo": "O que o erro da Pizza Hut ensina sobre IA"
+  },
+  {
+   "nome": "Exame (conteúdo de marca)",
+   "data": "14/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/cinco-tendencias-de-ia-que-marcaram-2026-e-o-que-deve-ganhar-forca-nas-empresas-em-2027/",
+   "titulo": "Cinco tendências de IA de 2026"
+  },
+  {
+   "nome": "Exame",
+   "data": "14/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/fsb-aposta-em-dados-do-google-cloud-para-usar-ia-na-gestao-de-reputacao/",
+   "titulo": "FSB aposta em dados e IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "15/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/happyrobot-unicornio-ia-expansao-brasil/",
+   "titulo": "HappyRobot no Brasil"
+  },
+  {
+   "nome": "Exame",
+   "data": "29/09/2026",
+   "url": "https://exame.com/negocios/com-ia-marca-que-fazia-r-25-mi-com-carteiras-de-papel-renasce-como-laboratorio-de-tecnologia/",
+   "titulo": "Dobra Labs"
+  },
+  {
+   "nome": "Exame",
+   "data": "23/08/2026",
+   "url": "https://exame.com/negocios/ela-aposta-no-atendimento-humano-na-era-da-ia-e-projeta-faturar-r-30-milhoes-em-2026/",
+   "titulo": "Scooto"
+  },
+  {
+   "nome": "Exame / Bússola",
+   "data": "15/12/2026",
+   "url": "https://exame.com/bussola/taxtech-abre-contratacoes-com-foco-na-reforma-tributaria-de-2027/",
+   "titulo": "ROIT abre contratações"
+  },
+  {
+   "nome": "Mobile Time",
+   "data": "15/12/2026",
+   "url": "https://www.mobiletime.com.br/noticias/15/12/2026/entidades-marco-de-ia/",
+   "titulo": "Entidades pedem adiamento do marco da IA"
+  },
+  {
+   "nome": "Euronews",
+   "data": "15/12/2026",
+   "url": "https://pt.euronews.com/2026/12/15/inteligencia-artificial-ameaca-empregos-de-escritorio-e-protege-trabalho-manual",
+   "titulo": "IA e empregos de escritório"
+  },
+  {
+   "nome": "freehire (Jump Group)",
+   "data": "24/11/2026",
+   "url": "https://freehire.me/jobs/analista-de-dados-e-transformacao-digital-tributarios-jump-group-55wscs34",
+   "titulo": "Vaga de analista de dados tributários"
+  }
+ ]
+}

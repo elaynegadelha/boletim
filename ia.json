@@ -1,6 +1,141 @@
 {
  "dias": [
   {
+   "date": "2026-12-15",
+   "titulo": "IA que opera o computador por voz, conselhos atrasados no controle e lei sem data",
+   "resumo": "OpenAI e Google puseram na rua agentes que agem no computador e na conta do usuário, com pedido de confirmação antes de passos sensíveis. Do outro lado, 66% dos conselheiros ouvidos no Brasil veem suas empresas no começo do controle de riscos, e o marco legal da IA pode ficar para 2027. Dobra Labs, HappyRobot e Scooto mostram que o ganho aparece quando a empresa organiza seus dados e decide onde a pessoa continua no comando.",
+   "negocios": [
+    {
+     "nome": "Dobra Labs (antiga Dobra)",
+     "quem": "Augusto Massena, CEO, e três sócios",
+     "local": "Montenegro (RS)",
+     "fonte": "Exame",
+     "data": "29/09/2026",
+     "url": "https://exame.com/negocios/com-ia-marca-que-fazia-r-25-mi-com-carteiras-de-papel-renasce-como-laboratorio-de-tecnologia/",
+     "negocio": "Marca de carteiras de papel que virou empresa de software sob medida, automações e treinamentos de IA.",
+     "comoUsaIA": "Reúne documentos, transcrições de reuniões e dados de clientes numa base única e usa agentes para executar tarefas, como transformar uma reunião em proposta comercial.",
+     "numeros": "R$ 500 mil de março a dezembro de 2025; R$ 1,2 milhão até setembro de 2026; previsão de mais de R$ 2 milhões no ano; quatro sócios formam toda a equipe; mais de 2.500 alunos em cursos.",
+     "licao": "Organizar a informação da empresa veio antes do agente. Um escritório pode começar por atas e propostas, que têm modelo repetido e fácil conferência."
+    },
+    {
+     "nome": "HappyRobot",
+     "quem": "Pablo Palafox (CEO), Javier Palafox e Luis Paarup, fundadores",
+     "local": "Espanhóis na fundação; operação em expansão no Brasil",
+     "fonte": "Exame",
+     "data": "15/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/happyrobot-unicornio-ia-expansao-brasil/",
+     "negocio": "Agentes de IA que atendem por telefone, WhatsApp e e-mail, com origem no setor de logística.",
+     "comoUsaIA": "Combina modelos da OpenAI e da Anthropic, modelos abertos e voz própria, gravada com brasileiros de diferentes sotaques; os agentes consultam sistemas e executam tarefas.",
+     "numeros": "Avaliada em US$ 1,2 bilhão; rodada de US$ 150 milhões em agosto de 2026; mais de 150 clientes; mais de 15 milhões de interações por mês, segundo a empresa; 10 funcionários no Brasil, com meta de 30 no primeiro trimestre de 2027.",
+     "licao": "A empresa dominou um setor antes de atender outros. Para quem presta serviço, escolher um nicho e um processo, como cobrança ou agendamento, reduz o risco da automação."
+    },
+    {
+     "nome": "Scooto",
+     "quem": "Marina Vaz, fundadora e CEO",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "23/08/2026",
+     "url": "https://exame.com/negocios/ela-aposta-no-atendimento-humano-na-era-da-ia-e-projeta-faturar-r-30-milhoes-em-2026/",
+     "negocio": "Atendimento ao cliente feito por mulheres que trabalham de casa.",
+     "comoUsaIA": "Usa IA para consolidar dados, apoiar as atendentes e achar soluções durante a conversa; o atendimento de casos complexos continua humano.",
+     "numeros": "R$ 12 milhões no primeiro semestre de 2026 (+50% sobre 2025); meta de R$ 30 milhões no ano; mais de 1.650 mulheres contratadas, segundo a empresa.",
+     "licao": "A IA generativa tirou clientes no início, e a empresa voltou a crescer ao se posicionar nos casos em que a automação falha. Escritórios podem vender do mesmo modo a análise que a ferramenta não faz."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "ChatGPT ganha o Skydive e passa a operar o computador por voz",
+     "fonte": "Exame",
+     "data": "14/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/chatgpt-skydive-controle-computador-voz/",
+     "tema": "Ferramentas",
+     "resumo": "O Skydive acompanha a tela e opera aplicativos por comando de voz ou texto. Começa no Mac, para assinantes Pro (com exceção do Espaço Econômico Europeu, Reino Unido e Suíça) e clientes Business Premium; o Windows não tem data. Segundo a OpenAI, tarefas em programas caíram de cerca de 11 para 2 minutos em teste.",
+     "porQueImporta": "Sistemas sem API, comuns na rotina fiscal, passam a poder ser automatizados pela tela. O recurso vê o que está aberto, o que pede regra sobre dados de clientes."
+    },
+    {
+     "titulo": "Google estreia agente no Gemini que cuida de e-mail, agenda e compras; Brasil fica de fora",
+     "fonte": "Exame",
+     "data": "14/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/google-gemini-agente-muse/",
+     "tema": "Ferramentas",
+     "resumo": "O agente gratuito trabalha com Gmail, Agenda e Drive, pesquisa preços e envia resumo diário. Pede confirmação antes de mandar mensagens, reservar ou pagar. A primeira fase cobre Estados Unidos, Canadá, Austrália e Coreia do Sul; outros países devem recebê-lo no início de 2027, sem data para o Brasil.",
+     "porQueImporta": "Quem usa o Google no trabalho ganha tempo para decidir, antes da chegada, quais contas e pastas um agente poderá acessar."
+    },
+    {
+     "titulo": "66% dos conselheiros veem suas empresas no início do controle de riscos de IA",
+     "fonte": "Exame",
+     "data": "14/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/conselhos-brasileiros-ainda-monitoram-pouco-os-riscos-da-ia-mostra-pesquisa/",
+     "tema": "Empresas",
+     "resumo": "Pesquisa da EXEC ouviu 266 integrantes de conselhos no Brasil: 66% classificam suas organizações nos níveis 0 ou 1 de monitoramento de riscos de IA, e 38% têm matriz de riscos acompanhada com regularidade. Com matriz, 76% veem contribuição da governança para o valor da empresa; sem ela, 43%. O texto promove um curso da própria Exame.",
+     "porQueImporta": "Inventário de ferramentas, responsáveis e registro de erros são controles que contadores e auditores já sabem montar."
+    },
+    {
+     "titulo": "Marco legal da IA: 70 entidades pedem mais 15 dias, e a votação pode ficar para 2027",
+     "fonte": "Mobile Time",
+     "data": "15/12/2026",
+     "url": "https://www.mobiletime.com.br/noticias/15/12/2026/entidades-marco-de-ia/",
+     "tema": "Regulação",
+     "resumo": "Entidades empresariais, entre elas Abes e Brasscom, pedem prazo para analisar o novo texto do PL 2338/2023 e mais uma audiência pública. Se a Câmara não votar até 23/12, o tema só volta depois da eleição das mesas, em fevereiro de 2027. Aprovado, o texto ainda retorna ao Senado.",
+     "porQueImporta": "Sem lei específica, valem a LGPD, os contratos e a política interna. Empresas que já documentam o uso de IA terão menos ajuste a fazer quando a regra vier."
+    },
+    {
+     "titulo": "OpenAI diz que pode desacelerar a IA para preservar a avaliação humana",
+     "fonte": "Exame",
+     "data": "15/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/openai-defende-frear-ia-avaliacao-humana/",
+     "tema": "Mercado",
+     "resumo": "Em texto de 14/12, a empresa defende que a capacidade de pesquisadores avaliarem o trabalho da IA ajude a definir o ritmo de novos modelos. Não há critério definido para pausar. A OpenAI afirma não buscar sistemas que treinem sucessores sem avaliação humana.",
+     "porQueImporta": "O princípio serve ao escritório: só delegar à IA o volume que a equipe consegue conferir."
+    },
+    {
+     "titulo": "IA ameaça mais o trabalho de escritório do que o manual, apontam estudos",
+     "fonte": "Euronews",
+     "data": "15/12/2026",
+     "url": "https://pt.euronews.com/2026/12/15/inteligencia-artificial-ameaca-empregos-de-escritorio-e-protege-trabalho-manual",
+     "tema": "Trabalho",
+     "resumo": "Reportagem reúne dados da OIT, segundo os quais 24% da força de trabalho mundial está exposta à IA generativa e 3,3% dos empregos poderiam ser totalmente automatizados. A Coface vê queda de vagas administrativas, contábeis, de TI e de marketing em França, Alemanha e Suécia.",
+     "porQueImporta": "Tarefas contábeis de entrada estão entre as mais expostas. Interpretação de norma, revisão e relação com o cliente ganham peso na formação."
+    },
+    {
+     "titulo": "ROIT abre vagas em tributos, dados e vendas de olho na reforma de 2027",
+     "fonte": "Exame / Bússola",
+     "data": "15/12/2026",
+     "url": "https://exame.com/bussola/taxtech-abre-contratacoes-com-foco-na-reforma-tributaria-de-2027/",
+     "tema": "Trabalho",
+     "resumo": "A empresa de tecnologia tributária contrata gerente de operações tributárias, tax managers em ICMS, previdenciário e tributos diretos, líder técnico de dados e equipe comercial. O texto é da plataforma de conteúdo Bússola e não informa número de vagas nem salários.",
+     "porQueImporta": "A reforma abre espaço para quem une apuração de tributos e dados, dentro e fora dos escritórios."
+    },
+    {
+     "titulo": "FSB monta base única de dados para usar IA na reputação de marcas",
+     "fonte": "Exame",
+     "data": "14/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/fsb-aposta-em-dados-do-google-cloud-para-usar-ia-na-gestao-de-reputacao/",
+     "tema": "Empresas",
+     "resumo": "O grupo de comunicação reúne pesquisas de opinião, dados de mercado e resultados de campanhas na nuvem do Google. Agentes de IA que consultam essa base são uma etapa futura, sem data. Investimento e prazo não foram divulgados.",
+     "porQueImporta": "A ordem do projeto é o exemplo a seguir: primeiro a base organizada, depois o agente."
+    },
+    {
+     "titulo": "O que os tropeços da Pizza Hut com IA ensinam a outras empresas (conteúdo de marca)",
+     "fonte": "Exame (conteúdo de marca)",
+     "data": "14/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/o-que-o-erro-da-pizza-hut-ensina-sobre-inteligencia-artificial-e-o-que-fazer-para-evita-lo-2/",
+     "tema": "Negócios",
+     "resumo": "O texto cita respostas imprecisas e dificuldade com pedidos específicos no atendimento da rede. Aponta três causas: dados ruins, tecnologia distante da operação e expectativa irreal. Não traz números e promove um MBA.",
+     "porQueImporta": "Mapear o processo e testar em pequena escala antes de pôr IA em contato com o cliente evita retrabalho e perda de venda."
+    },
+    {
+     "titulo": "Uso de IA na indústria foi de 16,9% para 41,9% em dois anos, mas o ganho ainda é restrito (conteúdo de marca)",
+     "fonte": "Exame (conteúdo de marca)",
+     "data": "14/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/cinco-tendencias-de-ia-que-marcaram-2026-e-o-que-deve-ganhar-forca-nas-empresas-em-2027/",
+     "tema": "Mercado",
+     "resumo": "O artigo cita o IBGE: a parcela de indústrias com 100 ou mais empregados que usam IA subiu de 16,9% em 2022 para 41,9% em 2024. Pesquisa da PwC com 4.454 líderes indica que 56% não viram ganho financeiro relevante. As previsões para 2027 são do presidente de uma empresa que vende IA.",
+     "porQueImporta": "Adotar não basta: medir horas, erros e custo antes e depois é o que mostra se a ferramenta se paga."
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "titulo": "IA que trabalha por horas, polo de IA no interior e política de uso que vira prova",
    "resumo": "O lançamento do GPT-6.3 Astra e a fatia de 56% da Anthropic nos gastos com IA de clientes da Clara mostram empresas pagando por IA que executa tarefas, não só conversa. Os casos de Sauter Digital, Opportunity Translations e Syhus indicam o modelo de negócio que acompanha essa mudança: automação na base e especialista cobrando pela revisão. A decisão trabalhista sobre o ChatGPT e as políticas de dados de Meta AI e das IAs chinesas lembram que, sem regra interna de uso, o ganho vira risco.",

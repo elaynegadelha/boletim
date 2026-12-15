@@ -1,6 +1,114 @@
 {
  "temas": [
   {
+   "id": "creditos-pis-cofins-cbs",
+   "titulo": "Créditos de PIS/Cofins na CBS: o PUC da IN RFB nº 2.355/2026",
+   "sub": "O saldo credor de PIS/Cofins de 31/12/2026 poderá quitar a CBS, mas só com pedido por trimestre, depois da EFD-Contribuições de dezembro e com deferimento da Receita.",
+   "atualizado": "2026-12-15",
+   "norma": "Instrução Normativa RFB nº 2.355, de 04/12/2026, publicada no DOU de 11/12/2026 (edição extra)",
+   "ementa": "Altera a IN RFB nº 2.055/2021 e cria o Pedido de Utilização de Créditos (PUC) da Contribuição para o PIS/Pasep e da Cofins para compensação com débitos da CBS, conforme o art. 378 da Lei Complementar nº 214/2025.",
+   "literal": "permanecerão válidos e utilizáveis na forma deste Capítulo",
+   "literalRef": "LC nº 214/2025, art. 378, inciso I (trecho), base legal da IN RFB nº 2.355/2026, conforme texto publicado pela Câmara dos Deputados. A redação da IN deve ser conferida no DOU de 11/12/2026, edição extra, p. 15.",
+   "oQueDiz": "O saldo credor de PIS e Cofins que sobrar em 31/12/2026 não se perde com o fim dessas contribuições, mas também não passa sozinho para a CBS. Para usá-lo, a empresa precisa apresentar o PUC, trimestre a trimestre, depois de entregar a EFD-Contribuições de dezembro de 2026. Deferido o pedido, o crédito abate a CBS automaticamente na apuração assistida. A parcela levada ao PUC só serve para a CBS: não volta em dinheiro nem quita outros tributos.",
+   "pontos": [
+    "Art. 56-A: entram no PUC os créditos da não cumulatividade de PIS/Pasep e Cofins, inclusive presumidos, válidos na data de extinção das contribuições, registrados na EFD-Contribuições, ainda não usados e disponíveis na data do pedido. Valem também créditos que não poderiam ser ressarcidos em dinheiro.",
+    "Art. 56-A, § 3º: ficam fora pagamento indevido ou a maior, crédito de terceiros, crédito já incluído em ressarcimento ou compensação, crédito prescrito e uso vedado em lei. A empresa sucessora pode pedir os créditos da sucedida.",
+    "Arts. 56-B e 56-C: o pedido é feito pela matriz, no PER/DCOMP (ou no Requerimentos Web, se o sistema não permitir), um por trimestre-calendário, com PIS e Cofins identificados em separado. Somado ao ressarcimento do mesmo crédito, deve cobrir todo o saldo credor remanescente do trimestre.",
+    "Art. 56-D: o PUC só pode ser apresentado depois da transmissão da EFD-Contribuições de dezembro de 2026. O pedido não extingue o débito da CBS nem suspende sua cobrança; depois do deferimento, o crédito é usado automaticamente na apuração assistida da CBS.",
+    "Art. 56-D (prazo): a contagem do prazo do art. 378, I, da LC nº 214/2025 fica suspensa entre a apresentação do pedido e a disponibilização do crédito.",
+    "Art. 56-F: crédito cujo valor possa mudar por decisão definitiva em processo judicial ou administrativo não entra no PUC, e o representante legal declara essa condição sob as penas da lei.",
+    "Arts. 118, 146 e 154-A da IN RFB nº 2.055/2021: ajustam retificação e cancelamento, que dependem de o pedido estar pendente de decisão, e tratam da cobrança de valores restituídos ou ressarcidos indevidamente."
+   ],
+   "porQue": "PIS e Cofins dão lugar à CBS em 1º/01/2027, e a LC nº 214/2025 garantiu o uso dos créditos acumulados. Faltava o procedimento. A Receita optou por partir do saldo declarado na EFD-Contribuições e por analisar o pedido antes de liberar o crédito, o que reduz compensações com créditos inexistentes.",
+   "datas": [
+    {
+     "data": "11/12/2026",
+     "quem": "Publicação no DOU (edição extra) e início de vigência"
+    },
+    {
+     "data": "31/12/2026",
+     "quem": "Data de referência dos saldos; também fim do prazo de cinco anos dos créditos do 4º trimestre de 2021"
+    },
+    {
+     "data": "Após a EFD-Contribuições de dezembro de 2026",
+     "quem": "Abertura do PUC para cada empresa"
+    },
+    {
+     "data": "31/03/2027",
+     "quem": "Fim do prazo de cinco anos dos créditos do 1º trimestre de 2022"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: distribuidora de Fortaleza com saldo credor em dois trimestres (números ilustrativos)",
+    "passos": [
+     "A Distribuidora Mucuripe (fictícia), de Fortaleza, no lucro real, chega a 31/12/2026 com saldo credor de dois trimestres: R$ 92.500 do 1º trimestre de 2023 (R$ 16.500 de PIS e R$ 76.000 de Cofins) e R$ 46.250 do 2º trimestre de 2026 (R$ 8.250 de PIS e R$ 38.000 de Cofins). Total: R$ 138.750.",
+     "Como o pedido separa trimestre e tributo, são quatro PUC: dois trimestres × duas contribuições.",
+     "Os pedidos só podem ser transmitidos depois da EFD-Contribuições de dezembro. Supondo CBS de R$ 50.000 por mês e deferimento a tempo da apuração de março de 2027, janeiro e fevereiro são pagos em dinheiro: R$ 100.000.",
+     "A partir de março, o crédito abate R$ 50.000 em março, R$ 50.000 em abril e R$ 38.750 em maio, quando restam R$ 11.250 a pagar.",
+     "O crédito é integralmente aproveitado, mas a empresa precisa de R$ 100.000 de caixa no primeiro bimestre. O prazo do saldo do 1º trimestre de 2023 vai até 31/03/2028."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "A CBS vence antes de o crédito estar liberado, o que pressiona o caixa do início de 2027.",
+      "Créditos antigos continuam com prazo de cinco anos correndo: os do 4º trimestre de 2021 vencem antes de o PUC poder ser apresentado (interpretação).",
+      "Saldo errado na EFD-Contribuições não pode ser corrigido no pedido e exige retificação.",
+      "A parcela levada ao PUC não volta em dinheiro nem quita outros tributos."
+     ]
+    },
+    {
+     "titulo": "O argumento do governo",
+     "itens": [
+      "O pedido prévio confere o crédito antes do uso e evita compensação com valores inexistentes.",
+      "Depois do deferimento, a utilização é automática, sem um pedido para cada compensação.",
+      "A regra aceita créditos que antes não podiam ser ressarcidos nem compensados com outros tributos."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Conciliar, na EFD-Contribuições, os registros 1100 (PIS) e 1500 (Cofins), porque o PUC puxa o saldo desses campos e não permite editá-lo.",
+    "Listar o saldo por trimestre de origem, com a data em que cada um completa cinco anos.",
+    "Tratar ainda em dezembro os créditos do 4º trimestre de 2021, que vencem antes de o PUC poder ser apresentado.",
+    "Decidir, por trimestre, quanto vai para ressarcimento (quando a lei permite) e quanto vai para a CBS.",
+    "Separar créditos em discussão judicial ou administrativa, que não entram no pedido.",
+    "Projetar o caixa do primeiro trimestre de 2027 sem contar com o crédito."
+   ],
+   "cuidado": "Protocolar o PUC não quita nem suspende a CBS: até o deferimento, o débito é devido. O comunicado da Receita não informa prazo para a decisão do pedido. Os pontos por artigo seguem resumos especializados e o comunicado da Receita; a redação deve ser conferida no DOU. O vencimento do 4º trimestre de 2021 antes da abertura do PUC é interpretação, a partir da regra de cinco anos contados do fim do trimestre de apuração. O exemplo é ilustrativo.",
+   "fonte": "Receita Federal (comunicado de 14/12/2026); Mattos Filho; Rota da Jurisprudência; Portal Contábeis; BMA Advogados (manual do PUC)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+   "cadeia": {
+    "titulo": "Do saldo credor de PIS/Cofins ao caixa de 2027",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "A IN RFB nº 2.355 exige um pedido prévio, o PUC, para usar saldo de PIS/Cofins contra a CBS."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "O PER/DCOMP Web recupera o saldo da EFD-Contribuições de dezembro de 2026, sem edição."
+     },
+     {
+      "etapa": "Cadastro/dado",
+      "texto": "Erro nos registros 1100 e 1500 vira saldo errado e obriga a retificar a escrituração."
+     },
+     {
+      "etapa": "Crédito",
+      "texto": "Cada trimestre tem seu pedido e seu prazo de cinco anos; o mais antigo vence primeiro."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "Até o deferimento, a CBS é paga em dinheiro."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Escolher, por trimestre, entre ressarcimento e CBS e reservar caixa para o início de 2027."
+     }
+    ]
+   }
+  },
+  {
    "id": "ec-143",
    "titulo": "EC 143/2026: benefícios fiscais, compensação cruzada e IPI de 2027",
    "sub": "Emenda do ajuste fiscal exige compensação para novos benefícios, prevê limite de gastos tributários e vedação de compensação cruzada com contribuições e mantém IPI sobre bens do futuro Imposto Seletivo.",
