@@ -1,0 +1,916 @@
+{
+ "date": "2026-12-16",
+ "titulo": "Ajuste fiscal vira lei e CBS de 2027 ganha novo calendário de pagamento",
+ "periodo": "De terça-feira, 15/12/2026, dia inteiro, até a manhã de quarta-feira, 16/12/2026 (8h30). Sem feriado no intervalo.",
+ "tags": [
+  "Ajuste fiscal",
+  "CBS 2027",
+  "Imposto Seletivo",
+  "Simples Nacional",
+  "ITCMD Ceará",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "Quem tem opção a cancelar no Simples deve agir até sexta-feira, 18/12. O prazo legal termina no domingo, 20/12/2026, o cancelamento não tem volta e a Receita recomenda não deixar para o último dia. Vale para duas escolhas independentes: ficar no Simples em 2027 e recolher IBS e CBS fora do DAS no primeiro semestre. Quem quer manter o que já escolheu não precisa fazer nada.",
+ "destaques": [
+  "Ajuste fiscal: Lei nº 15.588/2026 cria a Cide-Digital, tributa LCI e LCA novas e confirma o Imposto Seletivo em 02/02/2027.",
+  "CBS e IBS: Ato Conjunto nº 15 divide o pagamento de 2027 em estimativa no mês seguinte e acerto no segundo mês.",
+  "Simples Nacional: cancelamento das opções para 2027 termina no domingo, 20/12, e não tem volta.",
+  "Ceará: projeto enviado à Assembleia muda o ITCMD de doações, heranças e quotas de empresas.",
+  "Dados e IA: Receita publica a API do PGDAS-D 2027, e a Câmara prevê votar a regulação da IA."
+ ],
+ "conexao": {
+  "texto": "A Lei nº 15.588 e o Ato Conjunto nº 15 tratam de coisas diferentes: uma cria e aumenta tributos, o outro organiza o pagamento da CBS e do IBS. Nos dois, a data pesa tanto quanto a alíquota. O mesmo título paga 5% ou nada conforme o dia da integralização, e a mesma CBS de janeiro sai do caixa em duas etapas, fevereiro e março. Para a empresa, o calendário de 2027 passa a ser parte do cálculo do tributo, e não só da rotina de entrega.",
+  "liga": [
+   "Lei nº 15.588/2026 (ajuste fiscal)",
+   "Ato Conjunto RFB/CGIBS nº 15/2026 (pagamento da CBS e do IBS)"
+  ]
+ },
+ "ceara": {
+  "novidade": "O Governo do Ceará enviou à Assembleia Legislativa a Mensagem nº 9.613, de 14/12/2026, com um novo regime para o imposto sobre heranças e doações (ITCMD), segundo a Tax Prático. O projeto substitui a Lei nº 15.812/2015 e ainda depende de votação e sanção. Principais pontos: Alíquotas: continuam progressivas, de 2% a 8%. Nua-propriedade: a base de cálculo passa de 2/3 para 100% do valor do bem. Doações sucessivas: as feitas entre as mesmas pessoas em até 12 meses são somadas. Quotas de empresas: a avaliação passa a considerar geração de caixa e fundo de comércio. Isenções: até 10 mil Ufirces para herdeiros de baixa renda e até 250 Ufirces para doações em dinheiro em 12 meses. A isenção de imóvel rural de até três módulos na herança não foi mantida. Multas por atraso na comunicação de doação: de 10% para 15% e de 20% para 30%, conforme o atraso. O texto também trata de criptoativos, NFTs e bens no exterior.",
+  "olho": "O efeito maior é no planejamento familiar. Na doação com reserva de usufruto, um imóvel de R$ 900 mil hoje entra na base por R$ 600 mil (2/3) e passaria a entrar por R$ 900 mil: 50% a mais de base com a mesma alíquota. Famílias com holding também sentem a nova avaliação das quotas. Interpretação: o projeto prevê efeitos a partir de 1º/01/2027, mas aumento de ITCMD respeita a anterioridade anual e a de 90 dias. Se a lei sair ainda em dezembro, a parte que eleva o imposto só alcançaria fatos a partir de março de 2027. Vale rever doações já planejadas, sem decidir só pela pressa. O Refis 2026 do Estado, que inclui ITCMD, termina em 30/12."
+ },
+ "normaExplicada": {
+  "norma": "Lei nº 15.588, de 15/12/2026, publicada no DOU de 16/12/2026",
+  "ementa": "Institui a Cide-Digital, altera a CSLL de instituições financeiras, define a aplicação do Imposto Seletivo em 2027, tributa na fonte rendimentos de títulos antes isentos e ajusta a retribuição pela arrecadação de contribuições a terceiros. (Síntese do conteúdo, e não a ementa oficial.)",
+  "pontos": [
+   "Arts. 1º a 13 (Cide-Digital): contribuição de 5% sobre a receita bruta mensal de publicidade digital, intermediação digital e exploração de dados. Alcança grupos com receita global de ao menos € 750 milhões e R$ 100 milhões ligados ao Brasil. Efeitos a partir de 1º/04/2027.",
+   "Art. 4º, §§ 2º e 3º, e art. 9º: quem paga plataforma enquadrada no exterior pode ter de reter a contribuição. A alíquota pode cair até 75% para quem usa muita mão de obra formal no Brasil, conforme regulamento.",
+   "CSLL (art. 3º, II-A, da Lei nº 7.689/1988): a alíquota dos bancos e demais instituições do inciso I do § 1º do art. 1º da LC nº 105/2001 passa a 25%, a partir de 1º/04/2027.",
+   "Arts. 36 a 39 (IRRF): 5% para pessoa física em LCI, LCA, CRI, CRA e LIG, com alcance também sobre fundos imobiliários e Fiagro, a partir de 1º/01/2027. Títulos emitidos e integralizados até 31/12/2026 mantêm a regra anterior.",
+   "Arts. 19 a 33, 41 e anexos (Imposto Seletivo): cobrança gradual a partir de 02/02/2027 sobre veículos, aeronaves, embarcações, bebidas, fumígenos e apostas (0,5%). Caminhões ficam fora, e bens minerais têm alíquota zero até 31/12/2027. As alíquotas de 2028 dependem de projeto a ser enviado até 31/05/2027.",
+   "Art. 35 (contribuições a terceiros): a retribuição paga à União pela arrecadação para Sesi, Senai, Sesc, Senac e outras entidades sobe para 7% a partir de 2027. A alíquota paga pela empresa não muda."
+  ],
+  "literal": "",
+  "literalRef": "Trecho literal não reproduzido. A redação oficial está no DOU de 16/12/2026, seção 1, p. 7. A numeração dos artigos segue o texto enviado à sanção, conforme Lacerda Gama e ForeCast Fiscal.",
+  "oQueDiz": "A lei é a versão final do ajuste fiscal aprovado pelo Congresso em 11/12 (PL 6.155/2026). Ela cria uma contribuição de 5% sobre a receita de grandes plataformas digitais, eleva a CSLL dos bancos para 25%, cobra 5% de IR na fonte em títulos que eram isentos para a pessoa física e define como o Imposto Seletivo começa em 2027. A maior parte das empresas não paga esses tributos diretamente, mas pode sentir o efeito em anúncios, comissões, crédito e mercadorias.",
+  "porQue": "O governo busca receita para cumprir a meta fiscal de 2027 e cobra de setores que considera pouco tributados. Havia também um limite de calendário: para o Imposto Seletivo valer em fevereiro, a lei precisava sair ainda em 2026. A sanção em 15/12 encerrou essa dúvida.",
+  "datas": [
+   {
+    "data": "16/12/2026",
+    "quem": "Publicação no DOU e início de vigência"
+   },
+   {
+    "data": "31/12/2026",
+    "quem": "Último dia para emitir e integralizar títulos com isenção preservada; opção dos bancos pelo crédito de perdas"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "IRRF de 5% sobre títulos novos; retribuição de 7% nas contribuições a terceiros"
+   },
+   {
+    "data": "02/02/2027",
+    "quem": "Imposto Seletivo: veículos, bebidas, fumígenos, apostas"
+   },
+   {
+    "data": "1º/04/2027",
+    "quem": "Cide-Digital de 5% e CSLL de 25% para bancos"
+   },
+   {
+    "data": "31/05/2027",
+    "quem": "Prazo para o Executivo enviar as alíquotas do Imposto Seletivo de 2028"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: loja on-line de Fortaleza que anuncia e vende em plataformas (números ilustrativos)",
+   "passos": [
+    "A Casa Iracema (fictícia), de Fortaleza, gasta por mês R$ 12.000 em anúncios e R$ 18.000 em comissões de marketplace: R$ 30.000.",
+    "A Cide-Digital é devida pela plataforma, não pela loja. Se a plataforma repassar os 5% por inteiro (hipótese), o custo sobe R$ 1.500 por mês.",
+    "De abril a dezembro de 2027 são nove meses: R$ 13.500 a mais.",
+    "O sócio tem R$ 300.000 para aplicar em LCI a 9% ao ano: rendimento de R$ 27.000. Em título emitido e integralizado até 31/12/2026, não há IR.",
+    "Em título emitido em janeiro de 2027, o IRRF de 5% retém R$ 1.350 no ano.",
+    "Somadas, as duas decisões valem até R$ 14.850 em 2027. A primeira depende de negociar com a plataforma; a segunda, da data da aplicação."
+   ]
+  },
+  "oQueFazer": [
+   "Informar clientes pessoa física com caixa aplicado sobre a data de corte de 31/12/2026 e confirmar com o banco a emissão e a integralização do título.",
+   "Levantar quanto cada cliente gasta com anúncios e comissões de plataformas e simular repasse de 0%, 2,5% e 5%.",
+   "Conferir se há pagamento direto a plataforma no exterior, que pode gerar retenção da Cide-Digital.",
+   "Fabricantes e importadores de bebidas, veículos e fumígenos: ajustar cadastro de produtos e preço para 02/02/2027.",
+   "Separar, no orçamento de 2027, o que começa em janeiro, em fevereiro e em abril."
+  ],
+  "cuidado": "O repasse da Cide-Digital a lojistas e anunciantes é hipótese, não regra da lei. A redução de até 75% depende de regulamento. As fontes do dia não registram vetos; isso e a numeração dos artigos devem ser conferidos no DOU. Os números do exemplo são ilustrativos e não constituem recomendação de investimento.",
+  "fonte": "Atlas Público / DOU (16/12/2026); SBT News (16/12/2026); Lacerda Gama; ForeCast Fiscal",
+  "url": "https://atlaspublico.com.br/noticias/lei-sancionada-pelo-vice-presidente-em-exercicio-cria-a-111406"
+ },
+ "cadeia": {
+  "titulo": "Da Lei nº 15.588 ao caixa de 2027",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A lei cria a Cide-Digital, inicia o Imposto Seletivo e tributa títulos antes isentos."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "Bancos, plataformas e indústrias ajustam retenção e apuração em janeiro, fevereiro e abril."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "A data de integralização do título e a classificação do produto definem se há imposto."
+   },
+   {
+    "etapa": "Preço",
+    "texto": "Anúncio, comissão de marketplace, bebida e veículo podem ficar mais caros."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "O efeito entra em três datas: 1º/01, 02/02 e 1º/04/2027."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Rever aplicações até 31/12 e renegociar contratos de plataforma antes de abril."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Estimativa e acerto: quanto a CBS pode surpreender no segundo mês",
+  "texto": "Com o Ato Conjunto nº 15, a CBS de 2027 passa a ter dois números por mês: o estimado e o definitivo. A diferença nasce quase sempre do crédito que era esperado e não se confirmou. Uma consulta que compare os dois mostra quais clientes precisam de reserva de caixa e quais fornecedores geram o problema.",
+  "checklist": [
+   "Cada tributo tem duas datas no contas a pagar: estimativa e acerto?",
+   "Os créditos esperados vêm de documentos já emitidos ou de previsão?",
+   "Quais fornecedores costumam atrasar ou corrigir notas?",
+   "A importação de bens foi separada, já que não entra no regime?",
+   "O calendário muda para o dia 15 a partir da apuração de junho: o sistema já prevê isso?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Diferença entre a CBS estimada e a definitiva, por mês\n-- Tabela fictícia: apuracao_cbs(cnpj, competencia, debito, credito_esperado, credito_confirmado)\n-- competencia = primeiro dia do mês | Sintaxe PostgreSQL\nSELECT cnpj,\n       competencia,\n       GREATEST(debito - credito_esperado, 0)   AS saldo_estimado,\n       GREATEST(debito - credito_confirmado, 0) AS saldo_definitivo,\n       GREATEST(debito - credito_confirmado, 0)\n         - GREATEST(debito - credito_esperado, 0) AS acerto_no_segundo_mes,\n       (competencia + INTERVAL '1 month')::date AS mes_da_estimativa,\n       (competencia + INTERVAL '2 months')::date AS mes_do_acerto\nFROM apuracao_cbs\nWHERE competencia BETWEEN DATE '2027-01-01' AND DATE '2027-10-01'\nORDER BY acerto_no_segundo_mes DESC;",
+  "ferramenta": "Documentação da API do PGDAS-D 2027 (Receita Federal)",
+  "ferramentaUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Ajuste fiscal sancionado: Lei nº 15.588/2026 cria a Cide-Digital e inicia o Imposto Seletivo em fevereiro",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Lei nº 15.588, de 15/12/2026, publicada no DOU de 16/12/2026. Cria a Cide-Digital de 5%, eleva a CSLL dos bancos para 25%, cobra 5% de IRRF em títulos antes isentos e define o Imposto Seletivo de 2027. Segundo o SBT News, as alíquotas iniciais do seletivo são de 2,6% para bebidas açucaradas e 4,2% para cervejas de malte. Detalhada na Norma explicada.",
+     "pontos": [
+      "Arts. 1º a 13 (Cide-Digital): contribuição de 5% sobre a receita bruta mensal de publicidade digital, intermediação digital e exploração de dados. Alcança grupos com receita global de ao menos € 750 milhões e R$ 100 milhões ligados ao Brasil. Efeitos a partir de 1º/04/2027.",
+      "Art. 4º, §§ 2º e 3º, e art. 9º: quem paga plataforma enquadrada no exterior pode ter de reter a contribuição. A alíquota pode cair até 75% para quem usa muita mão de obra formal no Brasil, conforme regulamento.",
+      "CSLL (art. 3º, II-A, da Lei nº 7.689/1988): a alíquota dos bancos e demais instituições do inciso I do § 1º do art. 1º da LC nº 105/2001 passa a 25%, a partir de 1º/04/2027.",
+      "Arts. 36 a 39 (IRRF): 5% para pessoa física em LCI, LCA, CRI, CRA e LIG, com alcance também sobre fundos imobiliários e Fiagro, a partir de 1º/01/2027. Títulos emitidos e integralizados até 31/12/2026 mantêm a regra anterior.",
+      "Arts. 19 a 33, 41 e anexos (Imposto Seletivo): cobrança gradual a partir de 02/02/2027 sobre veículos, aeronaves, embarcações, bebidas, fumígenos e apostas (0,5%). Caminhões ficam fora, e bens minerais têm alíquota zero até 31/12/2027. As alíquotas de 2028 dependem de projeto a ser enviado até 31/05/2027.",
+      "Art. 35 (contribuições a terceiros): a retribuição paga à União pela arrecadação para Sesi, Senai, Sesc, Senac e outras entidades sobe para 7% a partir de 2027. A alíquota paga pela empresa não muda."
+     ],
+     "literal": "",
+     "impacto": "Investidores pessoa física têm até 31/12/2026 para manter a isenção em títulos novos. Indústrias e importadores de bebidas, veículos e fumígenos passam a calcular o seletivo em 02/02/2027. Anunciantes e lojistas de plataformas podem receber repasse a partir de abril.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "16/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/lei-sancionada-pelo-vice-presidente-em-exercicio-cria-a-111406"
+      },
+      {
+       "nome": "SBT News",
+       "data": "16/12/2026",
+       "url": "https://sbtnews.sbt.com.br/noticia/economia/alckmin-sanciona-pacote-fiscal-que-taxa-big-techs-e-bancos"
+      },
+      {
+       "nome": "Lacerda Gama",
+       "data": "12/2026",
+       "url": "https://www.lacerdagama.com.br/post/pl-n%C2%BA-6-155-2026-vai-%C3%A0-san%C3%A7%C3%A3o"
+      }
+     ]
+    },
+    {
+     "titulo": "Reforma tributária: pagamento da CBS e do IBS de 2027 terá estimativa e acerto (Ato Conjunto RFB/CGIBS nº 15/2026)",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, publicado no DOU de 15/12/2026. O regulamento prevê vencimento da CBS no último dia útil do mês seguinte. O ato cria um regime temporário para janeiro a outubro de 2027: a empresa paga uma estimativa nesse prazo e acerta o saldo no segundo mês. Os pontos seguem a análise da Tax Prático. Os períodos alcançados pelo art. 3º e as hipóteses de dispensa da estimativa devem ser conferidos no DOU. A COAD lista o ato em 16/12; a Tax Prático informa publicação em 15/12.",
+     "pontos": [
+      "Alcance: regime de pagamento temporário e excepcional para a CBS e o IBS dos períodos de apuração de janeiro a outubro de 2027.",
+      "CBS de janeiro a maio: o saldo vence no último dia útil do segundo mês seguinte ao da apuração. A CBS de janeiro, por exemplo, fecha em 31/03/2027.",
+      "IBS de janeiro a março: saldo até o último dia útil de abril de 2027. IBS de abril e maio: último dia útil do segundo mês seguinte.",
+      "CBS e IBS de junho a outubro: saldo até o dia 15 do segundo mês seguinte.",
+      "Art. 3º (saldo estimado): nos períodos que o artigo alcança, a empresa calcula e paga uma estimativa até o último dia útil do mês seguinte ao da apuração, salvo dispensa prevista na norma.",
+      "Créditos e importação: créditos podem abater débitos do mesmo tributo de períodos anteriores ainda não vencidos. O regime não vale para importação de bens materiais."
+     ],
+     "literal": "",
+     "impacto": "Empresas do regime regular, a partir da apuração de janeiro de 2027. O ganho é de tempo para conferir créditos, e não um adiamento integral: a estimativa continua saindo no mês seguinte. Contas a pagar precisa de duas datas por tributo.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "16/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/reforma-tributaria-novas-regras-e-prazos-para-recolhimento-da-cbs-e-do-ibs-em-2027"
+      },
+      {
+       "nome": "Conexões Contabilidade (prazo do regulamento)",
+       "data": "12/12/2026",
+       "url": "https://conexescontabilidade.com.br/br/seo/quando-vence-a-cbs-em-2027-prazo-de-recolhimento-e-o-impacto-no-capital-de-giro/"
+      }
+     ]
+    },
+    {
+     "titulo": "Reforma tributária: IPCA vai corrigir dez valores da CBS e do IBS (Ato Conjunto RFB/CGIBS nº 13/2026)",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 13, de 14/12/2026, publicado no DOU de 15/12/2026. Define como atualizar limites e redutores dos regulamentos, com impacto maior em imóveis, produtor rural e pessoa física com atividade econômica.",
+     "pontos": [
+      "Art. 1º: dez valores passam a ser corrigidos pelo IPCA, entre eles o limite de receita do produtor rural não contribuinte, os redutores de imóveis e a receita que enquadra a pessoa física no regime regular.",
+      "Art. 2º: a correção é mensal ou anual, conforme o valor, com o IPCA divulgado até o último dia útil anterior ao início da vigência.",
+      "Art. 3º: se o IBGE atrasar, vale um índice provisório, igual à média das últimas doze variações mensais. A diferença exige documento fiscal de ajuste em até 30 dias da divulgação oficial.",
+      "Art. 4º: os valores de atualização mensal saem até o último dia útil de cada mês, nos sites do CGIBS e da Receita.",
+      "Art. 5º: em vigor desde a publicação, em 15/12/2026."
+     ],
+     "literal": "",
+     "impacto": "Imobiliárias, incorporadoras, locadores e produtores rurais precisam atualizar parâmetros todo mês. Sistemas devem aceitar índice provisório e emitir ajuste quando o IPCA oficial divergir.",
+     "fontes": [
+      {
+       "nome": "CGIBS (texto oficial)",
+       "data": "15/12/2026",
+       "url": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
+      },
+      {
+       "nome": "Rota da Jurisprudência",
+       "data": "15/12/2026",
+       "url": "https://rotadajurisprudencia.com.br/2026/12/reforma-tributaria-receita-federal-e-cgibs-disciplinam-atualizacao-de-valores-do-ibs-e-da-cbs-pelo-ipca/"
+      }
+     ]
+    },
+    {
+     "titulo": "Simples Nacional: cancelamento das opções para 2027 termina no domingo, 20/12",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Comunicado da Receita de 15/12/2026. Microempresas e empresas de pequeno porte podem cancelar a opção pelo Simples em 2027 e, em separado, a opção por recolher IBS e CBS fora do DAS no primeiro semestre (Simples híbrido). Os prazos estão na Resolução CGSN nº 194, publicada em 28/09/2026.",
+     "pontos": [
+      "Simples 2027: o cancelamento é feito no Portal do Simples Nacional.",
+      "IBS e CBS no regime regular: cancela-se no serviço “Escolher Regime de Apuração do IBS e da CBS”, com conta gov.br prata ou ouro, ou no Portal do Simples.",
+      "Efeito: quem cancela o híbrido continua no Simples e recolhe IBS e CBS pelo DAS.",
+      "Irretratável: feito o cancelamento, não cabe nova opção para o mesmo período."
+     ],
+     "literal": "",
+     "impacto": "Escritórios têm até sexta-feira, 18/12, para resolver os casos em dia útil. Clientes que vendem para empresas do regime regular merecem simulação antes da decisão.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "15/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
+      }
+     ]
+    },
+    {
+     "titulo": "CNPJ da pessoa física: Receita publica página com guia “Preciso de CNPJ?”",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Página lançada em 15/12/2026 reúne regras, perguntas, vídeos e um guia interativo sobre o CNPJ técnico. A inscrição identifica quem exerce certas atividades para fins de IBS e CBS, com obrigação a partir de 1º/01/2027 nos casos previstos na legislação.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Locadores, profissionais e outras pessoas físicas com atividade econômica podem conferir se precisam se inscrever. O cadastro não transforma a pessoa física em empresa.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "15/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico"
+      }
+     ]
+    },
+    {
+     "titulo": "DeRE: retorno do fechamento mensal sai com totais zerados, sem afetar a entrega",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Comunicado do CGIBS e da Receita de 15/12/2026. Até a correção, o retorno do Fechamento Mensal (D-9199) vem com totais zerados e o aviso MS1271, que não indica erro. O período é fechado normalmente, e o leiaute não muda.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Instituições financeiras, operadoras de saúde e concursos de prognósticos não precisam reenviar os eventos. A DeRE de dezembro de 2026 vence em 15/01/2027.",
+     "fontes": [
+      {
+       "nome": "CGIBS",
+       "data": "15/12/2026",
+       "url": "https://cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere"
+      }
+     ]
+    },
+    {
+     "titulo": "Simples Nacional na importação: isenção do AFRMM, mas não da TUM (Solução de Consulta nº 230/2026)",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Solução de Consulta nº 230, de 08/12/2026, publicada no DOU de 15/12/2026. Esclarece quando a optante do Simples fica livre do adicional ao frete marítimo (AFRMM) e mantém a cobrança da Taxa de Utilização do Mercante (TUM).",
+     "pontos": [
+      "Importação direta, com a optante como consignatária no conhecimento de carga: carga isenta do AFRMM.",
+      "Importação por conta e ordem, com a optante apenas como proprietária: a isenção afasta sua responsabilidade solidária.",
+      "Importadora consignatária que atua por conta da optante: continua obrigada a recolher o AFRMM.",
+      "TUM: a opção pelo Simples não dá isenção.",
+      "Base: LC nº 123/2006, art. 13, § 3º, e Lei nº 10.893/2004, arts. 10 e 14."
+     ],
+     "literal": "",
+     "impacto": "Pequenas importadoras, inclusive as que usam os portos do Pecém e do Mucuripe, devem comparar importação direta e por conta e ordem: a forma contratada muda o custo do frete.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "15/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-esclarece-que-simples-nacional-tem-isencao-do-afrmm-110907"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal e CGIBS: demais publicações do período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "O Ato Conjunto RFB/CGIBS nº 14, também de 14/12/2026, aparece na lista de atos federais de 16/12 e será tratado na próxima edição. As outras notícias da Receita de 15/12 tratam de fiscalização, apreensões e eventos institucionais.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem nova obrigação decorrente dessas notícias.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "15/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+      },
+      {
+       "nome": "Tax Prático",
+       "data": "16/12/2026",
+       "url": "https://www.taxpratico.com.br/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Regulação da IA: Câmara prevê votar o PL 2.338/2023 entre 15 e 16/12",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "O projeto entrou na previsão do plenário na última semana de trabalho do Congresso antes do recesso. O parecer do relator ainda dependia de acordo entre os líderes. Se aprovado com mudanças, o texto volta ao Senado.",
+     "pontos": [
+      "Risco: sistemas são classificados conforme o risco para pessoas e direitos.",
+      "Alto risco: exige avaliação de impacto, documentação técnica, testes e supervisão humana.",
+      "Decisão automatizada: quem for afetado pode pedir explicação, contestar e obter revisão humana, na versão aprovada pelo Senado.",
+      "IA generativa: também entra no alcance do projeto."
+     ],
+     "literal": "",
+     "impacto": "Nada muda até a lei ser publicada. Empresas que usam IA para crédito, seleção de pessoal ou atendimento podem começar pelo registro das ferramentas e de quem revisa as decisões.",
+     "fontes": [
+      {
+       "nome": "Olhar Digital",
+       "data": "15/12/2026",
+       "url": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/camara-preve-votar-projeto-que-regulamenta-a-inteligencia-artificial"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF: ação que pede adiar a CBS segue sem decisão a duas semanas da cobrança",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "Na ADI 8.053, as confederações da agricultura, do comércio e do transporte pedem que a CBS só seja cobrada 90 dias depois da publicação da alíquota final. Segundo a TV Sim Brasil, o prazo de cinco dias dado pelo relator para as informações já terminou. Não há liminar nem data para decisão.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A CBS de 10,5% continua prevista para 1º/01/2027. O planejamento deve seguir essa data, com um cenário alternativo caso haja liminar.",
+     "fontes": [
+      {
+       "nome": "TV Sim Brasil",
+       "data": "16/12/2026",
+       "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/16/por-que-reforma-tributaria-pode-atrasar-stf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "CBS e IBS: novo calendário não é adiamento integral, alerta a Tax Prático",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "A análise do Ato Conjunto nº 15 destaca que a empresa continua obrigada a pagar o saldo estimado no mês seguinte e precisa planejar o caixa para o acerto.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Tratar o segundo vencimento como prazo único leva a atraso. A estimativa deve entrar no fluxo de caixa de fevereiro de 2027.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "16/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/reforma-tributaria-novas-regras-e-prazos-para-recolhimento-da-cbs-e-do-ibs-em-2027"
+      }
+     ]
+    },
+    {
+     "titulo": "MEI: serviços migram para o aplicativo da Receita, e restituição será só por Pix",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Segundo o Sebrae-MS, o aplicativo MEI será desativado e suas funções passam ao aplicativo da Receita Federal. A partir de 1º/02/2027, a emissão do DAS e a declaração anual ficam em uma solução única. A declaração de 2026 vence em 31/05/2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "MEIs devem conferir se a conta gov.br é prata ou ouro, exigida para pedir restituição, e se a chave Pix está ativa.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "16/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/meis-devem-ficar-atentos-as-mudancas-no-acesso-aos-servicos-da-receita-federal"
+      }
+     ]
+    },
+    {
+     "titulo": "ICMS: São Paulo sai de protocolos de substituição tributária de rações e tintas",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "O Confaz publicou no DOU de 15/12/2026 cinco protocolos que tiram São Paulo de acordos sobre rações e tintas e revogam três sobre rações para animais domésticos.",
+     "pontos": [
+      "Protocolos ICMS nº 158, 159 e 160/2026: revogam acordos de substituição tributária de rações para animais domésticos.",
+      "Protocolo ICMS nº 161/2026: exclui São Paulo do Protocolo ICMS nº 31/92.",
+      "Conferência: estados envolvidos e início dos efeitos devem ser lidos em cada protocolo no DOU."
+     ],
+     "literal": "",
+     "impacto": "Quem compra rações ou tintas de São Paulo deve confirmar com o fornecedor se o ICMS-ST ainda virá retido na nota.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "15/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/confaz-publica-cinco-protocolos-de-icms-sobre-racoes-e-111164"
+      },
+      {
+       "nome": "COAD",
+       "data": "15/12/2026",
+       "url": "https://www.coad.com.br/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: Receita publica a documentação da API do PGDAS-D 2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "A documentação saiu em 15/12/2026 no portal Receita Integra. A API estará disponível em 1º/02/2027, para as declarações de janeiro de 2027. Também foi divulgado material de apoio com a nova classificação das atividades econômicas.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Escritórios e fornecedores de software têm cerca de seis semanas para mapear cada receita do cliente na nova classificação e testar a integração.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "15/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: Genspark e Manus disputam o agente que entrega o trabalho pronto (conteúdo de marca)",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Genspark informa receita anualizada de US$ 250 milhões e mais de 7 mil clientes empresariais. O Manus lançou a versão 2.0 em setembro. Pesquisa da Deloitte citada na matéria mostra 38% dos líderes de tecnologia testando agentes e só 11% com agentes em produção.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A distância entre teste e uso real pede começar por tarefa pequena, com conferência definida. Dados de clientes ficam fora do teste.",
+     "fontes": [
+      {
+       "nome": "Exame (conteúdo de marca)",
+       "data": "15/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/genspark-e-manus-os-agentes-de-ia-que-prometem-entregar-o-trabalho-pronto/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: cearense recompra a Mobills e projeta R$ 25 milhões com app de treino por IA",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Carlos Terceiro fundou a Mobills em Fortaleza, vendeu o aplicativo de finanças e o recomprou em 16/11/2026. Seu outro negócio, a Befit, monta treinos com IA: faturou R$ 5 milhões no primeiro ano e projeta R$ 25 milhões em 2026, com 52% da receita vinda de fora do Brasil.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O caso mostra um negócio digital nascido no Ceará com receita em outros países. A exportação de serviço pede atenção à origem da receita e ao tratamento tributário.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "14/12/2026",
+       "url": "https://exame.com/negocios/cearense-vendeu-app-de-10-milhoes-de-downloads-ao-santander-e-agora-comprou-de-volta/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Zyla usa IA na assessoria de corrida e passa de 200 para 84 mil alunos",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A empresa paulistana cruza o método de um treinador com dados de relógios e aplicativos para ajustar cada treino. Projeta R$ 10 milhões em 2026, e mais de 90% dos alunos vieram do Wellhub.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O ganho veio de transformar o método de um especialista em regra e deixar os casos complexos com uma pessoa.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "17/06/2026",
+       "url": "https://exame.com/negocios/com-ia-a-assessoria-de-corrida-deles-foi-de-200-a-84-mil-alunos-em-um-ano-e-agora-lidera-o-pais/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tendência: regra fiscal vira parâmetro de sistema e aproxima as funções fiscal e de dados",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Interpretação a partir de três publicações do período: o Ato Conjunto nº 13 exige índice mensal e documento de ajuste, o nº 15 cria estimativa e acerto, e a API do PGDAS-D pede nova classificação de receitas. Os três dependem de quem entende a norma e sabe ler o dado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para o profissional fiscal, SQL e Power BI deixam de ser complemento: a conferência de estimativa, índice e classificação é feita em base de dados.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "15/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+      },
+      {
+       "nome": "CGIBS",
+       "data": "15/12/2026",
+       "url": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "18/12/2026",
+   "obrigacao": "Fim da sessão virtual do STF sobre súmula vinculante de benefício fiscal sem compensação",
+   "afetados": "Entes públicos e empresas com benefícios fiscais",
+   "fonte": "A Folha Hoje",
+   "url": "https://afolhahoje.com/stf-pautas-bomba-julgamento-11-dezembro-28-novembro-2026/"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Cancelamento da opção pelo Simples 2027 e da opção por IBS e CBS fora do DAS",
+   "afetados": "Microempresas e empresas de pequeno porte",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
+  },
+  {
+   "data": "24/12/2026",
+   "obrigacao": "Release 4 da NFS-e nacional (Simples Nacional), prevista",
+   "afetados": "Prestadores de serviço do Simples; emissores de NFS-e",
+   "fonte": "NFS-e Nacional",
+   "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE com pagamento da cota única ou da primeira parcela",
+   "afetados": "Contribuintes de ICMS, IPVA e ITCD no Ceará",
+   "fonte": "COAD",
+   "url": "https://coad.com.br/home/noticias-detalhe/140963/refis-2026-do-ceara-dezembro-e-o-ultimo-mes-para-regularizacao-de-debitos"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão aos editais de transação da Receita Federal",
+   "afetados": "Empresas com débitos federais",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "DCTFWeb, DME e DeCripto de novembro/2026; IRPJ e CSLL com vencimento no fim do mês",
+   "afetados": "Empresas e pessoas obrigadas a cada declaração",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-30-12-2026"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Emissão e integralização de LCI, LCA, CRI, CRA e LIG com isenção preservada",
+   "afetados": "Investidores pessoa física",
+   "fonte": "Atlas Público / DOU",
+   "url": "https://atlaspublico.com.br/noticias/lei-sancionada-pelo-vice-presidente-em-exercicio-cria-a-111406"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Entrega do e-BEF (beneficiários finais)",
+   "afetados": "S.A. fechadas, limitadas com sócio pessoa jurídica e entidades estrangeiras com CNPJ",
+   "fonte": "Portal Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81362/e-bef-empresas-tem-ate-31-de-dezembro-para-enviar-formulario/"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Fim do prazo de cinco anos dos créditos de PIS/Cofins do 4º trimestre de 2021",
+   "afetados": "Empresas do regime não cumulativo com saldo credor",
+   "fonte": "BMA Advogados (regra do prazo)",
+   "url": "https://www.bmalaw.com.br/conteudo/direito-tributario/informativos-e-newsletters/reforma-tributaria-manual-puc-creditos-pis-cofins-compensacao-cbs-lc-214-2025"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Início da CBS e do Cashback Desconto nas faturas",
+   "afetados": "Contribuintes da CBS; energia, água, gás e telecom",
+   "fonte": "Ministério da Fazenda",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
+  },
+  {
+   "data": "15/01/2027",
+   "obrigacao": "DeRE de dezembro/2026",
+   "afetados": "Instituições financeiras, operadoras de saúde e concursos de prognósticos",
+   "fonte": "CGIBS",
+   "url": "https://cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere"
+  },
+  {
+   "data": "1º/02/2027",
+   "obrigacao": "API do PGDAS-D 2027 disponível para declarações de janeiro",
+   "afetados": "Optantes do Simples, escritórios e softwares fiscais",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+  },
+  {
+   "data": "02/02/2027",
+   "obrigacao": "Início do Imposto Seletivo",
+   "afetados": "Bebidas, fumígenos, veículos, aeronaves, embarcações e apostas",
+   "fonte": "Atlas Público / DOU",
+   "url": "https://atlaspublico.com.br/noticias/lei-sancionada-pelo-vice-presidente-em-exercicio-cria-a-111406"
+  },
+  {
+   "data": "26/02/2027",
+   "obrigacao": "Saldo estimado da CBS de janeiro/2027 (último dia útil do mês seguinte)",
+   "afetados": "Empresas do regime regular alcançadas pelo art. 3º do Ato Conjunto nº 15",
+   "fonte": "Tax Prático",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/reforma-tributaria-novas-regras-e-prazos-para-recolhimento-da-cbs-e-do-ibs-em-2027"
+  },
+  {
+   "data": "31/03/2027",
+   "obrigacao": "Acerto do saldo da CBS de janeiro/2027",
+   "afetados": "Empresas do regime regular",
+   "fonte": "Tax Prático",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/reforma-tributaria-novas-regras-e-prazos-para-recolhimento-da-cbs-e-do-ibs-em-2027"
+  },
+  {
+   "data": "31/03/2027",
+   "obrigacao": "Fim do prazo de cinco anos dos créditos de PIS/Cofins do 1º trimestre de 2022",
+   "afetados": "Empresas com saldo credor, via PUC ou ressarcimento",
+   "fonte": "BMA Advogados (regra do prazo)",
+   "url": "https://www.bmalaw.com.br/conteudo/direito-tributario/informativos-e-newsletters/reforma-tributaria-manual-puc-creditos-pis-cofins-compensacao-cbs-lc-214-2025"
+  },
+  {
+   "data": "1º/04/2027",
+   "obrigacao": "Início da Cide-Digital e da CSLL de 25% para bancos",
+   "afetados": "Grandes plataformas digitais e instituições financeiras",
+   "fonte": "SBT News",
+   "url": "https://sbtnews.sbt.com.br/noticia/economia/alckmin-sanciona-pacote-fiscal-que-taxa-big-techs-e-bancos"
+  },
+  {
+   "data": "30/04/2027",
+   "obrigacao": "Saldo do IBS de janeiro a março/2027",
+   "afetados": "Empresas do regime regular",
+   "fonte": "Tax Prático",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/reforma-tributaria-novas-regras-e-prazos-para-recolhimento-da-cbs-e-do-ibs-em-2027"
+  }
+ ],
+ "acoes": [
+  "Cancelar até sexta-feira, 18/12, as opções do Simples 2027 ou do regime híbrido que não fazem sentido para o cliente.",
+  "Incluir no fluxo de caixa de 2027 duas datas para a CBS: estimativa em 26/02 e acerto em 31/03 para a apuração de janeiro.",
+  "Avisar clientes pessoa física sobre a data de corte de 31/12/2026 para títulos isentos.",
+  "Listar clientes cearenses com doação, usufruto ou holding em andamento e simular o ITCMD com as regras atuais e com as do projeto.",
+  "Rodar em SQL a comparação entre CBS estimada e definitiva da seção Fiscal e dados e montar no Power BI um painel de acerto por cliente."
+ ],
+ "glossario": [
+  {
+   "termo": "Cide-Digital",
+   "def": "Contribuição de 5% sobre a receita de grandes plataformas digitais, a partir de abril de 2027."
+  },
+  {
+   "termo": "Imposto Seletivo",
+   "def": "Tributo sobre bens e serviços prejudiciais à saúde ou ao meio ambiente."
+  },
+  {
+   "termo": "IRRF",
+   "def": "Imposto de renda descontado na fonte, antes de o rendimento chegar ao investidor."
+  },
+  {
+   "termo": "LCI e LCA",
+   "def": "Títulos de renda fixa ligados ao crédito imobiliário e ao agronegócio."
+  },
+  {
+   "termo": "Integralização",
+   "def": "Momento em que o investidor paga o título."
+  },
+  {
+   "termo": "Saldo estimado",
+   "def": "Valor provisório do tributo, calculado com os créditos esperados."
+  },
+  {
+   "termo": "Regime regular",
+   "def": "Apuração de IBS e CBS com débitos e créditos, fora do DAS."
+  },
+  {
+   "termo": "Nua-propriedade",
+   "def": "Propriedade do bem sem o direito de uso, que fica com o usufrutuário."
+  },
+  {
+   "termo": "AFRMM",
+   "def": "Adicional cobrado sobre o frete marítimo na importação."
+  },
+  {
+   "termo": "Anterioridade",
+   "def": "Regra que impede cobrar tributo novo ou maior antes de certo prazo."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "15/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "15/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+   "titulo": "Cancelamento das opções do Simples até 20/12"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "15/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico",
+   "titulo": "Página do CNPJ da pessoa física"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "15/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
+   "titulo": "Documentação da API do PGDAS-D"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-30-12-2026",
+   "titulo": "Agenda tributária de 30/12/2026"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "15/12/2026",
+   "url": "https://cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+   "titulo": "Ajuste temporário no retorno da DeRE"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "15/12/2026",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 13/2026 (PDF)"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "15/12/2026",
+   "url": "https://cgibs.gov.br/atos-conjuntos",
+   "titulo": "Lista de Atos Conjuntos"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "16/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/lei-sancionada-pelo-vice-presidente-em-exercicio-cria-a-111406",
+   "titulo": "Lei nº 15.588/2026"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "15/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-esclarece-que-simples-nacional-tem-isencao-do-afrmm-110907",
+   "titulo": "Solução de Consulta nº 230/2026"
+  },
+  {
+   "nome": "SBT News",
+   "data": "16/12/2026",
+   "url": "https://sbtnews.sbt.com.br/noticia/economia/alckmin-sanciona-pacote-fiscal-que-taxa-big-techs-e-bancos",
+   "titulo": "Sanção do pacote fiscal"
+  },
+  {
+   "nome": "Lacerda Gama",
+   "data": "12/2026",
+   "url": "https://www.lacerdagama.com.br/post/pl-n%C2%BA-6-155-2026-vai-%C3%A0-san%C3%A7%C3%A3o",
+   "titulo": "PL nº 6.155/2026 por artigo"
+  },
+  {
+   "nome": "ForeCast Fiscal",
+   "data": "12/2026",
+   "url": "https://forecastfiscal.com.br/news/ajuste-fiscal-camara-aprova-cide-digital-e-csll-de-25-para-bancos",
+   "titulo": "O que muda com o PL 6.155/2026"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "16/12/2026",
+   "url": "https://www.taxpratico.com.br/",
+   "titulo": "Atos e notícias do período"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "16/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/reforma-tributaria-novas-regras-e-prazos-para-recolhimento-da-cbs-e-do-ibs-em-2027",
+   "titulo": "Prazos de recolhimento da CBS e do IBS em 2027"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "15/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/novo-itcmd-no-ceara-projeto-altera-regras-de-tributacao-de-herancas-e-doacoes",
+   "titulo": "Projeto do novo ITCMD no Ceará"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "16/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/meis-devem-ficar-atentos-as-mudancas-no-acesso-aos-servicos-da-receita-federal",
+   "titulo": "Mudanças nos serviços do MEI"
+  },
+  {
+   "nome": "Conexões Contabilidade",
+   "data": "12/12/2026",
+   "url": "https://conexescontabilidade.com.br/br/seo/quando-vence-a-cbs-em-2027-prazo-de-recolhimento-e-o-impacto-no-capital-de-giro/",
+   "titulo": "Vencimento da CBS em 2027"
+  },
+  {
+   "nome": "Rota da Jurisprudência",
+   "data": "15/12/2026",
+   "url": "https://rotadajurisprudencia.com.br/2026/12/reforma-tributaria-receita-federal-e-cgibs-disciplinam-atualizacao-de-valores-do-ibs-e-da-cbs-pelo-ipca/",
+   "titulo": "Ato Conjunto nº 13 artigo por artigo"
+  },
+  {
+   "nome": "COAD",
+   "data": "16/12/2026",
+   "url": "https://www.coad.com.br/",
+   "titulo": "Atos legais de 15 e 16/12"
+  },
+  {
+   "nome": "TV Sim Brasil",
+   "data": "16/12/2026",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/16/por-que-reforma-tributaria-pode-atrasar-stf",
+   "titulo": "Reforma tributária no STF"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "15/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/confaz-publica-cinco-protocolos-de-icms-sobre-racoes-e-111164",
+   "titulo": "Protocolos ICMS do Confaz"
+  },
+  {
+   "nome": "Exame",
+   "data": "15/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/openai-propoe-agencia-limites-ia/",
+   "titulo": "OpenAI propõe agência para limites da IA"
+  },
+  {
+   "nome": "Exame (conteúdo de marca)",
+   "data": "15/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/genspark-e-manus-os-agentes-de-ia-que-prometem-entregar-o-trabalho-pronto/",
+   "titulo": "Genspark e Manus"
+  },
+  {
+   "nome": "Exame (conteúdo de marca)",
+   "data": "15/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/myhub-ia-e-confiavel-o-que-checar-antes-de-testar-apps-de-ia-virais/",
+   "titulo": "MyHub IA é confiável?"
+  },
+  {
+   "nome": "Exame (conteúdo de marca)",
+   "data": "15/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/edicao-de-video-com-ia-as-ferramentas-que-cortam-legendam-e-dublam-sozinhas-e-como-usa-las/",
+   "titulo": "Edição de vídeo com IA"
+  },
+  {
+   "nome": "Exame (conteúdo de marca)",
+   "data": "15/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/perplexity-luzia-e-monica-as-ias-menos-famosas-que-ja-tem-publico-no-brasil/",
+   "titulo": "Perplexity, Luzia e Monica"
+  },
+  {
+   "nome": "Exame",
+   "data": "14/12/2026",
+   "url": "https://exame.com/negocios/cearense-vendeu-app-de-10-milhoes-de-downloads-ao-santander-e-agora-comprou-de-volta/",
+   "titulo": "Mobills e Befit"
+  },
+  {
+   "nome": "Exame",
+   "data": "17/06/2026",
+   "url": "https://exame.com/negocios/com-ia-a-assessoria-de-corrida-deles-foi-de-200-a-84-mil-alunos-em-um-ano-e-agora-lidera-o-pais/",
+   "titulo": "Zyla"
+  },
+  {
+   "nome": "Olhar Digital",
+   "data": "15/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/camara-preve-votar-projeto-que-regulamenta-a-inteligencia-artificial",
+   "titulo": "Câmara prevê votar regulação da IA"
+  },
+  {
+   "nome": "Brasil 247",
+   "data": "15/12/2026",
+   "url": "https://www.brasil247.com/empreender/brasil-ganha-dois-novos-unicornios-com-avanco-da-inteligencia-artificial/",
+   "titulo": "Novos unicórnios brasileiros de IA"
+  }
+ ]
+}

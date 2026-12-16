@@ -1,6 +1,111 @@
 {
  "dias": [
   {
+   "date": "2026-12-16",
+   "titulo": "Agentes que prometem o trabalho pronto e regras de IA na pauta do Congresso",
+   "resumo": "Ferramentas como Genspark e Manus vendem a entrega completa, mas só 11% dos líderes de tecnologia ouvidos pela Deloitte já têm agentes em produção. No Brasil, a Câmara prevê votar a regulação da IA, e a Receita publica a API do novo PGDAS-D. Befit e Zyla mostram um caminho comum: transformar o método de um especialista em produto e cobrar por assinatura.",
+   "negocios": [
+    {
+     "nome": "Befit e Mobills",
+     "quem": "Carlos Terceiro, fundador da Mobills; Claret Sabioni, cofundador da Befit",
+     "local": "Fortaleza (CE)",
+     "fonte": "Exame",
+     "data": "14/12/2026",
+     "url": "https://exame.com/negocios/cearense-vendeu-app-de-10-milhoes-de-downloads-ao-santander-e-agora-comprou-de-volta/",
+     "negocio": "Aplicativos de treino de musculação (Befit) e de organização financeira pessoal (Mobills).",
+     "comoUsaIA": "A Befit monta treinos personalizados com IA. A Mobills, recomprada em novembro, planeja usar IA para antecipar problemas no orçamento do usuário e integrar o WhatsApp.",
+     "numeros": "Befit: R$ 5 milhões e 24 mil assinantes no primeiro ano; projeção de R$ 25 milhões em 2026, com 52% da receita de fora do Brasil. Mobills: mais de 10 milhões de downloads. Juntos: mais de 200 mil assinantes ativos.",
+     "licao": "A assinatura dá receita previsível, e o produto digital vende para fora desde o início. Um escritório pode testar o mesmo modelo com um serviço padronizado, como alerta mensal de prazos e caixa."
+    },
+    {
+     "nome": "Zyla",
+     "quem": "Guilherme Monteiro, CEO e cofundador; Samy Waintraub e Maria Luiza Sanches, sócios",
+     "local": "São Paulo (SP)",
+     "fonte": "Exame",
+     "data": "17/06/2026",
+     "url": "https://exame.com/negocios/com-ia-a-assessoria-de-corrida-deles-foi-de-200-a-84-mil-alunos-em-um-ano-e-agora-lidera-o-pais/",
+     "negocio": "Assessoria de corrida por aplicativo, com plano mensal de R$ 39,90.",
+     "comoUsaIA": "Compara o treino planejado com o realizado, a partir de relógios e aplicativos, e ajusta os próximos dentro de limites definidos por um treinador. Casos complexos vão para uma especialista.",
+     "numeros": "De 200 para 84 mil alunos ativos em menos de um ano; projeção de R$ 10 milhões em 2026; equilíbrio em cinco meses; mais de 90% dos alunos vêm do Wellhub.",
+     "licao": "A IA aplica a regra; o especialista define o limite. O caso também mostra um risco: depender de um único canal de venda."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "OpenAI propõe agência nos EUA e órgão global para impor limites à IA",
+     "fonte": "Exame",
+     "data": "15/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/openai-propoe-agencia-limites-ia/",
+     "tema": "Regulação",
+     "resumo": "A empresa defende um órgão com poder de inspecionar laboratórios e exigir correções antes de o desenvolvimento avançar. A proposta foi apresentada a líderes do G20 em 14/12 e será levada ao Congresso dos EUA. O relato não detalha orçamento nem punições.",
+     "porQueImporta": "Regras nos EUA tendem a influenciar contratos e termos de uso das ferramentas adotadas no Brasil."
+    },
+    {
+     "titulo": "Câmara prevê votar o marco legal da IA na última semana antes do recesso",
+     "fonte": "Olhar Digital",
+     "data": "15/12/2026",
+     "url": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/camara-preve-votar-projeto-que-regulamenta-a-inteligencia-artificial",
+     "tema": "Regulação",
+     "resumo": "O PL 2.338/2023 entrou na previsão de votação entre 15 e 16/12, com parecer de Aguinaldo Ribeiro ainda em negociação. O texto classifica sistemas por risco e exige avaliação de impacto e supervisão humana nos de alto risco. Com mudanças, volta ao Senado.",
+     "porQueImporta": "Crédito, seleção de pessoal e decisões automatizadas são os usos que mais pedem registro e revisão humana desde já."
+    },
+    {
+     "titulo": "Receita publica documentação da API do PGDAS-D 2027",
+     "fonte": "Receita Federal",
+     "data": "15/12/2026",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
+     "tema": "Fisco",
+     "resumo": "A API ficará disponível em 1º/02/2027, para as declarações de janeiro. O material inclui uma nova classificação das atividades econômicas para o cálculo do Simples.",
+     "porQueImporta": "Automatizar o Simples depende de classificar bem cada receita. É um trabalho que o escritório pode adiantar em dezembro."
+    },
+    {
+     "titulo": "Genspark e Manus: agentes que prometem entregar o trabalho pronto (conteúdo de marca)",
+     "fonte": "Exame (conteúdo de marca)",
+     "data": "15/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/genspark-e-manus-os-agentes-de-ia-que-prometem-entregar-o-trabalho-pronto/",
+     "tema": "Ferramentas",
+     "resumo": "A Genspark informa receita anualizada de US$ 250 milhões e mais de 7 mil clientes empresariais; o Manus lançou a versão 2.0 em setembro e diz operar de forma independente após o fim do negócio com a Meta. Segundo a Deloitte, 38% dos líderes de tecnologia testam agentes e 11% os têm em produção.",
+     "porQueImporta": "Relatórios e apresentações saem mais rápido, mas número e fonte continuam a exigir conferência."
+    },
+    {
+     "titulo": "MyHub IA: o que checar antes de assinar um agregador de IAs (conteúdo de marca)",
+     "fonte": "Exame (conteúdo de marca)",
+     "data": "15/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/myhub-ia-e-confiavel-o-que-checar-antes-de-testar-apps-de-ia-virais/",
+     "tema": "Ferramentas",
+     "resumo": "A plataforma brasileira reúne vários modelos em uma assinatura. No Reclame Aqui, teve 1.367 reclamações de junho a novembro de 2026, com 66% resolvidas e reputação regular. Os termos permitem usar interações para melhorar respostas e compartilhar dados com parceiros.",
+     "porQueImporta": "Antes de assinar, vale ler a regra de uso de dados e de cancelamento. Documento de cliente não deve entrar em ferramenta sem essa análise."
+    },
+    {
+     "titulo": "Edição de vídeo com IA: ferramentas que cortam, legendam e dublam (conteúdo de marca)",
+     "fonte": "Exame (conteúdo de marca)",
+     "data": "15/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/edicao-de-video-com-ia-as-ferramentas-que-cortam-legendam-e-dublam-sozinhas-e-como-usa-las/",
+     "tema": "Ferramentas",
+     "resumo": "A matéria compara ferramentas como Descript, CapCut, Premiere e Veed. Pesquisa da Wyzowl com 266 pessoas aponta que 63% dos profissionais já usaram IA para criar ou editar vídeos, 12 pontos a mais que no ano anterior.",
+     "porQueImporta": "Para quem produz conteúdo técnico, cortar silêncios e legendar são tarefas simples de delegar. Termos fiscais na legenda pedem revisão."
+    },
+    {
+     "titulo": "Perplexity, Luzia e Monica: para que servem as IAs menos conhecidas (conteúdo de marca)",
+     "fonte": "Exame (conteúdo de marca)",
+     "data": "15/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/perplexity-luzia-e-monica-as-ias-menos-famosas-que-ja-tem-publico-no-brasil/",
+     "tema": "Ferramentas",
+     "resumo": "A Perplexity responde com indicação das fontes, a Luzia funciona no WhatsApp e transcreve áudios, e a Monica reúne vários modelos em um só lugar. Recursos e limites variam conforme o plano.",
+     "porQueImporta": "Resposta com fonte facilita a conferência, mas não substitui a leitura da norma no texto oficial."
+    },
+    {
+     "titulo": "Tractian e Enter viram unicórnios brasileiros com IA",
+     "fonte": "Brasil 247",
+     "data": "15/12/2026",
+     "url": "https://www.brasil247.com/empreender/brasil-ganha-dois-novos-unicornios-com-avanco-da-inteligencia-artificial/",
+     "tema": "Mercado",
+     "resumo": "A Tractian, de manutenção industrial, foi avaliada em US$ 1,4 bilhão, e a Enter, do setor jurídico, em US$ 1,3 bilhão. As cinco startups brasileiras de IA que mais captaram em 2026 somam mais de US$ 500 milhões. O país tem 97 startups com IA como atividade principal, segundo a ABStartups.",
+     "porQueImporta": "O investimento vai para IA especializada em um setor. Conhecimento técnico de área, como o tributário, ganha valor na criação de produtos."
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "titulo": "IA que opera o computador por voz, conselhos atrasados no controle e lei sem data",
    "resumo": "OpenAI e Google puseram na rua agentes que agem no computador e na conta do usuário, com pedido de confirmação antes de passos sensíveis. Do outro lado, 66% dos conselheiros ouvidos no Brasil veem suas empresas no começo do controle de riscos, e o marco legal da IA pode ficar para 2027. Dobra Labs, HappyRobot e Scooto mostram que o ganho aparece quando a empresa organiza seus dados e decide onde a pessoa continua no comando.",
@@ -1818,156 +1923,6 @@
      "comoUsaIA": "Combina Claude, ChatGPT e Gemini com tecnologia própria para analisar texto, imagem, áudio e vídeo.",
      "numeros": "Pré-seed de cerca de R$ 2,9 milhões (Alexia Ventures e investidora-anjo); planos de R$ 39,90 e R$ 89,90 por mês.",
      "licao": "Dá para montar produto sobre modelos prontos, combinados com regras definidas por especialistas, sem treinar um modelo do zero."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "titulo": "IA corporativa ganha escala, e a governança ainda não acompanha",
-   "resumo": "O uso de IA no trabalho dobrou no Brasil, mas quase metade dos profissionais usa por conta própria e só 27% das empresas têm governança madura para agentes. Ao mesmo tempo, fornecedores passam a oferecer retenção zero de dados e limites de uso mais rígidos: a pergunta deixa de ser se a empresa usa IA e passa a ser com que regra.",
-   "noticias": [
-    {
-     "titulo": "Estreia da Anthropic na Nasdaq: alta de 17% e cerca de US$ 14 bilhões deixados na mesa",
-     "fonte": "Exame",
-     "data": "24/11/2026",
-     "url": "https://exame.com/carreira/por-que-a-alta-de-17-no-maior-ipo-da-historia-custou-bilhoes-a-anthropic/",
-     "tema": "Mercado",
-     "resumo": "A dona do Claude precificou o IPO a US$ 83 por ação, acima da faixa de US$ 70 a US$ 78, e estreou em 19/11 fechando a US$ 97,17 (+17,07%). Com a colocação privada, a captação somou US$ 107,3 bilhões. A diferença entre o preço da oferta e o fechamento, multiplicada pelas ações vendidas, dá cerca de US$ 14 bilhões que a empresa deixou de captar.",
-     "porQueImporta": "O maior IPO da história confirma o volume de capital indo para IA corporativa. Para empresas usuárias, o efeito prático é concorrência maior entre fornecedores de modelos e pressão por preço e por garantias de uso de dados."
-    },
-    {
-     "titulo": "Uso diário de IA no trabalho dobrou no Brasil em 18 meses",
-     "fonte": "Exame",
-     "data": "24/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/uso-diario-de-ia-no-trabalho-dobrou-no-brasil-em-18-meses-o-que-isso-muda-na-sua-rotina/",
-     "tema": "Trabalho",
-     "resumo": "Levantamento do LinkedIn mostra que o uso diário de IA no trabalho entre usuários brasileiros da rede passou de 17% para 35% entre 2024 e 2025, e o semanal de 15% para 25%. 79% dizem que a IA os torna mais eficientes. Os usos mais citados são pautas de reunião, rascunhos de ata e relatórios.",
-     "porQueImporta": "Em escritório contábil, as mesmas tarefas (atas, relatórios, e-mails a clientes) são as primeiras a ganhar tempo. A ressalva da própria pesquisa vale em dobro na área fiscal: conferir o resultado e não colocar dado sigiloso de cliente fora das ferramentas autorizadas."
-    },
-    {
-     "titulo": "43% dos profissionais usam IA por conta própria, sem incentivo da empresa",
-     "fonte": "Exame",
-     "data": "24/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/por-conta-propria-43-dos-profissionais-usam-ia-sem-incentivo-da-empresa-como-virar-referencia/",
-     "tema": "Trabalho",
-     "resumo": "Estudo da WeWork com a Offerwise, com 2.500 profissionais, aponta que 43% usam IA por iniciativa própria, enquanto só 19% dizem que a organização incentiva o uso. A recomendação é medir o ganho em uma tarefa repetitiva antes e depois da IA e levar o resultado à liderança.",
-     "porQueImporta": "Uso sem política da empresa é risco de vazamento de dados fiscais e trabalhistas. Escritórios e departamentos fiscais precisam de regra clara: quais ferramentas, com quais dados e quem revisa."
-    },
-    {
-     "titulo": "Empresas poderão usar o Claude sem que a Anthropic retenha os dados",
-     "fonte": "Exame",
-     "data": "23/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/claude-protecao-dados-empresas-anthropic/",
-     "tema": "Ferramentas",
-     "resumo": "A Anthropic abriu em beta público o Enterprise Frontier Safeguards, com retenção zero do conteúdo coberto e registros de segurança criptografados guardados em ambiente controlado pelo cliente. Funciona na plataforma da Anthropic, na AWS (Bedrock) e no Google Cloud, sem taxa adicional além do custo de uso.",
-     "porQueImporta": "Retenção de dados é a principal objeção de escritórios e empresas a usar IA com documentos de clientes. Recursos desse tipo tendem a virar exigência em contratos com fornecedores de IA."
-    },
-    {
-     "titulo": "Harvey, startup de IA jurídica, monta equipe em São Paulo",
-     "fonte": "Exame",
-     "data": "23/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/harvey-ia-advocacia-sao-paulo/",
-     "tema": "Negócios",
-     "resumo": "A Harvey anunciou equipe em São Paulo para atender Brasil e América Latina, com vagas em vendas, atendimento e engenharia jurídica. A plataforma já funciona em português e usa fontes jurídicas locais por parcerias com JUIT e Jusratio. Entre os clientes estão Machado Meyer, Mattos Filho, Pinheiro Neto, Gerdau e XP.",
-     "porQueImporta": "IA especializada chega ao mercado brasileiro de serviços profissionais pelo jurídico; o tributário é o próximo passo natural. Surgem vagas híbridas, que pedem conhecimento técnico da área e domínio de ferramentas de IA."
-    },
-    {
-     "titulo": "95% das empresas brasileiras querem IA agêntica, mas só 27% têm governança madura",
-     "fonte": "Exame",
-     "data": "23/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/95-das-empresas-brasileiras-querem-adotar-ia-agentica-mas-so-27-tem-governanca-madura/",
-     "tema": "Empresas",
-     "resumo": "Pesquisa da Deloitte com 3.235 líderes em 24 países, 115 deles no Brasil, indica que 95% das organizações brasileiras pretendem adotar agentes de IA em até dois anos, mas só 27% têm modelo de governança maduro. A EY aponta que 21% dos brasileiros já delegam decisões a IA autônoma.",
-     "porQueImporta": "Agente que executa tarefas (emitir, conciliar, pagar) sem governança vira risco fiscal. Quem desenha controles e trilhas de revisão para esses agentes ocupa um espaço que a maioria das empresas ainda não preencheu."
-    },
-    {
-     "titulo": "Orçamento de IA nas grandes empresas deve ir de 28% para 45% até 2028",
-     "fonte": "Exame",
-     "data": "23/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/orcamento-de-ia-nas-grandes-empresas-deve-passar-de-28-para-45-ate-2028-aponta-idc/",
-     "tema": "Empresas",
-     "resumo": "Estudo da IDC encomendado pela Microsoft Brasil, com 73 executivos de empresas com mais de mil funcionários, mostra 28% do orçamento de investimento já ligado a IA, com previsão de 45% em 2028. 56% usam agentes de IA em piloto ou produção, e 30% citam falta de talentos como barreira.",
-     "porQueImporta": "A falta de gente que una conhecimento do negócio e IA é a barreira mais citada. Para profissionais fiscais, o recado é de demanda: quem entende o processo tributário e sabe automatizá-lo é raro."
-    },
-    {
-     "titulo": "Governo federal prepara duas IAs que alteram registros em bases públicas",
-     "fonte": "Convergência Digital",
-     "data": "24/11/2026",
-     "url": "https://convergenciadigital.com.br/governo/governo-esta-prestes-a-lancar-duas-ia-transacionais-nos-servicos-digitais/",
-     "tema": "Governo",
-     "resumo": "Na abertura da Semana Dados BR, o Ministério da Gestão anunciou dois serviços de IA transacional prontos para lançamento, capazes de alterar registros em bases do governo. Há mais de 300 soluções de IA em operação em 78 órgãos federais. Os serviços e as formas de autenticação e correção de erros não foram detalhados.",
-     "porQueImporta": "Atendimento público que executa, e não só responde, pode chegar a serviços usados por empresas e contadores. Vale acompanhar quais cadastros serão alcançados e como contestar uma alteração indevida."
-    },
-    {
-     "titulo": "ChatGPT pago terá limite de uso medido em tokens a partir de dezembro",
-     "fonte": "Canaltech",
-     "data": "24/11/2026",
-     "url": "https://canaltech.com.br/inteligencia-artificial/gpt-62-chega-aos-usuarios-do-chatgpt-com-alertas-de-preco-mas-ha-um-problema/",
-     "tema": "Ferramentas",
-     "resumo": "Com o GPT-6.2 liberado nos planos Plus, Pro, Business e Enterprise, a OpenAI informou que Plus, Pro e Business passam a ter, em dezembro, limites compartilhados entre ChatGPT e Codex, medidos em tokens. As quantidades não foram divulgadas; o modo Instant fica fora da conta.",
-     "porQueImporta": "Dezembro é mês de pico no escritório contábil. Quem usa a ferramenta para ler normas, revisar planilhas ou gerar código precisa acompanhar o consumo para não ficar sem acesso no fechamento."
-    }
-   ],
-   "negocios": [
-    {
-     "nome": "Dynamox",
-     "quem": "Guillaume Barrault, CEO",
-     "local": "Florianópolis (SC)",
-     "fonte": "Exame",
-     "data": "23/11/2026",
-     "url": "https://exame.com/negocios/o-big-brother-da-prevencao-industrial-processa-25-bilhoes-de-dados-por-dia/",
-     "negocio": "Sensores, software e IA para prever falhas em máquinas industriais antes que parem a produção (manutenção preditiva).",
-     "comoUsaIA": "A IA lê os dados dos sensores instalados nos equipamentos e avisa quando um padrão indica falha próxima.",
-     "numeros": "Mais de 2,5 bilhões de dados processados por dia, presença em mais de 50 países, crescimento acima de 30% ao ano desde 2022 e equipe de 100 para mais de 450 pessoas. Clientes como Bunge, ArcelorMittal, Usiminas e Alcoa.",
-     "licao": "O valor não está no modelo de IA, e sim no dado próprio que ninguém mais tem. Vale para escritórios: a base histórica de notas e apurações dos clientes é o ativo."
-    },
-    {
-     "nome": "Ainwater",
-     "quem": "Camilo Huneeus, CEO e cofundador",
-     "local": "Chile, com escritório em Porto Alegre (RS)",
-     "fonte": "Exame",
-     "data": "23/11/2026",
-     "url": "https://exame.com/negocios/startup-chilena-de-ia-para-tratamento-de-agua-capta-us-13-milhao-e-mira-expansao-no-brasil/",
-     "negocio": "Plataforma de IA que monitora e otimiza o tratamento de água e de fluidos industriais, com alertas, recomendações e controle remoto.",
-     "comoUsaIA": "Junta dados de sensores, automação e registros manuais da planta e recomenda ajustes de operação.",
-     "numeros": "Captou US$ 1,3 milhão (cerca de R$ 7,6 milhões), opera em 103 plantas e mira mais de mil até o fim de 2027. Clientes no Brasil incluem Klabin, Irani e Sanepar.",
-     "licao": "Nicho técnico e chato, com dor clara de custo, é onde a IA vira negócio rápido. A Ainwater não vende IA: vende economia de água e de produto químico."
-    },
-    {
-     "nome": "Guardian RH",
-     "quem": "Empresa de software de folha de pagamento",
-     "local": "Nova Lima (MG)",
-     "fonte": "Exame (ranking Negócios em Expansão 2026)",
-     "data": "26/08/2026",
-     "url": "https://exame.com/revista-exame/de-2-milhoes-a-5-milhoes-de-reais-2/",
-     "negocio": "Software de folha de pagamento por assinatura, com mais de 120 empresas clientes.",
-     "comoUsaIA": "IA no CRM, em painéis de gestão, num vendedor digital (SDR) e em agentes que corrigem dados de cadastro.",
-     "numeros": "Receita de R$ 2,02 milhões para R$ 3,71 milhões em um ano (+83,2%).",
-     "licao": "Negócio de rotina trabalhista e de dados, muito próximo da contabilidade, crescendo com IA aplicada a vender e a limpar cadastro, e não com um produto de IA."
-    },
-    {
-     "nome": "Fortio Soluções Logísticas",
-     "quem": "Thiago dos Santos, CEO",
-     "local": "Belo Horizonte (MG)",
-     "fonte": "Exame (ranking Negócios em Expansão 2026)",
-     "data": "26/08/2026",
-     "url": "https://exame.com/revista-exame/de-2-milhoes-a-5-milhoes-de-reais-2/",
-     "negocio": "Plataforma de logística e crédito para o transporte de cargas.",
-     "comoUsaIA": "Atendimento por IA no WhatsApp para cadastrar motoristas e acompanhar cargas.",
-     "numeros": "Receita de R$ 2,06 milhões para R$ 4,17 milhões em um ano (+101,9%).",
-     "licao": "Automatizar o atendimento repetitivo no WhatsApp foi o que liberou a equipe para crescer. É o primeiro passo mais barato para pequenas empresas."
-    },
-    {
-     "nome": "Pieter Levels (PhotoAI, InteriorAI)",
-     "quem": "Empreendedor que trabalha sozinho",
-     "local": "Holanda",
-     "fonte": "Exame",
-     "data": "02/06/2025",
-     "url": "https://exame.com/inteligencia-artificial/com-ia-empreendedor-fatura-sozinho-us-35-milhoes-por-ano/",
-     "negocio": "Portfólio de produtos digitais, como geração de fotos e de projetos de decoração por IA.",
-     "comoUsaIA": "A IA escreve de 80% a 95% do código dos aplicativos e cuida de atendimento, moderação e reembolsos.",
-     "numeros": "Cerca de US$ 3,5 milhões por ano, margens acima de 90% e nenhum funcionário.",
-     "licao": "Caso referência de empresa de uma pessoa só. Mais de 70 projetos lançados desde 2012 e só quatro deram certo: a IA barateia o teste, não elimina a tentativa."
     }
    ]
   }
