@@ -1,6 +1,116 @@
 {
  "temas": [
   {
+   "id": "credito-estoque-simples-hibrido",
+   "titulo": "Crédito da CBS sobre o estoque: o que muda para o Simples híbrido",
+   "sub": "O ADI RFB nº 10/2026 confirma o crédito presumido sobre o estoque de abertura para quem está no Simples e paga a CBS pelo regime regular.",
+   "atualizado": "2026-12-17",
+   "norma": "Ato Declaratório Interpretativo RFB nº 10, de 15/12/2026, publicado no DOU de 16/12/2026",
+   "ementa": "Dispõe sobre a apropriação de crédito presumido da CBS por optantes do Simples Nacional que apuram a contribuição pelo regime regular. (Síntese do conteúdo, e não a ementa oficial.)",
+   "literal": "O contribuinte sujeito ao regime regular da CBS poderá apropriar crédito presumido da referida contribuição sobre o estoque [...]",
+   "literalRef": "Decreto nº 12.955/2026, art. 605, caput (trecho), dispositivo ao qual o ADI RFB nº 10/2026 remete. Fonte: Câmara dos Deputados, norma atualizada.",
+   "oQueDiz": "A empresa do Simples que escolheu pagar a CBS fora do DAS em 2027, no chamado Simples híbrido, pode usar o crédito presumido sobre o estoque de abertura. O ato é interpretativo: não cria benefício novo, apenas confirma que a regra da LC nº 214/2025 vale também para esse grupo. Quem recolhe a CBS dentro do DAS fica fora. O direito não alcança todo o estoque: cada item precisa se encaixar em uma das hipóteses da lei.",
+   "pontos": [
+    "ADI nº 10, art. 2º: quem está no Simples e escolheu pagar a CBS pelo regime regular tem direito ao crédito presumido do art. 381 da LC nº 214/2025, nas condições dos arts. 605 a 613 do Decreto nº 12.955/2026.",
+    "Decreto, art. 605 (hipóteses): o crédito incide sobre o estoque de 1º/01/2027 em três situações: empresa no regime cumulativo de PIS/Cofins em 31/12/2026, bens com substituição tributária ou tributação monofásica, e parcela com vedação parcial de crédito.",
+    "Arts. 606, 608 e 610 (inventário): contagem única em 31/12/2026, com nota de origem, registro no Livro de Inventário e memória de cálculo por item, guardada por cinco anos.",
+    "Art. 607 (bens e percentual): só bens novos, comprados de pessoa jurídica no país ou importados, para revenda, produção ou serviços. São 9,25% nas compras internas; nos importados, vale o PIS/Cofins-Importação efetivamente pago, sem o adicional.",
+    "Art. 607 (uso): apropriação até 30/06/2027 e uso em 12 parcelas mensais iguais, só contra a CBS, sem ressarcimento. O art. 381, § 1º, da LC nº 214/2025 exclui itens com alíquota zero, isenção ou suspensão, uso e consumo, imobilizado e imóveis.",
+    "Arts. 609 e 611: o estoque é avaliado pelo custo de aquisição, conforme as regras do IRPJ, e a devolução de item a partir de 1º/01/2027 exige estorno do crédito."
+   ],
+   "porQue": "Mercadoria comprada em 2026 já carrega PIS e Cofins no custo. Sem o crédito, a venda em 2027 pagaria CBS sobre um produto já tributado. A lei previu o crédito para quem está no regime regular, mas havia dúvida sobre o Simples híbrido. O ADI nº 10 responde a essa dúvida duas semanas antes do inventário.",
+   "datas": [
+    {
+     "data": "16/12/2026",
+     "quem": "Publicação do ADI nº 10 no DOU"
+    },
+    {
+     "data": "20/12/2026",
+     "quem": "Fim do prazo para cancelar a opção pelo regime regular; quem cancela recolhe a CBS no DAS e fica sem esse crédito"
+    },
+    {
+     "data": "31/12/2026",
+     "quem": "Data única do inventário do estoque de abertura"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "Início da cobrança da CBS"
+    },
+    {
+     "data": "30/06/2027",
+     "quem": "Último dia para apurar e apropriar o crédito"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: loja de autopeças de Fortaleza no Simples híbrido (números ilustrativos)",
+    "passos": [
+     "A Autopeças Parangaba (fictícia) está no Simples e escolheu pagar IBS e CBS pelo regime regular no primeiro semestre de 2027.",
+     "Em 31/12/2026, o estoque a custo de aquisição soma R$ 400.000: R$ 240.000 em peças com tributação monofásica e R$ 160.000 em outros itens.",
+     "Sobre as peças monofásicas, supondo que estejam na lista do art. 381, II, o crédito é de 9,25% de R$ 240.000: R$ 22.200.",
+     "O uso é em 12 parcelas: R$ 1.850 por mês, apenas contra a CBS devida.",
+     "Os outros R$ 160.000 dariam mais R$ 14.800, mas o enquadramento é discutível, porque a empresa não estava no regime cumulativo em 31/12/2026. O valor fica separado até a conferência.",
+     "Se a loja cancelar a opção pelo regime regular até 20/12, volta a pagar a CBS no DAS, e os R$ 22.200 deixam de existir."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "O alcance para itens que não são monofásicos nem têm substituição tributária ainda gera leituras diferentes.",
+      "O prazo para cancelar o regime regular termina em 20/12, antes do inventário: a decisão depende de estimativa do estoque.",
+      "Sem nota de origem e memória de cálculo por item, o crédito pode ser glosado."
+     ]
+    },
+    {
+     "titulo": "Quem fica fora",
+     "itens": [
+      "Empresas do Simples que pagam a CBS dentro do DAS.",
+      "Itens com alíquota zero, isenção ou suspensão de PIS/Cofins.",
+      "Uso e consumo, ativo imobilizado, imóveis e bens usados."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Listar os clientes do Simples com opção pelo regime regular em 2027 e calcular o crédito antes de decidir pelo cancelamento.",
+    "Separar o estoque por situação de PIS/Cofins: monofásico, substituição tributária, alíquota zero e demais itens.",
+    "Fazer a contagem em 31/12/2026 e guardar nota de origem e memória de cálculo por item.",
+    "Conferir cada produto com a lista do art. 381, II, da LC nº 214/2025.",
+    "Incluir no fluxo de caixa de 2027 apenas a parcela mensal de crédito com enquadramento seguro."
+   ],
+   "cuidado": "As fontes não detalham do mesmo modo o alcance para o Simples. Conjur e Tax Prático citam 9,25% sobre o estoque elegível. Já a análise do Meu Contador Online, sobre a regra do decreto, entende que no Simples híbrido só entram bens monofásicos ou com substituição tributária. O ADI confirma o direito, mas remete aos requisitos do decreto. Itens fora da hipótese do art. 605, II, pedem análise antes do uso. O exemplo é ilustrativo.",
+   "fonte": "Atlas Público / DOU (16/12/2026); Decreto nº 12.955/2026 (Câmara dos Deputados); Conjur (16/12/2026); Tax Prático (16/12/2026)",
+   "url": "https://atlaspublico.com.br/regulacao/dou/ato-declaratorio-interpretativo-rfb-n-10-de-15-de-dezembro-de-2026-1043980",
+   "cadeia": {
+    "titulo": "Do ADI nº 10 ao caixa do Simples híbrido",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "O ADI nº 10 confirma o crédito sobre o estoque para o Simples no regime regular da CBS."
+     },
+     {
+      "etapa": "Processo",
+      "texto": "A contagem de 31/12/2026 vira prova: sem inventário por item, não há crédito."
+     },
+     {
+      "etapa": "Cadastro/dado",
+      "texto": "NCM e situação de PIS/Cofins definem quais itens entram na base."
+     },
+     {
+      "etapa": "Crédito",
+      "texto": "O custo dos itens elegíveis gera 9,25%, dividido em 12 parcelas."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "Cada parcela reduz a CBS do mês, sem devolução em dinheiro."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Manter ou cancelar o regime regular até 20/12 já com o valor do crédito na conta."
+     }
+    ]
+   }
+  },
+  {
    "id": "ajuste-fiscal-pl-6155",
    "titulo": "Ajuste fiscal: a Lei nº 15.588/2026 explicada",
    "sub": "Sancionada em 15/12, a lei cria a Cide-Digital de 5%, eleva a CSLL dos bancos a 25%, tributa LCI e LCA novas em 5% e inicia o Imposto Seletivo em 02/02/2027.",
@@ -120,19 +230,19 @@
    "id": "recolhimento-cbs-ibs-2027",
    "titulo": "Pagamento da CBS e do IBS em 2027: estimativa e acerto",
    "sub": "De janeiro a outubro de 2027, a empresa paga uma estimativa no mês seguinte e acerta o saldo no segundo mês.",
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-17",
    "norma": "Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, publicado no DOU de 15/12/2026",
    "ementa": "Cria regime temporário e excepcional de recolhimento da CBS e do IBS para os períodos de apuração de janeiro a outubro de 2027. (Síntese do conteúdo, e não a ementa oficial.)",
    "literal": "",
-   "literalRef": "Trecho literal não reproduzido; a redação oficial deve ser conferida no DOU de 15/12/2026.",
-   "oQueDiz": "O regulamento manda pagar a CBS até o último dia útil do mês seguinte ao da apuração. O ato mantém um pagamento nesse prazo, mas por estimativa, e deixa o acerto para depois, quando os créditos já puderem ser conferidos. Os prazos mudam ao longo do ano e são diferentes para a CBS e para o IBS.",
+   "literalRef": "Trecho literal não reproduzido; a redação oficial está no PDF do CGIBS.",
+   "oQueDiz": "O regulamento manda pagar a CBS até o último dia útil do mês seguinte ao da apuração. O ato mantém um pagamento nesse prazo, mas por estimativa, e deixa o acerto para depois, quando os créditos já puderem ser conferidos. Quem paga o saldo inteiro na primeira data fica dispensado da estimativa. Os prazos mudam ao longo do ano e são diferentes para a CBS e para o IBS.",
    "pontos": [
-    "Alcance: regime de pagamento temporário e excepcional para a CBS e o IBS dos períodos de apuração de janeiro a outubro de 2027.",
-    "CBS de janeiro a maio: o saldo vence no último dia útil do segundo mês seguinte ao da apuração. A CBS de janeiro, por exemplo, fecha em 31/03/2027.",
-    "IBS de janeiro a março: saldo até o último dia útil de abril de 2027. IBS de abril e maio: último dia útil do segundo mês seguinte.",
-    "CBS e IBS de junho a outubro: saldo até o dia 15 do segundo mês seguinte.",
-    "Art. 3º (saldo estimado): nos períodos que o artigo alcança, a empresa calcula e paga uma estimativa até o último dia útil do mês seguinte ao da apuração, salvo dispensa prevista na norma.",
-    "Créditos e importação: créditos podem abater débitos do mesmo tributo de períodos anteriores ainda não vencidos. O regime não vale para importação de bens materiais."
+    "Art. 2º (IBS de janeiro a março): saldo até o último dia útil de abril de 2027, 30/04.",
+    "Art. 3º (saldo): CBS de janeiro a maio e IBS de abril e maio vencem no último dia útil do segundo mês seguinte. De junho a outubro, os dois vencem no dia 15 do segundo mês seguinte.",
+    "Art. 4º (estimativa): pagamento até o último dia útil do mês seguinte, pela diferença entre débitos e créditos. Vale para a CBS de janeiro a outubro e para o IBS de abril a outubro.",
+    "Art. 4º (dispensa): quem paga o saldo inteiro até essa primeira data não precisa calcular nem recolher a estimativa.",
+    "Art. 4º (apuração assistida): quando a Receita ou o CGIBS oferecer o cálculo, o uso é obrigatório.",
+    "Arts. 5º a 7º: crédito pode abater débito não vencido do mesmo tributo de período anterior; vencimento em dia não útil é antecipado; importação de bens materiais fica fora."
    ],
    "porQue": "Na CBS e no IBS, o crédito depende do que aconteceu na operação do fornecedor, e os sistemas de apuração estreiam em 2027. Sem esse intervalo, a empresa pagaria o valor cheio antes de confirmar os créditos. A separação entre estimativa e acerto havia sido anunciada em novembro, quando a previsão era de projeto de lei complementar.",
    "datas": [
@@ -173,11 +283,17 @@
    },
    "blocos": [
     {
-     "titulo": "O que ainda precisa ser conferido no texto oficial",
+     "titulo": "O que o texto oficial esclareceu",
      "itens": [
-      "Quais períodos o art. 3º alcança com o pagamento estimado.",
-      "Quem fica dispensado da estimativa.",
-      "Como são tratados juros e multa quando a estimativa fica abaixo do valor definitivo."
+      "A estimativa está no art. 4º e vale para a CBS de janeiro a outubro e para o IBS de abril a outubro.",
+      "A dispensa é por tributo e por mês: basta quitar o saldo inteiro até o último dia útil do mês seguinte.",
+      "Quando houver apuração assistida da Receita ou do CGIBS, o uso é obrigatório."
+     ]
+    },
+    {
+     "titulo": "O que ainda pede atenção",
+     "itens": [
+      "O tratamento de juros e multa quando a estimativa fica abaixo do valor definitivo deve ser conferido no ato."
      ]
     }
    ],
@@ -188,9 +304,9 @@
     "Separar a importação de bens, que fica fora do regime.",
     "Prever no sistema a mudança para o dia 15 a partir da apuração de junho."
    ],
-   "cuidado": "Os pontos seguem a análise da Tax Prático. Os períodos alcançados pelo art. 3º e as hipóteses de dispensa da estimativa devem ser conferidos no DOU. A COAD lista o ato em 16/12; a Tax Prático informa publicação em 15/12. As datas foram calculadas pelo calendário de dias úteis, sem considerar feriados locais. O exemplo é ilustrativo.",
-   "fonte": "Tax Prático (16/12/2026); Conexões Contabilidade (prazo do regulamento)",
-   "url": "https://www.taxpratico.com.br/detalhes-artigo/reforma-tributaria-novas-regras-e-prazos-para-recolhimento-da-cbs-e-do-ibs-em-2027",
+   "cuidado": "A estimativa não alcança o IBS de janeiro a março de 2027, que tem um único vencimento em 30/04. As datas foram calculadas pelo calendário de dias úteis, sem considerar feriados locais; quando o dia não é útil, o pagamento é antecipado. O exemplo é ilustrativo.",
+   "fonte": "Receita Federal (16/12/2026); CGIBS, texto oficial; Tax Prático (16/12/2026)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
    "cadeia": {
     "titulo": "Do Ato Conjunto nº 15 ao caixa de cada mês",
     "elos": [
