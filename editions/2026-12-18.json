@@ -1,0 +1,693 @@
+{
+ "date": "2026-12-18",
+ "titulo": "STF mantém a CBS em janeiro, e drawback fica sem habilitação até junho",
+ "periodo": "De quinta-feira, 17/12/2026, dia inteiro, até a manhã de sexta-feira, 18/12/2026 (8h30). Sem feriado no intervalo.",
+ "tags": [
+  "Drawback",
+  "CBS 2027",
+  "STF",
+  "Reporto",
+  "Ceará",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "A dispensa de habilitação do drawback vale até 30/06/2027 e depende de ato concessório válido para cada insumo. Importação de insumo fora do ato ou com ato vencido paga CBS e IBS na entrada a partir de 1º/01/2027, data agora confirmada pela maioria do STF. Conferir os atos concessórios antes do primeiro desembaraço de janeiro evita tributo antecipado no caixa.",
+ "destaques": [
+  "STF: seis ministros referendam a decisão que mantém a CBS e o IBS em 1º/01/2027.",
+  "Drawback: Ato Conjunto nº 17 dispensa a habilitação para suspender CBS e IBS até 30/06/2027.",
+  "Reporto e consignação: Atos Conjuntos nº 16 e 18 fixam prazos e condições para operações com bens suspensos.",
+  "IA e dados: votação do marco legal da IA fica para 21/12, e o Bradesco leva simulador de IBS e CBS ao app de empresas."
+ ],
+ "conexao": {
+  "texto": "O STF confirmou que a CBS começa em 1º/01/2027, e no mesmo dia a Receita e o Comitê Gestor dispensaram a habilitação que travava o drawback. Uma decisão fecha a porta do adiamento; a outra mostra que o próprio Fisco ainda ajusta regras na última hora, por atos provisórios com prazo. Quem exporta ou usa regimes especiais entra em 2027 com regra válida, mas temporária: o controle do ato concessório e dos prazos passa a valer dinheiro no caixa.",
+  "liga": [
+   "STF mantém CBS e IBS em 1º/01/2027 (ADIs 8.053 e 8.071)",
+   "Ato Conjunto RFB/CGIBS nº 17/2026 (drawback sem habilitação até 30/06/2027)"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE ou da Prefeitura de Fortaleza no período. Em 17/12, a Câmara Municipal de Fortaleza aprovou o orçamento de 2027, de R$ 17,54 bilhões, sem alteração de tributos municipais informada. O Refis-CE (ICMS, IPVA e ITCD) segue com adesão até 30/12.",
+  "olho": "Para a indústria exportadora cearense, como calçados, castanha e frutas, o Ato Conjunto nº 17 evita pagar CBS e IBS na compra de insumos em janeiro só por falta de habilitação: basta ato concessório válido. Para o Complexo do Pecém, o Ato Conjunto nº 18 define quanto custa vender antes de cinco anos um equipamento comprado no Reporto. E a maioria no STF confirma que comércio e serviços de Fortaleza emitem notas com CBS a partir de 1º/01/2027."
+ },
+ "normaExplicada": {
+  "norma": "Ato Conjunto RFB/CGIBS nº 17, de 15/12/2026, publicado no DOU de 17/12/2026 (edição extra)",
+  "ementa": "Dispõe sobre a dispensa de habilitação para a suspensão da CBS e do IBS no regime aduaneiro especial de drawback, na modalidade suspensão. (Síntese do conteúdo, e não a ementa oficial.)",
+  "pontos": [
+   "Art. 1º: o ato trata da dispensa de habilitação para a suspensão da CBS e do IBS no drawback, prevista no art. 161, § 4º, do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026.",
+   "Art. 2º: até 30/06/2027, as pessoas jurídicas beneficiárias do drawback, na modalidade suspensão, ficam dispensadas da habilitação.",
+   "Art. 3º: no mesmo período, a suspensão da CBS e do IBS depende de ato concessório de drawback válido, emitido conforme a legislação aduaneira.",
+   "Art. 3º, parágrafo único: o ato concessório serve como prova da condição de beneficiária perante a Receita Federal e o Comitê Gestor.",
+   "Art. 4º: vigência na data da publicação no DOU e no site do CGIBS."
+  ],
+  "literal": "",
+  "literalRef": "Texto literal não reproduzido: o inteiro teor está no DOU de 17/12/2026, edição extra, página 2.",
+  "oQueDiz": "Até 30/06/2027, a empresa que já tem drawback-suspensão não precisa de habilitação específica para comprar ou importar insumos com CBS e IBS suspensos. O ato concessório de drawback válido, emitido pelas regras aduaneiras, passa a ser a prova do direito. Depois dessa data, vale a habilitação que ainda será regulamentada.",
+  "porQue": "O Decreto nº 12.955/2026 e a Resolução CGIBS nº 6/2026 condicionaram a suspensão à habilitação prévia, mas o procedimento não havia sido criado. Sem a dispensa, o exportador pagaria CBS e IBS na compra de insumos a partir de janeiro e só recuperaria o valor como crédito depois, com custo de caixa. O ato fecha esse vazio por seis meses.",
+  "datas": [
+   {
+    "data": "17/12/2026",
+    "quem": "Publicação no DOU (edição extra) e início da vigência"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "Início da cobrança da CBS (e do IBS de teste)"
+   },
+   {
+    "data": "30/06/2027",
+    "quem": "Fim da dispensa de habilitação para beneficiários do drawback-suspensão"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: fabricante de calçados de Fortaleza com drawback (números ilustrativos)",
+   "passos": [
+    "A Calçados Messejana (fictícia) importa R$ 800.000 em insumos em janeiro de 2027 para produzir sapatos que serão exportados.",
+    "Sem suspensão, pagaria na importação CBS de 10,4% e IBS de 0,1%: R$ 84.000 saindo do caixa no desembaraço.",
+    "Esse valor viraria crédito, mas só seria compensado nas apurações seguintes; como a empresa exporta quase tudo, o saldo credor tenderia a se acumular.",
+    "Com ato concessório de drawback-suspensão válido, a importação sai com CBS e IBS suspensos: os R$ 84.000 ficam no caixa.",
+    "Se o ato concessório estiver vencido ou não cobrir aquele insumo, a suspensão não se aplica e o tributo é devido na entrada."
+   ]
+  },
+  "oQueFazer": [
+   "Listar os clientes com drawback-suspensão e conferir validade, itens e quantidades de cada ato concessório.",
+   "Ajustar o cadastro fiscal e o ERP para indicar a suspensão da CBS e do IBS nas notas e declarações de importação dos insumos.",
+   "Guardar o ato concessório junto às notas de entrada, porque ele é a prova do direito.",
+   "Agendar revisão para maio de 2027, para acompanhar a regra definitiva de habilitação antes de 30/06/2027."
+  ],
+  "cuidado": "O ato é temporário e não cria a habilitação definitiva. Ele não dispensa o cumprimento do compromisso de exportação: insumo não exportado nos prazos do drawback volta a ser tributado. O exemplo usa a alíquota de referência de 2027 e números ilustrativos.",
+  "fonte": "Atlas Público / DOU de 17/12/2026 (edição extra); Diário do Transporte (18/12/2026)",
+  "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-17-de-15-de-dezembro-de-2026-1051233"
+ },
+ "cadeia": {
+  "titulo": "Do Ato Conjunto nº 17 ao caixa do exportador",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "O Ato Conjunto nº 17 dispensa a habilitação do drawback até 30/06/2027."
+   },
+   {
+    "etapa": "Processo",
+    "texto": "A suspensão passa a depender só do ato concessório válido."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "ERP e declaração de importação precisam indicar a suspensão por insumo."
+   },
+   {
+    "etapa": "Crédito",
+    "texto": "Sem tributo pago na entrada, não se forma saldo credor a recuperar."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "A CBS e o IBS dos insumos deixam de sair no desembaraço."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Renovar atos concessórios e planejar a habilitação definitiva antes de julho."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Drawback em 2027: que importações podem sair com CBS e IBS suspensos",
+  "texto": "A suspensão vale só para o insumo coberto por ato concessório válido na data do registro da importação ou da compra. Uma consulta que cruza as entradas com os atos concessórios mostra o que está protegido e o que vai pagar tributo na entrada.",
+  "checklist": [
+   "Cada ato concessório está dentro da validade em janeiro de 2027?",
+   "Os NCMs importados constam do ato concessório?",
+   "A quantidade importada cabe no saldo do ato?",
+   "O ERP marca a suspensão de CBS e IBS por item?",
+   "O compromisso de exportação está sendo acompanhado?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabelas fictícias)",
+  "sql": "-- Importações de 2027 cobertas por ato concessório de drawback válido\n-- Tabelas fictícias: importacoes(di, data_registro, ncm, qtd, valor_aduaneiro)\n--   atos_concessorios(numero, ncm, validade_fim, saldo_qtd) | Sintaxe PostgreSQL\nSELECT i.di, i.ncm, i.qtd, i.valor_aduaneiro,\n       a.numero AS ato,\n       CASE\n         WHEN a.numero IS NULL THEN 'sem ato: tributa'\n         WHEN i.data_registro > a.validade_fim THEN 'ato vencido: tributa'\n         WHEN i.qtd > a.saldo_qtd THEN 'excede saldo: analisar'\n         ELSE 'suspensao ok'\n       END AS situacao,\n       ROUND(i.valor_aduaneiro * 0.105, 2) AS cbs_ibs_estimado\nFROM importacoes i\nLEFT JOIN atos_concessorios a ON a.ncm = i.ncm\nWHERE i.data_registro >= DATE '2027-01-01'\nORDER BY situacao, i.valor_aduaneiro DESC;",
+  "ferramenta": "Ato Conjunto RFB/CGIBS nº 17/2026 (Atlas Público / DOU)",
+  "ferramentaUrl": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-17-de-15-de-dezembro-de-2026-1051233"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Drawback: exportadores ficam dispensados de habilitação para suspender CBS e IBS até 30/06/2027 (Ato Conjunto RFB/CGIBS nº 17/2026)",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 17, de 15/12/2026, publicado no DOU de 17/12/2026 (edição extra). O regulamento exige habilitação prévia para suspender a CBS e o IBS nas compras do drawback, mas a regra dessa habilitação ainda não existia a duas semanas do início da cobrança. O ato troca a habilitação, até 30/06/2027, pelo ato concessório de drawback já usado na legislação aduaneira. Detalhado na Norma explicada.",
+     "pontos": [
+      "Art. 1º: o ato trata da dispensa de habilitação para a suspensão da CBS e do IBS no drawback, prevista no art. 161, § 4º, do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026.",
+      "Art. 2º: até 30/06/2027, as pessoas jurídicas beneficiárias do drawback, na modalidade suspensão, ficam dispensadas da habilitação.",
+      "Art. 3º: no mesmo período, a suspensão da CBS e do IBS depende de ato concessório de drawback válido, emitido conforme a legislação aduaneira.",
+      "Art. 3º, parágrafo único: o ato concessório serve como prova da condição de beneficiária perante a Receita Federal e o Comitê Gestor.",
+      "Art. 4º: vigência na data da publicação no DOU e no site do CGIBS."
+     ],
+     "literal": "",
+     "impacto": "Indústrias exportadoras com drawback-suspensão podem comprar e importar insumos com CBS e IBS suspensos desde 1º/01/2027, sem esperar habilitação nova. A condição é ter ato concessório válido e vigente.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "17/12/2026",
+       "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-17-de-15-de-dezembro-de-2026-1051233"
+      },
+      {
+       "nome": "Diário do Transporte",
+       "data": "18/12/2026",
+       "url": "https://diariodotransporte.com.br/2026/12/18/reforma-tributaria-receita-federal-simplifica-acesso-a-beneficios-fiscais-para-exportadores-incluindo-fabricantes-de-onibus-e-regulamenta-transferencia-de-equipamentos-ferroviarios-e-portuarios/"
+      }
+     ]
+    },
+    {
+     "titulo": "Consignação: bens exportados e não vendidos têm 360 dias para voltar sem CBS e IBS (Ato Conjunto RFB/CGIBS nº 16/2026)",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 16, de 15/12/2026, publicado no DOU de 17/12/2026 (edição extra). Define como comprovar o retorno de bens exportados sem incidência da CBS e do IBS e fixa prazo para a volta de mercadorias enviadas em consignação.",
+     "pontos": [
+      "Art. 1º: regula a justificativa do retorno ao país de bens exportados (art. 76, I, do Decreto nº 12.955/2026 e Resolução CGIBS nº 6/2026) e fixa prazo para o retorno de bens enviados em consignação e não vendidos.",
+      "Art. 2º: a declaração de importação do retorno deve trazer os documentos que comprovem o enquadramento na hipótese de não incidência.",
+      "Art. 3º: prazo geral de 360 dias, contados do desembaraço da exportação em consignação, para o retorno sem CBS e IBS.",
+      "Art. 3º, parágrafo único: pedras preciosas e semipreciosas e joias (NCM 71.02, 71.03, 71.13, 71.14 e 71.16) têm 720 dias, prorrogáveis uma vez por igual período.",
+      "Art. 4º: vigência na data da publicação."
+     ],
+     "literal": "",
+     "impacto": "Exportadores que vendem em consignação no exterior precisam controlar a data do desembaraço de cada remessa. Depois de 360 dias (720 para joias e pedras), o retorno passa a ser tributado como importação.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "17/12/2026",
+       "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-16-de-15-de-dezembro-de-2026-1051232"
+      }
+     ]
+    },
+    {
+     "titulo": "Reporto: transferência de equipamentos antes de cinco anos exige pagar CBS e IBS suspensos ou autorização prévia (Ato Conjunto RFB/CGIBS nº 18/2026)",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 18, de 15/12/2026, publicado no DOU de 17/12/2026 (edição extra). Regula a venda ou transferência de bens comprados com suspensão no Reporto, regime de portos e ferrovias, antes de cinco anos.",
+     "pontos": [
+      "Art. 2º: a transferência de bens do Reporto antes de cinco anos dos fatos geradores exige o pagamento prévio da CBS e do IBS suspensos, com multa e juros de mora.",
+      "Art. 2º: se o comprador também for beneficiário do Reporto e houver autorização prévia, a suspensão continua, e o adquirente assume a responsabilidade pelos tributos.",
+      "Art. 3º: o pedido é eletrônico, feito pela adquirente à Receita e compartilhado com o CGIBS, com dados do bem, notas fiscais, datas e valores suspensos.",
+      "Art. 4º: a autorização exige regularidade fiscal e previdenciária, ausência de sanções e habilitação no Reporto quando a suspensão for mantida.",
+      "Art. 5º: até 31/12/2027, a autorização do IBS é tácita se não houver decisão em 10 dias úteis após a decisão favorável sobre a CBS; recurso em 10 dias úteis.",
+      "Art. 6º: vigência na data da publicação."
+     ],
+     "literal": "",
+     "impacto": "Operadores portuários e ferroviários que planejam vender equipamentos em 2027 devem incluir no preço a CBS e o IBS suspensos, com multa e juros, ou pedir autorização prévia se o comprador também estiver no Reporto.",
+     "fontes": [
+      {
+       "nome": "Atlas Público / DOU",
+       "data": "17/12/2026",
+       "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-18-de-15-de-dezembro-de-2026-1051234"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita institui Política de Governança de Dados (Portaria RFB nº 765/2026)",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Portaria RFB nº 765, de 26/11/2026, publicada no DOU de 16/12/2026 (edição extra 1C). Cria a Política de Governança de Dados e a estrutura de gestão de dados da Receita Federal, com princípios, diretrizes e participação da área aduaneira.",
+     "pontos": [
+      "Institui a Política de Governança de Dados da RFB.",
+      "Cria a Estrutura de Governança e Gestão de Dados do órgão.",
+      "Fixa princípios e diretrizes para o uso e o tratamento de dados.",
+      "Inclui a Administração Aduaneira na estrutura de governança."
+     ],
+     "literal": "",
+     "impacto": "Norma interna, sem nova obrigação para contribuintes. Indica que o cruzamento de dados segue como base da fiscalização na entrada da CBS.",
+     "fontes": [
+      {
+       "nome": "Sindicomis / DOU",
+       "data": "17/12/2026",
+       "url": "https://sindicomis.com.br/diario-oficial-da-uniao-dou-17-12-2026/"
+      },
+      {
+       "nome": "Imprensa Nacional",
+       "data": "16/12/2026",
+       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16/12/2026&jornal=602&pagina=24&totalArquivos=60"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: notícias de 17/12 e manhã de 18/12",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Receita Federal: sem novos comunicados tributários nas páginas de notícias e da reforma tributária entre 17/12 e 8h30 de 18/12/2026. Os atos do período saíram no DOU (Atos Conjuntos nº 16, 17 e 18). Hoje vencem IRRF, retenções de CSRF, contribuições previdenciárias e a DCTFWeb Anual, conforme a agenda tributária.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Conferir as guias com vencimento em 18/12 (agenda tributária da Receita).",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "18/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias"
+      },
+      {
+       "nome": "Receita Federal",
+       "data": "18/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-18-12-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Marco legal da IA: votação fica para segunda-feira, 21/12 (PL 2.338/2023)",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "O projeto estava na pauta da Câmara de 17/12, mas a sessão do Congresso sobre vetos e orçamento se estendeu. Pelo acordo, a votação passa para 21/12, na Câmara e no Senado. Uma minuta de carta de 32 entidades (entre elas Brasscom, ABES, Amcham, FecomercioSP e Firjan) pede 15 dias entre o texto final e a votação.",
+     "pontos": [
+      "Substitutivo do relator Aguinaldo Ribeiro: prazo geral de adaptação cai de 24 para 12 meses.",
+      "Art. 9: candidato eliminado de seleção por decisão automatizada tem direito a explicação gratuita e revisão humana.",
+      "Art. 38: cada regulador pode flexibilizar exigências para micro e pequenas empresas, MEIs e startups.",
+      "Urgência aprovada em 16/12, por 298 votos a 154."
+     ],
+     "literal": "",
+     "impacto": "Empresas que usam IA para triagem de currículos, crédito ou atendimento devem aguardar o texto final, mas já podem mapear onde a IA decide sobre pessoas.",
+     "fontes": [
+      {
+       "nome": "Agência Câmara",
+       "data": "17/12/2026",
+       "url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+      },
+      {
+       "nome": "Exame",
+       "data": "17/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/entidades-adiamento-votacao-pl-ia/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF forma maioria para manter a CBS e o IBS em 1º/01/2027 (ADIs 8.053 e 8.071)",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "No plenário virtual extraordinário, seis ministros acompanharam o relator Dias Toffoli e referendaram a decisão de 16/12 que negou adiar a nova fase da transição: Toffoli, Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes e Edson Fachin. As ações da CNA, CNC, CNT e CNS pediam prorrogar as regras de teste de 2026 ou tratar 2027 como ano sem multas. Divergência entre fontes: o Conjur indica encerramento da sessão às 12h de 18/12; o Migalhas, às 23h59.",
+     "pontos": [
+      "Fundamento: a alíquota de referência fixada no ano anterior dá proteção mínima ao contribuinte, mesmo sem a noventena.",
+      "A retirada da noventena está na Constituição desde 2023 e não fere cláusula pétrea, segundo o relator.",
+      "Aplicar a noventena só à CBS quebraria a sincronia com o IBS.",
+      "Não foram vistas omissões do governo que justificassem mais prazo; o mérito ainda pode ser revisto."
+     ],
+     "literal": "",
+     "impacto": "Fato: a cobrança começa em 1º/01/2027. Interpretação: não há mais espaço para planejar com base em adiamento; emissores, cadastros e preços precisam estar prontos.",
+     "fontes": [
+      {
+       "nome": "Migalhas",
+       "data": "18/12/2026",
+       "url": "https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027"
+      },
+      {
+       "nome": "Conjur",
+       "data": "17/12/2026",
+       "url": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Split payment: governo nega que o Pix será taxado e diz que não há data para o início",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Circula a mensagem de que, a partir de 2027, quem receber R$ 100 por Pix ficaria com R$ 80. Segundo nota do Ministério da Fazenda citada pela imprensa, o split payment não cria tributo: separa a CBS e o IBS no pagamento de uma venda tributada. A primeira fase, opcional e só entre empresas, é prevista para o segundo semestre de 2027, com obrigatoriedade em 2028; o ritmo depende de ato conjunto ainda não publicado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Transferência entre pessoas físicas sem venda não sofre retenção. Comércio e serviços devem orientar clientes e funcionários para não recusar Pix com base no boato.",
+     "fontes": [
+      {
+       "nome": "TV Sim Brasil (com informações da Exame)",
+       "data": "18/12/2026",
+       "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/18/por-que-e-falso-pix-taxado-2027-split-payment"
+      }
+     ]
+    },
+    {
+     "titulo": "Drawback: dispensa responde ao vazio apontado pelo mercado",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Análises publicadas na semana apontavam que, a menos de um mês da CBS, exportadores não conseguiam pedir a habilitação exigida para suspender o tributo nos insumos, porque a regra não existia. O Ato Conjunto nº 17 resolve o problema até 30/06/2027, mas não cria a habilitação definitiva.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A regra definitiva ainda depende de novo ato. Quem usa drawback deve acompanhar a publicação até o fim do primeiro semestre de 2027.",
+     "fontes": [
+      {
+       "nome": "Jettax",
+       "data": "17/12/2026",
+       "url": "https://www.jettax.com.br/blog/drawback-em-2027-a-suspensao-da-cbs-depende-de-uma-habilitacao-que-ainda-nao-tem-regra/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: Bradesco põe simulador de IBS e CBS no app de empresas, ligado ao Pix",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "O Bradesco lançou no app Bradesco Empresas, para micro, pequenas e médias empresas, um simulador gratuito da reforma. Ele estima débitos e créditos de IBS e CBS a partir das entradas e saídas por Pix e permite consultar alíquotas por NCM e NBS. Agentes de IA, com supervisão humana, ajudaram a construir o motor de cálculo a partir de regras e códigos abertos da Receita; o lançamento levou cerca de três dias.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Clientes vão chegar ao escritório com números do banco. O contador precisa conferir classificação, regime e créditos antes de aceitar a estimativa como base de preço.",
+     "fontes": [
+      {
+       "nome": "Let's Money",
+       "data": "18/12/2026",
+       "url": "https://www.letsmoney.com.br/noticias/bradesco-simulador-reforma-tributaria-pix-empresas-ia/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: Creditas aceita simulação de empréstimo iniciada por ChatGPT, Claude e Grok",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A fintech adotou o protocolo aberto Poppy, da Sierra com a Meta, para que assistentes de IA simulem crédito com garantia de veículo. A contratação continua sendo do consumidor. A Creditas tem carteira de R$ 8,1 bilhões e estuda levar o modelo ao crédito com imóvel e ao consignado privado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Serviços financeiros e profissionais começam a ser comparados e iniciados por agentes de IA. Dados de oferta claros e estruturados passam a pesar na captação de clientes.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "17/12/2026",
+       "url": "https://exame.com/invest/minhas-financas/seu-assistente-de-ia-ja-pode-simular-um-emprestimo-que-usa-o-carro-como-garantia/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Intelbras usa IA de vídeo para cortar furtos de canetas emagrecedoras em farmácias",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A plataforma Defense IA 4.0 analisa imagens das câmeras e dispara alertas quando detecta risco, integrada a travas com senha nas geladeiras. Na RD Saúde, segundo a Intelbras, os medicamentos foram preservados em 85% das ocorrências acompanhadas entre junho e dezembro de 2026.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A IA vende melhor quando ataca uma perda concreta e mensurável. A mesma lógica serve a alertas de risco fiscal ou de inadimplência em escritórios.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "17/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/intelbras-ia-furtos-ozempic-mounjaro/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA no governo: Serpro prepara agentes de IA para 2027 e amplia fornecedores de hardware",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "O Serpro, que opera sistemas da Receita, pretende oferecer no primeiro semestre de 2027 uma ferramenta agêntica de desenvolvimento de software e uma plataforma para criar agentes de IA. A estatal escolheu três fornecedores de hardware de IA além da Nvidia e quer trazer de volta ao país dados hoje armazenados no exterior.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A infraestrutura que processa sistemas fiscais federais passa a incorporar agentes de IA, o que tende a chegar aos serviços digitais usados por contadores.",
+     "fontes": [
+      {
+       "nome": "Convergência Digital",
+       "data": "17/12/2026",
+       "url": "https://convergenciadigital.com.br/governo/serpro-avanca-com-ferramentas-agenticas-e-escolhe-tres-novos-fornecedores-de-hardware-para-ia/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: metade das empresas já trocou parte do trabalho por tecnologia, e a Receita abre 146 vagas",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Pesquisa do G4 com 703 empresários indica que 49,2% já substituíram parte da mão de obra por tecnologia; o financeiro lidera as citações de ganho de eficiência (12,4%). O presidente do G4 cita a reforma tributária entre os motivos para automatizar. No mesmo dia, o edital nº 1/2026 da Receita Federal (DOU de 18/12, seção 3) abriu 146 vagas para auditor-fiscal e analista tributário, com inscrições de 21/12/2026 a 04/02/2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Rotinas financeiras e fiscais são as primeiras a serem automatizadas. Profissionais que unem tributação, dados e IA ganham espaço tanto em empresas quanto no Fisco.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "17/12/2026",
+       "url": "https://exame.com/negocios/substituir-funcionarios-por-inteligencia-artificial-e-legitima-defesa-diz-tallis-gomes-do-g4/"
+      },
+      {
+       "nome": "Concursos no Brasil",
+       "data": "18/12/2026",
+       "url": "https://concursosnobrasil.com/concursos/2026/12/18/concurso-receita-federal-edital-publicado-com-146-vagas"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "18/12/2026",
+   "obrigacao": "IRRF, retenções de CSRF, contribuições previdenciárias e DCTFWeb Anual",
+   "afetados": "Empresas e empregadores",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-18-12-2026"
+  },
+  {
+   "data": "18/12/2026",
+   "obrigacao": "Encerramento da sessão virtual do STF sobre o início da CBS (12h ou 23h59, conforme a fonte)",
+   "afetados": "Empresas sujeitas à CBS e ao IBS",
+   "fonte": "Migalhas",
+   "url": "https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027"
+  },
+  {
+   "data": "20/12/2026",
+   "obrigacao": "Cancelamento da opção pelo Simples 2027 e pelo regime regular do IBS e da CBS",
+   "afetados": "Microempresas e empresas de pequeno porte",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
+  },
+  {
+   "data": "21/12/2026",
+   "obrigacao": "Votação prevista do marco legal da IA na Câmara e no Senado",
+   "afetados": "Empresas que usam ou desenvolvem IA",
+   "fonte": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+  },
+  {
+   "data": "24/12/2026",
+   "obrigacao": "Release 4 da NFS-e nacional (Simples Nacional), prevista",
+   "afetados": "Prestadores de serviço do Simples",
+   "fonte": "NFS-e Nacional",
+   "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE (ICMS, IPVA e ITCD)",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "OKariri",
+   "url": "https://okariri.com/ceara/cearenses-tem-ate-30-de-dezembro-para-regularizar-dividas-de-icms-ipva-e-itcd/"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Início da cobrança da CBS e do IBS de teste",
+   "afetados": "Contribuintes do regime regular",
+   "fonte": "Conjur",
+   "url": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
+  },
+  {
+   "data": "30/06/2027",
+   "obrigacao": "Fim da dispensa de habilitação no drawback-suspensão",
+   "afetados": "Exportadores com drawback",
+   "fonte": "Atlas Público / DOU",
+   "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-17-de-15-de-dezembro-de-2026-1051233"
+  }
+ ],
+ "acoes": [
+  "Conferir validade, NCMs e saldo dos atos concessórios de drawback dos clientes exportadores antes de 1º/01/2027.",
+  "Revisar com clientes do Reporto qualquer venda de equipamento prevista para 2027, incluindo CBS e IBS suspensos, multa e juros no preço.",
+  "Fechar até 20/12 as decisões do Simples híbrido, já que o STF manteve o início da CBS.",
+  "Preparar uma nota curta para clientes do varejo explicando que o Pix não será taxado e que o split payment ainda não tem data.",
+  "Rodar a consulta SQL de drawback da seção Fiscal e dados e levar o resultado ao Power BI, com um painel de importações suspensas, a analisar e tributadas."
+ ],
+ "glossario": [
+  {
+   "termo": "Drawback",
+   "def": "Regime aduaneiro que suspende ou isenta tributos de insumos usados em produtos exportados."
+  },
+  {
+   "termo": "Ato concessório",
+   "def": "Autorização que concede o drawback, com itens, quantidades e prazo de exportação."
+  },
+  {
+   "termo": "Habilitação",
+   "def": "Autorização prévia do Fisco para usar um benefício ou regime especial."
+  },
+  {
+   "termo": "Reporto",
+   "def": "Regime de incentivo à compra de equipamentos para portos e ferrovias, com tributos suspensos."
+  },
+  {
+   "termo": "Exportação em consignação",
+   "def": "Envio de mercadoria ao exterior sem venda prévia, para ser vendida lá."
+  },
+  {
+   "termo": "Referendo",
+   "def": "Julgamento em que o plenário confirma ou não uma decisão individual de ministro."
+  },
+  {
+   "termo": "Noventena",
+   "def": "Prazo de 90 dias entre a lei que cria ou aumenta tributo e a cobrança."
+  },
+  {
+   "termo": "Split payment",
+   "def": "Separação automática da CBS e do IBS no pagamento de uma venda."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "18/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+   "titulo": "Notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "18/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias",
+   "titulo": "Reforma Tributária do Consumo: últimas notícias"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "18/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-18-12-2026",
+   "titulo": "Agenda tributária de 18/12/2026"
+  },
+  {
+   "nome": "Sindicomis",
+   "data": "17/12/2026",
+   "url": "https://sindicomis.com.br/diario-oficial-da-uniao-dou-17-12-2026/",
+   "titulo": "DOU de 17/12/2026: atos da Receita"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "17/12/2026",
+   "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-17-de-15-de-dezembro-de-2026-1051233",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 17/2026"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "17/12/2026",
+   "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-16-de-15-de-dezembro-de-2026-1051232",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 16/2026"
+  },
+  {
+   "nome": "Atlas Público / DOU",
+   "data": "17/12/2026",
+   "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-18-de-15-de-dezembro-de-2026-1051234",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 18/2026"
+  },
+  {
+   "nome": "Diário do Transporte",
+   "data": "18/12/2026",
+   "url": "https://diariodotransporte.com.br/2026/12/18/reforma-tributaria-receita-federal-simplifica-acesso-a-beneficios-fiscais-para-exportadores-incluindo-fabricantes-de-onibus-e-regulamenta-transferencia-de-equipamentos-ferroviarios-e-portuarios/",
+   "titulo": "Receita simplifica benefícios para exportadores"
+  },
+  {
+   "nome": "Jettax",
+   "data": "17/12/2026",
+   "url": "https://www.jettax.com.br/blog/drawback-em-2027-a-suspensao-da-cbs-depende-de-uma-habilitacao-que-ainda-nao-tem-regra/",
+   "titulo": "Drawback em 2027"
+  },
+  {
+   "nome": "Migalhas",
+   "data": "18/12/2026",
+   "url": "https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027",
+   "titulo": "STF forma maioria para manter IBS e CBS em 2027"
+  },
+  {
+   "nome": "Conjur",
+   "data": "17/12/2026",
+   "url": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/",
+   "titulo": "Supremo tem maioria contra adiamento"
+  },
+  {
+   "nome": "Agência Câmara",
+   "data": "17/12/2026",
+   "url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial",
+   "titulo": "Votação do marco legal da IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "17/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/entidades-adiamento-votacao-pl-ia/",
+   "titulo": "Entidades pedem adiamento do PL da IA"
+  },
+  {
+   "nome": "TV Sim Brasil",
+   "data": "18/12/2026",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/18/por-que-e-falso-pix-taxado-2027-split-payment",
+   "titulo": "Pix não será taxado"
+  },
+  {
+   "nome": "Let's Money",
+   "data": "18/12/2026",
+   "url": "https://www.letsmoney.com.br/noticias/bradesco-simulador-reforma-tributaria-pix-empresas-ia/",
+   "titulo": "Simulador de IBS e CBS do Bradesco"
+  },
+  {
+   "nome": "Exame",
+   "data": "17/12/2026",
+   "url": "https://exame.com/invest/minhas-financas/seu-assistente-de-ia-ja-pode-simular-um-emprestimo-que-usa-o-carro-como-garantia/",
+   "titulo": "Creditas e assistentes de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "17/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/intelbras-ia-furtos-ozempic-mounjaro/",
+   "titulo": "Intelbras e furtos em farmácias"
+  },
+  {
+   "nome": "Convergência Digital",
+   "data": "17/12/2026",
+   "url": "https://convergenciadigital.com.br/governo/serpro-avanca-com-ferramentas-agenticas-e-escolhe-tres-novos-fornecedores-de-hardware-para-ia/",
+   "titulo": "Serpro e ferramentas agênticas"
+  },
+  {
+   "nome": "Exame",
+   "data": "17/12/2026",
+   "url": "https://exame.com/negocios/substituir-funcionarios-por-inteligencia-artificial-e-legitima-defesa-diz-tallis-gomes-do-g4/",
+   "titulo": "Pesquisa G4 sobre automação"
+  },
+  {
+   "nome": "Concursos no Brasil",
+   "data": "18/12/2026",
+   "url": "https://concursosnobrasil.com/concursos/2026/12/18/concurso-receita-federal-edital-publicado-com-146-vagas",
+   "titulo": "Edital da Receita Federal"
+  },
+  {
+   "nome": "Poder News",
+   "data": "17/12/2026",
+   "url": "https://podernews.com.br/2026/12/17/cmfor-aprova-orcamento-de-r-1754-bilhoes-para-2027-com-521-emendas/",
+   "titulo": "Orçamento de Fortaleza 2027"
+  },
+  {
+   "nome": "OKariri",
+   "data": "18/12/2026",
+   "url": "https://okariri.com/ceara/cearenses-tem-ate-30-de-dezembro-para-regularizar-dividas-de-icms-ipva-e-itcd/",
+   "titulo": "Refis-CE até 30/12"
+  }
+ ]
+}

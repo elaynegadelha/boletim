@@ -1,6 +1,111 @@
 {
  "temas": [
   {
+   "id": "drawback-reporto-cbs-ibs",
+   "titulo": "Drawback, Reporto e consignação: CBS e IBS suspensos a partir de 2027",
+   "sub": "Os Atos Conjuntos RFB/CGIBS nº 16, 17 e 18/2026 dispensam a habilitação do drawback até 30/06/2027 e fixam regras para Reporto e exportação em consignação.",
+   "atualizado": "2026-12-18",
+   "norma": "Ato Conjunto RFB/CGIBS nº 17, de 15/12/2026, publicado no DOU de 17/12/2026 (edição extra); Atos Conjuntos RFB/CGIBS nº 16 e 18, de 15/12/2026, publicados no mesmo DOU",
+   "ementa": "Dispõe sobre a dispensa de habilitação para a suspensão da CBS e do IBS no regime aduaneiro especial de drawback, na modalidade suspensão. (Síntese do conteúdo, e não a ementa oficial.)",
+   "literal": "",
+   "literalRef": "Texto literal não reproduzido: o inteiro teor está no DOU de 17/12/2026, edição extra, página 2.",
+   "oQueDiz": "Até 30/06/2027, a empresa que já tem drawback-suspensão não precisa de habilitação específica para comprar ou importar insumos com CBS e IBS suspensos. O ato concessório de drawback válido, emitido pelas regras aduaneiras, passa a ser a prova do direito. Depois dessa data, vale a habilitação que ainda será regulamentada. Os Atos Conjuntos nº 16 e 18, publicados junto, fixam 360 dias para o retorno sem tributo de bens exportados em consignação e as condições para transferir equipamentos do Reporto antes de cinco anos.",
+   "pontos": [
+    "Art. 2º: até 30/06/2027, as pessoas jurídicas beneficiárias do drawback, na modalidade suspensão, ficam dispensadas da habilitação.",
+    "Art. 3º: no mesmo período, a suspensão da CBS e do IBS depende de ato concessório de drawback válido, emitido conforme a legislação aduaneira.",
+    "Art. 3º, parágrafo único: o ato concessório serve como prova da condição de beneficiária perante a Receita Federal e o Comitê Gestor.",
+    "Art. 3º: prazo geral de 360 dias, contados do desembaraço da exportação em consignação, para o retorno sem CBS e IBS.",
+    "Art. 2º: a transferência de bens do Reporto antes de cinco anos dos fatos geradores exige o pagamento prévio da CBS e do IBS suspensos, com multa e juros de mora.",
+    "Art. 5º: até 31/12/2027, a autorização do IBS é tácita se não houver decisão em 10 dias úteis após a decisão favorável sobre a CBS; recurso em 10 dias úteis."
+   ],
+   "porQue": "O Decreto nº 12.955/2026 e a Resolução CGIBS nº 6/2026 condicionaram a suspensão à habilitação prévia, mas o procedimento não havia sido criado. Sem a dispensa, o exportador pagaria CBS e IBS na compra de insumos a partir de janeiro e só recuperaria o valor como crédito depois, com custo de caixa. O ato fecha esse vazio por seis meses.",
+   "datas": [
+    {
+     "data": "17/12/2026",
+     "quem": "Publicação no DOU (edição extra) e início da vigência"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "Início da cobrança da CBS (e do IBS de teste)"
+    },
+    {
+     "data": "30/06/2027",
+     "quem": "Fim da dispensa de habilitação para beneficiários do drawback-suspensão"
+    },
+    {
+     "data": "31/12/2027",
+     "quem": "Fim da autorização tácita do IBS no Reporto (10 dias úteis após decisão favorável da CBS)"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: fabricante de calçados de Fortaleza com drawback (números ilustrativos)",
+    "passos": [
+     "A Calçados Messejana (fictícia) importa R$ 800.000 em insumos em janeiro de 2027 para produzir sapatos que serão exportados.",
+     "Sem suspensão, pagaria na importação CBS de 10,4% e IBS de 0,1%: R$ 84.000 saindo do caixa no desembaraço.",
+     "Esse valor viraria crédito, mas só seria compensado nas apurações seguintes; como a empresa exporta quase tudo, o saldo credor tenderia a se acumular.",
+     "Com ato concessório de drawback-suspensão válido, a importação sai com CBS e IBS suspensos: os R$ 84.000 ficam no caixa.",
+     "Se o ato concessório estiver vencido ou não cobrir aquele insumo, a suspensão não se aplica e o tributo é devido na entrada."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "A habilitação definitiva do drawback ainda não foi regulamentada.",
+      "Ato concessório vencido ou sem o NCM do insumo faz a CBS e o IBS serem cobrados na entrada.",
+      "Saldo credor de exportadores pode se acumular se a suspensão não for aplicada."
+     ]
+    },
+    {
+     "titulo": "Quem é afetado",
+     "itens": [
+      "Indústrias exportadoras com drawback-suspensão.",
+      "Exportadores que vendem em consignação no exterior, com prazo especial para joias e pedras.",
+      "Operadores de portos e ferrovias com bens comprados no Reporto."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Listar os clientes com drawback-suspensão e conferir validade, itens e quantidades de cada ato concessório.",
+    "Ajustar o cadastro fiscal e o ERP para indicar a suspensão da CBS e do IBS nas notas e declarações de importação dos insumos.",
+    "Guardar o ato concessório junto às notas de entrada, porque ele é a prova do direito.",
+    "Agendar revisão para maio de 2027, para acompanhar a regra definitiva de habilitação antes de 30/06/2027.",
+    "Incluir CBS e IBS suspensos, multa e juros no preço de venda de equipamento do Reporto antes de cinco anos."
+   ],
+   "cuidado": "O ato é temporário e não cria a habilitação definitiva. Ele não dispensa o cumprimento do compromisso de exportação: insumo não exportado nos prazos do drawback volta a ser tributado. O exemplo usa a alíquota de referência de 2027 e números ilustrativos.",
+   "fonte": "Atlas Público / DOU de 17/12/2026 (edição extra); Diário do Transporte (18/12/2026)",
+   "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-17-de-15-de-dezembro-de-2026-1051233",
+   "cadeia": {
+    "titulo": "Do Ato Conjunto nº 17 ao caixa do exportador",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "O Ato Conjunto nº 17 dispensa a habilitação do drawback até 30/06/2027."
+     },
+     {
+      "etapa": "Processo",
+      "texto": "A suspensão passa a depender só do ato concessório válido."
+     },
+     {
+      "etapa": "Cadastro/dado",
+      "texto": "ERP e declaração de importação precisam indicar a suspensão por insumo."
+     },
+     {
+      "etapa": "Crédito",
+      "texto": "Sem tributo pago na entrada, não se forma saldo credor a recuperar."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "A CBS e o IBS dos insumos deixam de sair no desembaraço."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Renovar atos concessórios e planejar a habilitação definitiva antes de julho."
+     }
+    ]
+   }
+  },
+  {
    "id": "credito-estoque-simples-hibrido",
    "titulo": "Crédito da CBS sobre o estoque: o que muda para o Simples híbrido",
    "sub": "O ADI RFB nº 10/2026 confirma o crédito presumido sobre o estoque de abertura para quem está no Simples e paga a CBS pelo regime regular.",
