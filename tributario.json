@@ -1,6 +1,112 @@
 {
  "temas": [
   {
+   "id": "retencao-ir-csll-2027",
+   "titulo": "Retenção na fonte em 2027: só IR e CSLL",
+   "sub": "A IN RFB nº 2.356/2026 tira PIS e Cofins da retenção sobre serviços a partir de 1º/01/2027 e consolida as regras de IR e CSLL para empresas e órgãos públicos.",
+   "atualizado": "2026-12-21",
+   "norma": "Instrução Normativa RFB nº 2.356, de 15/12/2026, publicada no DOU de 16/12/2026 (edição extra nº 236-C, Seção 1)",
+   "ementa": "Dispõe sobre a retenção na fonte do imposto sobre a renda e da CSLL sobre pagamentos por serviços e pelo fornecimento de bens e serviços, nas hipóteses que menciona. (Síntese da ementa.)",
+   "literal": "Art. 6º O valor da retenção na fonte da CSLL será determinado mediante a aplicação do percentual de 1% (um por cento) sobre o valor bruto da nota ou documento fiscal.",
+   "literalRef": "Art. 6º, caput, da IN RFB nº 2.356/2026 (reprodução do DOU de 16/12/2026, edição extra).",
+   "oQueDiz": "A partir de 1º/01/2027, uma única IN passa a reger a retenção de IR e CSLL em pagamentos por serviços entre empresas e em pagamentos feitos por órgãos públicos. O IR segue com 1% ou 1,5%, conforme o serviço. Nas contribuições, só a CSLL de 1% continua sendo retida: PIS e Cofins saem da retenção, que até 2026 somava 4,65% (CSLL 1%, Cofins 3% e PIS 0,65%).",
+   "pontos": [
+    "Art. 1º: a IN reúne em um só texto a retenção na fonte de IR e CSLL em pagamentos entre pessoas jurídicas de direito privado e em pagamentos feitos por órgãos públicos federais, estaduais, distritais e municipais.",
+    "Arts. 2º e 3º: retenção de IR de 1% sobre limpeza, conservação, manutenção, segurança, vigilância, transporte de valores e locação de mão de obra (incisos I a VII), e de 1,5% sobre assessoria creditícia, serviços profissionais, comissões, propaganda e cooperativas de trabalho (incisos VIII a XII).",
+    "Arts. 5º a 7º: a retenção das contribuições passa a alcançar só a CSLL, de 1% sobre o valor bruto da nota, com Darf no código 5987 até o último dia útil do segundo decêndio do mês seguinte. PIS/Pasep e Cofins deixam de compor a retenção (antes, 4,65% no total).",
+    "Arts. 22 e 27: sem retenção nos pagamentos a optantes do Simples Nacional (quanto às receitas do regime) e a entidades listadas, como templos, partidos, sindicatos e condomínios; o optante do Simples também não é obrigado a reter.",
+    "Arts. 13 a 21 e Anexo X: órgãos públicos retêm IR e CSLL com percentuais por tipo de bem ou serviço; nos estados e municípios, o IR retido fica com o próprio ente.",
+    "Arts. 135, 146 e 147: dispensa de retenção de valor igual ou inferior a R$ 10,00; revogação de mais de 20 normas, como a IN RFB nº 1.234/2012 e a IN SRF nº 459/2004; vigência em 1º/01/2027."
+   ],
+   "porQue": "Com a CBS no lugar do PIS e da Cofins em 2027, a retenção dessas contribuições perde a base. A Receita aproveitou para consolidar mais de 20 normas antigas, algumas da década de 1980, em um texto único, inclusive as regras de retenção por órgãos públicos.",
+   "datas": [
+    {
+     "data": "16/12/2026",
+     "quem": "Publicação no DOU (edição extra nº 236-C)"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "Vigência: tomadores de serviço passam a reter só IR e CSLL"
+    },
+    {
+     "data": "20/01/2027",
+     "quem": "Prazo estimado do primeiro Darf de CSLL retida (último dia útil do 2º decêndio de janeiro), referente a pagamentos de dezembro de 2026 pelas regras antigas; confirmar na agenda tributária"
+    },
+    {
+     "data": "Fevereiro de 2027",
+     "quem": "Primeiro recolhimento pelas regras novas, sobre pagamentos de janeiro"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: indústria de Fortaleza que contrata limpeza e consultoria (números ilustrativos)",
+    "passos": [
+     "A Indústria Pajuçara (fictícia) paga por mês R$ 50.000 a uma empresa de limpeza e R$ 30.000 a uma consultoria, ambas no lucro presumido.",
+     "Em 2026, retém da limpeza IR de 1% (R$ 500) e 4,65% de CSLL, PIS e Cofins (R$ 2.325): o prestador recebe R$ 47.175.",
+     "Na consultoria, retém IR de 1,5% (R$ 450) e 4,65% (R$ 1.395): o prestador recebe R$ 28.155.",
+     "Em 2027, pela IN nº 2.356, a limpeza tem IR de 1% (R$ 500) e só CSLL de 1% (R$ 500): recebe R$ 49.000, R$ 1.825 a mais por mês.",
+     "A consultoria tem IR de 1,5% (R$ 450) e CSLL de 1% (R$ 300): recebe R$ 29.250, R$ 1.095 a mais. O total retido pela indústria cai de R$ 4.670 para R$ 1.750 por mês.",
+     "Se o prestador fosse do Simples Nacional, não haveria retenção de IR nem de CSLL (art. 22)."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "Sistemas de contas a pagar ainda configurados com 4,65% de contribuições retidas em janeiro.",
+      "Cadastro de fornecedores sem a natureza do serviço ou sem a marcação do Simples Nacional.",
+      "Se o STF homologar o acordo de adiamento, PIS e Cofins continuam devidos até 28/02/2027, e a regra de retenção desse período pode receber ajuste."
+     ]
+    },
+    {
+     "titulo": "Quem é afetado",
+     "itens": [
+      "Empresas que contratam limpeza, vigilância, manutenção, locação de mão de obra e serviços profissionais.",
+      "Prestadores desses serviços no lucro presumido ou real, que recebem mais líquido.",
+      "Órgãos públicos federais, estaduais e municipais e seus fornecedores (Anexo X)."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Revisar no ERP e no sistema de contas a pagar os percentuais de retenção que valem a partir de 1º/01/2027, separando IR, CSLL e o fim do PIS e da Cofins retidos.",
+    "Conferir o cadastro de fornecedores: natureza do serviço, enquadramento nos incisos do art. 2º e opção pelo Simples Nacional.",
+    "Ajustar a EFD-Reinf e os códigos de Darf (CSLL: 5987) para os pagamentos de janeiro de 2027.",
+    "Orientar prestadores clientes sobre o aumento do valor líquido recebido e a nova forma de destacar as retenções na nota e no boleto (arts. 11 e 12).",
+    "Acompanhar se a Receita publica ajuste caso o STF homologue o acordo que mantém PIS e Cofins até 28/02/2027."
+   ],
+   "cuidado": "A regra de PIS e Cofins retidos foi escrita para um 2027 sem esses tributos. Se o acordo de adiamento for homologado, PIS e Cofins continuam devidos em janeiro e fevereiro, e pode haver ato complementar sobre a retenção nesse período. Até lá, vale o texto publicado.",
+   "fonte": "DOU de 16/12/2026, edição extra (reprodução integral em Rota da Jurisprudência)",
+   "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/IN_RFB_2356_2026.pdf",
+   "cadeia": {
+    "titulo": "Da IN RFB nº 2.356 ao caixa do prestador de serviço",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "A IN nº 2.356 tira PIS e Cofins da retenção e mantém IR e 1% de CSLL a partir de 1º/01/2027."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "ERP e contas a pagar precisam trocar a regra de 4,65% pela de 1% de CSLL nos pagamentos de janeiro."
+     },
+     {
+      "etapa": "Cadastro",
+      "texto": "Cada fornecedor precisa ter a natureza do serviço e a opção pelo Simples corretas para aplicar 1% ou 1,5% de IR."
+     },
+     {
+      "etapa": "Preço",
+      "texto": "O prestador recebe mais líquido e pode rever o preço ou a forma de cobrança nos contratos de 2027."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "Para o prestador, o dinheiro antes retido fica no caixa; para o tomador, diminui o Darf de retenções."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Testar as regras no sistema antes de 1º/01 e acompanhar o STF, que pode reabrir PIS e Cofins por dois meses."
+     }
+    ]
+   }
+  },
+  {
    "id": "drawback-reporto-cbs-ibs",
    "titulo": "Drawback, Reporto e consignação: CBS e IBS suspensos a partir de 2027",
    "sub": "Os Atos Conjuntos RFB/CGIBS nº 16, 17 e 18/2026 dispensam a habilitação do drawback até 30/06/2027 e fixam regras para Reporto e exportação em consignação.",

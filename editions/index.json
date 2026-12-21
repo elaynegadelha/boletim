@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-21",
+  "titulo": "Governo propõe CBS em março, e retenção de PIS e Cofins acaba em janeiro",
+  "atencao": "O adiamento da CBS para 1º/03/2027 ainda não vale: depende de homologação do STF, e até lá a data oficial continua 1º/01/2027. Sistemas, cadastros e notas devem seguir prontos para janeiro. Se o acordo for homologado, PIS, Cofins, IPI e IOF-Seguros continuam devidos em janeiro e fevereiro, e quem tiver desligado esses tributos no ERP terá de religá-los.",
+  "norma": "IN RFB nº 2.356/2026 (retenção de IR e CSLL a partir de 2027, sem PIS e Cofins)",
+  "conexao": "A IN RFB nº 2.356, publicada em 16/12, já trata 2027 como um ano sem PIS e Cofins na fonte: a retenção das contribuições passa a ser só de CSLL a partir de 1º/01. Três dias depois, o acordo levado ao STF prevê PIS e Cofins devidos até 28/02/2027. Se o acordo for homologado, a regra de retenção e o calendário dos tributos ficam desalinhados por dois meses, e a Receita deverá ajustar a norma (hipótese, ainda sem ato oficial). Os sistemas precisam aceitar as duas versões de janeiro.",
+  "tags": [
+   "CBS 2027",
+   "Adiamento",
+   "STF",
+   "Retenções",
+   "IR e CSLL",
+   "Ceará",
+   "IA"
+  ]
+ },
+ {
   "date": "2026-12-18",
   "titulo": "STF mantém a CBS em janeiro, e drawback fica sem habilitação até junho",
   "atencao": "A dispensa de habilitação do drawback vale até 30/06/2027 e depende de ato concessório válido para cada insumo. Importação de insumo fora do ato ou com ato vencido paga CBS e IBS na entrada a partir de 1º/01/2027, data agora confirmada pela maioria do STF. Conferir os atos concessórios antes do primeiro desembaraço de janeiro evita tributo antecipado no caixa.",

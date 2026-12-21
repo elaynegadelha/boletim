@@ -1,0 +1,677 @@
+{
+ "date": "2026-12-21",
+ "titulo": "Governo propõe CBS em março, e retenção de PIS e Cofins acaba em janeiro",
+ "periodo": "De sexta-feira, 18/12/2026, dia inteiro, até a manhã de segunda-feira, 21/12/2026 (8h30), incluindo o fim de semana de 19 e 20/12. Sem feriado no intervalo.",
+ "tags": [
+  "CBS 2027",
+  "Adiamento",
+  "STF",
+  "Retenções",
+  "IR e CSLL",
+  "Ceará",
+  "IA"
+ ],
+ "atencao": "O adiamento da CBS para 1º/03/2027 ainda não vale: depende de homologação do STF, e até lá a data oficial continua 1º/01/2027. Sistemas, cadastros e notas devem seguir prontos para janeiro. Se o acordo for homologado, PIS, Cofins, IPI e IOF-Seguros continuam devidos em janeiro e fevereiro, e quem tiver desligado esses tributos no ERP terá de religá-los.",
+ "destaques": [
+  "Adiamento: Fazenda, AGU e Comitê Gestor propõem ao STF levar a cobrança da CBS, do IBS e do Imposto Seletivo para 1º/03/2027.",
+  "Até a homologação, vale 1º/01/2027; o STF concluiu o referendo que manteve essa data por 6 a 0.",
+  "Retenções: a IN RFB nº 2.356 tira PIS e Cofins da retenção a partir de 1º/01/2027 e mantém IR e CSLL de 1%.",
+  "Simples: terminou no domingo, 20/12, o prazo para cancelar as opções de 2027.",
+  "IA: marco legal da IA está na pauta da Câmara hoje, às 10h, e o ChatGPT passa a enxergar câmera e tela na conversa por voz."
+ ],
+ "conexao": {
+  "texto": "A IN RFB nº 2.356, publicada em 16/12, já trata 2027 como um ano sem PIS e Cofins na fonte: a retenção das contribuições passa a ser só de CSLL a partir de 1º/01. Três dias depois, o acordo levado ao STF prevê PIS e Cofins devidos até 28/02/2027. Se o acordo for homologado, a regra de retenção e o calendário dos tributos ficam desalinhados por dois meses, e a Receita deverá ajustar a norma (hipótese, ainda sem ato oficial). Os sistemas precisam aceitar as duas versões de janeiro.",
+  "liga": [
+   "Acordo nas ADIs 8.053 e 8.071 (CBS, IBS e IS em 1º/03/2027)",
+   "IN RFB nº 2.356/2026 (retenção de IR e CSLL a partir de 2027)"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza ou da Assembleia Legislativa no período. O Refis-CE (ICMS, IPVA e ITCD) segue com adesão até 30/12/2026.",
+  "olho": "Para empresas do Ceará, o acordo muda o calendário só se o STF homologar: aí janeiro e fevereiro de 2027 seguem com PIS, Cofins e IPI, e ICMS e ISS continuam na sistemática de 2026, como prevê a cláusula 1.5. Já a IN RFB nº 2.356 vale de qualquer forma: prestadores de limpeza, vigilância, manutenção e serviços profissionais de Fortaleza passam a ter retidos IR e 1% de CSLL, sem os 3,65% de PIS e Cofins, o que aumenta o valor líquido recebido de clientes empresas a partir de janeiro."
+ },
+ "normaExplicada": {
+  "norma": "Instrução Normativa RFB nº 2.356, de 15/12/2026, publicada no DOU de 16/12/2026 (edição extra nº 236-C, Seção 1)",
+  "ementa": "Dispõe sobre a retenção na fonte do imposto sobre a renda e da CSLL sobre pagamentos por serviços e pelo fornecimento de bens e serviços, nas hipóteses que menciona. (Síntese da ementa.)",
+  "pontos": [
+   "Art. 1º: a IN reúne em um só texto a retenção na fonte de IR e CSLL em pagamentos entre pessoas jurídicas de direito privado e em pagamentos feitos por órgãos públicos federais, estaduais, distritais e municipais.",
+   "Arts. 2º e 3º: retenção de IR de 1% sobre limpeza, conservação, manutenção, segurança, vigilância, transporte de valores e locação de mão de obra (incisos I a VII), e de 1,5% sobre assessoria creditícia, serviços profissionais, comissões, propaganda e cooperativas de trabalho (incisos VIII a XII).",
+   "Arts. 5º a 7º: a retenção das contribuições passa a alcançar só a CSLL, de 1% sobre o valor bruto da nota, com Darf no código 5987 até o último dia útil do segundo decêndio do mês seguinte. PIS/Pasep e Cofins deixam de compor a retenção (antes, 4,65% no total).",
+   "Arts. 22 e 27: sem retenção nos pagamentos a optantes do Simples Nacional (quanto às receitas do regime) e a entidades listadas, como templos, partidos, sindicatos e condomínios; o optante do Simples também não é obrigado a reter.",
+   "Arts. 13 a 21 e Anexo X: órgãos públicos retêm IR e CSLL com percentuais por tipo de bem ou serviço; nos estados e municípios, o IR retido fica com o próprio ente.",
+   "Arts. 135, 146 e 147: dispensa de retenção de valor igual ou inferior a R$ 10,00; revogação de mais de 20 normas, como a IN RFB nº 1.234/2012 e a IN SRF nº 459/2004; vigência em 1º/01/2027."
+  ],
+  "literal": "Art. 6º O valor da retenção na fonte da CSLL será determinado mediante a aplicação do percentual de 1% (um por cento) sobre o valor bruto da nota ou documento fiscal.",
+  "literalRef": "Art. 6º, caput, da IN RFB nº 2.356/2026 (reprodução do DOU de 16/12/2026, edição extra).",
+  "oQueDiz": "A partir de 1º/01/2027, uma única IN passa a reger a retenção de IR e CSLL em pagamentos por serviços entre empresas e em pagamentos feitos por órgãos públicos. O IR segue com 1% ou 1,5%, conforme o serviço. Nas contribuições, só a CSLL de 1% continua sendo retida: PIS e Cofins saem da retenção, que até 2026 somava 4,65% (CSLL 1%, Cofins 3% e PIS 0,65%).",
+  "porQue": "Com a CBS no lugar do PIS e da Cofins em 2027, a retenção dessas contribuições perde a base. A Receita aproveitou para consolidar mais de 20 normas antigas, algumas da década de 1980, em um texto único, inclusive as regras de retenção por órgãos públicos.",
+  "datas": [
+   {
+    "data": "16/12/2026",
+    "quem": "Publicação no DOU (edição extra nº 236-C)"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "Vigência: tomadores de serviço passam a reter só IR e CSLL"
+   },
+   {
+    "data": "20/01/2027",
+    "quem": "Prazo estimado do primeiro Darf de CSLL retida (último dia útil do 2º decêndio de janeiro), referente a pagamentos de dezembro de 2026 pelas regras antigas; confirmar na agenda tributária"
+   },
+   {
+    "data": "Fevereiro de 2027",
+    "quem": "Primeiro recolhimento pelas regras novas, sobre pagamentos de janeiro"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: indústria de Fortaleza que contrata limpeza e consultoria (números ilustrativos)",
+   "passos": [
+    "A Indústria Pajuçara (fictícia) paga por mês R$ 50.000 a uma empresa de limpeza e R$ 30.000 a uma consultoria, ambas no lucro presumido.",
+    "Em 2026, retém da limpeza IR de 1% (R$ 500) e 4,65% de CSLL, PIS e Cofins (R$ 2.325): o prestador recebe R$ 47.175.",
+    "Na consultoria, retém IR de 1,5% (R$ 450) e 4,65% (R$ 1.395): o prestador recebe R$ 28.155.",
+    "Em 2027, pela IN nº 2.356, a limpeza tem IR de 1% (R$ 500) e só CSLL de 1% (R$ 500): recebe R$ 49.000, R$ 1.825 a mais por mês.",
+    "A consultoria tem IR de 1,5% (R$ 450) e CSLL de 1% (R$ 300): recebe R$ 29.250, R$ 1.095 a mais. O total retido pela indústria cai de R$ 4.670 para R$ 1.750 por mês.",
+    "Se o prestador fosse do Simples Nacional, não haveria retenção de IR nem de CSLL (art. 22)."
+   ]
+  },
+  "oQueFazer": [
+   "Revisar no ERP e no sistema de contas a pagar os percentuais de retenção que valem a partir de 1º/01/2027, separando IR, CSLL e o fim do PIS e da Cofins retidos.",
+   "Conferir o cadastro de fornecedores: natureza do serviço, enquadramento nos incisos do art. 2º e opção pelo Simples Nacional.",
+   "Ajustar a EFD-Reinf e os códigos de Darf (CSLL: 5987) para os pagamentos de janeiro de 2027.",
+   "Orientar prestadores clientes sobre o aumento do valor líquido recebido e a nova forma de destacar as retenções na nota e no boleto (arts. 11 e 12).",
+   "Acompanhar se a Receita publica ajuste caso o STF homologue o acordo que mantém PIS e Cofins até 28/02/2027."
+  ],
+  "cuidado": "A regra de PIS e Cofins retidos foi escrita para um 2027 sem esses tributos. Se o acordo de adiamento for homologado, PIS e Cofins continuam devidos em janeiro e fevereiro, e pode haver ato complementar sobre a retenção nesse período. Até lá, vale o texto publicado.",
+  "fonte": "DOU de 16/12/2026, edição extra (reprodução integral em Rota da Jurisprudência)",
+  "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/IN_RFB_2356_2026.pdf"
+ },
+ "cadeia": {
+  "titulo": "Da IN RFB nº 2.356 ao caixa do prestador de serviço",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A IN nº 2.356 tira PIS e Cofins da retenção e mantém IR e 1% de CSLL a partir de 1º/01/2027."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "ERP e contas a pagar precisam trocar a regra de 4,65% pela de 1% de CSLL nos pagamentos de janeiro."
+   },
+   {
+    "etapa": "Cadastro",
+    "texto": "Cada fornecedor precisa ter a natureza do serviço e a opção pelo Simples corretas para aplicar 1% ou 1,5% de IR."
+   },
+   {
+    "etapa": "Preço",
+    "texto": "O prestador recebe mais líquido e pode rever o preço ou a forma de cobrança nos contratos de 2027."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Para o prestador, o dinheiro antes retido fica no caixa; para o tomador, diminui o Darf de retenções."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Testar as regras no sistema antes de 1º/01 e acompanhar o STF, que pode reabrir PIS e Cofins por dois meses."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Retenções em 2027: quanto muda por fornecedor",
+  "texto": "A mudança de 4,65% para 1% nas contribuições retidas afeta cada pagamento de serviço. Uma consulta simples sobre o contas a pagar mostra quanto deixa de ser retido por fornecedor e indica cadastros que ainda aplicam a regra antiga.",
+  "checklist": [
+   "O cadastro de cada fornecedor indica a natureza do serviço conforme os incisos do art. 2º?",
+   "Os fornecedores do Simples estão marcados para não sofrer retenção?",
+   "O sistema já tem a regra de 2027, com CSLL de 1% e sem PIS e Cofins retidos?",
+   "A nota e o boleto do fornecedor trazem o valor bruto e cada retenção?",
+   "Existe plano B caso PIS e Cofins voltem para janeiro e fevereiro?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Retenções por fornecedor: regra de 2026 x regra de 2027 (IN RFB 2.356)\n-- Tabela fictícia: pagamentos(fornecedor, simples, faixa_ir, valor_bruto, data_pagto)\n-- faixa_ir: 1.0 (incisos I a VII) ou 1.5 (incisos VIII a XII) | Sintaxe PostgreSQL\nSELECT fornecedor,\n       SUM(valor_bruto) AS bruto,\n       SUM(CASE WHEN simples THEN 0 ELSE valor_bruto * (faixa_ir + 4.65) / 100 END) AS retido_2026,\n       SUM(CASE WHEN simples THEN 0 ELSE valor_bruto * (faixa_ir + 1.00) / 100 END) AS retido_2027,\n       SUM(CASE WHEN simples THEN 0 ELSE valor_bruto * 3.65 / 100 END) AS fica_no_caixa_do_prestador\nFROM pagamentos\nWHERE data_pagto BETWEEN DATE '2026-01-01' AND DATE '2026-12-31'\nGROUP BY fornecedor\nORDER BY fica_no_caixa_do_prestador DESC;",
+  "ferramenta": "IN RFB nº 2.356/2026 (texto integral)",
+  "ferramentaUrl": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/IN_RFB_2356_2026.pdf"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Retenção na fonte: IN RFB nº 2.356 consolida IR e CSLL e tira PIS e Cofins da retenção a partir de 2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Publicada em edição extra do DOU de 16/12/2026, a IN substitui mais de 20 normas, entre elas a IN RFB nº 1.234/2012 (órgãos públicos) e a IN SRF nº 459/2004 (retenção de CSLL, PIS e Cofins entre empresas). A partir de 1º/01/2027, só IR e CSLL são retidos. Detalhes na Norma explicada.",
+     "pontos": [
+      "Art. 1º: a IN reúne em um só texto a retenção na fonte de IR e CSLL em pagamentos entre pessoas jurídicas de direito privado e em pagamentos feitos por órgãos públicos federais, estaduais, distritais e municipais.",
+      "Arts. 2º e 3º: retenção de IR de 1% sobre limpeza, conservação, manutenção, segurança, vigilância, transporte de valores e locação de mão de obra (incisos I a VII), e de 1,5% sobre assessoria creditícia, serviços profissionais, comissões, propaganda e cooperativas de trabalho (incisos VIII a XII).",
+      "Arts. 5º a 7º: a retenção das contribuições passa a alcançar só a CSLL, de 1% sobre o valor bruto da nota, com Darf no código 5987 até o último dia útil do segundo decêndio do mês seguinte. PIS/Pasep e Cofins deixam de compor a retenção (antes, 4,65% no total).",
+      "Arts. 22 e 27: sem retenção nos pagamentos a optantes do Simples Nacional (quanto às receitas do regime) e a entidades listadas, como templos, partidos, sindicatos e condomínios; o optante do Simples também não é obrigado a reter.",
+      "Arts. 13 a 21 e Anexo X: órgãos públicos retêm IR e CSLL com percentuais por tipo de bem ou serviço; nos estados e municípios, o IR retido fica com o próprio ente.",
+      "Arts. 135, 146 e 147: dispensa de retenção de valor igual ou inferior a R$ 10,00; revogação de mais de 20 normas, como a IN RFB nº 1.234/2012 e a IN SRF nº 459/2004; vigência em 1º/01/2027."
+     ],
+     "literal": "Art. 6º O valor da retenção na fonte da CSLL será determinado mediante a aplicação do percentual de 1% (um por cento) sobre o valor bruto da nota ou documento fiscal.",
+     "impacto": "Tomadores de serviço e órgãos públicos ajustam sistemas e cadastros para pagamentos a partir de 1º/01/2027. Prestadores de serviços do lucro presumido e real recebem mais líquido. Escritórios revisam EFD-Reinf e códigos de Darf.",
+     "fontes": [
+      {
+       "nome": "DOU (reprodução integral)",
+       "data": "16/12/2026",
+       "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/IN_RFB_2356_2026.pdf"
+      },
+      {
+       "nome": "Rota da Jurisprudência",
+       "data": "17/12/2026",
+       "url": "https://rotadajurisprudencia.com.br/2026/12/nova-instrucao-normativa-da-receita-federal-disciplina-retencao-de-ir-e-csll-e-estabelece-regras-para-diferentes-setores/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: comunicados de 18/12 a 21/12",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Receita Federal: sem instrução normativa, ato declaratório ou Ato Conjunto RFB/CGIBS novo entre 18/12 e 8h30 de 21/12/2026; o último Ato Conjunto listado pelo Comitê Gestor segue sendo o nº 18, de 15/12. Em 18/12, a Receita anunciou a consulta ao lote residual de restituição do IRPF 2026 a partir de terça-feira, 22/12, publicou o edital do concurso da carreira tributária e aduaneira e comunicou ajuste em sua estrutura organizacional. O adiamento da CBS foi tratado em nota conjunta da Fazenda, da AGU e do Comitê Gestor (ver Tribunais).",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Contribuintes com declaração liberada da malha podem consultar a restituição a partir de 22/12. Sem mudança de obrigação acessória no período.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "18/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22"
+      },
+      {
+       "nome": "Receita Federal",
+       "data": "18/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+      },
+      {
+       "nome": "CGIBS: Atos Conjuntos",
+       "data": "21/12/2026",
+       "url": "https://cgibs.gov.br/atos-conjuntos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Marco legal da IA entra na pauta da Câmara hoje, às 10h (PL 2.338/2023)",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "O projeto está na pauta da sessão de 21/12, mas a inclusão não garante a votação. A urgência foi aprovada em 16/12, por 298 a 154. O substitutivo do relator muda pontos do texto do Senado; se for aprovado com mudanças, volta ao Senado.",
+     "pontos": [
+      "Governança: cria um conselho presidido pela Casa Civil, com a ANPD como secretaria-executiva.",
+      "Sanções: troca o teto de R$ 50 milhões do Senado por multa de até 2% do faturamento bruto global; órgãos públicos ficam isentos.",
+      "Vigência: reduz de 24 para 12 meses o prazo geral para a lei valer.",
+      "Trabalhadores de aplicativo: direito a explicação e revisão humana quando a IA for decisiva para suspender conta ou reter pagamento.",
+      "Usuários e candidatos: aviso de que se fala com uma IA e direito de pedir explicação gratuita quando um currículo for eliminado por IA."
+     ],
+     "literal": "",
+     "impacto": "Empresas que usam IA para decidir sobre clientes, candidatos ou prestadores podem ter 12 meses para oferecer explicação e revisão humana. O texto final ainda pode mudar.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "21/12/2026",
+       "url": "https://exame.com/brasil/marco-ia-camara-votacao-regras/"
+      },
+      {
+       "nome": "Exame",
+       "data": "21/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/marco-ia-chatgpt-gemini-claude"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "Fazenda, AGU e Comitê Gestor propõem ao STF adiar CBS, IBS e Imposto Seletivo para 1º/03/2027 (ADIs 8.053 e 8.071)",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "Em nota conjunta de 19/12/2026, o Ministério da Fazenda, a AGU e o Comitê Gestor do IBS anunciaram acordo com CNI, CNA, CNC e CNT para adiar em dois meses o início da cobrança. O acordo será levado às ADIs relatadas pelo ministro Dias Toffoli e só vale se o STF homologar. Até lá, a data oficial segue 1º/01/2027: na quinta-feira, 17/12, o plenário concluiu por 6 a 0 o referendo da decisão que negou o adiamento. As confederações pediam seis meses e apontavam 13 pendências regulatórias. Pelas estimativas do próprio instrumento, a manutenção dos tributos atuais em janeiro e fevereiro gera arrecadação adicional de R$ 14,4 bilhões a R$ 16,9 bilhões. Há divergência de imprensa sobre o ministro que conduziu o acordo; o texto oficial é o da nota conjunta.",
+     "pontos": [
+      "Cláusula 1.2: posterga de 1º/01/2027 para 1º/03/2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo.",
+      "Cláusula 1.4: a União continua cobrando PIS/Pasep, Cofins, IPI e IOF-Seguros sobre fatos geradores de 1º/01 a 28/02/2027.",
+      "Cláusulas 1.3 e 1.6: as partes pedem ao STF a suspensão temporária do art. 22 da EC nº 132/2023 e do art. 542 da LC nº 214/2025, que revogam os tributos atuais em 2027.",
+      "Cláusulas 4.1 e 4.2: 2027 é tratado como período de conformidade assistida, com prioridade para orientação e regularização de inconsistências, sem dispensar as obrigações.",
+      "Cláusula 2.5: a postergação é excepcional, única e improrrogável; as confederações não podem pedir novo adiamento geral pelos mesmos motivos.",
+      "Cláusula 10.1: o acordo só vale a partir da homologação pelo STF e perde efeito em 1º/03/2027."
+     ],
+     "literal": "",
+     "impacto": "Nada muda até a homologação: empresas devem manter sistemas e cadastros prontos para 1º/01/2027. Se homologado, janeiro e fevereiro seguem com PIS, Cofins, IPI e IOF-Seguros, a CBS passa a ser cobrada em 1º/03/2027 e 2027 vira ano de conformidade assistida.",
+     "fontes": [
+      {
+       "nome": "InfoMoney (íntegra da nota conjunta)",
+       "data": "19/12/2026",
+       "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+      },
+      {
+       "nome": "Rota da Jurisprudência (instrumento do acordo)",
+       "data": "19/12/2026",
+       "url": "https://rotadajurisprudencia.com.br/2026/12/governo-propoe-adiar-cbs-ibs-e-imposto-seletivo-para-marco-de-2027-acordo-em-acoes-no-stf-depende-de-homologacao/"
+      },
+      {
+       "nome": "Instrumento de acordo (PDF)",
+       "data": "19/12/2026",
+       "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/INSTRUMENTO-DE-ACORDO-E-COMPOSICAO-JUDICIAL-versao-21hs-docx-1-pdf-D4Sign.pdf"
+      },
+      {
+       "nome": "Contábeis",
+       "data": "18/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Confederações chamam o adiamento de gesto responsável, mas preferiam seis meses",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "CNI, CNC, CNA e CNT elogiaram o acordo, mas disseram que o ideal seriam seis meses. Pesquisa da CNI citada pela imprensa indica que 45% dos industriais não acreditam que seus fornecedores estarão prontos para emitir documentos e recolher a CBS. As confederações estimam que o atraso de sistemas prende R$ 42,7 bilhões por mês em capital de giro. A imprensa diverge sobre o ministro citado no anúncio.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O risco operacional de janeiro, apontado pelas confederações, segue de pé se o STF não homologar. Vale testar a emissão de notas com fornecedores críticos.",
+     "fontes": [
+      {
+       "nome": "SBT News",
+       "data": "19/12/2026",
+       "url": "https://sbtnews.sbt.com.br/noticia/politica/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-de-2027"
+      },
+      {
+       "nome": "Jornal do Brasil",
+       "data": "20/12/2026",
+       "url": "https://jb.com.br/economia/2026/12/1061916-governo-aceita-adiar-em-60-dias-a-implementacao-da-reforma-tributaria.html"
+      },
+      {
+       "nome": "TV SIM Brasil",
+       "data": "19/12/2026",
+       "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/19/governo-propoe-adiar-impostos-reforma-tributaria-marco"
+      }
+     ]
+    },
+    {
+     "titulo": "Imprensa contábil destaca a troca de 4,65% por 1% na retenção das contribuições",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Análises publicadas em 18/12 destacam que, pela IN RFB nº 2.356, o PIS e a Cofins saem da retenção a partir de janeiro de 2027 e que os órgãos públicos passam a reter apenas IR e CSLL. As análises não discutem o efeito de um eventual adiamento da CBS sobre essa regra.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Fornecedores de órgãos públicos e prestadores de serviços contínuos devem rever o fluxo de caixa de 2027.",
+     "fontes": [
+      {
+       "nome": "Ledware",
+       "data": "18/12/2026",
+       "url": "https://www.ledware.com.br/2026/12/18/retencao-irrf-csll-regras-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: ChatGPT passa a ver a câmera e a tela durante a conversa por voz",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A OpenAI lançou o GPT-Live-1.2, que acompanha a câmera ou a tela do celular enquanto conversa em voz alta. A liberação é gradual para os planos Plus, Pro, Business e Enterprise; os planos gratuitos recebem uma versão só de áudio. Em teste com ruído de fundo, o acerto subiu de 60% para 94%.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Permite pedir orientação mostrando a tela de um ERP ou emissor de nota. Antes de usar com dados de clientes, vale definir o que pode ser exibido.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "18/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/chatgpt-voz-video-ao-vivo-compartilhar-tela/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: Agilize permite emitir e cancelar notas fiscais pelo ChatGPT, Claude e Gemini",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A contabilidade online, que atende mais de 50 mil empreendedores, integrou a plataforma aos três assistentes de IA. O cliente consulta, emite e cancela notas pela conversa, com confirmação obrigatória para emitir e cancelar e acesso restrito às empresas autorizadas. Trata-se de comunicado corporativo da empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mostra o atendimento contábil migrando para dentro do assistente que o cliente já usa. Escritórios que seguirem o modelo precisam de controle de permissão e confirmação humana.",
+     "fontes": [
+      {
+       "nome": "Radar Digital Brasília (Dino)",
+       "data": "18/12/2026",
+       "url": "https://radardigitalbrasilia.com.br/noticias-corporativas-dino/339939-agilize-integra-servicos-ao-chatgpt-claude-e-gemini/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Fintalk usa agentes de IA na cobrança de dívidas e mira R$ 40 milhões em 2027",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A empresa de Luiz Lobo usa agentes generativos para negociar dívidas do início ao fim, dentro dos limites do credor, com sistemas de regras conferindo os cálculos antes de cada proposta. Faturou R$ 13 milhões em 2025 e projeta R$ 20 milhões em 2026. No caso da C&A Pay, a equipe de atendimento caiu de 150 para 26 pessoas, e a conversão subiu de 20% para 60% (dados da empresa).",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Modelo útil para finanças: a IA cuida da conversa, e regras fixas cuidam dos números. Serve de referência para cobrança de honorários em escritórios.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "18/12/2026",
+       "url": "https://exame.com/negocios/como-a-crise-do-varejo-levara-esta-empresa-de-ia-a-faturar-r-40-milhoes-com-cobranca-de-dividas/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: startups brasileiras de IA captam recorde de R$ 3,27 bilhões em 2026",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Segundo o Mapa IA Brasil, da MSW Capital, o valor supera a soma de 2024 e 2025. O mapa reúne 282 startups, e 78% das que informam estágio ainda estão em pré-seed, anjo ou seed.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mais ofertas de IA vertical, inclusive de gestão e fiscal, devem chegar a PMEs e escritórios, muitas de fornecedores ainda jovens. Vale avaliar continuidade e segurança antes de contratar.",
+     "fontes": [
+      {
+       "nome": "Startups.com.br",
+       "data": "18/12/2026",
+       "url": "https://startups.com.br/negocios/inteligencia-artificial/startups-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tendência: metade das empresas brasileiras usa IA, mas 58% delas ainda em estágio básico",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Levantamento da Strand Partners para a AWS, citado pela Exame, mostra que 50% das empresas brasileiras usam IA. Na pesquisa da McKinsey, 80% veem ganho de produtividade, mas só 37% veem efeito no lucro. A Gartner prevê o cancelamento de mais de 40% dos projetos de agentes até 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para áreas fiscais e contábeis, o diferencial está em ligar IA a dados organizados e a resultado mensurável, como retenções e créditos conferidos, e não só em adotar ferramentas.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "21/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/o-que-esperar-ia-2027/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "21/12/2026",
+   "obrigacao": "Marco legal da IA na pauta da Câmara (sessão das 10h)",
+   "afetados": "Empresas que usam ou desenvolvem IA",
+   "fonte": "Exame",
+   "url": "https://exame.com/brasil/marco-ia-camara-votacao-regras/"
+  },
+  {
+   "data": "22/12/2026",
+   "obrigacao": "Consulta ao lote residual de restituição do IRPF 2026",
+   "afetados": "Pessoas físicas com declaração liberada",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22"
+  },
+  {
+   "data": "24/12/2026",
+   "obrigacao": "Release 4 da NFS-e nacional (Simples Nacional), prevista",
+   "afetados": "Prestadores de serviço do Simples",
+   "fonte": "NFS-e Nacional",
+   "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE (ICMS, IPVA e ITCD)",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "OKariri",
+   "url": "https://okariri.com/ceara/cearenses-tem-ate-30-de-dezembro-para-regularizar-dividas-de-icms-ipva-e-itcd/"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Vigência da IN RFB nº 2.356 (retenção só de IR e CSLL) e início oficial da CBS, salvo homologação do acordo",
+   "afetados": "Tomadores e prestadores de serviço; contribuintes da CBS",
+   "fonte": "DOU / Contábeis",
+   "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/IN_RFB_2356_2026.pdf"
+  },
+  {
+   "data": "28/02/2027",
+   "obrigacao": "Fim de PIS, Cofins, IPI e IOF-Seguros, se o acordo for homologado",
+   "afetados": "Contribuintes do regime regular",
+   "fonte": "Instrumento do acordo",
+   "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/INSTRUMENTO-DE-ACORDO-E-COMPOSICAO-JUDICIAL-versao-21hs-docx-1-pdf-D4Sign.pdf"
+  },
+  {
+   "data": "1º/03/2027",
+   "obrigacao": "Início da cobrança da CBS, do IBS e do Imposto Seletivo, se o acordo for homologado",
+   "afetados": "Contribuintes da CBS, do IBS e do IS",
+   "fonte": "InfoMoney (nota conjunta)",
+   "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+  }
+ ],
+ "acoes": [
+  "Manter o plano de virada para 1º/01/2027 e preparar um roteiro alternativo para 1º/03/2027, sem desligar PIS, Cofins e IPI do ERP até a decisão do STF.",
+  "Atualizar as regras de retenção do contas a pagar para 2027 conforme a IN RFB nº 2.356: IR de 1% ou 1,5% e CSLL de 1%, sem PIS e Cofins.",
+  "Revisar o cadastro de fornecedores (natureza do serviço e opção pelo Simples) antes dos primeiros pagamentos de janeiro.",
+  "Avisar clientes prestadores de serviço sobre o aumento do valor líquido recebido e a revisão do fluxo de caixa de 2027.",
+  "Rodar a consulta SQL de retenções da seção Fiscal e dados e levar o resultado ao Power BI, com um painel por fornecedor de retido em 2026, retido em 2027 e efeito no caixa."
+ ],
+ "glossario": [
+  {
+   "termo": "Retenção na fonte",
+   "def": "Desconto de tributo feito por quem paga, que recolhe o valor em nome de quem recebe."
+  },
+  {
+   "termo": "CSRF",
+   "def": "Retenção conjunta de CSLL, PIS e Cofins (4,65%) sobre serviços, que em 2027 fica só com a CSLL de 1%."
+  },
+  {
+   "termo": "Homologação",
+   "def": "Decisão judicial que confirma um acordo e lhe dá efeito."
+  },
+  {
+   "termo": "ADI",
+   "def": "Ação direta de inconstitucionalidade, julgada pelo STF."
+  },
+  {
+   "termo": "Conformidade assistida",
+   "def": "Período em que o Fisco prioriza orientar e corrigir erros antes de autuar."
+  },
+  {
+   "termo": "Imposto Seletivo (IS)",
+   "def": "Tributo federal sobre bens e serviços prejudiciais à saúde ou ao meio ambiente."
+  },
+  {
+   "termo": "Segundo decêndio",
+   "def": "Dias 11 a 20 do mês; o prazo vence no último dia útil desse período."
+  },
+  {
+   "termo": "EFD-Reinf",
+   "def": "Escrituração que informa retenções e contribuições à Receita."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "21/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "18/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22",
+   "titulo": "Consulta ao lote residual de restituição do IRPF 2026"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "18/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional",
+   "titulo": "Receita Federal terá ajuste em sua estrutura organizacional"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "18/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
+   "titulo": "Edital de concurso para a Carreira Tributária e Aduaneira"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "21/12/2026",
+   "url": "https://cgibs.gov.br/atos-conjuntos",
+   "titulo": "Atos Conjuntos RFB/CGIBS"
+  },
+  {
+   "nome": "DOU (reprodução integral)",
+   "data": "16/12/2026",
+   "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/IN_RFB_2356_2026.pdf",
+   "titulo": "IN RFB nº 2.356/2026"
+  },
+  {
+   "nome": "Rota da Jurisprudência",
+   "data": "17/12/2026",
+   "url": "https://rotadajurisprudencia.com.br/2026/12/nova-instrucao-normativa-da-receita-federal-disciplina-retencao-de-ir-e-csll-e-estabelece-regras-para-diferentes-setores/",
+   "titulo": "Nova IN disciplina retenção de IR e CSLL"
+  },
+  {
+   "nome": "Ledware",
+   "data": "18/12/2026",
+   "url": "https://www.ledware.com.br/2026/12/18/retencao-irrf-csll-regras-2027/",
+   "titulo": "Receita consolida regras de retenção de IRRF e CSLL para 2027"
+  },
+  {
+   "nome": "InfoMoney",
+   "data": "19/12/2026",
+   "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+   "titulo": "Governo propõe acordo para adiar novos impostos da reforma para março"
+  },
+  {
+   "nome": "Rota da Jurisprudência",
+   "data": "19/12/2026",
+   "url": "https://rotadajurisprudencia.com.br/2026/12/governo-propoe-adiar-cbs-ibs-e-imposto-seletivo-para-marco-de-2027-acordo-em-acoes-no-stf-depende-de-homologacao/",
+   "titulo": "Governo propõe adiar CBS, IBS e IS para março de 2027"
+  },
+  {
+   "nome": "Instrumento de acordo",
+   "data": "19/12/2026",
+   "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/INSTRUMENTO-DE-ACORDO-E-COMPOSICAO-JUDICIAL-versao-21hs-docx-1-pdf-D4Sign.pdf",
+   "titulo": "Instrumento de acordo e composição judicial (PDF)"
+  },
+  {
+   "nome": "SBT News",
+   "data": "19/12/2026",
+   "url": "https://sbtnews.sbt.com.br/noticia/politica/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-de-2027",
+   "titulo": "Governo aceita adiar início da reforma para março de 2027"
+  },
+  {
+   "nome": "Jornal do Brasil",
+   "data": "20/12/2026",
+   "url": "https://jb.com.br/economia/2026/12/1061916-governo-aceita-adiar-em-60-dias-a-implementacao-da-reforma-tributaria.html",
+   "titulo": "Governo aceita adiar em 60 dias a implementação da reforma"
+  },
+  {
+   "nome": "TV SIM Brasil",
+   "data": "19/12/2026",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/19/governo-propoe-adiar-impostos-reforma-tributaria-marco",
+   "titulo": "Governo propõe adiar impostos da reforma para março"
+  },
+  {
+   "nome": "Contábeis",
+   "data": "18/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027",
+   "titulo": "STF mantém cronograma da CBS e do IBS para 2027"
+  },
+  {
+   "nome": "Diário do Nordeste",
+   "data": "01/12/2026",
+   "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/victor-ximenes/sefaz-define-distribuicao-do-icms-aos-municipios-do-ceara-para-2027-veja-ranking-1.3809187",
+   "titulo": "Sefaz define distribuição do ICMS aos municípios para 2027"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/brasil/marco-ia-camara-votacao-regras/",
+   "titulo": "Marco da IA entra na pauta da Câmara"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/marco-ia-chatgpt-gemini-claude",
+   "titulo": "Marco da IA: o que pode mudar para quem usa ChatGPT, Gemini e Claude"
+  },
+  {
+   "nome": "Exame",
+   "data": "18/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/chatgpt-voz-video-ao-vivo-compartilhar-tela/",
+   "titulo": "ChatGPT com vídeo ao vivo e compartilhamento de tela"
+  },
+  {
+   "nome": "Exame",
+   "data": "18/12/2026",
+   "url": "https://exame.com/negocios/como-a-crise-do-varejo-levara-esta-empresa-de-ia-a-faturar-r-40-milhoes-com-cobranca-de-dividas/",
+   "titulo": "Fintalk e a cobrança de dívidas com IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/o-que-esperar-ia-2027/",
+   "titulo": "O que esperar da IA em 2027"
+  },
+  {
+   "nome": "Exame",
+   "data": "18/12/2026",
+   "url": "https://exame.com/ciencia/anthropic-oferece-us-100-milhoes-para-testar-descobertas-cientificas-sugeridas-por-ia/",
+   "titulo": "Anthropic oferece US$ 100 milhões para testar hipóteses de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/invest/mercados/anthropic-nasdaq-100-acoes-ipo/",
+   "titulo": "Anthropic no Nasdaq-100"
+  },
+  {
+   "nome": "Exame",
+   "data": "20/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/openai-desliga-agentes-de-ia-que-encenaram-casamento-e-criaram-uma-filha/",
+   "titulo": "OpenAI desliga agentes experimentais"
+  },
+  {
+   "nome": "Exame",
+   "data": "18/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/como-criar-agentes-no-claude-o-passo-a-passo-para-quem-nao-programa/",
+   "titulo": "Como criar agentes no Claude (conteúdo de marca)"
+  },
+  {
+   "nome": "Startups.com.br",
+   "data": "18/12/2026",
+   "url": "https://startups.com.br/negocios/inteligencia-artificial/startups-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
+   "titulo": "Startups de IA batem recorde de captação em 2026"
+  },
+  {
+   "nome": "Radar Digital Brasília (Dino)",
+   "data": "18/12/2026",
+   "url": "https://radardigitalbrasilia.com.br/noticias-corporativas-dino/339939-agilize-integra-servicos-ao-chatgpt-claude-e-gemini/",
+   "titulo": "Agilize integra serviços ao ChatGPT, Claude e Gemini"
+  }
+ ]
+}
