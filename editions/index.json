@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-22",
+  "titulo": "STF homologa CBS em março, e LC nº 242 fixa a alíquota da passagem aérea na emissão",
+  "atencao": "A homologação do acordo já produz efeitos, mas o referendo foi levado ao plenário físico do STF sem data, e o placar recomeça do zero. Até lá vale 1º/03/2027 para a CBS e o IBS: PIS, Cofins, IPI, ICMS e ISS seguem em janeiro e fevereiro. Quem desligou PIS e Cofins no ERP deve religar, sem apagar a parametrização da CBS. A IN RFB nº 2.356, que tira PIS e Cofins da retenção a partir de 1º/01, não foi ajustada até a manhã de 22/12.",
+  "norma": "LC nº 242/2026 (passagens aéreas, cultura no Simples e resíduos sólidos)",
+  "conexao": "A LC nº 242 amarra o tributo da passagem aérea à data de emissão do documento fiscal, e o acordo homologado por Toffoli move de janeiro para março a data em que a CBS passa a ser cobrada. Juntas, as duas mostram que, em 2027, a data registrada em cada documento decide qual tributo incide. Uma passagem emitida em fevereiro para um voo de abril tende a ficar na regra de fevereiro (interpretação, ainda sem orientação oficial). E 43% das empresas fora do Simples ainda não destacavam a CBS em todas as notas em 17/12: a data e o destaque do documento passam a ser o controle mais importante da transição.",
+  "tags": [
+   "CBS 2027",
+   "STF",
+   "LC 242",
+   "Atos Conjuntos",
+   "Simples Nacional",
+   "Ceará",
+   "IA"
+  ]
+ },
+ {
   "date": "2026-12-21",
   "titulo": "Governo propõe CBS em março, e retenção de PIS e Cofins acaba em janeiro",
   "atencao": "O adiamento da CBS para 1º/03/2027 ainda não vale: depende de homologação do STF, e até lá a data oficial continua 1º/01/2027. Sistemas, cadastros e notas devem seguir prontos para janeiro. Se o acordo for homologado, PIS, Cofins, IPI e IOF-Seguros continuam devidos em janeiro e fevereiro, e quem tiver desligado esses tributos no ERP terá de religá-los.",

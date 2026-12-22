@@ -1,0 +1,874 @@
+{
+ "date": "2026-12-22",
+ "titulo": "STF homologa CBS em março, e LC nº 242 fixa a alíquota da passagem aérea na emissão",
+ "periodo": "Segunda-feira, 21/12/2026, dia inteiro, até a manhã de terça-feira, 22/12/2026 (8h30). Sem fim de semana nem feriado no intervalo; inclui a LC nº 242, publicada em edição extra do DOU de 18/12 à noite.",
+ "tags": [
+  "CBS 2027",
+  "STF",
+  "LC 242",
+  "Atos Conjuntos",
+  "Simples Nacional",
+  "Ceará",
+  "IA"
+ ],
+ "atencao": "A homologação do acordo já produz efeitos, mas o referendo foi levado ao plenário físico do STF sem data, e o placar recomeça do zero. Até lá vale 1º/03/2027 para a CBS e o IBS: PIS, Cofins, IPI, ICMS e ISS seguem em janeiro e fevereiro. Quem desligou PIS e Cofins no ERP deve religar, sem apagar a parametrização da CBS. A IN RFB nº 2.356, que tira PIS e Cofins da retenção a partir de 1º/01, não foi ajustada até a manhã de 22/12.",
+ "destaques": [
+  "STF: Toffoli homologou o acordo, e CBS, IBS e Imposto Seletivo passam a 1º/03/2027; Dino pediu destaque, e o referendo vai ao plenário físico.",
+  "LC nº 242: passagem aérea paga IBS e CBS pela alíquota da data de emissão, e recursos culturais incentivados saem da receita bruta do Simples em 2027.",
+  "Receita e CGIBS publicam cinco Atos Conjuntos: CIB-Obra e veto a crédito nas contrapartidas do redutor de ajuste em imóveis.",
+  "IA: Anthropic lança Claude Sonnet e Opus 5.6, e o marco legal da IA fica para fevereiro.",
+  "Ceará: IPVA 2027 terá redução média de 4,4% e até 10% de desconto na cota única até 29/01."
+ ],
+ "conexao": {
+  "texto": "A LC nº 242 amarra o tributo da passagem aérea à data de emissão do documento fiscal, e o acordo homologado por Toffoli move de janeiro para março a data em que a CBS passa a ser cobrada. Juntas, as duas mostram que, em 2027, a data registrada em cada documento decide qual tributo incide. Uma passagem emitida em fevereiro para um voo de abril tende a ficar na regra de fevereiro (interpretação, ainda sem orientação oficial). E 43% das empresas fora do Simples ainda não destacavam a CBS em todas as notas em 17/12: a data e o destaque do documento passam a ser o controle mais importante da transição.",
+  "liga": [
+   "LC nº 242/2026 (art. 10-A da LC nº 214: passagens aéreas)",
+   "Homologação do acordo nas ADIs 8.053 e 8.071 (CBS em 1º/03/2027)",
+   "Levantamento das entidades sobre CBS nas notas"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sefaz-CE anunciou o IPVA 2027 com redução média de 4,4% em relação a 2026. Cota única até 29/01/2027 tem 5% de desconto, e participantes do Sua Nota Tem Valor somam mais 5%, até 10%. O parcelamento vai até cinco vezes (12/02 a 14/06), com parcela mínima de R$ 100; o DAE fica disponível a partir de 1º/01 nos canais oficiais. A arrecadação prevista é de R$ 2,7 bilhões, dividida entre estado e municípios. Sem norma tributária nova da Assembleia Legislativa, da Prefeitura de Fortaleza ou do TJCE no período.",
+  "olho": "Com a homologação, empresas do Ceará fecham janeiro e fevereiro de 2027 ainda com ICMS e ISS na sistemática de 2026, inclusive a Sefin de Fortaleza no ISS. Construtoras e loteadoras de Fortaleza já precisam, pelo Ato Conjunto nº 20, separar cada empreendimento por CIB-Obra ou CNO para alocar créditos, e não podem tomar crédito sobre as contrapartidas que integram o redutor de ajuste. Frotas de empresas devem reservar caixa para a cota única do IPVA até 29/01."
+ },
+ "normaExplicada": {
+  "norma": "Lei Complementar nº 242, de 18/12/2026, publicada no DOU de 18/12/2026 (edição extra)",
+  "ementa": "Dispõe sobre o tratamento tributário das receitas de PDP no SUS e dos recursos de fomento cultural; altera a LC nº 214/2025 (transporte aéreo, crédito presumido de resíduos sólidos e diferimento); trata da CBS das entidades da Copa do Mundo Feminina FIFA 2027; e exclui incentivos à cultura e ao esporte da redução do art. 4º da LC nº 224/2025. (Síntese da ementa.)",
+  "pontos": [
+   "Art. 1º: receitas não operacionais de empresas decorrentes de investimentos do parceiro privado em Parcerias para o Desenvolvimento Produtivo (PDP) do SUS podem ser deduzidas da base do IRPJ e da CSLL.",
+   "Art. 2º: recursos recebidos por agentes e proponentes culturais (fomento da Lei 14.903/2024, Pronac/Lei Rouanet e projetos audiovisuais aprovados pela Ancine) não integram a receita bruta do Simples Nacional nem a base do IRPF, do IRPJ e da CSLL; a remuneração pessoal dos envolvidos segue tributada e os gastos custeados com esses recursos são indedutíveis.",
+   "Art. 3º (novo art. 10-A da LC 214/2025): no transporte aéreo regular de passageiros, IBS e CBS seguem a alíquota vigente na data da confirmação da emissão do bilhete (data do documento fiscal do pagamento); remarcação mantém a alíquota original, e cobranças adicionais seguem a alíquota da data da cobrança.",
+   "Art. 3º (arts. 12, 80 e 287 da LC 214/2025): no transporte internacional de ida e volta vendido em conjunto, a base é a metade do valor, condicionada à reciprocidade; a redução da aviação regional alcança toda a malha doméstica da empresa qualificada.",
+   "Art. 3º (arts. 170 e 170-A da LC 214/2025): fixa o cronograma do crédito presumido sobre resíduos sólidos (CBS de 9,5% a partir de 2027; IBS de 1,7% em 2029 até 17% em 2033) e difere IBS e CBS no fornecimento de resíduos e nos serviços de coleta, triagem e logística reversa por coletores incentivados.",
+   "Arts. 5º, 7º e 8º: União indeniza a CBS recolhida por entidades da Copa do Mundo Feminina FIFA 2027; incentivos da Lei Rouanet e do audiovisual ficam fora do corte de benefícios da LC 224/2025; arts. 4º e 6º vigoram na publicação e os demais em 1º/01/2027."
+  ],
+  "literal": "Art. 10-A. Nas operações de transporte aéreo regular de passageiros, a alíquota aplicável ao IBS e à CBS será aquela vigente na data da confirmação da emissão do bilhete de passagem aérea, ainda que haja pagamento antecipado, integral ou parcial, e independentemente da data do início do transporte, vedada a exigência de complementação ou restituição exclusivamente em razão de alterações supervenientes das alíquotas.",
+  "literalRef": "Art. 10-A, caput, da LC nº 214/2025, incluído pelo art. 3º da LC nº 242/2026 (texto do Planalto, que remete ao DOU de 18/12/2026, edição extra).",
+  "oQueDiz": "A LC nº 242 ajusta a LC nº 214/2025 em pontos setoriais antes do início da CBS e do IBS. Fixa a regra de data para passagens aéreas (vale a alíquota da emissão do bilhete), trata do transporte internacional e da aviação regional, cria diferimento para a cadeia de resíduos sólidos e define o crédito presumido do setor. Fora da reforma do consumo, tira da receita bruta do Simples e da base de IRPJ e CSLL os recursos de projetos culturais incentivados e preserva os incentivos da Lei Rouanet e do audiovisual do corte linear de benefícios da LC nº 224/2025.",
+  "porQue": "Bilhetes aéreos são vendidos meses antes do voo; sem regra de data, uma mudança de alíquota entre a venda e o embarque geraria cobrança complementar ou restituição em milhões de operações. No caso da cultura, os recursos incentivados são verba vinculada ao projeto, e sua inclusão na receita bruta podia elevar a faixa do Simples ou a base do lucro presumido de produtoras e empresas do setor.",
+  "datas": [
+   {
+    "data": "18/12/2026",
+    "quem": "Sanção e publicação no DOU (edição extra); vigência imediata dos arts. 4º e 6º"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "Vigência dos demais dispositivos: passagens aéreas, resíduos sólidos, cultura, PDP e Copa Feminina"
+   },
+   {
+    "data": "1º/03/2027",
+    "quem": "Início da cobrança da CBS e das novas alíquotas do IBS pelo acordo homologado no STF (referendo do plenário pendente)"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: produtora cultural de Fortaleza no Simples Nacional (números ilustrativos)",
+   "passos": [
+    "A Produtora Mucuripe (fictícia), do Anexo III do Simples, fatura R$ 1,2 milhão por ano em serviços e recebe R$ 300 mil de patrocínio incentivado pela Lei Rouanet para um festival.",
+    "Se o patrocínio for somado à receita bruta, a RBT12 chega a R$ 1,5 milhão e a alíquota efetiva da faixa 4 do Anexo III (nominal de 16%, dedução de R$ 35.640) fica em cerca de 13,6%.",
+    "Pelo art. 2º da LC nº 242, a partir de 1º/01/2027 os R$ 300 mil não integram a receita bruta: a RBT12 fica em R$ 1,2 milhão e a alíquota efetiva cai para cerca de 13,0%.",
+    "Sobre os R$ 1,2 milhão de serviços, a diferença de cerca de 0,6 ponto representa aproximadamente R$ 7,1 mil por ano a menos de DAS, além de o patrocínio deixar de ser tributado no DAS.",
+    "O cachê pago aos sócios com recursos do projeto continua tributado normalmente, e as despesas pagas com o patrocínio não podem ser deduzidas."
+   ]
+  },
+  "oQueFazer": [
+   "Separar em conta e em centro de custo próprios os recursos de projetos culturais incentivados recebidos a partir de 1º/01/2027.",
+   "Revisar o cálculo da RBT12 de clientes do Simples do setor cultural e audiovisual antes do primeiro PGDAS-D de 2027.",
+   "Em empresas aéreas, agências e áreas de viagens corporativas, parametrizar o sistema para guardar a data de emissão do bilhete e aplicar a alíquota dessa data.",
+   "Na cadeia de reciclagem, mapear quais fornecedores são coletores incentivados para aplicar o diferimento do art. 170-A.",
+   "Acompanhar a regulamentação (CGIBS e Receita) dos pontos remetidos pela lei, como a lista de empresas da aviação regional."
+  ],
+  "cuidado": "A maior parte da LC nº 242 vale só a partir de 1º/01/2027. Os percentuais de alíquota efetiva do exemplo dependem da tabela vigente e da composição da receita; trata-se de ilustração. A interação da regra de passagens com o adiamento da CBS para março (acordo homologado, referendo pendente) ainda não tem orientação oficial.",
+  "fonte": "Planalto (texto compilado da LC nº 242/2026, conforme DOU de 18/12/2026, edição extra)",
+  "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm"
+ },
+ "cadeia": {
+  "titulo": "Da LC nº 242 ao caixa de quem vende e compra passagens",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A LC nº 242 fixa o IBS e a CBS das passagens aéreas pela alíquota da data de emissão do bilhete."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O emissor precisa gravar a data de confirmação da emissão e ligar a ela a alíquota aplicada."
+   },
+   {
+    "etapa": "Cadastro",
+    "texto": "Remarcações, multas e serviços extras viram eventos separados, com data e alíquota próprias."
+   },
+   {
+    "etapa": "Preço",
+    "texto": "Bilhetes vendidos com antecedência ficam protegidos de mudança posterior de alíquota."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Sem complementação nem restituição pela troca de alíquota, o valor recolhido na venda é definitivo."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Definir política de compra antecipada de viagens corporativas considerando a data de emissão."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "A data e o destaque de cada nota: quanto da carteira ainda está sem CBS",
+  "texto": "O dado de que 43% das empresas fora do Simples ainda não destacavam a CBS em todas as notas pode ser medido em qualquer carteira de clientes. Com o adiamento, janeiro e fevereiro viram janela de teste: a mesma consulta mostra, por mês e por emitente, quantas notas saem sem CBS e IBS destacados e onde corrigir antes de 1º/03/2027.",
+  "checklist": [
+   "Todas as notas do regime regular já trazem CBS e IBS destacados, mesmo com cobrança só em março?",
+   "PIS, Cofins e IPI continuam ativos no ERP para fatos geradores de janeiro e fevereiro de 2027?",
+   "O sistema grava a data de emissão e a data do fato gerador em campos separados?",
+   "Em vendas antecipadas (passagens, assinaturas, pacotes), a alíquota aplicada segue a data correta?",
+   "Os clientes do Simples do setor cultural já separam os recursos incentivados da receita bruta?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Percentual de notas sem CBS/IBS destacados, por mês e emitente\n-- Tabela fictícia: notas(emitente, regime, data_emissao, valor_total, vl_cbs, vl_ibs) | Sintaxe PostgreSQL\nSELECT emitente,\n       DATE_TRUNC('month', data_emissao) AS mes,\n       COUNT(*) AS notas,\n       SUM(CASE WHEN COALESCE(vl_cbs, 0) = 0 OR COALESCE(vl_ibs, 0) = 0 THEN 1 ELSE 0 END) AS sem_destaque,\n       ROUND(100.0 * SUM(CASE WHEN COALESCE(vl_cbs, 0) = 0 OR COALESCE(vl_ibs, 0) = 0 THEN 1 ELSE 0 END) / COUNT(*), 1) AS pct_sem_destaque\nFROM notas\nWHERE regime = 'REGULAR'\n  AND data_emissao >= DATE '2026-12-01'\nGROUP BY emitente, DATE_TRUNC('month', data_emissao)\nORDER BY pct_sem_destaque DESC;",
+  "ferramenta": "LC nº 242/2026 (texto do Planalto)",
+  "ferramentaUrl": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "LC nº 242/2026: alíquota da passagem aérea fixada na emissão, cultura fora da receita bruta do Simples e diferimento para resíduos",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Sancionada e publicada em edição extra do DOU de sexta-feira, 18/12/2026, à noite, a lei complementar altera a LC nº 214/2025 e trata de IRPJ, CSLL e Simples no setor cultural. A maior parte vale em 1º/01/2027. Detalhes na Norma explicada.",
+     "pontos": [
+      "Art. 1º: receitas não operacionais de empresas decorrentes de investimentos do parceiro privado em Parcerias para o Desenvolvimento Produtivo (PDP) do SUS podem ser deduzidas da base do IRPJ e da CSLL.",
+      "Art. 2º: recursos recebidos por agentes e proponentes culturais (fomento da Lei 14.903/2024, Pronac/Lei Rouanet e projetos audiovisuais aprovados pela Ancine) não integram a receita bruta do Simples Nacional nem a base do IRPF, do IRPJ e da CSLL; a remuneração pessoal dos envolvidos segue tributada e os gastos custeados com esses recursos são indedutíveis.",
+      "Art. 3º (novo art. 10-A da LC 214/2025): no transporte aéreo regular de passageiros, IBS e CBS seguem a alíquota vigente na data da confirmação da emissão do bilhete (data do documento fiscal do pagamento); remarcação mantém a alíquota original, e cobranças adicionais seguem a alíquota da data da cobrança.",
+      "Art. 3º (arts. 12, 80 e 287 da LC 214/2025): no transporte internacional de ida e volta vendido em conjunto, a base é a metade do valor, condicionada à reciprocidade; a redução da aviação regional alcança toda a malha doméstica da empresa qualificada.",
+      "Art. 3º (arts. 170 e 170-A da LC 214/2025): fixa o cronograma do crédito presumido sobre resíduos sólidos (CBS de 9,5% a partir de 2027; IBS de 1,7% em 2029 até 17% em 2033) e difere IBS e CBS no fornecimento de resíduos e nos serviços de coleta, triagem e logística reversa por coletores incentivados.",
+      "Arts. 5º, 7º e 8º: União indeniza a CBS recolhida por entidades da Copa do Mundo Feminina FIFA 2027; incentivos da Lei Rouanet e do audiovisual ficam fora do corte de benefícios da LC 224/2025; arts. 4º e 6º vigoram na publicação e os demais em 1º/01/2027."
+     ],
+     "literal": "Art. 10-A. Nas operações de transporte aéreo regular de passageiros, a alíquota aplicável ao IBS e à CBS será aquela vigente na data da confirmação da emissão do bilhete de passagem aérea, ainda que haja pagamento antecipado, integral ou parcial, e independentemente da data do início do transporte, vedada a exigência de complementação ou restituição exclusivamente em razão de alterações supervenientes das alíquotas.",
+     "impacto": "Empresas aéreas, agências e áreas de viagens ajustam emissores à data do bilhete; produtoras e proponentes culturais revisam a RBT12 do Simples; cadeia de reciclagem aplica o diferimento a partir de janeiro.",
+     "fontes": [
+      {
+       "nome": "Planalto (texto da LC nº 242)",
+       "data": "18/12/2026",
+       "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "18/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/lula-sanciona-lei-complementar-com-beneficios-tributarios-112869"
+      },
+      {
+       "nome": "Tax Prático",
+       "data": "22/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais"
+      }
+     ]
+    },
+    {
+     "titulo": "Cinco Atos Conjuntos RFB/CGIBS (nºs 19 a 23) detalham importação, imóveis, seguros e veículos para PcD",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Assinados em 18/12/2026 e publicados em edição extra do DOU de 21/12/2026, os atos regulamentam pontos do Decreto nº 12.955/2026 e da Resolução CGIBS nº 6/2026. Vigoram na publicação; o ato de seguros produz efeitos sobre ativos a partir de 1º/01/2027. A página de Atos Conjuntos do CGIBS ainda lista só até o nº 18; os pontos abaixo seguem a síntese publicada a partir do DOU.",
+     "pontos": [
+      "Ato Conjunto nº 19: lista as taxas que entram na base da CBS e do IBS na importação (Inmetro, Exército, Suframa e fiscalização agropecuária), informadas na Duimp ou na DIR até o rateio automático.",
+      "Ato Conjunto nº 20: cada empreendimento de incorporação ou loteamento é um centro de custo com CIB-Obra (CNO até o CIB-Obra operar); créditos alocados pela NF-e ABI (modelo 77); custos indiretos rateados pela proporção dos custos diretos.",
+      "Ato Conjunto nº 20: veda crédito sobre bens e serviços usados nas contrapartidas que integram o redutor de ajuste; crédito já usado deve ser estornado.",
+      "Ato Conjunto nº 21: recálculo da CBS e do IBS na conclusão da obra (habite-se) quando o redutor usou valor estimado, com diferença paga até o último dia útil do mês seguinte e correção pelo IPCA.",
+      "Ato Conjunto nº 22: laudo e pedido eletrônico para alíquota zero de CBS e IBS na compra de automóvel por pessoa com deficiência ou TEA; autorização válida por 270 dias; pedidos de isenção de IPI pendentes em 31/12/2026 são convertidos.",
+      "Ato Conjunto nº 23: receitas financeiras de ativos garantidores de provisões técnicas de seguros entram na base proporcionalmente ao período de vinculação, informadas em evento próprio da DeRE, a partir de 1º/01/2027."
+     ],
+     "literal": "",
+     "impacto": "Incorporadoras e loteadoras de Fortaleza precisam do CIB-Obra (ou CNO) por empreendimento e da NF-e ABI para alocar créditos desde já. Importadores ajustam a base na Duimp; seguradoras, a DeRE; concessionárias, o fluxo de venda com alíquota zero para PcD.",
+     "fontes": [
+      {
+       "nome": "O Povo (Agência Estado)",
+       "data": "22/12/2026",
+       "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/receita-e-cgibs-publicam-5-atos-para-operacionalizar-reforma-tributaria.html"
+      },
+      {
+       "nome": "Atlas Público: Ato nº 20",
+       "data": "21/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-definem-alocacao-de-creditos-de-cbs-113584"
+      },
+      {
+       "nome": "Atlas Público: Ato nº 21",
+       "data": "21/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-regras-de-recalculo-de-113580"
+      },
+      {
+       "nome": "Atlas Público: Ato nº 19",
+       "data": "21/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-listam-taxas-que-entram-na-base-de-113583"
+      },
+      {
+       "nome": "Atlas Público: Ato nº 22",
+       "data": "21/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-regras-de-laudo-e-113585"
+      },
+      {
+       "nome": "Atlas Público: Ato nº 23",
+       "data": "21/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-fixam-criterios-de-cbs-e-ibs-sobre-receitas-113582"
+      }
+     ]
+    },
+    {
+     "titulo": "PGFN suspende prazos de manifestação sobre dívida ativa até 20/01/2027 (Portaria PGFN/MF nº 3.759)",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A portaria, publicada em edição extra do DOU de 18/12/2026, pausa de 20/12/2026 a 20/01/2027 os prazos de impugnações, recursos, PRDI, oferta antecipada de garantia e manifestações sobre parcelamentos e transações da dívida ativa da União e do FGTS. Os prazos voltam a correr pelo saldo no primeiro dia útil após 20/01.",
+     "pontos": [
+      "Período: prazos de manifestação suspensos de 20/12/2026 a 20/01/2027.",
+      "Alcance: PRDI, oferta antecipada de garantia, impugnações e recursos (inclusive averbação pré-executória e devedor contumaz) e manifestações sobre parcelamentos e transações.",
+      "Exceções: vencimento de parcelas, Darfs e guias, prazo final de adesão a editais de transação, ciência tácita no Regularize e validade de apólices continuam correndo.",
+      "Retomada: prazos voltam pelo saldo restante no primeiro dia útil após 20/01/2027; manifestação voluntária no período é permitida."
+     ],
+     "literal": "",
+     "impacto": "Parcelas e Darfs não são suspensos: vencimentos de dezembro e janeiro seguem normais. Prazos de defesa ganham folga até 20/01.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "22/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/portaria-da-pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: comunicados e normas de 21/12 até 8h30 de 22/12",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Além dos Atos Conjuntos nºs 19 a 23 e do Ato Técnico Conjunto nº 17 (ver Dados, IA e tecnologia), a Receita publicou a Solução de Consulta nº 3.062, de 18/12/2026 (DOU de 21/12/2026): serviços odontológicos no lucro presumido usam presunção de 32% no IRPJ e na CSLL, e serviços de apoio ao diagnóstico e terapia, como cirurgias, com receitas segregadas, usam 8% e 12%. A consulta ao lote residual do IRPF 2026 abriu hoje, às 9h: 141.594 restituições, R$ 498,5 milhões, crédito em 30/12. As inscrições do concurso da carreira tributária e aduaneira (146 vagas) abriram em 21/12 e vão até 04/02/2027. Sem instrução normativa nova e sem ato da Receita ajustando a IN nº 2.356 ao adiamento da CBS no período.",
+     "pontos": [
+      "SC nº 3.062/2026: presunção de 32% de IRPJ e CSLL para serviços odontológicos em geral.",
+      "SC nº 3.062/2026: 8% (IRPJ) e 12% (CSLL) para cirurgias e outros serviços de apoio ao diagnóstico e terapia, desde que as receitas sejam segregadas."
+     ],
+     "literal": "",
+     "impacto": "Clínicas odontológicas no presumido podem rever a segregação de receitas cirúrgicas. A regra de retenção de 2027 (só IR e CSLL) segue como publicada, mesmo com PIS e Cofins mantidos em janeiro e fevereiro pelo acordo.",
+     "fontes": [
+      {
+       "nome": "Atlas Público: SC nº 3.062",
+       "data": "21/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-esclarece-presuncao-de-32pct-para-servicos-113200"
+      },
+      {
+       "nome": "Receita Federal",
+       "data": "18/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22"
+      },
+      {
+       "nome": "Receita Federal: Reforma Tributária, últimas notícias",
+       "data": "22/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias"
+      },
+      {
+       "nome": "GP1",
+       "data": "21/12/2026",
+       "url": "https://www.gp1.com.br/empregos-e-concursos/noticia/2026/12/21/receita-federal-abre-inscricoes-para-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil-638907.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Marco legal da IA (PL 2.338/2023) fica para fevereiro de 2027",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Os líderes da Câmara retiraram o projeto da pauta de 21/12 após pedido de big techs e de mais de 30 entidades empresariais, entre elas CNI, Brasscom e Abrint. A previsão é votar na primeira semana de fevereiro; se aprovado com mudanças, volta ao Senado. Os pontos de disputa são a remuneração pelo uso de conteúdo no treinamento de modelos, a classificação de risco, o conselho de governança e o prazo de adequação.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O prazo de 12 meses para adequação e a multa de até 2% do faturamento continuam em discussão. Empresas ganham tempo, mas o inventário de usos de IA em decisões sobre clientes e candidatos segue recomendável.",
+     "fontes": [
+      {
+       "nome": "Jornal de Brasília",
+       "data": "21/12/2026",
+       "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/camara-adia-votacao-de-marco-legal-da-ia-apos-decisao-na-base-governista-e-pressao-de-big-techs/"
+      }
+     ]
+    },
+    {
+     "titulo": "Revisão das faixas do Simples Nacional (PLP 108/2021) fica para 2027",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "O presidente da Câmara, Hugo Motta, confirmou que a atualização do Simples será discutida só em 2027 e sem impacto fiscal. O relatório previa elevar o teto da EPP de R$ 4,8 milhões para R$ 5,4 milhões em julho de 2027 e o da ME de R$ 360 mil para R$ 410 mil. A Fazenda indicou que pode questionar no STF uma aprovação sem estimativa de impacto e compensação; Comsefaz, FNP e CNM estimam perda de R$ 21,1 bilhões por ano para estados e municípios. O relator não foi reeleito, e haverá novo relator.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Os limites atuais do Simples continuam valendo em 2027. Empresas próximas de R$ 4,8 milhões devem planejar a saída do regime pelas regras atuais.",
+     "fontes": [
+      {
+       "nome": "Tax Prático (JOTA)",
+       "data": "21/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/governo-alega-bomba-fiscal-e-consegue-barrar-reajuste-do-simples"
+      },
+      {
+       "nome": "Tax Prático (Fenacon)",
+       "data": "22/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/discussao-sobre-mudancas-no-simples-nacional-ficara-para-2027-afirma-presidente-da-camara"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "Toffoli homologa acordo: CBS, IBS e Imposto Seletivo começam em 1º/03/2027; Dino leva referendo ao plenário físico",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Em 21/12/2026, o ministro Dias Toffoli homologou nas ADIs 8.053 e 8.071 o acordo entre União, Comitê Gestor do IBS e confederações. A decisão tem eficácia imediata. No referendo em sessão virtual extraordinária, aberta às 18h de 21/12, Toffoli, Fux e Mendonça votaram por confirmar; Flávio Dino pediu destaque, e o caso vai ao plenário presencial, sem data. O destaque zera o placar, mas não suspende a homologação, que segue valendo até o novo julgamento. Dino apontou risco à segurança jurídica e ausência do Congresso no acordo. A imprensa diverge sobre a perda estimada de arrecadação.",
+     "pontos": [
+      "Data: 1º/03/2027, \"excepcional e improrrogável\", para o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo.",
+      "Transição: em janeiro e fevereiro de 2027 continua o regime vigente em 31/12/2026, com PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS.",
+      "2027: período prioritário de adaptação e conformidade assistida, com foco em orientação e regularização, sem dispensa das obrigações principais.",
+      "Referendo: pendente no plenário físico após pedido de destaque; a homologação produz efeitos até lá."
+     ],
+     "literal": "",
+     "impacto": "Vale, desde 21/12, o calendário de março: ERPs devem manter PIS, Cofins e IPI ativos para fatos geradores de janeiro e fevereiro. Como o referendo ainda pode mudar o quadro, convém manter o roteiro de 1º/01 documentado.",
+     "fontes": [
+      {
+       "nome": "AGU",
+       "data": "21/12/2026",
+       "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1"
+      },
+      {
+       "nome": "Exame",
+       "data": "21/12/2026",
+       "url": "https://exame.com/brasil/stf-homologa-acordo-com-governo-e-adia-inicio-da-reforma-tributaria-para-marco-de-2027/"
+      },
+      {
+       "nome": "Migalhas",
+       "data": "21/12/2026",
+       "url": "https://www.migalhas.com.br/quentes/471038/apos-fachin-convocar-sessao-extraordinaria-dino-pede-destaque-em-julgamento-sobre-reforma-tributaria"
+      },
+      {
+       "nome": "CNN Brasil (via Kiosk News)",
+       "data": "22/12/2026",
+       "url": "https://kiosknews.app/article/abd3f4106e0ff9f2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Entidades veem no adiamento folga para pequenas e médias; bares e restaurantes dizem que sistemas não foram testados",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "A Tax Prático reuniu avaliações de entidades empresariais de que os dois meses extras ajudam pequenas e médias empresas a se adaptar. A Abrasel afirmou que os sistemas não estão todos prontos nem testados, em especial o de rastreio de créditos; a entidade não apresentou levantamento.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O argumento de risco operacional reforça a necessidade de testar notas e créditos com fornecedores em janeiro e fevereiro, enquanto os tributos atuais seguem.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "21/12/2026",
+       "url": "https://www.taxpratico.com.br/"
+      },
+      {
+       "nome": "ND Mais",
+       "data": "21/12/2026",
+       "url": "https://ndmais.com.br/economia/bares-e-restaurantes-dizem-que-adiamento-da-reforma-era-necessario-sistemas-nao-estao-prontos/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: Anthropic lança Claude Sonnet 5.6 e Opus 5.6 e libera uso em dobro até 3 de janeiro",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Os dois modelos chegaram ao catálogo da API em 21/12, com contexto de 1 milhão de tokens. O Sonnet 5.6 custa US$ 2/US$ 10 por milhão de tokens de entrada e saída, e o Opus 5.6, o dobro. Até 21h de 03/01/2027, assinantes elegíveis dos planos pagos têm consumo contado pela metade. O próximo Opus vai bloquear por padrão pedidos sobre pré-treinamento de grandes modelos, sem afetar programação e aplicações como análise financeira e prevenção a fraudes.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para escritórios, a escolha passa a ser de custo por tarefa: modelo menor para conferências repetitivas, maior para análises longas. A janela de uso em dobro favorece testes de automação no recesso.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "21/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/anthropic-lanca-claude-5-6-e-restringe-pesquisa-de-ia-no-novo-opus/"
+      },
+      {
+       "nome": "Exame",
+       "data": "21/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/claude-libera-ate-o-dobro-de-uso-ate-3-de-janeiro-veja-quem-tem-direito/"
+      },
+      {
+       "nome": "Exame",
+       "data": "21/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/claude-limites-pesquisa-ia-anthropic/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: Ato Técnico Conjunto nº 17 aprova nova versão da documentação da Plataforma Pública do Split Payment",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Assinado em 17/12/2026 e publicado no DOU de 21/12/2026, o ato aprova o Guia Introdutório 1.0.0, o Manual de Integração 1.2.0, o documento OpenAPI 1.2.0 e os manuais de Operações, Segurança e Tempos 1.1.0. Vigora na publicação. Versões com mudança só no terceiro número podem corrigir erros, sem criar ou suprimir regras.",
+     "pontos": [
+      "Aprova o Guia Introdutório 1.0.0, o Manual de Integração 1.2.0 e o OpenAPI 1.2.0 da Plataforma Pública do Split Payment.",
+      "Aprova os manuais de Operações, Segurança e Tempos na versão 1.1.0.",
+      "Atualizações no terceiro componente da versão (Z) só corrigem erro material, redação ou formatação.",
+      "Vigência e efeitos na data de publicação no DOU e no sítio do CGIBS (21/12/2026)."
+     ],
+     "literal": "",
+     "impacto": "Bancos, instituições de pagamento e fornecedores de ERP e conciliação devem atualizar integrações para as versões 1.2.0. Para empresas, o split payment muda a conciliação de recebíveis quando entrar em operação.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "21/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica-113267"
+      },
+      {
+       "nome": "CGIBS: Atos Técnicos Conjuntos",
+       "data": "22/12/2026",
+       "url": "https://cgibs.gov.br/atos-tecnicos-conjuntos"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: NFS-e Nacional publica a NT nº 011/2026 com o modelo da NFS-e Digi para plataformas digitais",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Publicada em 21/12/2026, a nota técnica traz o primeiro leiaute da NFS-e de Plataformas e Serviços Digitais, que agrupa várias operações em um único documento com processamento individual (padrão Protobuf). O desenho inicial atende streaming (subitens 1.03, 1.05 e 1.09 da LC 116/2003). Adesão, credenciamento, cronograma e ambiente de testes ainda serão divulgados.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Plataformas de alto volume ganham um caminho para não emitir uma nota por transação. Ainda sem data de produção; a NFS-e convencional continua obrigatória.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "21/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Akquinet Brasil cresce 33,3% com IA aplicada a cadastro de fornecedores e produtos",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A empresa de governança de dados mestres usa IA para conferir documentos e riscos de fornecedores, identificar produtos por foto e padronizar cadastros em ERPs como SAP, Oracle e Totvs. Projeta crescimento de 33,3% da receita em 2026, Ebitda 95,1% maior e lucro líquido 181,8% maior. Números informados pela própria empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Cadastro de fornecedores e produtos é a base da CBS e do IBS (NCM, regime, Simples, crédito). Escritórios podem oferecer saneamento de cadastro com IA como serviço da transição.",
+     "fontes": [
+      {
+       "nome": "Business Moment",
+       "data": "21/12/2026",
+       "url": "https://businessmoment.com.br/impulsionada-por-ia-akquinet-brasil-cresce-333-e-dispara-181-no-lucro-liquido/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Galaxies capta R$ 23 milhões para testar campanhas com consumidores sintéticos",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "A startup brasileira cria personas simuladas a partir de pesquisas, CRM e dados de mercado para testar mensagens e embalagens antes do investimento em mídia. A rodada seed foi co-liderada pelo Google AI Futures Fund e pela Monashees. Tem 20 clientes pagantes, como Ambev, Nubank e L'Oréal, e diz ter se tornado lucrativa em 2026.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mostra a IA usada para reduzir o custo de errar antes de lançar. Para pequenos negócios, o equivalente é testar ofertas e preços com simulações antes de investir.",
+     "fontes": [
+      {
+       "nome": "Startups.com.br",
+       "data": "21/12/2026",
+       "url": "https://startups.com.br/negocios/rodada-de-investimento/galaxies-capta-r-23m-para-testar-campanhas-com-consumidores-que-nao-existem/"
+      }
+     ]
+    },
+    {
+     "titulo": "Dados: 43% das empresas fora do Simples ainda não destacavam a CBS em todas as notas em 17/12",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "O dado foi apresentado pelas entidades empresariais no processo que levou ao acordo de adiamento e citado pela Exame. Mostra o tamanho do ajuste ainda pendente nos emissores e cadastros às vésperas de 2027. O levantamento não teve metodologia divulgada na reportagem.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Quem domina consulta a dados fiscais (SQL e Power BI) consegue medir esse indicador na própria carteira de notas e priorizar correções. Ver a consulta em Fiscal e dados.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "21/12/2026",
+       "url": "https://exame.com/brasil/stf-homologa-acordo-com-governo-e-adia-inicio-da-reforma-tributaria-para-marco-de-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: CEO da Microsoft diz que IA pode impor um \"imposto permanente\" de segurança às empresas",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Satya Nadella afirmou que cada avanço da IA eleva o gasto de defesa de todos e propôs acesso antecipado e mais barato de equipes de segurança aos modelos mais avançados. A Bain estima que muitas empresas terão de dobrar o orçamento de cibersegurança por um período prolongado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Escritórios que guardam dados fiscais e certificados digitais de clientes devem prever custo recorrente de segurança no preço dos serviços.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "21/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/ia-imposto-permanente-ciberseguranca-microsoft/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "22/12/2026",
+   "obrigacao": "Consulta ao lote residual de restituição do IRPF 2026 (crédito em 30/12)",
+   "afetados": "Pessoas físicas com declaração liberada",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE (ICMS, IPVA e ITCD)",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "OKariri",
+   "url": "https://okariri.com/ceara/cearenses-tem-ate-30-de-dezembro-para-regularizar-dividas-de-icms-ipva-e-itcd/"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Vigência da maior parte da LC nº 242 e da IN RFB nº 2.356; DAE do IPVA 2027 disponível no Ceará",
+   "afetados": "Setor aéreo, cultural e de resíduos; tomadores de serviço; proprietários de veículos no CE",
+   "fonte": "Planalto / TrendsCE",
+   "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm"
+  },
+  {
+   "data": "20/01/2027",
+   "obrigacao": "Fim da suspensão dos prazos de manifestação na PGFN (retomada no dia útil seguinte)",
+   "afetados": "Devedores inscritos em dívida ativa da União e do FGTS",
+   "fonte": "Tax Prático",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/portaria-da-pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts"
+  },
+  {
+   "data": "29/01/2027",
+   "obrigacao": "Cota única do IPVA 2027 no Ceará com 5% de desconto (até 10% com SNTV)",
+   "afetados": "Proprietários de veículos no Ceará",
+   "fonte": "TrendsCE (Sefaz-CE)",
+   "url": "https://www.trendsce.com.br/2026/12/18/ipva-2027-ceara-calendario-descontos/"
+  },
+  {
+   "data": "04/02/2027",
+   "obrigacao": "Fim das inscrições do concurso da Receita Federal (146 vagas), às 16h",
+   "afetados": "Candidatos",
+   "fonte": "GP1",
+   "url": "https://www.gp1.com.br/empregos-e-concursos/noticia/2026/12/21/receita-federal-abre-inscricoes-para-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil-638907.html"
+  },
+  {
+   "data": "1º/03/2027",
+   "obrigacao": "Início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo (acordo homologado; referendo pendente)",
+   "afetados": "Contribuintes da CBS, do IBS e do IS",
+   "fonte": "AGU",
+   "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1"
+  }
+ ],
+ "acoes": [
+  "Religar no ERP PIS, Cofins e IPI para fatos geradores de janeiro e fevereiro de 2027, mantendo a CBS e o IBS destacados nas notas em teste.",
+  "Mapear clientes de construção e incorporação de Fortaleza e vincular cada obra ao CIB-Obra ou ao CNO, separando créditos das contrapartidas do redutor de ajuste.",
+  "Revisar a RBT12 dos clientes do Simples do setor cultural e audiovisual para excluir, a partir de janeiro, os recursos incentivados.",
+  "Rodar a consulta SQL de Fiscal e dados sobre as notas de dezembro e montar no Power BI um painel mensal de notas sem CBS e IBS destacados por cliente.",
+  "Aproveitar o uso em dobro do Claude até 03/01 para testar, com dados anonimizados, um agente que confere destaque de CBS e IBS em lotes de XML."
+ ],
+ "glossario": [
+  {
+   "termo": "Pedido de destaque",
+   "def": "Pedido de ministro que tira um caso do plenário virtual e o leva à sessão presencial, zerando o placar."
+  },
+  {
+   "termo": "Homologação",
+   "def": "Decisão judicial que confirma um acordo e lhe dá efeito."
+  },
+  {
+   "termo": "Ato Conjunto RFB/CGIBS",
+   "def": "Norma assinada pela Receita e pelo Comitê Gestor do IBS que detalha regras comuns da CBS e do IBS."
+  },
+  {
+   "termo": "CIB-Obra",
+   "def": "Identificação de cada obra no Cadastro Imobiliário Brasileiro, usada para separar créditos por empreendimento."
+  },
+  {
+   "termo": "Redutor de ajuste",
+   "def": "Valor que reduz a base da CBS e do IBS na venda de imóveis, ligado ao custo de aquisição e às contrapartidas."
+  },
+  {
+   "termo": "NF-e ABI",
+   "def": "Nota fiscal modelo 77 usada para alocar créditos de bens e serviços a centros de custo."
+  },
+  {
+   "termo": "Diferimento",
+   "def": "Adiamento do recolhimento do tributo para uma etapa posterior da cadeia."
+  },
+  {
+   "termo": "RBT12",
+   "def": "Receita bruta dos últimos 12 meses, que define a faixa e a alíquota do Simples Nacional."
+  },
+  {
+   "termo": "Split payment",
+   "def": "Recolhimento automático da CBS e do IBS no momento do pagamento, separado pelo meio de pagamento."
+  },
+  {
+   "termo": "NFS-e Digi",
+   "def": "Modelo de nota de serviço que agrupa muitas operações de plataformas digitais em um único documento."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "22/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias",
+   "titulo": "Reforma Tributária do Consumo: últimas notícias"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "18/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22",
+   "titulo": "Consulta ao lote residual de restituição do IRPF 2026"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "22/12/2026",
+   "url": "https://cgibs.gov.br/atos-conjuntos",
+   "titulo": "Atos Conjuntos RFB/CGIBS"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "22/12/2026",
+   "url": "https://cgibs.gov.br/atos-tecnicos-conjuntos",
+   "titulo": "Atos Técnicos Conjuntos"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "22/12/2026",
+   "url": "https://www.taxpratico.com.br/",
+   "titulo": "Página inicial: atos e notícias do dia"
+  },
+  {
+   "nome": "Planalto",
+   "data": "18/12/2026",
+   "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm",
+   "titulo": "Lei Complementar nº 242/2026"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "18/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/lula-sanciona-lei-complementar-com-beneficios-tributarios-112869",
+   "titulo": "Lula sanciona a LC nº 242"
+  },
+  {
+   "nome": "Efficienza",
+   "data": "21/12/2026",
+   "url": "https://efficienza.com.br/lei-complementar-no-242-de-18-de-dezembro-de-2026/",
+   "titulo": "LC nº 242/2026"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "22/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
+   "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais"
+  },
+  {
+   "nome": "O Povo (Agência Estado)",
+   "data": "22/12/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/receita-e-cgibs-publicam-5-atos-para-operacionalizar-reforma-tributaria.html",
+   "titulo": "Receita e CGIBS publicam 5 atos"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "21/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-listam-taxas-que-entram-na-base-de-113583",
+   "titulo": "Ato Conjunto nº 19: taxas na base da importação"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "21/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-definem-alocacao-de-creditos-de-cbs-113584",
+   "titulo": "Ato Conjunto nº 20: créditos por empreendimento"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "21/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-regras-de-recalculo-de-113580",
+   "titulo": "Ato Conjunto nº 21: recálculo em imóveis"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "21/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-regras-de-laudo-e-113585",
+   "titulo": "Ato Conjunto nº 22: veículos para PcD e TEA"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "21/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-fixam-criterios-de-cbs-e-ibs-sobre-receitas-113582",
+   "titulo": "Ato Conjunto nº 23: seguros"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "21/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica-113267",
+   "titulo": "Ato Técnico Conjunto nº 17: split payment"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "21/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-esclarece-presuncao-de-32pct-para-servicos-113200",
+   "titulo": "Solução de Consulta nº 3.062"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "22/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/portaria-da-pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts",
+   "titulo": "Portaria PGFN suspende prazos"
+  },
+  {
+   "nome": "GP1",
+   "data": "21/12/2026",
+   "url": "https://www.gp1.com.br/empregos-e-concursos/noticia/2026/12/21/receita-federal-abre-inscricoes-para-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil-638907.html",
+   "titulo": "Concurso da Receita: inscrições abertas"
+  },
+  {
+   "nome": "AGU",
+   "data": "21/12/2026",
+   "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
+   "titulo": "Toffoli homologa acordo e adia início da reforma"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/brasil/stf-homologa-acordo-com-governo-e-adia-inicio-da-reforma-tributaria-para-marco-de-2027/",
+   "titulo": "STF homologa acordo e adia reforma para março"
+  },
+  {
+   "nome": "Portal Alerta",
+   "data": "21/12/2026",
+   "url": "https://www.portalalerta.com.br/index.php/2026/12/21/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-placar-e-2-a-0/",
+   "titulo": "Sessão virtual extraordinária: placar inicial"
+  },
+  {
+   "nome": "Migalhas",
+   "data": "21/12/2026",
+   "url": "https://www.migalhas.com.br/quentes/471038/apos-fachin-convocar-sessao-extraordinaria-dino-pede-destaque-em-julgamento-sobre-reforma-tributaria",
+   "titulo": "Dino pede destaque em julgamento sobre reforma tributária"
+  },
+  {
+   "nome": "CNN Brasil (via Kiosk News)",
+   "data": "22/12/2026",
+   "url": "https://kiosknews.app/article/abd3f4106e0ff9f2",
+   "titulo": "Acordo segue válido até novo julgamento"
+  },
+  {
+   "nome": "Jornal de Brasília",
+   "data": "21/12/2026",
+   "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/camara-adia-votacao-de-marco-legal-da-ia-apos-decisao-na-base-governista-e-pressao-de-big-techs/",
+   "titulo": "Câmara adia marco legal da IA"
+  },
+  {
+   "nome": "Tax Prático (JOTA)",
+   "data": "21/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/governo-alega-bomba-fiscal-e-consegue-barrar-reajuste-do-simples",
+   "titulo": "Reajuste do Simples fica barrado"
+  },
+  {
+   "nome": "Tax Prático (Fenacon)",
+   "data": "22/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/discussao-sobre-mudancas-no-simples-nacional-ficara-para-2027-afirma-presidente-da-camara",
+   "titulo": "Mudanças no Simples ficam para 2027"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "21/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais",
+   "titulo": "NFS-e Nacional publica a NT nº 011/2026"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "21/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/ipva-2027-tera-reducao-media-de-44-no-ceara-descontos-podem-chegar-a-10",
+   "titulo": "IPVA 2027 no Ceará"
+  },
+  {
+   "nome": "TrendsCE",
+   "data": "18/12/2026",
+   "url": "https://www.trendsce.com.br/2026/12/18/ipva-2027-ceara-calendario-descontos/",
+   "titulo": "IPVA 2027 no Ceará: calendário e descontos"
+  },
+  {
+   "nome": "ND Mais",
+   "data": "21/12/2026",
+   "url": "https://ndmais.com.br/economia/bares-e-restaurantes-dizem-que-adiamento-da-reforma-era-necessario-sistemas-nao-estao-prontos/",
+   "titulo": "Abrasel e o adiamento da reforma"
+  },
+  {
+   "nome": "Exame",
+   "data": "22/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ultimas-noticias/1/",
+   "titulo": "Inteligência Artificial: últimas notícias"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/anthropic-lanca-claude-5-6-e-restringe-pesquisa-de-ia-no-novo-opus/",
+   "titulo": "Anthropic lança Claude Opus e Sonnet 5.6"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/claude-libera-ate-o-dobro-de-uso-ate-3-de-janeiro-veja-quem-tem-direito/",
+   "titulo": "Claude libera uso em dobro até 3 de janeiro"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/claude-limites-pesquisa-ia-anthropic/",
+   "titulo": "Limites do Claude para pesquisa de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ia-imposto-permanente-ciberseguranca-microsoft/",
+   "titulo": "IA pode impor imposto permanente às empresas"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/openai-gpt-ada-jogos-critterz/",
+   "titulo": "OpenAI cria dois jogos com GPT-Ada"
+  },
+  {
+   "nome": "Startups.com.br",
+   "data": "21/12/2026",
+   "url": "https://startups.com.br/negocios/rodada-de-investimento/galaxies-capta-r-23m-para-testar-campanhas-com-consumidores-que-nao-existem/",
+   "titulo": "Galaxies capta R$ 23 milhões"
+  },
+  {
+   "nome": "Business Moment",
+   "data": "21/12/2026",
+   "url": "https://businessmoment.com.br/impulsionada-por-ia-akquinet-brasil-cresce-333-e-dispara-181-no-lucro-liquido/",
+   "titulo": "Akquinet Brasil cresce com IA"
+  }
+ ]
+}

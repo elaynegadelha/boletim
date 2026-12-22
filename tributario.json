@@ -1,6 +1,108 @@
 {
  "temas": [
   {
+   "id": "lc-242",
+   "titulo": "LC nº 242/2026: passagens aéreas, cultura no Simples e resíduos sólidos",
+   "sub": "A lei fixa o IBS e a CBS das passagens aéreas pela data de emissão do bilhete, tira os recursos culturais incentivados da receita bruta do Simples e cria diferimento na cadeia de resíduos a partir de 1º/01/2027.",
+   "atualizado": "2026-12-22",
+   "norma": "Lei Complementar nº 242, de 18/12/2026, publicada no DOU de 18/12/2026 (edição extra)",
+   "ementa": "Dispõe sobre o tratamento tributário das receitas de PDP no SUS e dos recursos de fomento cultural; altera a LC nº 214/2025 (transporte aéreo, crédito presumido de resíduos sólidos e diferimento); trata da CBS das entidades da Copa do Mundo Feminina FIFA 2027; e exclui incentivos à cultura e ao esporte da redução do art. 4º da LC nº 224/2025. (Síntese da ementa.)",
+   "literal": "Art. 10-A. Nas operações de transporte aéreo regular de passageiros, a alíquota aplicável ao IBS e à CBS será aquela vigente na data da confirmação da emissão do bilhete de passagem aérea, ainda que haja pagamento antecipado, integral ou parcial, e independentemente da data do início do transporte, vedada a exigência de complementação ou restituição exclusivamente em razão de alterações supervenientes das alíquotas.",
+   "literalRef": "Art. 10-A, caput, da LC nº 214/2025, incluído pelo art. 3º da LC nº 242/2026 (texto do Planalto, que remete ao DOU de 18/12/2026, edição extra).",
+   "oQueDiz": "A LC nº 242 ajusta a LC nº 214/2025 em pontos setoriais antes do início da CBS e do IBS. Fixa a regra de data para passagens aéreas (vale a alíquota da emissão do bilhete), trata do transporte internacional e da aviação regional, cria diferimento para a cadeia de resíduos sólidos e define o crédito presumido do setor. Fora da reforma do consumo, tira da receita bruta do Simples e da base de IRPJ e CSLL os recursos de projetos culturais incentivados e preserva os incentivos da Lei Rouanet e do audiovisual do corte linear de benefícios da LC nº 224/2025.",
+   "pontos": [
+    "Art. 1º: receitas não operacionais de empresas decorrentes de investimentos do parceiro privado em Parcerias para o Desenvolvimento Produtivo (PDP) do SUS podem ser deduzidas da base do IRPJ e da CSLL.",
+    "Art. 2º: recursos recebidos por agentes e proponentes culturais (fomento da Lei 14.903/2024, Pronac/Lei Rouanet e projetos audiovisuais aprovados pela Ancine) não integram a receita bruta do Simples Nacional nem a base do IRPF, do IRPJ e da CSLL; a remuneração pessoal dos envolvidos segue tributada e os gastos custeados com esses recursos são indedutíveis.",
+    "Art. 3º (novo art. 10-A da LC 214/2025): no transporte aéreo regular de passageiros, IBS e CBS seguem a alíquota vigente na data da confirmação da emissão do bilhete (data do documento fiscal do pagamento); remarcação mantém a alíquota original, e cobranças adicionais seguem a alíquota da data da cobrança.",
+    "Art. 3º (arts. 12, 80 e 287 da LC 214/2025): no transporte internacional de ida e volta vendido em conjunto, a base é a metade do valor, condicionada à reciprocidade; a redução da aviação regional alcança toda a malha doméstica da empresa qualificada.",
+    "Art. 3º (arts. 170 e 170-A da LC 214/2025): fixa o cronograma do crédito presumido sobre resíduos sólidos (CBS de 9,5% a partir de 2027; IBS de 1,7% em 2029 até 17% em 2033) e difere IBS e CBS no fornecimento de resíduos e nos serviços de coleta, triagem e logística reversa por coletores incentivados.",
+    "Arts. 5º, 7º e 8º: União indeniza a CBS recolhida por entidades da Copa do Mundo Feminina FIFA 2027; incentivos da Lei Rouanet e do audiovisual ficam fora do corte de benefícios da LC 224/2025; arts. 4º e 6º vigoram na publicação e os demais em 1º/01/2027."
+   ],
+   "porQue": "Bilhetes aéreos são vendidos meses antes do voo; sem regra de data, uma mudança de alíquota entre a venda e o embarque geraria cobrança complementar ou restituição em milhões de operações. No caso da cultura, os recursos incentivados são verba vinculada ao projeto, e sua inclusão na receita bruta podia elevar a faixa do Simples ou a base do lucro presumido de produtoras e empresas do setor.",
+   "datas": [
+    {
+     "data": "18/12/2026",
+     "quem": "Sanção e publicação no DOU (edição extra); vigência imediata dos arts. 4º e 6º"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "Vigência dos demais dispositivos: passagens aéreas, resíduos sólidos, cultura, PDP e Copa Feminina"
+    },
+    {
+     "data": "1º/03/2027",
+     "quem": "Início da cobrança da CBS e das novas alíquotas do IBS pelo acordo homologado no STF (referendo do plenário pendente)"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: produtora cultural de Fortaleza no Simples Nacional (números ilustrativos)",
+    "passos": [
+     "A Produtora Mucuripe (fictícia), do Anexo III do Simples, fatura R$ 1,2 milhão por ano em serviços e recebe R$ 300 mil de patrocínio incentivado pela Lei Rouanet para um festival.",
+     "Se o patrocínio for somado à receita bruta, a RBT12 chega a R$ 1,5 milhão e a alíquota efetiva da faixa 4 do Anexo III (nominal de 16%, dedução de R$ 35.640) fica em cerca de 13,6%.",
+     "Pelo art. 2º da LC nº 242, a partir de 1º/01/2027 os R$ 300 mil não integram a receita bruta: a RBT12 fica em R$ 1,2 milhão e a alíquota efetiva cai para cerca de 13,0%.",
+     "Sobre os R$ 1,2 milhão de serviços, a diferença de cerca de 0,6 ponto representa aproximadamente R$ 7,1 mil por ano a menos de DAS, além de o patrocínio deixar de ser tributado no DAS.",
+     "O cachê pago aos sócios com recursos do projeto continua tributado normalmente, e as despesas pagas com o patrocínio não podem ser deduzidas."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "A regra de data das passagens foi escrita para 2027, e o acordo homologado no STF muda para março o início da cobrança da CBS; não há orientação oficial sobre bilhetes emitidos em janeiro e fevereiro.",
+      "Produtoras do Simples que somavam patrocínios incentivados à receita bruta precisam recalcular a RBT12 a partir de janeiro.",
+      "Pontos remetidos à regulamentação, como a lista de empresas da aviação regional, dependem de ato conjunto do CGIBS e da Receita."
+     ]
+    },
+    {
+     "titulo": "Quem é afetado",
+     "itens": [
+      "Empresas aéreas, agências de viagens e áreas de viagens corporativas.",
+      "Agentes culturais, produtoras e empresas do audiovisual, inclusive do Simples Nacional.",
+      "Empresas de reciclagem, coletores incentivados e compradores de resíduos sólidos.",
+      "Empresas com investimentos em Parcerias para o Desenvolvimento Produtivo do SUS."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Separar em conta e em centro de custo próprios os recursos de projetos culturais incentivados recebidos a partir de 1º/01/2027.",
+    "Revisar o cálculo da RBT12 de clientes do Simples do setor cultural e audiovisual antes do primeiro PGDAS-D de 2027.",
+    "Em empresas aéreas, agências e áreas de viagens corporativas, parametrizar o sistema para guardar a data de emissão do bilhete e aplicar a alíquota dessa data.",
+    "Na cadeia de reciclagem, mapear quais fornecedores são coletores incentivados para aplicar o diferimento do art. 170-A.",
+    "Acompanhar a regulamentação (CGIBS e Receita) dos pontos remetidos pela lei, como a lista de empresas da aviação regional."
+   ],
+   "cuidado": "A maior parte da LC nº 242 vale só a partir de 1º/01/2027. Os percentuais de alíquota efetiva do exemplo dependem da tabela vigente e da composição da receita; trata-se de ilustração. A interação da regra de passagens com o adiamento da CBS para março (acordo homologado, referendo pendente) ainda não tem orientação oficial.",
+   "fonte": "Planalto (texto compilado da LC nº 242/2026, conforme DOU de 18/12/2026, edição extra)",
+   "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm",
+   "cadeia": {
+    "titulo": "Da LC nº 242 ao caixa de quem vende e compra passagens",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "A LC nº 242 fixa o IBS e a CBS das passagens aéreas pela alíquota da data de emissão do bilhete."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "O emissor precisa gravar a data de confirmação da emissão e ligar a ela a alíquota aplicada."
+     },
+     {
+      "etapa": "Cadastro",
+      "texto": "Remarcações, multas e serviços extras viram eventos separados, com data e alíquota próprias."
+     },
+     {
+      "etapa": "Preço",
+      "texto": "Bilhetes vendidos com antecedência ficam protegidos de mudança posterior de alíquota."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "Sem complementação nem restituição pela troca de alíquota, o valor recolhido na venda é definitivo."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Definir política de compra antecipada de viagens corporativas considerando a data de emissão."
+     }
+    ]
+   }
+  },
+  {
    "id": "retencao-ir-csll-2027",
    "titulo": "Retenção na fonte em 2027: só IR e CSLL",
    "sub": "A IN RFB nº 2.356/2026 tira PIS e Cofins da retenção sobre serviços a partir de 1º/01/2027 e consolida as regras de IR e CSLL para empresas e órgãos públicos.",
