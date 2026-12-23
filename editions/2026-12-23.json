@@ -1,0 +1,709 @@
+{
+ "date": "2026-12-23",
+ "titulo": "Crédito presumido do produtor rural fixado para 2027, e CBS só se paga com crédito de CBS",
+ "periodo": "Terça-feira, 22/12/2026, dia inteiro, até a manhã de quarta-feira, 23/12/2026 (8h30). Sem fim de semana nem feriado no intervalo. Inclui atos publicados em 17/12 e 18/12 que ainda não tinham sido tratados nas edições anteriores, identificados como tal.",
+ "tags": [
+  "Crédito presumido",
+  "Produtor rural",
+  "Compensação da CBS",
+  "CBS 2027",
+  "Ceará",
+  "IA"
+ ],
+ "atencao": "A Portaria Conjunta MF/CGIBS nº 17 vale para fatos geradores de 1º/01 a 31/12/2027, mas o acordo homologado no STF leva a cobrança da CBS e do IBS para 1º/03/2027 (referendo pendente). Na prática, o crédito presumido só encontra débito de CBS contra o qual ser usado a partir de março (interpretação, ainda sem orientação oficial). Em janeiro e fevereiro, compras de produtor rural seguem nas regras de PIS e Cofins. O que não muda: o percentual depende do NCM e, em alguns produtos, da descrição na nota de entrada. Cadastro errado vira crédito errado.",
+ "destaques": [
+  "Portaria Conjunta MF/CGIBS nº 17 fixa o crédito presumido de 2027 na compra de produtor rural não contribuinte: de 1,58% a 4,36% de CBS, conforme o grupo do NCM.",
+  "Parecer Cosit nº 23/2026: débito de CBS só se quita com crédito de CBS; créditos escriturais de PIS e Cofins são a exceção, e pagamento indevido fica de fora.",
+  "Portaria Conjunta STN/RFB/MF nº 18 (DOU extra de 22/12) cria a pré-autorização no Siafi para pagamentos automáticos da reforma a partir de 1º/01/2027.",
+  "IA e dados: a Norma capta US$ 2 milhões (cerca de R$ 11,5 milhões) para recalcular CBS e IBS item a item, e a SAP negocia a Pigment por cerca de US$ 3 bilhões.",
+  "Ceará: Refis-CE termina em 30/12; vale o pagamento à vista ou da primeira parcela até essa data, não só a emissão do DAE."
+ ],
+ "conexao": {
+  "texto": "A Portaria Conjunta nº 17 define o crédito presumido pelo NCM e, em alguns casos, pela descrição do produto na nota de entrada, e o Parecer Cosit nº 23 determina que crédito de CBS só serve para pagar CBS. Juntas, as duas tornam o crédito da transição tão bom quanto o dado de cada item: não haverá compensação com outros tributos federais para corrigir depois. O mercado já reage a isso: a Norma captou recursos para recalcular CBS e IBS item a item, enquanto só 24% das empresas ouvidas pela Grant Thornton e pela Anefac tinham o ERP plenamente adaptado.",
+  "liga": [
+   "Portaria Conjunta MF/CGIBS nº 17/2026 (crédito presumido do produtor rural)",
+   "Parecer Cosit nº 23/2026 (compensação da CBS)",
+   "Norma: captação para auditoria de CBS e IBS com IA",
+   "Pesquisa Grant Thornton/Anefac (InfoMoney, 23/12)"
+  ]
+ },
+ "ceara": {
+  "novidade": "Refis-CE na reta final: a adesão para débitos de ICMS, IPVA e ITCD (Lei estadual nº 19.915, de 28/10/2026) termina em 30/12/2026, e a adesão só se confirma com o pagamento à vista ou da primeira parcela do DAE até essa data. Alcança fatos geradores até 30/04/2026, inclusive débitos em dívida ativa ou em cobrança judicial, com até 100% de desconto em juros e multas no pagamento à vista e parcela mínima de R$ 200. Há remissão de débitos em dívida ativa de pequeno valor por faixa de data de inscrição (por exemplo, até R$ 1.000 inscritos até 31/12/2016). Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza, da Assembleia Legislativa ou do TJCE no período.",
+  "olho": "A Portaria Conjunta nº 17 alcança compras típicas da cadeia cearense, como banana, manga, mel, mandioca, leite cru e frango de corte. Indústrias de polpas, laticínios, supermercados e restaurantes de Fortaleza que compram de produtor rural não contribuinte precisam do NCM correto na nota de entrada para usar o percentual do grupo certo a partir da cobrança da CBS. No ICMS, nada muda em 2027."
+ },
+ "normaExplicada": {
+  "norma": "Portaria Conjunta MF/CGIBS nº 17, de 17/12/2026, publicada no DOU de 17/12/2026 (edição extra)",
+  "ementa": "Define e divulga, para 2027, os percentuais do crédito presumido de CBS e de IBS nas aquisições de bens e serviços de produtor rural ou de produtor rural integrado não contribuinte. (Síntese da ementa.)",
+  "pontos": [
+   "Art. 1º: define e divulga os percentuais de crédito presumido de CBS e IBS para 2027 nas aquisições de bens e serviços de produtor rural ou produtor rural integrado não contribuinte, com base no art. 247, § 1º, do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026.",
+   "Art. 2º, I: bens listados no Anexo II recebem o percentual do seu grupo: Grupo 1 (CBS 2,32%; IBS 0,022%), Grupo 2 (2,59%; 0,025%), Grupo 3 (4,36%; 0,040%) e Grupo 4 (4,08%; 0,038%).",
+   "Art. 2º, II: bens fora do Anexo II e todos os serviços usam o percentual geral de 3,12% de CBS e 0,029% de IBS.",
+   "Art. 2º, III: nas operações com produtor rural integrado vale percentual único de 1,58% de CBS e 0,015% de IBS, para qualquer bem ou serviço.",
+   "Art. 2º (enquadramento): o enquadramento segue o código NCM/SH do documento fiscal e, em alguns casos, a descrição do bem (o café arábica, Grupo 1, e o conilon, Grupo 3, têm o mesmo NCM).",
+   "Arts. 3º e 4º: os percentuais valem para fatos geradores de 1º/01/2027 a 31/12/2027; a portaria vigora na publicação e produz efeitos a partir de 1º/01/2027."
+  ],
+  "literal": "",
+  "oQueDiz": "Quem compra de produtor rural que não é contribuinte da CBS e do IBS não recebe tributo destacado na nota, mas pode apropriar crédito presumido. A portaria fixa quanto vale esse crédito em 2027: o percentual depende do grupo em que o produto está no Anexo II (identificado pelo NCM e, às vezes, pela descrição), com um percentual geral para os demais bens e para serviços e um percentual único para o produtor rural integrado.",
+  "porQue": "A LC nº 214/2025 permite que produtores rurais com receita anual de até R$ 3,6 milhões não sejam contribuintes da CBS e do IBS. Sem crédito presumido, o comprador desses produtores teria custo maior que o de quem compra de fornecedor contribuinte, e a cadeia acumularia tributo. O crédito presumido compensa parte do tributo embutido nos insumos do produtor, e os percentuais por grupo refletem cadeias com estruturas de custo diferentes.",
+  "datas": [
+   {
+    "data": "17/12/2026",
+    "quem": "Assinatura e publicação no DOU (edição extra); início da vigência"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "Início da produção de efeitos: fatos geradores de 2027"
+   },
+   {
+    "data": "1º/03/2027",
+    "quem": "Início da cobrança da CBS e do IBS pelo acordo homologado no STF (referendo do plenário pendente)"
+   },
+   {
+    "data": "31/12/2027",
+    "quem": "Fim da aplicação dos percentuais de 2027; novos percentuais devem ser divulgados para 2028"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: indústria de polpas de frutas de Fortaleza (números ilustrativos)",
+   "passos": [
+    "A Polpas Iracema (fictícia), no lucro real, compra R$ 200 mil por mês em manga de produtores rurais do Ceará que não são contribuintes da CBS e do IBS.",
+    "A manga está no Grupo 4 do Anexo II: crédito presumido de 4,08% de CBS e 0,038% de IBS.",
+    "Sobre R$ 200 mil, o crédito seria de cerca de R$ 8.160 de CBS e R$ 76 de IBS por mês, admitindo o valor da aquisição como base (confirmar a base no art. 247 do Decreto nº 12.955/2026).",
+    "Com a cobrança da CBS a partir de 1º/03/2027, de março a dezembro seriam 10 meses: cerca de R$ 81,6 mil de crédito presumido de CBS no ano.",
+    "Se a nota de entrada trouxer NCM errado e a manga cair no percentual geral (3,12%), o crédito mensal cai para R$ 6.240: R$ 1.920 a menos por mês, cerca de R$ 19,2 mil em 10 meses."
+   ]
+  },
+  "oQueFazer": [
+   "Separar os fornecedores rurais em três grupos: contribuintes, não contribuintes e produtores integrados.",
+   "Conferir o NCM e a descrição de cada item das notas de entrada de produtor rural contra o Anexo II da portaria.",
+   "Parametrizar no ERP o percentual por grupo, o percentual geral e o percentual do integrado, com início de apropriação alinhado à data de cobrança da CBS.",
+   "Revisar o preço de compra pago a produtores não contribuintes, considerando o crédito presumido que a empresa passa a ter.",
+   "Guardar a memória de cálculo do crédito por nota, já que crédito de CBS só poderá quitar CBS (Parecer Cosit nº 23)."
+  ],
+  "cuidado": "O texto oficial não foi transcrito nesta edição; os pontos seguem a reprodução da portaria e a publicação do DOU indicada pela fonte. A interação dos percentuais de 2027 com o adiamento da cobrança para março ainda não tem orientação oficial. O exemplo é ilustrativo e depende da base de cálculo prevista no regulamento.",
+  "fonte": "Atlas Público (resumo do DOU de 17/12/2026, edição extra) e reprodução do texto pela Efficienza",
+  "url": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-fixam-percentuais-de-credito-112632"
+ },
+ "cadeia": {
+  "titulo": "Da Portaria Conjunta nº 17 ao preço pago ao produtor rural",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A portaria fixa o crédito presumido de 2027 por grupo de produto, de 1,58% a 4,36% de CBS."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O ERP precisa ler o NCM e a descrição da nota de entrada para escolher o grupo."
+   },
+   {
+    "etapa": "Cadastro",
+    "texto": "Cada fornecedor rural precisa estar marcado como contribuinte, não contribuinte ou integrado."
+   },
+   {
+    "etapa": "Crédito",
+    "texto": "O grupo certo define o crédito: na manga, 4,08% em vez dos 3,12% gerais."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "O crédito reduz a CBS a recolher e não pode ser usado contra outros tributos federais."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Negociar o preço com o produtor rural levando em conta o crédito que a compra gera."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Crédito presumido por grupo: quanto da compra rural está com NCM fora do Anexo II",
+  "texto": "A diferença entre o percentual do grupo e o percentual geral só aparece quando o NCM da nota de entrada é cruzado com o Anexo II da Portaria Conjunta nº 17. A consulta abaixo estima o crédito por fornecedor e mostra o valor das compras que cairiam no percentual geral por falta de enquadramento, o primeiro alvo de revisão de cadastro.",
+  "checklist": [
+   "Os fornecedores rurais estão marcados como contribuintes, não contribuintes ou integrados?",
+   "O NCM das notas de entrada de produtor rural bate com o Anexo II da portaria?",
+   "Produtos com o mesmo NCM e grupos diferentes (como café arábica e conilon) trazem descrição suficiente na nota?",
+   "O ERP só começa a apropriar o crédito presumido quando a CBS passar a ser cobrada?",
+   "Há memória de cálculo do crédito por nota para conferência e fiscalização?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabelas fictícias)",
+  "sql": "-- Crédito presumido estimado de CBS por fornecedor rural não contribuinte\n-- Tabelas fictícias: notas_entrada(fornecedor, tipo_fornecedor, ncm, valor_item, data_entrada)\n--                   anexo2_grupos(ncm, grupo, pct_cbs)  -- carga manual do Anexo II | Sintaxe PostgreSQL\nSELECT n.fornecedor,\n       SUM(n.valor_item) AS compras,\n       SUM(n.valor_item * COALESCE(a.pct_cbs, 3.12) / 100) AS credito_cbs_estimado,\n       SUM(CASE WHEN a.ncm IS NULL THEN n.valor_item ELSE 0 END) AS compras_no_percentual_geral\nFROM notas_entrada n\nLEFT JOIN anexo2_grupos a ON a.ncm = n.ncm\nWHERE n.tipo_fornecedor = 'PRODUTOR_RURAL_NAO_CONTRIBUINTE'\n  AND n.data_entrada >= DATE '2027-03-01'\nGROUP BY n.fornecedor\nORDER BY compras_no_percentual_geral DESC;",
+  "ferramenta": "Portaria Conjunta MF/CGIBS nº 17/2026 (resumo do DOU)",
+  "ferramentaUrl": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-fixam-percentuais-de-credito-112632"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Portaria Conjunta MF/CGIBS nº 17/2026: percentuais de crédito presumido de CBS e IBS na compra de produtor rural em 2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Portaria Conjunta MF/CGIBS nº 17, de 17/12/2026, publicada no DOU de 17/12/2026 (edição extra). Ato ainda não tratado nas edições anteriores. Fixa seis percentuais de crédito presumido para quem compra de produtor rural ou produtor rural integrado não contribuinte, por grupo de produto do Anexo II. Detalhes na Norma explicada.",
+     "pontos": [
+      "Art. 1º: define e divulga os percentuais de crédito presumido de CBS e IBS para 2027 nas aquisições de bens e serviços de produtor rural ou produtor rural integrado não contribuinte, com base no art. 247, § 1º, do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026.",
+      "Art. 2º, I: bens listados no Anexo II recebem o percentual do seu grupo: Grupo 1 (CBS 2,32%; IBS 0,022%), Grupo 2 (2,59%; 0,025%), Grupo 3 (4,36%; 0,040%) e Grupo 4 (4,08%; 0,038%).",
+      "Art. 2º, II: bens fora do Anexo II e todos os serviços usam o percentual geral de 3,12% de CBS e 0,029% de IBS.",
+      "Art. 2º, III: nas operações com produtor rural integrado vale percentual único de 1,58% de CBS e 0,015% de IBS, para qualquer bem ou serviço.",
+      "Art. 2º (enquadramento): o enquadramento segue o código NCM/SH do documento fiscal e, em alguns casos, a descrição do bem (o café arábica, Grupo 1, e o conilon, Grupo 3, têm o mesmo NCM).",
+      "Arts. 3º e 4º: os percentuais valem para fatos geradores de 1º/01/2027 a 31/12/2027; a portaria vigora na publicação e produz efeitos a partir de 1º/01/2027."
+     ],
+     "literal": "",
+     "impacto": "Agroindústrias, supermercados, restaurantes, laticínios, frigoríficos e cerealistas que compram de produtor não contribuinte. O crédito de cada compra passa a depender do NCM e da descrição da nota de entrada, para fatos geradores de 2027, com cobrança da CBS prevista para 1º/03/2027.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (DOU de 17/12/2026, edição extra)",
+       "data": "17/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-fixam-percentuais-de-credito-112632"
+      },
+      {
+       "nome": "Efficienza (reprodução da portaria)",
+       "data": "21/12/2026",
+       "url": "https://efficienza.com.br/portaria-conjunta-mf-cgibs-no-17-de-17-de-dezembro-de-2026/"
+      },
+      {
+       "nome": "MilkPoint (leite cru no Grupo 1)",
+       "data": "18/12/2026",
+       "url": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/leite-cru-tera-credito-presumido-de-232-de-cbs-e-0022-de-ibs-em-2027-243371/"
+      }
+     ]
+    },
+    {
+     "titulo": "Parecer Cosit nº 23/2026: débito de CBS só se quita com crédito de CBS",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Divulgado pela Receita em dezembro e ainda não tratado nas edições anteriores, o parecer afasta a compensação cruzada entre a CBS e os demais tributos federais, inclusive a compensação de ofício. As fontes divergem quanto às datas: há referência a parecer datado de 28/10/2026 e a divulgação em 16/12/2026; a íntegra está no sistema de normas da Receita (consulta externa nº 155173). O efeito vinculante alcança a própria Receita; contribuintes podem questionar a interpretação.",
+     "pontos": [
+      "Regra geral: débitos de CBS só são extintos com créditos da própria CBS, e créditos de CBS só quitam CBS ou são ressarcidos.",
+      "PER/DCOMP que cruze CBS com IRPJ, CSLL, IPI, PIS ou Cofins será considerada não declarada.",
+      "Compensação de ofício (art. 73 da Lei nº 9.430/1996) não se aplica entre CBS e outros tributos federais, nos dois sentidos.",
+      "Exceção: créditos escriturais de PIS e Cofins, inclusive os reconhecidos por decisão judicial, podem quitar CBS (art. 378, III, da LC nº 214/2025), por pedido específico.",
+      "Créditos de pagamento indevido ou a maior, mesmo reconhecidos judicialmente, não quitam CBS; seguem as regras gerais de compensação com outros tributos.",
+      "Outras exceções legais: crédito presumido do regime automotivo (art. 313, II) e CBS recolhida em 2026 (art. 348, II, da LC nº 214/2025)."
+     ],
+     "literal": "",
+     "impacto": "Empresas que planejavam pagar CBS com saldos de IRPJ, CSLL, IPI ou com indébitos judiciais de PIS e Cofins precisam rever o caixa de 2027. Créditos escriturais de PIS e Cofins seguem utilizáveis contra a CBS, mas por rito próprio.",
+     "fontes": [
+      {
+       "nome": "Contadores.cnt.br",
+       "data": "22/12/2026",
+       "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/receita-restringe-compensacao-cruzada-da-cbs-mas-mantem-uso-de-creditos-de-pis-e-cofins.html"
+      },
+      {
+       "nome": "Demarest",
+       "data": "17/12/2026",
+       "url": "https://www.demarest.com.br/receita-federal-veda-a-compensacao-cruzada-entre-cbs-e-demais-tributos-federais/"
+      },
+      {
+       "nome": "Receita Federal (íntegra no sistema de normas)",
+       "data": "16/12/2026",
+       "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155173"
+      }
+     ]
+    },
+    {
+     "titulo": "Portaria Conjunta STN/RFB/MF nº 18/2026: pré-autorização no Siafi para pagamentos automáticos da reforma do consumo",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Portaria Conjunta STN/RFB/MF nº 18, de 21/12/2026, publicada no DOU de 22/12/2026 (edição extra). Disciplina como o Tesouro e a Receita autorizam previamente, no Siafi Web, os pagamentos automáticos ligados à reforma do consumo. É ato de operação interna do governo, sem obrigação nova para empresas.",
+     "pontos": [
+      "Pré-autorização: ordenadores de despesa e gestores financeiros (e substitutos) da Receita cadastram no Siafi Web uma pré-autorização com valor global e período de vigência para pagamentos automáticos da reforma do consumo.",
+      "Ordem bancária: ao gerar o pagamento, o Siafi Web confere se há pré-autorização vigente; sem ela ou com limite insuficiente, a ordem não é gerada e cabe à Receita ajustar o pagamento.",
+      "Dados e sigilo: a Receita valida os dados antes do envio e transmite só o estritamente necessário, observando o art. 198 do CTN e o art. 113, § 2º, da LC nº 214/2025.",
+      "Segurança: os sistemas integrados devem garantir rastreabilidade e auditabilidade, e o Tesouro deve manter a funcionalidade disponível de forma contínua.",
+      "Base e vigência: fundamenta-se no art. 114 da LC nº 214/2025 e nos arts. 489, 491 e 494 do Decreto nº 12.955/2026; vigora a partir de 1º/01/2027."
+     ],
+     "literal": "",
+     "impacto": "Sem obrigação direta para empresas. Sinaliza que a estrutura de pagamentos automáticos da Receita na reforma terá limites e períodos pré-cadastrados a partir de 1º/01/2027; pagamentos acima do limite pré-autorizado dependem de ajuste pela Receita.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (DOU de 22/12/2026, edição extra)",
+       "data": "22/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/tesouro-e-receita-definem-regras-de-pre-autorizacao-de-114213"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: comunicados e normas de 22/12 até 8h30 de 23/12",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Receita Federal: sem instrução normativa, ato declaratório ou comunicado tributário novo no período além da Portaria Conjunta STN/RFB/MF nº 18. A única notícia institucional de 22/12 trata da destinação de mercadorias apreendidas a curso de contabilidade da UFRN, sem efeito tributário. Até a manhã de 23/12, sem ato da Receita ajustando a IN RFB nº 2.356 (retenção na fonte de 2027) ao adiamento da CBS para março.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Retenções de janeiro e fevereiro seguem com a regra publicada (só IR e CSLL a partir de 1º/01), mesmo com PIS e Cofins mantidos pelo acordo. Vale acompanhar o DOU nos próximos dias.",
+     "fontes": [
+      {
+       "nome": "Receita Federal: todas as notícias",
+       "data": "22/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/todas-as-noticias"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período. Os temas pendentes (marco legal da IA e revisão das faixas do Simples) ficaram para fevereiro de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "Sem fato novo no STF sobre o adiamento: decisão de Toffoli segue em vigor até o plenário físico",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Sem novidades relevantes no período. Situação: o referendo da homologação do acordo (ADIs 8.053 e 8.071) foi levado ao plenário físico pelo pedido de destaque do ministro Flávio Dino, e o plenário presencial só volta a se reunir em 1º/02/2027. Até lá, vale a decisão de Toffoli: CBS, IBS e Imposto Seletivo cobrados a partir de 1º/03/2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Os sistemas devem seguir preparados para os dois calendários até o julgamento, que pode ocorrer menos de um mês antes de 1º/03.",
+     "fontes": [
+      {
+       "nome": "ConJur",
+       "data": "22/12/2026",
+       "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Tax Prático: sem ato federal novo no período",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Os destaques da Tax Prático em 22/12 (Simples para 2027, suspensão de prazos da PGFN e LC nº 242) já foram tratados na edição anterior. Sem publicação nova até a manhã de 23/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "22/12/2026",
+       "url": "https://www.taxpratico.com.br/"
+      }
+     ]
+    },
+    {
+     "titulo": "CNPJ técnico de pessoas físicas passa a valer em 1º/03/2027 com o adiamento",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Pela leitura do governo de que, onde a lei diz 1º de janeiro, passa a valer 1º de março, a inscrição no CNPJ técnico também acompanha o adiamento. A inscrição é feita no aplicativo PFAE, com conta gov.br prata ou ouro, sem taxa. Na primeira fase, alcança profissionais liberais e autônomos contribuintes de IBS e CBS, locadores de quatro ou mais imóveis com mais de R$ 260,5 mil anuais de aluguel e titulares de cartórios. Não há ato oficial novo fixando a data; a mudança decorre do acordo homologado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Médicos, advogados, contadores e locadores de imóveis com renda acima do limite ganham dois meses para a inscrição, mas o teste \"Preciso de CNPJ?\" já permite saber quem precisa se inscrever.",
+     "fontes": [
+      {
+       "nome": "Contadores.cnt.br",
+       "data": "22/12/2026",
+       "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/com-adiamento-da-reforma-cnpj-tecnico-passa-a-valer-em-1o-de-marco-de-2027.html"
+      },
+      {
+       "nome": "Portal da Reforma Tributária",
+       "data": "21/12/2026",
+       "url": "https://www.reformatributaria.com/iva/cnpj-tecnico-adiamento-1-marco-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "IPI deve seguir para todos os produtos em janeiro e fevereiro de 2027",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Segundo apuração do Portal da Reforma Tributária com fontes da negociação, o IPI continuaria cobrado em janeiro e fevereiro sobre todos os produtos da TIPI, com as alíquotas de dezembro de 2026, e só cairia a zero em março, salvo Zona Franca e bens do futuro Imposto Seletivo. A nota conjunta de 19/12 (Fazenda, AGU e CGIBS) fala em IPI mantido até 28/02 sem distinguir produtos. Não há decreto nem alteração da TIPI publicados sobre o ponto.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Indústrias devem manter o IPI ativo no faturamento de janeiro e fevereiro e não aplicar alíquota zero antes de ato oficial.",
+     "fontes": [
+      {
+       "nome": "Portal da Reforma Tributária",
+       "data": "21/12/2026",
+       "url": "https://www.reformatributaria.com/ipi-mantido-todos-produtos-janeiro-fevereiro-2027-acordo-stf/"
+      }
+     ]
+    },
+    {
+     "titulo": "InfoMoney: reforma sai da fase de testes e desafia o caixa em 2027",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Reportagem de 23/12 reúne o calendário com o adiamento e a pesquisa Grant Thornton/Anefac (115 empresas, abril a junho): 77% já simulavam impactos, mas só 14% se consideravam muito preparadas e 24% tinham ERPs plenamente adaptados; 81% esperavam efeito relevante ou moderado no caixa e 71% previam mudança de preços. Cita ainda o Parecer Cosit nº 23 como foco de judicialização.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Os números confirmam que adaptação de sistema e previsão de caixa são os gargalos da transição, mais que a interpretação da lei.",
+     "fontes": [
+      {
+       "nome": "InfoMoney",
+       "data": "23/12/2026",
+       "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: Anthropic projeta IA capaz de melhorar a si mesma em meados de 2027",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Segundo o Financial Times, estimativas internas da Anthropic apontam para níveis significativos de autoaperfeiçoamento recursivo em meados de 2027. A empresa adiou o próximo pré-treinamento de novembro para janeiro e fixou 15/01/2027 como prazo para propor uma política de ritmo de desenvolvimento. A projeção é interna, não um produto anunciado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O ciclo de novos modelos tende a ficar mais curto. Escritórios que automatizam processos devem desenhar fluxos que funcionem com troca de modelo, sem depender de um só.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "22/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/anthropic-preve-ia-capaz-de-melhorar-a-si-mesma-em-meados-de-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: Norma capta US$ 2 milhões para auditar CBS e IBS item a item com IA",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "A startup brasileira Norma, criada em 2025, captou US$ 2 milhões (cerca de R$ 11,5 milhões) em rodada liderada pela Canary, com a Norte Ventures. A plataforma se conecta ao ERP, recalcula CBS e IBS por item de nota, compara com os valores da Receita, controla créditos, apoia o recolhimento pelo adquirente e emite guias. Mais de 5 mil escritórios contábeis já usaram a ferramenta, com 23 milhões de produtos analisados.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A conferência de CBS e IBS por item vira produto de mercado. Para escritórios, é referência do serviço que clientes vão cobrar: crédito conferido nota a nota.",
+     "fontes": [
+      {
+       "nome": "Business Moment",
+       "data": "22/12/2026",
+       "url": "https://businessmoment.com.br/norma-capta-r-11-5-milhoes-em-rodada-liderada-pela-canary-para-desenvolver-ia-voltada-a-reforma-tributaria/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: OncoAI usa IA para estimar o risco de volta do câncer",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Fundada em 2023 por Mariana Zuliani (pesquisadora da USP) e Alexandre Ray, a OncoAI treinou seus modelos com 30 anos de dados de um hospital do SUS, com mais de 2 mil pacientes de câncer de mama e pulmão, e chegou a 88% de acerto nos últimos testes. Tem mais de 4 mil pacientes na plataforma, opera em dois hospitais de São Paulo e espera aprovação da Anvisa no início de 2027. Matéria de 21/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O ativo do negócio é a base histórica organizada. Em contabilidade, o equivalente é o histórico fiscal limpo de cada cliente.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "21/12/2026",
+       "url": "https://exame.com/negocios/startup-brasileira-quer-usar-inteligencia-artificial-para-estimar-o-risco-de-o-cancer-voltar/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: SAP negocia compra da Pigment, de planejamento com IA, por cerca de US$ 3 bilhões",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "SAP e Pigment anunciaram negociação exclusiva; o valor de cerca de US$ 3 bilhões é da Axios. A Pigment, de Paris, deve virar a plataforma preferida de planejamento da SAP em finanças, suprimentos, RH e vendas. O fechamento depende de aprovações e é previsto para o primeiro semestre de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Planejamento financeiro com IA dentro do ERP tende a chegar às empresas usuárias de SAP, o que inclui simulações de caixa e de tributos da transição.",
+     "fontes": [
+      {
+       "nome": "Portal da Reforma Tributária",
+       "data": "23/12/2026",
+       "url": "https://www.reformatributaria.com/sap-pigment-aquisicao-3-bilhoes/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: OpenAI aposta em comunidades no Brasil, terceiro maior mercado do ChatGPT",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Cerca de 50 milhões de pessoas usam o ChatGPT no Brasil e trocam 140 milhões de mensagens por dia com a ferramenta. A empresa treina pequenos empreendedores em projetos como o Favela Gastronomia (cardápio, custos e divulgação pelo WhatsApp) e o Mutirão.AI, que começou em Fortaleza e já formou mais de 500 pessoas.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A IA chega ao pequeno negócio pela gestão básica, como custo de cardápio e preço. Contadores podem usar a mesma porta de entrada com clientes do Simples.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "22/12/2026",
+       "url": "https://exame.com/negocios/por-que-a-dona-do-chatgpt-aposta-em-comunidades-para-crescer-no-brasil/"
+      }
+     ]
+    },
+    {
+     "titulo": "Vagas: demanda por profissionais fiscais e tributários subiu 138,5% em um ano",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Levantamento do Talenses Group (dados da Assigna) aponta alta de 138,5% nas vagas fiscais e tributárias entre o primeiro semestre de 2025 e o de 2026, com analista fiscal sênior entre os cargos em alta e salários de até R$ 12 mil. Engenheiros de IA chegam a R$ 25 mil. Matéria de 28/11, não tratada antes nas edições.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O perfil valorizado combina leitura da reforma com dados: quem domina SQL e BI sobre documentos fiscais ocupa a interseção mais disputada.",
+     "fontes": [
+      {
+       "nome": "Correio",
+       "data": "28/11/2026",
+       "url": "https://www.correio24horas.com.br/economia/as-profissoes-em-alta-para-2027-vao-do-analista-fiscal-ao-engenheiro-de-ia-e-na-diretoria-de-marketing-o-salario-pode-chegar-a-r-150-mil-1126"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE (ICMS, IPVA e ITCD): pagamento à vista ou da 1ª parcela",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/refis-no-ceara-na-reta-final-prazo-vai-ate-30-de-dezembro.html"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Início dos efeitos da Portaria Conjunta MF/CGIBS nº 17 (fatos geradores de 2027) e vigência da Portaria Conjunta STN/RFB/MF nº 18",
+   "afetados": "Compradores de produtor rural não contribuinte; Tesouro e Receita",
+   "fonte": "Atlas Público",
+   "url": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-fixam-percentuais-de-credito-112632"
+  },
+  {
+   "data": "20/01/2027",
+   "obrigacao": "Fim da suspensão dos prazos de manifestação na PGFN",
+   "afetados": "Devedores inscritos em dívida ativa da União e do FGTS",
+   "fonte": "Tax Prático",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/portaria-da-pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts"
+  },
+  {
+   "data": "1º/02/2027",
+   "obrigacao": "Retomada das sessões do plenário físico do STF, onde será julgado o referendo do adiamento",
+   "afetados": "Todos os contribuintes da CBS, do IBS e do IS",
+   "fonte": "ConJur",
+   "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/"
+  },
+  {
+   "data": "1º/03/2027",
+   "obrigacao": "Início da cobrança da CBS, do IBS e do IS (acordo homologado) e do CNPJ técnico de pessoas físicas",
+   "afetados": "Contribuintes da CBS e do IBS; profissionais liberais e locadores acima do limite",
+   "fonte": "Contadores.cnt.br",
+   "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/com-adiamento-da-reforma-cnpj-tecnico-passa-a-valer-em-1o-de-marco-de-2027.html"
+  },
+  {
+   "data": "1º a 31/03/2027",
+   "obrigacao": "Opção do Simples pelo recolhimento de IBS e CBS no regime regular, com efeitos de julho a dezembro",
+   "afetados": "MEs e EPPs do Simples Nacional",
+   "fonte": "Contadores.cnt.br (Contábeis)",
+   "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/reforma-tributaria-em-2027-como-ficam-as-empresas-do-simples-e-os-meis.html"
+  }
+ ],
+ "acoes": [
+  "Classificar os fornecedores rurais dos clientes em contribuintes, não contribuintes e integrados, e conferir o NCM das notas de entrada contra o Anexo II da Portaria Conjunta nº 17.",
+  "Revisar os PER/DCOMP planejados para 2027, separando créditos que poderão quitar CBS (escriturais de PIS e Cofins) dos que não poderão (pagamento indevido e saldos de IRPJ, CSLL e IPI).",
+  "Aplicar o teste \"Preciso de CNPJ?\" aos clientes pessoas físicas (profissionais liberais e locadores) e preparar a inscrição no CNPJ técnico antes de 1º/03/2027.",
+  "Rodar a consulta SQL de Fiscal e dados nas compras rurais de 2026 e montar no Power BI um painel de crédito presumido estimado por fornecedor e por grupo.",
+  "Confirmar até 30/12 o pagamento à vista ou da primeira parcela do Refis-CE dos clientes cearenses com débitos de ICMS, IPVA ou ITCD."
+ ],
+ "glossario": [
+  {
+   "termo": "Crédito presumido",
+   "def": "Crédito calculado por percentual fixado em norma, sem tributo destacado na nota de compra."
+  },
+  {
+   "termo": "Produtor rural não contribuinte",
+   "def": "Produtor com receita anual de até R$ 3,6 milhões que não opta por ser contribuinte da CBS e do IBS."
+  },
+  {
+   "termo": "Produtor rural integrado",
+   "def": "Produtor ligado a uma agroindústria por contrato de integração, com percentual único de crédito presumido."
+  },
+  {
+   "termo": "NCM/SH",
+   "def": "Código de oito dígitos que classifica a mercadoria e define o grupo do crédito presumido."
+  },
+  {
+   "termo": "Compensação cruzada",
+   "def": "Uso de crédito de um tributo federal para pagar outro, vedado entre a CBS e os demais pelo Parecer Cosit nº 23."
+  },
+  {
+   "termo": "Crédito escritural",
+   "def": "Crédito registrado na escrita fiscal pela não cumulatividade, como o de insumos de PIS e Cofins."
+  },
+  {
+   "termo": "Compensação de ofício",
+   "def": "Retenção, pela Receita, de valor a restituir para quitar débito do mesmo contribuinte."
+  },
+  {
+   "termo": "Siafi",
+   "def": "Sistema do Tesouro que registra e executa pagamentos da União."
+  },
+  {
+   "termo": "CNPJ técnico",
+   "def": "Inscrição no CNPJ de pessoa física contribuinte de IBS e CBS, sem criar empresa."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "22/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/todas-as-noticias",
+   "titulo": "Notícias da Receita Federal (todas as notícias)"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "16/12/2026",
+   "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155173",
+   "titulo": "Parecer Cosit nº 23/2026 (sistema de normas)"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "17/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-fixam-percentuais-de-credito-112632",
+   "titulo": "Portaria Conjunta MF/CGIBS nº 17 (DOU de 17/12/2026, edição extra)"
+  },
+  {
+   "nome": "Efficienza",
+   "data": "21/12/2026",
+   "url": "https://efficienza.com.br/portaria-conjunta-mf-cgibs-no-17-de-17-de-dezembro-de-2026/",
+   "titulo": "Reprodução da Portaria Conjunta MF/CGIBS nº 17"
+  },
+  {
+   "nome": "MilkPoint",
+   "data": "18/12/2026",
+   "url": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/leite-cru-tera-credito-presumido-de-232-de-cbs-e-0022-de-ibs-em-2027-243371/",
+   "titulo": "Leite cru no Grupo 1 do crédito presumido"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "22/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/tesouro-e-receita-definem-regras-de-pre-autorizacao-de-114213",
+   "titulo": "Portaria Conjunta STN/RFB/MF nº 18 (DOU de 22/12/2026, edição extra)"
+  },
+  {
+   "nome": "Contadores.cnt.br",
+   "data": "22/12/2026",
+   "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/receita-restringe-compensacao-cruzada-da-cbs-mas-mantem-uso-de-creditos-de-pis-e-cofins.html",
+   "titulo": "Compensação cruzada da CBS e créditos de PIS e Cofins"
+  },
+  {
+   "nome": "Demarest",
+   "data": "17/12/2026",
+   "url": "https://www.demarest.com.br/receita-federal-veda-a-compensacao-cruzada-entre-cbs-e-demais-tributos-federais/",
+   "titulo": "Receita veda compensação cruzada entre CBS e demais tributos"
+  },
+  {
+   "nome": "Contadores.cnt.br",
+   "data": "22/12/2026",
+   "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/com-adiamento-da-reforma-cnpj-tecnico-passa-a-valer-em-1o-de-marco-de-2027.html",
+   "titulo": "CNPJ técnico em 1º/03/2027"
+  },
+  {
+   "nome": "Contadores.cnt.br",
+   "data": "22/12/2026",
+   "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/reforma-tributaria-em-2027-como-ficam-as-empresas-do-simples-e-os-meis.html",
+   "titulo": "Simples e MEI em 2027"
+  },
+  {
+   "nome": "Portal da Reforma Tributária",
+   "data": "21/12/2026",
+   "url": "https://www.reformatributaria.com/ipi-mantido-todos-produtos-janeiro-fevereiro-2027-acordo-stf/",
+   "titulo": "IPI em janeiro e fevereiro de 2027"
+  },
+  {
+   "nome": "InfoMoney",
+   "data": "23/12/2026",
+   "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/",
+   "titulo": "Reforma tributária desafia o caixa em 2027"
+  },
+  {
+   "nome": "ConJur",
+   "data": "22/12/2026",
+   "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
+   "titulo": "Dino leva adiamento ao plenário físico"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "22/12/2026",
+   "url": "https://www.taxpratico.com.br/",
+   "titulo": "Página inicial (atos e notícias do dia)"
+  },
+  {
+   "nome": "O Povo",
+   "data": "22/12/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/refis-no-ceara-na-reta-final-prazo-vai-ate-30-de-dezembro.html",
+   "titulo": "Refis-CE na reta final"
+  },
+  {
+   "nome": "Exame",
+   "data": "22/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/anthropic-preve-ia-capaz-de-melhorar-a-si-mesma-em-meados-de-2027/",
+   "titulo": "Anthropic prevê IA que melhora a si mesma em 2027"
+  },
+  {
+   "nome": "Exame",
+   "data": "22/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/o-que-claude-opus-e-sonnet-5-6-podem-se-recusar-a-fazer/",
+   "titulo": "O que o Claude 5.6 pode recusar"
+  },
+  {
+   "nome": "Exame",
+   "data": "22/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/meta-cria-rede-social-para-ias-conversarem-entre-si/",
+   "titulo": "Meta cria rede para agentes de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "22/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/renner-espelho-digital-ia-roupas/",
+   "titulo": "Renner testa espelho com IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "22/12/2026",
+   "url": "https://exame.com/negocios/por-que-a-dona-do-chatgpt-aposta-em-comunidades-para-crescer-no-brasil/",
+   "titulo": "OpenAI aposta em comunidades no Brasil"
+  },
+  {
+   "nome": "Exame",
+   "data": "21/12/2026",
+   "url": "https://exame.com/negocios/startup-brasileira-quer-usar-inteligencia-artificial-para-estimar-o-risco-de-o-cancer-voltar/",
+   "titulo": "OncoAI"
+  },
+  {
+   "nome": "Business Moment",
+   "data": "22/12/2026",
+   "url": "https://businessmoment.com.br/norma-capta-r-11-5-milhoes-em-rodada-liderada-pela-canary-para-desenvolver-ia-voltada-a-reforma-tributaria/",
+   "titulo": "Norma capta para IA da reforma tributária"
+  },
+  {
+   "nome": "Portal da Reforma Tributária",
+   "data": "23/12/2026",
+   "url": "https://www.reformatributaria.com/sap-pigment-aquisicao-3-bilhoes/",
+   "titulo": "SAP negocia a Pigment"
+  },
+  {
+   "nome": "Correio",
+   "data": "28/11/2026",
+   "url": "https://www.correio24horas.com.br/economia/as-profissoes-em-alta-para-2027-vao-do-analista-fiscal-ao-engenheiro-de-ia-e-na-diretoria-de-marketing-o-salario-pode-chegar-a-r-150-mil-1126",
+   "titulo": "Profissões em alta em 2027"
+  }
+ ]
+}

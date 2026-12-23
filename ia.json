@@ -1,6 +1,102 @@
 {
  "dias": [
   {
+   "date": "2026-12-23",
+   "titulo": "IA que confere imposto vira negócio, e a corrida por modelos acelera",
+   "resumo": "A Norma captou recursos para recalcular CBS e IBS item a item com IA, e a SAP negocia a Pigment para levar planejamento com IA ao ERP: o dado fiscal e financeiro passa a ser o centro da automação nas empresas. Ao mesmo tempo, a Anthropic projeta modelos capazes de se aperfeiçoar já em 2027 e endurece limites de uso, enquanto Meta e Renner testam agentes e IA no atendimento. Para escritórios e pequenos negócios, a lição dos casos do dia é a mesma da OncoAI: o valor está na base histórica organizada antes da ferramenta.",
+   "negocios": [
+    {
+     "nome": "Norma",
+     "quem": "Renato Sanabria (CEO), André Corrêa (CFO) e Bruno Assis (CTO)",
+     "local": "Brasil",
+     "fonte": "Business Moment",
+     "data": "22/12/2026",
+     "url": "https://businessmoment.com.br/norma-capta-r-11-5-milhoes-em-rodada-liderada-pela-canary-para-desenvolver-ia-voltada-a-reforma-tributaria/",
+     "negocio": "Plataforma de gestão tributária para grandes empresas, focada na reforma do consumo.",
+     "comoUsaIA": "Conecta-se ao ERP, recalcula CBS e IBS por item de nota, compara com os valores da Receita, aponta divergências com a base legal, controla créditos e emite guias.",
+     "numeros": "Rodada de US$ 2 milhões (cerca de R$ 11,5 milhões) liderada pela Canary, com a Norte Ventures; mais de 5 mil escritórios contábeis usaram a plataforma; 23 milhões de produtos analisados; receita quadruplicou desde outubro.",
+     "licao": "A dor da transição é conferir imposto nota a nota. Um escritório pode oferecer a mesma conferência em escala menor, com consultas SQL e revisão humana, como serviço recorrente."
+    },
+    {
+     "nome": "OncoAI",
+     "quem": "Mariana Zuliani (fundadora e CEO) e Alexandre Ray (CTO)",
+     "local": "São Paulo (SP)",
+     "fonte": "Exame",
+     "data": "21/12/2026",
+     "url": "https://exame.com/negocios/startup-brasileira-quer-usar-inteligencia-artificial-para-estimar-o-risco-de-o-cancer-voltar/",
+     "negocio": "Estima, para cada paciente, a probabilidade de o câncer voltar após o tratamento, apoiando decisões de oncologistas.",
+     "comoUsaIA": "Modelos treinados com 30 anos de dados de um hospital do SUS, com mais de 2 mil pacientes de câncer de mama e pulmão.",
+     "numeros": "88% de acerto nos últimos testes (82% antes); mais de 4 mil pacientes na plataforma; dois hospitais em São Paulo; aprovação da Anvisa esperada para o início de 2027.",
+     "licao": "O diferencial veio de uma base histórica longa e organizada. Para um escritório, o equivalente é o histórico fiscal estruturado dos clientes, que permite prever riscos antes da fiscalização."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Anthropic prevê IA capaz de melhorar a si mesma em meados de 2027",
+     "fonte": "Exame",
+     "data": "22/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/anthropic-preve-ia-capaz-de-melhorar-a-si-mesma-em-meados-de-2027/",
+     "tema": "Mercado",
+     "resumo": "Segundo o Financial Times, estimativas internas da Anthropic apontam para autoaperfeiçoamento recursivo significativo em meados de 2027. A empresa adiou o próximo pré-treinamento de novembro para janeiro, testa espera de 14 dias antes de usar novos modelos em pesquisa interna e fixou 15/01/2027 para propor uma política de ritmo de desenvolvimento.",
+     "porQueImporta": "Novos modelos devem chegar em intervalos menores. Processos automatizados precisam funcionar com troca de modelo."
+    },
+    {
+     "titulo": "O que o Claude Opus 5.6 e o Sonnet 5.6 podem recusar",
+     "fonte": "Exame",
+     "data": "22/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/o-que-claude-opus-e-sonnet-5-6-podem-se-recusar-a-fazer/",
+     "tema": "Ferramentas",
+     "resumo": "Os dois modelos têm filtros para pedidos de alto risco em biologia, criptografia e matemática, e podem barrar também pesquisas legítimas. O Opus 5.6 tem restrição adicional a pesquisas de pré-treinamento de modelos de linguagem. A Anthropic diz que uma recusa não significa violação da política de uso.",
+     "porQueImporta": "Tarefas fiscais e contábeis comuns não estão no alvo, mas equipes que usam IA devem ter alternativa quando um pedido legítimo for recusado."
+    },
+    {
+     "titulo": "Meta cria rede para agentes de IA conversarem entre si",
+     "fonte": "Exame",
+     "data": "22/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/meta-cria-rede-social-para-ias-conversarem-entre-si/",
+     "tema": "Ferramentas",
+     "resumo": "A Muse Network permite que os agentes pessoais Muse de dois usuários negociem encontros, viagens e projetos, com aprovação de ambos e regras de compartilhamento por conexão. A Meta lançou também espaços compartilhados, como listas e calendários. O recurso deve chegar ao Brasil, onde o Muse estreou em 03/12, sem data definida.",
+     "porQueImporta": "Agentes que negociam entre si com permissões definidas antecipam o modelo de atendimento e compras automatizadas entre empresas."
+    },
+    {
+     "titulo": "Renner testa espelho com IA que simula roupas no corpo",
+     "fonte": "Exame",
+     "data": "22/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/renner-espelho-digital-ia-roupas/",
+     "tema": "Empresas",
+     "resumo": "O Espelho Digital, com tela de 55 polegadas, ficou em teste de 21 a 23/12 numa loja do Shopping Eldorado, em São Paulo, com cerca de 20 peças. O provador por foto da empresa já teve mais de 3,5 milhões de usuários desde dezembro de 2025, com conversão cerca de 70% maior entre quem usou.",
+     "porQueImporta": "O varejo mede a IA por conversão em venda, não por novidade. É a métrica que qualquer piloto de IA precisa mostrar."
+    },
+    {
+     "titulo": "OpenAI aposta em comunidades para crescer no Brasil",
+     "fonte": "Exame",
+     "data": "22/12/2026",
+     "url": "https://exame.com/negocios/por-que-a-dona-do-chatgpt-aposta-em-comunidades-para-crescer-no-brasil/",
+     "tema": "Negócios",
+     "resumo": "O Brasil é o terceiro maior mercado da OpenAI, com cerca de 50 milhões de usuários do ChatGPT e 140 milhões de mensagens por dia. A empresa apoia programas como o Favela Gastronomia, que treinou 30 pequenos empresários em cardápio, custos e divulgação, e o Mutirão.AI, que começou em Fortaleza e formou mais de 500 pessoas.",
+     "porQueImporta": "A porta de entrada da IA no pequeno negócio é a gestão básica, como custo e preço, terreno em que o contador já atua."
+    },
+    {
+     "titulo": "SAP negocia compra da Pigment, de planejamento com IA, por cerca de US$ 3 bilhões",
+     "fonte": "Portal da Reforma Tributária",
+     "data": "23/12/2026",
+     "url": "https://www.reformatributaria.com/sap-pigment-aquisicao-3-bilhoes/",
+     "tema": "Empresas",
+     "resumo": "As empresas anunciaram negociação exclusiva; o valor é da Axios. A Pigment, fundada em Paris em 2019, deve virar a plataforma preferida de planejamento da SAP em finanças, suprimentos, RH e vendas. O fechamento depende de aprovações e é previsto para o primeiro semestre de 2027.",
+     "porQueImporta": "Planejamento financeiro com IA dentro do ERP tende a chegar a médias e grandes empresas, inclusive para simular caixa e tributos da transição."
+    },
+    {
+     "titulo": "Tesouro e Receita criam pré-autorização no Siafi para pagamentos automáticos da reforma",
+     "fonte": "Atlas Público",
+     "data": "22/12/2026",
+     "url": "https://atlaspublico.com.br/noticias/tesouro-e-receita-definem-regras-de-pre-autorizacao-de-114213",
+     "tema": "Fisco",
+     "resumo": "A Portaria Conjunta STN/RFB/MF nº 18, publicada no DOU de 22/12/2026 (edição extra), permite cadastrar no Siafi Web limites e períodos para pagamentos automáticos da reforma do consumo. Sem pré-autorização ou com limite insuficiente, a ordem bancária não é gerada. Vale a partir de 1º/01/2027.",
+     "porQueImporta": "Mostra a automação dos pagamentos do Fisco na reforma, com controle de limite e rastreabilidade, sem obrigação nova para empresas."
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "titulo": "Claude 5.6 chega, marco da IA fica para fevereiro, e IA vira ferramenta de cadastro e de teste de mercado",
    "resumo": "A Anthropic lançou o Claude Sonnet e o Opus 5.6 e liberou uso em dobro no recesso, enquanto a Câmara adiou o marco legal da IA para fevereiro sob pressão empresarial. Na ponta dos negócios, os casos do dia usam IA onde o erro custa caro: no cadastro de fornecedores e produtos que alimenta a CBS e o IBS, e no teste de campanhas antes de gastar com mídia. O alerta da Microsoft sobre o custo crescente de segurança lembra que cada ganho de produtividade vem com uma conta de proteção de dados.",
@@ -1680,132 +1776,6 @@
      "tema": "Negócios",
      "resumo": "A Econverse projeta 2027 como o ano em que agentes viram rotina no comércio digital. Cita dados da Global Payments (72% dos brasileiros aceitam que agentes comprem por eles, ante 39% em 2025) e de Sebrae e Meta (52% dos pequenos negócios usaram IA nas duas semanas anteriores à pesquisa).",
      "porQueImporta": "Pequeno varejo terá acesso a recursos antes restritos a grandes redes, mas precisa de dados de produto e estoque organizados para usá-los."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "titulo": "Agentes passam a vender e a ler os números do pequeno negócio; uso de IA sem controle preocupa empresas",
-   "resumo": "Os agentes de IA avançam do atendimento para a venda e a gestão: a Agent.Shop fecha compras pelo WhatsApp com Pix e o iFood leva um assistente de dados a cerca de 85 mil restaurantes. Ao mesmo tempo, pesquisas mostram que 86% de quem usa IA no trabalho recorre a contas pessoais e que pequenos supermercados adotam a tecnologia sem plano para falhas. Para empresas e escritórios, o ganho depende de cadastro limpo, política de uso e controle de acesso dos agentes.",
-   "negocios": [
-    {
-     "nome": "Agent.Shop",
-     "quem": "Eduardo Petrelli (CEO, criador do James Delivery) e Paulo Monçores (CTO, ex-diretor de tecnologia da Shopify e da VTEX)",
-     "local": "Brasil",
-     "fonte": "Exame",
-     "data": "01/12/2026",
-     "url": "https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/",
-     "negocio": "Agentes de IA que vendem por WhatsApp, Instagram e sites para varejistas e marcas.",
-     "comoUsaIA": "O agente responde dúvidas, consulta estoque, recomenda produtos, monta o carrinho, calcula o frete e gera o Pix; depois da compra, atende sobre entrega e troca. Também recebe pedidos encaminhados por assistentes de IA de terceiros.",
-     "numeros": "Rodada de R$ 12 milhões liderada pela Caravela Capital, com o BB Ventures 2 (a Startups informa US$ 2 milhões); total captado de R$ 17,5 milhões; em agosto, com sete meses de operação, 25 clientes (Heineken, Positivo, VAIO, Época Cosméticos, marcas do Grupo Soma) e R$ 75 milhões em vendas anualizadas feitas ou influenciadas pelos agentes; mais de 40 integrações.",
-     "licao": "O agente só vende bem com catálogo, estoque e preço corretos. Pequenos negócios podem começar pelo WhatsApp com perguntas frequentes e Pix, e escritórios podem oferecer a revisão do cadastro fiscal dos produtos que o agente vende."
-    },
-    {
-     "nome": "Taxcel",
-     "quem": "Pedro Lima (CEO, advogado tributarista) e Leonardo Souza (CTO)",
-     "local": "São Paulo (SP)",
-     "fonte": "Exame",
-     "data": "09/05/2026",
-     "url": "https://exame.com/negocios/a-empresa-que-quer-usar-ia-para-resolver-o-maior-pesadelo-tributario-das-empresas/",
-     "negocio": "Software fiscal que corrige arquivos SPED, EFD, ECD e ECF no Excel e reúne dados fiscais em painéis na nuvem.",
-     "comoUsaIA": "A assistente Olyve AI responde perguntas e faz análises a partir dos próprios arquivos fiscais da empresa; a plataforma inclui simulador da reforma tributária. Os fundadores defendem modelo híbrido, com a IA nas tarefas repetitivas e o especialista na estratégia.",
-     "numeros": "Receita operacional líquida de R$ 6,7 milhões em 2024; cerca de 750 clientes ativos; 27 funcionários; R$ 1,6 milhão investido em produto em 2025; clientes relatam até 90% menos tempo em revisões (dado da empresa).",
-     "licao": "O arquivo fiscal que o escritório já entrega todo mês é matéria-prima para análise com IA. Organizar SPED e EFD por cliente numa base única é o primeiro passo para cruzar dados e oferecer diagnóstico da reforma."
-    },
-    {
-     "nome": "Papila",
-     "quem": "Rede de delivery usuária do assistente Toqan, do iFood",
-     "local": "Brasil",
-     "fonte": "Exame",
-     "data": "30/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/exclusivo-a-aposta-do-ifood-para-levar-ia-a-gestao-de-quase-80-mil-restaurantes/",
-     "negocio": "Rede de restaurantes de delivery.",
-     "comoUsaIA": "Usa o assistente de dados do iFood para cruzar vendas, entregas e anúncios e decidir onde cortar subsídio de frete e como ajustar campanhas.",
-     "numeros": "Corte de 12% no gasto com frete grátis sem perda de volume de vendas e cerca de 50% mais visitas após ajustar os anúncios no iFood; o CEO reconhece que mudanças de cardápio e promoção também contaram.",
-     "licao": "A IA serviu para achar o custo que não trazia venda. Escritórios podem fazer o mesmo com clientes de varejo: cruzar taxas de plataforma, frete e descontos com a margem real depois dos tributos."
-    }
-   ],
-   "noticias": [
-    {
-     "titulo": "iFood leva o assistente de dados Toqan a cerca de 85 mil restaurantes",
-     "fonte": "Exame",
-     "data": "30/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/exclusivo-a-aposta-do-ifood-para-levar-ia-a-gestao-de-quase-80-mil-restaurantes/",
-     "tema": "Empresas",
-     "resumo": "Criado pela Prosus com o iFood e treinado com 15 anos de dados anonimizados, o Toqan cruza vendas, operação e avaliações e compara o restaurante com vizinhos. É gratuito para parceiros e envia relatórios por WhatsApp. Cerca de 70% da base usa algum recurso por semana; quem adotou teve 5,1% mais vendas em valor e 4,7% mais pedidos, comparação que não isola o efeito da IA. A meta é chegar a 600 mil restaurantes fora do app.",
-     "porQueImporta": "Análise de preço e margem chega ao pequeno negócio sem custo. O cliente do escritório passa a ter dados operacionais prontos e a pedir leitura fiscal deles."
-    },
-    {
-     "titulo": "Startup que fecha compras pelo WhatsApp com IA capta e mira os EUA",
-     "fonte": "Exame",
-     "data": "01/12/2026",
-     "url": "https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/",
-     "tema": "Negócios",
-     "resumo": "A Agent.Shop captou R$ 12 milhões (US$ 2 milhões, segundo a Startups) com Caravela Capital e BB Ventures 2. Seus agentes fecham a venda inteira, do atendimento ao Pix, para marcas como Heineken e Positivo. Em sete meses chegou a 25 clientes e R$ 75 milhões em vendas anualizadas influenciadas.",
-     "porQueImporta": "Venda feita por agente gera nota e Pix sem conferência humana; erro de cadastro fiscal se repete em escala."
-    },
-    {
-     "titulo": "86% de quem usa IA no trabalho recorre a ferramentas não fornecidas pela empresa",
-     "fonte": "Exame",
-     "data": "01/12/2026",
-     "url": "https://exame.com/negocios/funcionarios-adotam-ia-por-conta-propria-e-desafiam-empresas-a-acompanhar-tecnologia/",
-     "tema": "Trabalho",
-     "resumo": "Pesquisa da Talk com apoio do inovabra (2.400 entrevistas) mostra uso profissional de IA em 56% dos brasileiros em 2026, contra 43% em 2024. Entre usuários no trabalho, 86% usam contas pessoais e 47% dizem que o gestor não sabe bem do uso. Servidores públicos lideram (61%). A pesquisa foi feita por partes interessadas e não informa margem de erro.",
-     "porQueImporta": "Dados de clientes em contas pessoais de IA são risco de LGPD e de sigilo fiscal. Escritórios precisam de política de uso e de ferramenta oficial."
-    },
-    {
-     "titulo": "Supermercados ampliam IA, mas 78% das pequenas lojas não têm plano contra falhas",
-     "fonte": "Exame",
-     "data": "01/12/2026",
-     "url": "https://exame.com/negocios/supermercados-ia-plano-de-continuidade-apas/",
-     "tema": "Mercado",
-     "resumo": "Levantamento da APAS com 245 supermercados mostra IA no marketing de 53% das lojas (31% em 2025) e na segurança de 16% (5% em 2025). Entre lojas de 1 a 5 caixas, 78% não têm plano de continuidade para falhas de tecnologia; no total, 28% não têm.",
-     "porQueImporta": "Com nota fiscal, Pix e estoque dependentes de sistema, a pane vira risco fiscal e de caixa. Plano de contingência entra na conversa do contador com o varejista."
-    },
-    {
-     "titulo": "Gemini 4 Carbon chega com foco em tarefas longas, finanças e cibersegurança",
-     "fonte": "Exame",
-     "data": "30/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/gemini-4-carbon-chega-ao-mercado-com-foco-em-tarefas-longas-financas-e-ciberseguranca/",
-     "tema": "Ferramentas",
-     "resumo": "O modelo mais forte da família Gemini 4 aceita cerca de 1 milhão de tokens e gera planilhas, apresentações e relatórios em formatos definidos. O preço promocional de US$ 2 e US$ 10 por milhão de tokens (entrada e saída) valeu até 30/11; agora é de US$ 4 e US$ 20. Os resultados de testes foram divulgados pelo Google e parceiros.",
-     "porQueImporta": "Ler um SPED inteiro ou um lote de contratos de uma vez fica mais viável, mas o custo dobrou; automações precisam ser orçadas por uso."
-    },
-    {
-     "titulo": "Fabricante do Gripen trata agentes de IA como consultores externos para evitar vazamentos",
-     "fonte": "Exame",
-     "data": "01/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/saab-gripen-firewall-humano-ciberseguranca-ia/",
-     "tema": "Empresas",
-     "resumo": "A Saab dá a pessoas e agentes de IA só o acesso necessário a cada tarefa e aplica um teste simples: se não daria aquele acesso a uma pessoa, o agente recebe ainda menos. A empresa treina funcionários contra golpes feitos com IA. Estudo da IBM citado aponta custo médio de US$ 6 milhões por violação quando o criminoso usa IA.",
-     "porQueImporta": "Escritórios que ligam agentes a e-CAC, ERPs e bancos de clientes precisam do mesmo critério: acesso mínimo, registro de ações e revisão humana."
-    },
-    {
-     "titulo": "Google planeja transformar a busca em assistente pessoal de IA a partir de 2027",
-     "fonte": "Exame",
-     "data": "30/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/plano-google-busca-assistente-pessoal-ia/",
-     "tema": "Ferramentas",
-     "resumo": "Documento interno citado pelo Business Insider descreve uma busca com memória de interesses e assinaturas, que executa tarefas em nome do usuário. A integração com o Google Wallet foi liberada em 23/11 só para consultas; Drive e Agenda seguem restritos aos EUA e ao inglês.",
-     "porQueImporta": "A busca por serviços contábeis e tributários pode passar a ser feita por agentes que comparam e contratam. Conteúdo claro e dados estruturados no site do escritório ganham peso."
-    },
-    {
-     "titulo": "IA em finanças: Copilot no Excel, Claude e Datarails entre as ferramentas para analistas e CFOs (conteúdo de marca)",
-     "fonte": "Exame",
-     "data": "30/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/ia-em-financas-as-5-ferramentas-que-analistas-gerentes-e-cfos-precisam-conhecer/",
-     "tema": "Ferramentas",
-     "resumo": "Conteúdo de marca ligado a escola de negócios lista cinco ferramentas: Copilot no Excel (com registro de alterações), Bloomberg ASKB, AlphaSense, Claude for Financial Services (suplemento de Excel com modelos prontos de fluxo de caixa descontado) e Datarails, para planejamento financeiro. O texto afirma que a decisão final segue com o profissional.",
-     "porQueImporta": "Para controladoria e BPO financeiro, o recurso mais útil é o registro auditável das mudanças que a IA faz na planilha."
-    },
-    {
-     "titulo": "Queensland suspende por 60 dias úteis a decisão sobre data center que teria a Anthropic como inquilina",
-     "fonte": "Exame",
-     "data": "30/11/2026",
-     "url": "https://exame.com/inteligencia-artificial/anthropic-data-center-australia-queensland/",
-     "tema": "Governo",
-     "resumo": "O governo do estado australiano suspendeu a aprovação local de um complexo de cerca de 1,44 gigawatt, citando energia, água e infraestrutura; mais de 600 manifestações foram enviadas ao conselho regional. A revisão vai para 2027, enquanto o estado finaliza regras para data centers.",
-     "porQueImporta": "Energia e licenciamento passam a limitar a oferta de IA. No Brasil, o Redata disputa esses investimentos; preço e disponibilidade de capacidade afetam o custo das ferramentas usadas pelas empresas."
     }
    ]
   }

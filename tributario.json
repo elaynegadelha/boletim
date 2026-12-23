@@ -1,6 +1,111 @@
 {
  "temas": [
   {
+   "id": "credito-presumido-rural-2027",
+   "titulo": "Crédito presumido na compra de produtor rural em 2027",
+   "sub": "Portaria Conjunta MF/CGIBS nº 17 fixa de 1,58% a 4,36% de CBS de crédito presumido conforme o grupo do produto, definido pelo NCM da nota de entrada.",
+   "atualizado": "2026-12-23",
+   "norma": "Portaria Conjunta MF/CGIBS nº 17, de 17/12/2026, publicada no DOU de 17/12/2026 (edição extra)",
+   "ementa": "Define e divulga, para 2027, os percentuais do crédito presumido de CBS e de IBS nas aquisições de bens e serviços de produtor rural ou de produtor rural integrado não contribuinte. (Síntese da ementa.)",
+   "literal": "",
+   "literalRef": "Texto oficial não transcrito: os pontos seguem o resumo do DOU de 17/12/2026 (edição extra) e a reprodução da portaria.",
+   "oQueDiz": "Quem compra de produtor rural que não é contribuinte da CBS e do IBS não recebe tributo destacado na nota, mas pode apropriar crédito presumido. A portaria fixa quanto vale esse crédito em 2027: o percentual depende do grupo em que o produto está no Anexo II (identificado pelo NCM e, às vezes, pela descrição), com um percentual geral para os demais bens e para serviços e um percentual único para o produtor rural integrado.",
+   "pontos": [
+    "Art. 1º: define e divulga os percentuais de crédito presumido de CBS e IBS para 2027 nas aquisições de bens e serviços de produtor rural ou produtor rural integrado não contribuinte, com base no art. 247, § 1º, do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026.",
+    "Art. 2º, I: bens listados no Anexo II recebem o percentual do seu grupo: Grupo 1 (CBS 2,32%; IBS 0,022%), Grupo 2 (2,59%; 0,025%), Grupo 3 (4,36%; 0,040%) e Grupo 4 (4,08%; 0,038%).",
+    "Art. 2º, II: bens fora do Anexo II e todos os serviços usam o percentual geral de 3,12% de CBS e 0,029% de IBS.",
+    "Art. 2º, III: nas operações com produtor rural integrado vale percentual único de 1,58% de CBS e 0,015% de IBS, para qualquer bem ou serviço.",
+    "Art. 2º (enquadramento): o enquadramento segue o código NCM/SH do documento fiscal e, em alguns casos, a descrição do bem (o café arábica, Grupo 1, e o conilon, Grupo 3, têm o mesmo NCM).",
+    "Arts. 3º e 4º: os percentuais valem para fatos geradores de 1º/01/2027 a 31/12/2027; a portaria vigora na publicação e produz efeitos a partir de 1º/01/2027."
+   ],
+   "porQue": "A LC nº 214/2025 permite que produtores rurais com receita anual de até R$ 3,6 milhões não sejam contribuintes da CBS e do IBS. Sem crédito presumido, o comprador desses produtores teria custo maior que o de quem compra de fornecedor contribuinte, e a cadeia acumularia tributo. O crédito presumido compensa parte do tributo embutido nos insumos do produtor, e os percentuais por grupo refletem cadeias com estruturas de custo diferentes.",
+   "datas": [
+    {
+     "data": "17/12/2026",
+     "quem": "Assinatura e publicação no DOU (edição extra); início da vigência"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "Início da produção de efeitos: fatos geradores de 2027"
+    },
+    {
+     "data": "1º/03/2027",
+     "quem": "Início da cobrança da CBS e do IBS pelo acordo homologado no STF (referendo do plenário pendente)"
+    },
+    {
+     "data": "31/12/2027",
+     "quem": "Fim da aplicação dos percentuais de 2027; novos percentuais devem ser divulgados para 2028"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: indústria de polpas de frutas de Fortaleza (números ilustrativos)",
+    "passos": [
+     "A Polpas Iracema (fictícia), no lucro real, compra R$ 200 mil por mês em manga de produtores rurais do Ceará que não são contribuintes da CBS e do IBS.",
+     "A manga está no Grupo 4 do Anexo II: crédito presumido de 4,08% de CBS e 0,038% de IBS.",
+     "Sobre R$ 200 mil, o crédito seria de cerca de R$ 8.160 de CBS e R$ 76 de IBS por mês, admitindo o valor da aquisição como base (confirmar a base no art. 247 do Decreto nº 12.955/2026).",
+     "Com a cobrança da CBS a partir de 1º/03/2027, de março a dezembro seriam 10 meses: cerca de R$ 81,6 mil de crédito presumido de CBS no ano.",
+     "Se a nota de entrada trouxer NCM errado e a manga cair no percentual geral (3,12%), o crédito mensal cai para R$ 6.240: R$ 1.920 a menos por mês, cerca de R$ 19,2 mil em 10 meses."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "Os percentuais valem para fatos geradores de 1º/01 a 31/12/2027, mas o acordo homologado no STF leva a cobrança da CBS e do IBS para 1º/03/2027; não há orientação oficial sobre compras de janeiro e fevereiro.",
+      "Produtos com o mesmo NCM e grupos diferentes, como café arábica e conilon, exigem descrição precisa na nota de entrada.",
+      "Pelo Parecer Cosit nº 23/2026, crédito de CBS só quita CBS: crédito presumido apropriado a menor ou a maior não se corrige por compensação com outros tributos federais."
+     ]
+    },
+    {
+     "titulo": "Quem é afetado",
+     "itens": [
+      "Agroindústrias, laticínios, frigoríficos, cerealistas e indústrias de alimentos que compram de produtor rural não contribuinte.",
+      "Supermercados, atacadistas e restaurantes que compram diretamente do produtor.",
+      "Produtores rurais não contribuintes, cujo preço de venda passa a ser negociado considerando o crédito do comprador."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Separar os fornecedores rurais em três grupos: contribuintes, não contribuintes e produtores integrados.",
+    "Conferir o NCM e a descrição de cada item das notas de entrada de produtor rural contra o Anexo II da portaria.",
+    "Parametrizar no ERP o percentual por grupo, o percentual geral e o percentual do integrado, com início de apropriação alinhado à data de cobrança da CBS.",
+    "Revisar o preço de compra pago a produtores não contribuintes, considerando o crédito presumido que a empresa passa a ter.",
+    "Guardar a memória de cálculo do crédito por nota, já que crédito de CBS só poderá quitar CBS (Parecer Cosit nº 23)."
+   ],
+   "cuidado": "O texto oficial não foi transcrito nesta edição; os pontos seguem a reprodução da portaria e a publicação do DOU indicada pela fonte. A interação dos percentuais de 2027 com o adiamento da cobrança para março ainda não tem orientação oficial. O exemplo é ilustrativo e depende da base de cálculo prevista no regulamento.",
+   "fonte": "Atlas Público (resumo do DOU de 17/12/2026, edição extra) e reprodução do texto pela Efficienza",
+   "url": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-fixam-percentuais-de-credito-112632",
+   "cadeia": {
+    "titulo": "Da Portaria Conjunta nº 17 ao preço pago ao produtor rural",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "A portaria fixa o crédito presumido de 2027 por grupo de produto, de 1,58% a 4,36% de CBS."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "O ERP precisa ler o NCM e a descrição da nota de entrada para escolher o grupo."
+     },
+     {
+      "etapa": "Cadastro",
+      "texto": "Cada fornecedor rural precisa estar marcado como contribuinte, não contribuinte ou integrado."
+     },
+     {
+      "etapa": "Crédito",
+      "texto": "O grupo certo define o crédito: na manga, 4,08% em vez dos 3,12% gerais."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "O crédito reduz a CBS a recolher e não pode ser usado contra outros tributos federais."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Negociar o preço com o produtor rural levando em conta o crédito que a compra gera."
+     }
+    ]
+   }
+  },
+  {
    "id": "lc-242",
    "titulo": "LC nº 242/2026: passagens aéreas, cultura no Simples e resíduos sólidos",
    "sub": "A lei fixa o IBS e a CBS das passagens aéreas pela data de emissão do bilhete, tira os recursos culturais incentivados da receita bruta do Simples e cria diferimento na cadeia de resíduos a partir de 1º/01/2027.",

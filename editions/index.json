@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-23",
+  "titulo": "Crédito presumido do produtor rural fixado para 2027, e CBS só se paga com crédito de CBS",
+  "atencao": "A Portaria Conjunta MF/CGIBS nº 17 vale para fatos geradores de 1º/01 a 31/12/2027, mas o acordo homologado no STF leva a cobrança da CBS e do IBS para 1º/03/2027 (referendo pendente). Na prática, o crédito presumido só encontra débito de CBS contra o qual ser usado a partir de março (interpretação, ainda sem orientação oficial). Em janeiro e fevereiro, compras de produtor rural seguem nas regras de PIS e Cofins. O que não muda: o percentual depende do NCM e, em alguns produtos, da descrição na nota de entrada. Cadastro errado vira crédito errado.",
+  "norma": "Portaria Conjunta MF/CGIBS nº 17/2026 (crédito presumido do produtor rural em 2027)",
+  "conexao": "A Portaria Conjunta nº 17 define o crédito presumido pelo NCM e, em alguns casos, pela descrição do produto na nota de entrada, e o Parecer Cosit nº 23 determina que crédito de CBS só serve para pagar CBS. Juntas, as duas tornam o crédito da transição tão bom quanto o dado de cada item: não haverá compensação com outros tributos federais para corrigir depois. O mercado já reage a isso: a Norma captou recursos para recalcular CBS e IBS item a item, enquanto só 24% das empresas ouvidas pela Grant Thornton e pela Anefac tinham o ERP plenamente adaptado.",
+  "tags": [
+   "Crédito presumido",
+   "Produtor rural",
+   "Compensação da CBS",
+   "CBS 2027",
+   "Ceará",
+   "IA"
+  ]
+ },
+ {
   "date": "2026-12-22",
   "titulo": "STF homologa CBS em março, e LC nº 242 fixa a alíquota da passagem aérea na emissão",
   "atencao": "A homologação do acordo já produz efeitos, mas o referendo foi levado ao plenário físico do STF sem data, e o placar recomeça do zero. Até lá vale 1º/03/2027 para a CBS e o IBS: PIS, Cofins, IPI, ICMS e ISS seguem em janeiro e fevereiro. Quem desligou PIS e Cofins no ERP deve religar, sem apagar a parametrização da CBS. A IN RFB nº 2.356, que tira PIS e Cofins da retenção a partir de 1º/01, não foi ajustada até a manhã de 22/12.",
