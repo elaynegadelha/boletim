@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-24",
+  "titulo": "Simples terá de ajustar apuração por nota falha, e IBS e CBS na nota do Simples ficam para março",
+  "atencao": "A Resolução CGSN nº 199 produz efeitos em 1º/01/2027, mas a obrigação de o Simples informar IBS e CBS na nota só começa em 1º/03/2027 (Ato Conjunto nº 27), mesma data da cobrança da CBS pelo acordo ainda pendente de referendo no STF. Na prática, o ajuste da apuração assistida por nota falha tende a pesar a partir de março (interpretação, ainda sem orientação oficial). Já a regra provisória de primeira faixa para ex-MEIs vale desde janeiro: a diferença acumulada aparece quando o histórico de 12 meses ficar completo.",
+  "norma": "Resolução CGSN nº 199/2026 (ajustes de IBS e CBS no Simples e regra de 2027 para ex-MEI)",
+  "conexao": "Três fiscos fecharam o ano apontando para o mesmo lugar: a apuração assistida a partir do documento fiscal. A Resolução CGSN nº 199 obriga ME e EPP a ajustar a apuração de IBS e CBS quando a nota vier com dado falho, e a Lei estadual nº 20.065 cria a apuração assistida do ICMS no Ceará. Ao mesmo tempo, o Ato Conjunto nº 27 mudou a data da NFS-e do Simples dez dias antes de valer. O imposto passa a nascer da nota, e a nota depende de cadastro e de sistema configurados para regras que ainda mudam.",
+  "tags": [
+   "Simples Nacional",
+   "Apuração assistida",
+   "Documentos fiscais",
+   "Atos Conjuntos",
+   "Ceará",
+   "IA"
+  ]
+ },
+ {
   "date": "2026-12-23",
   "titulo": "Crédito presumido do produtor rural fixado para 2027, e CBS só se paga com crédito de CBS",
   "atencao": "A Portaria Conjunta MF/CGIBS nº 17 vale para fatos geradores de 1º/01 a 31/12/2027, mas o acordo homologado no STF leva a cobrança da CBS e do IBS para 1º/03/2027 (referendo pendente). Na prática, o crédito presumido só encontra débito de CBS contra o qual ser usado a partir de março (interpretação, ainda sem orientação oficial). Em janeiro e fevereiro, compras de produtor rural seguem nas regras de PIS e Cofins. O que não muda: o percentual depende do NCM e, em alguns produtos, da descrição na nota de entrada. Cadastro errado vira crédito errado.",

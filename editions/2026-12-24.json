@@ -1,0 +1,820 @@
+{
+ "date": "2026-12-24",
+ "titulo": "Simples terá de ajustar apuração por nota falha, e IBS e CBS na nota do Simples ficam para março",
+ "periodo": "Quarta-feira, 23/12/2026, dia inteiro, até a manhã de quinta-feira, 24/12/2026 (8h30). Sem fim de semana nem feriado no intervalo. Inclui atos publicados de 18/12 a 22/12 que ainda não tinham sido tratados nas edições anteriores (Resolução CGSN nº 199, ADI RFB nº 9, Lei estadual nº 20.065 e normas do CFC), identificados como tal.",
+ "tags": [
+  "Simples Nacional",
+  "Apuração assistida",
+  "Documentos fiscais",
+  "Atos Conjuntos",
+  "Ceará",
+  "IA"
+ ],
+ "atencao": "A Resolução CGSN nº 199 produz efeitos em 1º/01/2027, mas a obrigação de o Simples informar IBS e CBS na nota só começa em 1º/03/2027 (Ato Conjunto nº 27), mesma data da cobrança da CBS pelo acordo ainda pendente de referendo no STF. Na prática, o ajuste da apuração assistida por nota falha tende a pesar a partir de março (interpretação, ainda sem orientação oficial). Já a regra provisória de primeira faixa para ex-MEIs vale desde janeiro: a diferença acumulada aparece quando o histórico de 12 meses ficar completo.",
+ "destaques": [
+  "Resolução CGSN nº 199 (DOU extra de 22/12): ME e EPP terão de ajustar a apuração assistida de IBS e CBS quando a nota vier falha; ex-MEIs começam 2027 na primeira faixa.",
+  "Ato Conjunto RFB/CGIBS nº 27 (DOU extra de 23/12): IBS e CBS na nota do Simples, de condomínios e de locações só a partir de 1º/03/2027.",
+  "Atos Conjuntos nºs 24 a 26 regulam habilitação de exportadoras, valor de referência de imóveis e suspensão na nafta; ADI RFB nº 9 mantém habilitações de PIS, Cofins e IPI para a CBS.",
+  "IA e dados: OpenAI lança o GPT-6.3 Astra para finanças, e emissores de nota são alertados a tratar datas de obrigatoriedade como parâmetro após mudança a dez dias do prazo.",
+  "Ceará: Lei estadual nº 20.065 cria a apuração assistida do ICMS e fixa multa moratória de 0,15% ao dia; Refis-CE termina em 30/12."
+ ],
+ "conexao": {
+  "texto": "Três fiscos fecharam o ano apontando para o mesmo lugar: a apuração assistida a partir do documento fiscal. A Resolução CGSN nº 199 obriga ME e EPP a ajustar a apuração de IBS e CBS quando a nota vier com dado falho, e a Lei estadual nº 20.065 cria a apuração assistida do ICMS no Ceará. Ao mesmo tempo, o Ato Conjunto nº 27 mudou a data da NFS-e do Simples dez dias antes de valer. O imposto passa a nascer da nota, e a nota depende de cadastro e de sistema configurados para regras que ainda mudam.",
+  "liga": [
+   "Resolução CGSN nº 199/2026 (ajuste da apuração assistida no Simples)",
+   "Lei estadual nº 20.065/2026 (apuração assistida do ICMS no Ceará)",
+   "Ato Conjunto RFB/CGIBS nº 27/2026 (NFS-e do Simples em 1º/03/2027)",
+   "Datas de obrigatoriedade como parâmetro nos emissores de nota"
+  ]
+ },
+ "ceara": {
+  "novidade": "Lei estadual nº 20.065/2026, publicada no DOE de 18/12/2026 e ainda não tratada nas edições anteriores, altera as Leis nº 12.411/1995, nº 18.665/2023 e nº 14.455/2009 para preparar o ICMS cearense para a transição. Segundo resumo divulgado com base em informação da Sefaz-CE: cria a apuração assistida do ICMS pela Sefaz-CE, prevê a adequação do CGF ao CNPJ e ao cadastro único do IBS, inclui o Imposto Seletivo na base de cálculo do ICMS, mantém as alíquotas do art. 65 da Lei nº 18.665/2023 até o início da transição em 1º/01/2029, fixa multa moratória de 0,15% ao dia, prevê inclusão no Cadine por crédito indevido mantido após decisão administrativa definitiva e revê penalidades para seis tipos de infração. Refis-CE: adesão termina em 30/12/2026, com pagamento à vista ou da primeira parcela até essa data.",
+  "olho": "Para empresas de Fortaleza, 2027 traz duas apurações assistidas em paralelo: a de IBS e CBS (no Simples, pelo PGDAS-D) e a do ICMS pela Sefaz-CE. Nas duas, a base é o documento fiscal. Cadastro de produto e CGF desatualizados viram divergência de apuração, agora com multa moratória diária. O texto integral da lei deve ser conferido no DOE antes de qualquer parametrização."
+ },
+ "normaExplicada": {
+  "norma": "Resolução CGSN nº 199, de 18/12/2026, publicada no DOU de 22/12/2026 (edição extra)",
+  "ementa": "Altera as Resoluções CGSN nº 140/2018 e nº 196/2026 para disciplinar ajustes na apuração de IBS e CBS no Simples Nacional, a regra transitória de 2027 para desenquadrados do Simei e optantes pendentes, a autenticação gov.br e as tabelas dos Anexos I e V. (Síntese da ementa.)",
+  "pontos": [
+   "Art. 144-I (incluído na Resolução CGSN nº 140/2018): ME e EPP devem ajustar as apurações assistidas de CBS e IBS quando o documento fiscal eletrônico tiver informação ausente, insuficiente, incorreta ou divergente, ou quando a falta do documento impedir o cálculo, com efeitos a partir de 1º/01/2027.",
+   "Art. 45-B da Resolução CGSN nº 196/2026: o recolhimento de IBS e CBS é informado no PGDAS-D no período de apuração em que a operação ocorreu e reduz o valor devido naquele período; o parágrafo único do art. 45-B é revogado.",
+   "Confissão de dívida: corresponde aos valores de IBS e CBS apurados antes da dedução do recolhimento informado no PGDAS-D.",
+   "Art. 144-H (regra transitória): quem sai do MEI em 2027 e segue no Simples, ou tem opção pendente confirmada com efeito retroativo, usa a primeira faixa do anexo da atividade e, quando couber, fator \"r\" de 0,28 enquanto não tiver RBT12 e folha de 12 meses, com ajuste posterior se a alíquota efetiva ou o fator \"r\" der valor diferente.",
+   "Art. 2º, VI, da Resolução CGSN nº 140/2018: a autenticação pela plataforma gov.br passa a ser exigida a partir de 5/04/2027.",
+   "Anexos: o Anexo I (comércio) ganha tabela para 2029 em diante, com seis faixas e alíquotas nominais de 4,00% a 19,00%; o Anexo V passa a ter alíquotas nominais de 15,50% a 30,40% em 2027 e 2028 e de 15,50% a 30,50% a partir de 2029, com limite efetivo do ISS de 5% (2027-2028), 4,5% (2029), 4% (2030), 3,5% (2031) e 3% (2032), saindo da tabela em 2033."
+  ],
+  "literal": "",
+  "oQueDiz": "No Simples, a apuração de IBS e CBS passa a ser assistida: o sistema calcula a partir dos documentos fiscais eletrônicos. A Resolução CGSN nº 199 diz o que acontece quando o documento é falho: a ME ou EPP é obrigada a ajustar a apuração. Também define que o recolhimento informado no PGDAS-D abate o valor devido no período da operação, sem reduzir o montante confessado, e cria uma regra provisória para empresas que entram no Simples em 2027 sem histórico de 12 meses.",
+  "porQue": "A Resolução CGSN nº 196/2026 levou IBS e CBS para dentro do PGDAS-D a partir de 2027. Faltavam regras para três situações práticas: nota fiscal com dado errado ou ausente, empresa sem receita e folha de 12 meses (ex-MEI ou opção pendente) e a relação entre o valor recolhido e o valor confessado. A resolução fecha essas lacunas antes de 1º/01/2027 e ajusta as tabelas para a redução gradual do ISS até 2033.",
+  "datas": [
+   {
+    "data": "18/12/2026",
+    "quem": "Assinatura pelo CGSN"
+   },
+   {
+    "data": "22/12/2026",
+    "quem": "Publicação no DOU (edição extra) e início da vigência"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "Início da produção de efeitos"
+   },
+   {
+    "data": "1º/03/2027",
+    "quem": "Início da cobrança da CBS e do IBS pelo acordo homologado no STF (referendo pendente) e obrigação de o Simples informar IBS e CBS na NFS-e (Ato Conjunto RFB/CGIBS nº 27)"
+   },
+   {
+    "data": "5/04/2027",
+    "quem": "Exigência de autenticação gov.br no Simples Nacional"
+   },
+   {
+    "data": "2029 a 2033",
+    "quem": "Nova tabela do Anexo I e redução do limite efetivo do ISS no Anexo V até a saída do imposto da tabela"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: ex-MEI de Fortaleza que vira ME em 2027 (números ilustrativos)",
+   "passos": [
+    "A Ateliê Jangada (fictícia), loja de artesanato no Centro de Fortaleza, é desenquadrada do MEI e passa a ME no Simples em janeiro de 2027, com receita de R$ 25 mil no mês.",
+    "Sem RBT12 e folha de 12 meses, aplica a primeira faixa do Anexo I (art. 144-H): alíquota nominal de 4%, DAS de cerca de R$ 1.000 no mês.",
+    "Meses depois, com o histórico completo, a alíquota efetiva calculada fica em 5,32% (ilustrativo, segunda faixa). A diferença é de cerca de R$ 330 por mês de janeiro.",
+    "A empresa ajusta a apuração dos meses afetados e recolhe a diferença; se o fator \"r\" ou a faixa der valor menor, o ajuste reduz o devido.",
+    "Se alguma NFS-e de serviço de montagem saiu sem os campos de IBS e CBS a partir de 1º/03, a apuração assistida desses meses precisa ser ajustada (art. 144-I), e a confissão segue o valor apurado antes da dedução."
+   ]
+  },
+  "oQueFazer": [
+   "Mapear os clientes que saem do MEI em 2027 ou têm opção pelo Simples pendente e provisionar a diferença entre a primeira faixa e a faixa provável.",
+   "Revisar o cadastro de produtos e serviços dos clientes do Simples para que as notas saiam com os campos de IBS e CBS completos a partir de 1º/03/2027.",
+   "Montar uma conferência mensal entre documentos emitidos e a apuração assistida antes de transmitir o PGDAS-D.",
+   "Garantir conta gov.br de nível adequado para os responsáveis pelas empresas antes de 5/04/2027.",
+   "Simular o efeito da nova tabela do Anexo V e da redução do ISS para clientes de serviços com fator \"r\" abaixo de 28%."
+  ],
+  "cuidado": "O texto oficial não foi transcrito nesta edição: os pontos seguem os resumos do DOU de 22/12/2026 (edição extra) publicados pelo Atlas Público e pela Contábeis, que citam os artigos alterados. A interação com o adiamento da CBS e do IBS para 1º/03/2027 ainda depende do referendo do STF e de orientação do CGSN. O exemplo é ilustrativo e simplifica a regra de receita bruta proporcional.",
+  "fonte": "Atlas Público e Contábeis (resumos do DOU de 22/12/2026, edição extra)",
+  "url": "https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214"
+ },
+ "cadeia": {
+  "titulo": "Da Resolução CGSN nº 199 ao caixa da empresa do Simples",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A resolução obriga ME e EPP a ajustar a apuração assistida quando a nota tiver dado falho."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O PGDAS-D calcula IBS e CBS a partir dos documentos fiscais eletrônicos emitidos."
+   },
+   {
+    "etapa": "Cadastro",
+    "texto": "Cadastro de item sem classificação ou sem os campos de IBS e CBS gera nota inadequada."
+   },
+   {
+    "etapa": "Preço",
+    "texto": "A nota errada afeta o crédito do cliente que compra do Simples e a margem negociada."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "O ajuste gera diferença a recolher, e a confissão segue o valor apurado antes da dedução."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Conferir a nota antes de emitir sai mais barato do que ajustar a apuração depois."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Notas do Simples com campos de IBS e CBS incompletos: o que vai exigir ajuste da apuração assistida",
+  "texto": "O art. 144-I da Resolução CGSN nº 140, incluído pela Resolução CGSN nº 199, obriga a ME e a EPP a ajustar a apuração quando o documento fiscal tiver informação ausente, incorreta ou divergente. Antes do PGDAS-D, vale medir quanto da receita do mês saiu em notas com campos de IBS e CBS vazios, a partir de 1º/03/2027, quando a obrigação começa para o Simples.",
+  "checklist": [
+   "Quais clientes saem do MEI ou têm opção pendente em 2027 e vão usar a primeira faixa provisória?",
+   "O cadastro de itens e serviços já traz classificação tributária e códigos de IBS e CBS?",
+   "O emissor de notas usa 1º/03/2027 como data de obrigatoriedade para Simples, condomínios e locações?",
+   "Há conferência mensal entre notas emitidas e apuração assistida antes da transmissão do PGDAS-D?",
+   "Os responsáveis pelas empresas têm conta gov.br do nível exigido até 5/04/2027?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Receita do mês em notas com campos de IBS/CBS ausentes (Simples Nacional)\n-- Tabela fictícia: notas_emitidas(cnpj, data_emissao, valor, cclass_trib, cst_ibs_cbs, situacao) | Sintaxe PostgreSQL\nSELECT cnpj,\n       DATE_TRUNC('month', data_emissao) AS competencia,\n       SUM(valor) AS receita_total,\n       SUM(CASE WHEN cclass_trib IS NULL OR cst_ibs_cbs IS NULL THEN valor ELSE 0 END) AS receita_campos_ausentes,\n       ROUND(100.0 * SUM(CASE WHEN cclass_trib IS NULL OR cst_ibs_cbs IS NULL THEN valor ELSE 0 END) / NULLIF(SUM(valor), 0), 1) AS pct_ausente\nFROM notas_emitidas\nWHERE situacao = 'AUTORIZADA'\n  AND data_emissao >= DATE '2027-03-01'\nGROUP BY cnpj, DATE_TRUNC('month', data_emissao)\nHAVING SUM(CASE WHEN cclass_trib IS NULL OR cst_ibs_cbs IS NULL THEN valor ELSE 0 END) > 0\nORDER BY pct_ausente DESC;",
+  "ferramenta": "Resolução CGSN nº 199/2026 (resumo do DOU)",
+  "ferramentaUrl": "https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Resolução CGSN nº 199/2026: ajuste obrigatório da apuração assistida de IBS e CBS, regra de 2027 para ex-MEI e novas tabelas",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Resolução CGSN nº 199, de 18/12/2026, publicada no DOU de 22/12/2026 (edição extra). Ato ainda não tratado nas edições anteriores. Altera as Resoluções CGSN nº 140/2018 e nº 196/2026 (de 16/11/2026, publicada no DOU de 24/11/2026). Detalhes na Norma explicada.",
+     "pontos": [
+      "Art. 144-I (incluído na Resolução CGSN nº 140/2018): ME e EPP devem ajustar as apurações assistidas de CBS e IBS quando o documento fiscal eletrônico tiver informação ausente, insuficiente, incorreta ou divergente, ou quando a falta do documento impedir o cálculo, com efeitos a partir de 1º/01/2027.",
+      "Art. 45-B da Resolução CGSN nº 196/2026: o recolhimento de IBS e CBS é informado no PGDAS-D no período de apuração em que a operação ocorreu e reduz o valor devido naquele período; o parágrafo único do art. 45-B é revogado.",
+      "Confissão de dívida: corresponde aos valores de IBS e CBS apurados antes da dedução do recolhimento informado no PGDAS-D.",
+      "Art. 144-H (regra transitória): quem sai do MEI em 2027 e segue no Simples, ou tem opção pendente confirmada com efeito retroativo, usa a primeira faixa do anexo da atividade e, quando couber, fator \"r\" de 0,28 enquanto não tiver RBT12 e folha de 12 meses, com ajuste posterior se a alíquota efetiva ou o fator \"r\" der valor diferente.",
+      "Art. 2º, VI, da Resolução CGSN nº 140/2018: a autenticação pela plataforma gov.br passa a ser exigida a partir de 5/04/2027.",
+      "Anexos: o Anexo I (comércio) ganha tabela para 2029 em diante, com seis faixas e alíquotas nominais de 4,00% a 19,00%; o Anexo V passa a ter alíquotas nominais de 15,50% a 30,40% em 2027 e 2028 e de 15,50% a 30,50% a partir de 2029, com limite efetivo do ISS de 5% (2027-2028), 4,5% (2029), 4% (2030), 3,5% (2031) e 3% (2032), saindo da tabela em 2033."
+     ],
+     "literal": "",
+     "impacto": "Todas as ME e EPP do Simples a partir de 1º/01/2027: a qualidade do documento fiscal passa a determinar a apuração, ex-MEIs começam 2027 na primeira faixa com ajuste posterior e o login gov.br é exigido a partir de 5/04/2027.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (DOU de 22/12/2026, edição extra)",
+       "data": "22/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214"
+      },
+      {
+       "nome": "Contábeis",
+       "data": "23/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs"
+      },
+      {
+       "nome": "Contadores.cnt.br",
+       "data": "23/12/2026",
+       "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/23/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-cbs-e-novas-tabelas-de-aliquotas-a-partir-de-2027.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Ato Conjunto RFB/CGIBS nº 27/2026: IBS e CBS na nota do Simples, de condomínios e de locações só a partir de 1º/03/2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 27, de 22/12/2026, publicado no DOU de 23/12/2026 (edição extra). Altera o Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, e leva para 1º/03/2027 o início da obrigação de informar IBS e CBS nos documentos fiscais de quatro grupos que estavam com data em 1º/01/2027. Para NF-e e NFC-e do Simples e para serviços digitais, a data de março já vinha do Ato Conjunto nº 7/2026.",
+     "pontos": [
+      "Bens imateriais: fornecimentos fora da lista de serviços da LC nº 116/2003 e não sujeitos ao ICMS passam a ter a obrigação em 1º/03/2027.",
+      "Condomínios edilícios: taxas e outras receitas condominiais passam a 1º/03/2027.",
+      "Locações: locação de bens móveis e locação, cessão onerosa e arrendamento de imóveis passam a 1º/03/2027, com ressalva para os fornecimentos da alínea \"d\" do ato original.",
+      "Simples Nacional: optantes que não aderiram ao regime regular da CBS e do IBS passam a ter a obrigação em 1º/03/2027, incluindo a NFS-e dos demais serviços.",
+      "Vigência: altera o Ato Conjunto RFB/CGIBS nº 4/2026 e vigora na data de publicação no DOU e no sítio do CGIBS."
+     ],
+     "literal": "",
+     "impacto": "Prestadores de serviço do Simples, administradoras de condomínio, imobiliárias e locadores ganham dois meses para emitir notas com IBS e CBS. Emissores de NFS-e precisam mudar a regra de validação de 1º/01 para 1º/03/2027, alinhada à data de cobrança da CBS.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (DOU de 23/12/2026, edição extra)",
+       "data": "23/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-fixam-1-de-marco-de-2027-para-emissao-de-114797"
+      },
+      {
+       "nome": "Diário Oficial da União",
+       "data": "23/12/2026",
+       "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-27-de-22-de-dezembro-de-2026-752399106"
+      }
+     ]
+    },
+    {
+     "titulo": "Atos Conjuntos RFB/CGIBS nºs 24, 25 e 26/2026: habilitação de exportadoras, valor de referência de imóveis e suspensão na nafta",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Três atos conjuntos de 22/12/2026, publicados no DOU de 23/12/2026 (edição extra), completam a regulamentação de regimes da reforma do consumo. O nº 24 trata da habilitação para suspender CBS e IBS em vendas para exportação; o nº 25 fixa percentuais sobre o valor de referência do Cadastro Imobiliário Brasileiro (CIB) para estimar valor de mercado de imóveis; o nº 26 regula a suspensão na compra de nafta e outros insumos petroquímicos.",
+     "pontos": [
+      "Ato nº 24: habilitação exige, entre outros requisitos, certificação OEA (comerciais exportadoras), escrituração contábil digital, regularidade fiscal e patrimônio líquido mínimo de R$ 1 milhão; anuência tácita de estados e municípios após dez dias úteis.",
+      "Ato nº 24: comerciais exportadoras certificadas no OEA ficam habilitadas diretamente de 1º/01 a 31/03/2027, sob condição resolutória; a partir de 1º/04/2027 vale o procedimento regular; efeitos até 31/12/2027.",
+      "Ato nº 25: aluguel mensal estimado entre 0,35% e 0,80% do valor de referência (residencial), 0,45% a 1,00% (não residencial) e 0,30% a 0,65% (rural), para operações gratuitas ou abaixo do mercado.",
+      "Ato nº 25: usufruto vitalício a 50%, 40% ou 33% conforme a idade do titular; domínio útil a 83% do terreno mais benfeitorias; sem valor de referência, aplica-se o Ato Conjunto RFB/CGIBS nº 11/2026; vigência na publicação.",
+      "Ato nº 26: suspensão só para centrais petroquímicas habilitadas por estabelecimento, com uso do insumo em até 6 meses e balanço de massa mensal; desvio ou perda acima do limite torna devidos os tributos com juros e multa; efeitos para fatos geradores a partir de 1º/01/2027."
+     ],
+     "literal": "",
+     "impacto": "Comerciais exportadoras e agroindústrias exportadoras devem protocolar a habilitação antes de 1º/04/2027. Locações entre partes relacionadas ou a preço abaixo do mercado passam a ter parâmetro objetivo de base de cálculo. O ato da nafta alcança poucas plantas, mas afeta o preço de insumos plásticos na cadeia.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (Ato nº 24)",
+       "data": "23/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-definem-como-empresas-obtem-habilitacao-114798"
+      },
+      {
+       "nome": "Atlas Público (Ato nº 25)",
+       "data": "23/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-fixam-percentuais-para-estimar-o-114799"
+      },
+      {
+       "nome": "Atlas Público (Ato nº 26)",
+       "data": "24/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-regulamentam-suspensao-de-cbs-e-ibs-na-114800"
+      }
+     ]
+    },
+    {
+     "titulo": "ADI RFB nº 9/2026: habilitações de PIS, Cofins e IPI seguem válidas para a CBS e o Imposto Seletivo",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Ato Declaratório Interpretativo RFB nº 9, de 10/12/2026, publicado no DOU de 18/12/2026 (seção 1, página 207). Ato ainda não tratado nas edições anteriores. Dispensa novo pedido de habilitação ou coabilitação para quem já usufrui de regimes e benefícios de PIS e Cofins que continuam previstos na legislação da CBS.",
+     "pontos": [
+      "Art. 1º: atos de habilitação, coabilitação ou autorização expedidos com base na legislação do PIS/Pasep, da Cofins e do IPI permanecem eficazes a partir de 1º/01/2027 para fruição na CBS e no Imposto Seletivo.",
+      "Art. 2º: alcança, entre outros, Repetro-Industrialização, Reporto, Reidi, Rehidro, Padis, regime especial das incorporações imobiliárias e Recine.",
+      "Art. 3º: a substituição do PIS e da Cofins pela CBS não exige novo requerimento, desde que o benefício esteja disciplinado na legislação da CBS, o ato siga válido, não tenha havido cancelamento ou perda do direito e os requisitos legais continuem atendidos.",
+      "Art. 4º: os atos valem pelo prazo remanescente originalmente concedido e até o fim dos projetos, contratos ou operações abrangidos.",
+      "Arts. 5º e 6º: autorizações de compra de veículo com isenção de IPI (IN RFB nºs 1.716/2017 e 1.769/2017) valem para a redução a zero de CBS e Imposto Seletivo.",
+      "Arts. 8º a 10: a Receita mantém o poder de revisão e fiscalização, o ADI não concede nem amplia benefício e altera soluções de consulta e de divergência em sentido contrário."
+     ],
+     "literal": "Art. 3º (trecho): \"não exigem novo requerimento de habilitação ou coabilitação\".",
+     "impacto": "Empresas habilitadas em Reidi, Reporto, Padis e regimes similares evitam um novo processo antes de 2027, mas precisam comprovar que seguem cumprindo os requisitos. Quem tem projeto com prazo vencendo deve conferir a data original do ato.",
+     "fontes": [
+      {
+       "nome": "Contadores.cnt.br",
+       "data": "23/12/2026",
+       "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/23/ato-declaratorio-interpretativo-dispensa-novo-requerimento-de-habilitacao-para-fruicao-de-beneficios-na-cbs.html"
+      },
+      {
+       "nome": "Rota da Jurisprudência (texto do ADI)",
+       "data": "18/12/2026",
+       "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/norma-51.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Fazenda e PGFN: remissão das dívidas previdenciárias do MEI será automática a partir de 1º/01/2027",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Comunicado do Ministério da Fazenda de 23/12/2026 detalha a aplicação da remissão prevista na Lei Complementar nº 238, de 21/10/2026 (Prospera MEI), regulamentada pela Portaria Conjunta PGFN/RFB nº 740/2026. O cancelamento das dívidas será feito de ofício, sem pedido e sem taxa. O estoque é de R$ 12,57 bilhões, com cerca de 4 milhões de MEIs beneficiados.",
+     "pontos": [
+      "Alcance: débitos previdenciários do MEI (código de receita 1573) vencidos até 13/10/2026, inscritos ou não em dívida ativa da União.",
+      "Forma: cancelamento automático pela PGFN e pela Receita a partir de 1º/01/2027, com extrato zerado no Regularize a partir de 10/01/2027.",
+      "Condição: quem continuar como MEI deve pagar o DAS-MEI de janeiro a junho de 2027 (vencimentos entre 20/02 e 20/07/2027), sob pena de cancelamento do perdão.",
+      "Ações judiciais: quem discute a dívida na Justiça deve desistir da ação, sem honorários.",
+      "Pagamentos: valores já pagos não são devolvidos."
+     ],
+     "literal": "",
+     "impacto": "MEIs com débitos previdenciários em atraso não precisam aderir a programa nem pagar parcelas, mas perdem o benefício se atrasarem o DAS do primeiro semestre de 2027. Escritórios devem avisar os clientes MEI e monitorar os pagamentos até julho.",
+     "fontes": [
+      {
+       "nome": "Contadores.cnt.br (comunicado do Ministério da Fazenda)",
+       "data": "23/12/2026",
+       "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/23/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa.html"
+      },
+      {
+       "nome": "Ministério da Fazenda",
+       "data": "23/12/2026",
+       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: comunicados e normas de 23/12 até 8h30 de 24/12",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Além dos Atos Conjuntos nºs 24 a 27, a Receita publicou em 23/12 formulário eletrônico para pedidos ligados ao Registro Especial de Controle de Papel Imune. As demais notícias do período tratam de apreensões e operações, sem efeito tributário. Até a manhã de 24/12, sem ato ajustando a retenção de PIS e Cofins de janeiro e fevereiro (IN RFB nº 2.356) ao adiamento da CBS. O novo Regimento Interno da Receita (Portaria MF nº 3.709, publicada no DOU de 17/12/2026, edição extra) produz efeitos a partir de 30/12/2026, com nacionalização das atividades de cadastro e de Simples Nacional.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Gráficas, editoras e distribuidores de papel imune passam a fazer pedidos do registro especial por formulário eletrônico. Retenções de janeiro seguem a regra publicada até novo ato.",
+     "fontes": [
+      {
+       "nome": "Receita Federal: todas as notícias",
+       "data": "23/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/todas-as-noticias"
+      },
+      {
+       "nome": "Receita Federal: ajuste na estrutura organizacional",
+       "data": "18/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período. Congresso em recesso; marco legal da IA e revisão das faixas do Simples ficaram para fevereiro de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF: sem fato novo sobre o adiamento; vale a decisão de Toffoli até o plenário físico",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Sem novidades relevantes no período. O referendo da homologação do acordo (ADIs 8.053 e 8.071) aguarda o plenário físico, que volta a se reunir em 1º/02/2027. Até lá, CBS, IBS e Imposto Seletivo cobrados a partir de 1º/03/2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Os atos da Receita e do CGIBS já seguem a data de 1º/03/2027 (como o Ato Conjunto nº 27), o que reduz o risco operacional, mas não elimina o risco jurídico até o referendo.",
+     "fontes": [
+      {
+       "nome": "ConJur",
+       "data": "22/12/2026",
+       "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "CFC publica NBC TG 52 (divulgações reduzidas de controladas) e NBC TSP 39 e 40 (setor público)",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Normas aprovadas em 10/12/2026 e publicadas no DOU de 21/12/2026. A NBC TG 52 segue a IFRS 19 e permite divulgações simplificadas a controladas sem obrigação de prestação pública de contas. As NBC TSP 39 e 40 tratam de receitas e de despesas com transferências no setor público.",
+     "pontos": [
+      "NBC TG 52: aplicável a controladas na data de encerramento, sem prestação pública de contas e com controladora que publica demonstrações consolidadas; bancos, seguradoras e corretoras ficam de fora.",
+      "NBC TG 52: adoção facultativa para períodos iniciados em ou após 1º/01/2027, com possibilidade de revogação da escolha.",
+      "NBC TSP 39: receitas do setor público passam a ser analisadas pela existência de acordo vinculante, consolidando as antigas NBC TSP 01 e 02.",
+      "NBC TSP 40: primeira norma específica para despesas com transferências de recursos, com e sem acordo vinculante."
+     ],
+     "literal": "",
+     "impacto": "Grupos econômicos podem reduzir o volume de notas explicativas das controladas já nas demonstrações de 2027. Contadores de entes públicos precisam revisar o reconhecimento de receitas e transferências.",
+     "fontes": [
+      {
+       "nome": "Jornal Contábil",
+       "data": "22/12/2026",
+       "url": "https://jornalcontabil.com.br/noticia/cfc-publica-tres-novas-normas-contabeis-veja-o-que-muda/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Calendário da nota com IBS e CBS fica concentrado em 1º/03/2027 para o Simples",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Atualização de 23/12 da Spedy organiza o cronograma: o Ato Conjunto nº 7/2026 já havia levado para 1º/03/2027 a NF-e e a NFC-e do Simples e os serviços digitais; o Ato Conjunto nº 27/2026 leva para a mesma data a NFS-e dos demais serviços do Simples, condomínios, locações e bens imateriais. Para empresas do regime regular fora desses grupos, as datas de janeiro seguem como estavam.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Escritórios com carteira mista devem separar os clientes por data de obrigação, em vez de aplicar uma data única a todos.",
+     "fontes": [
+      {
+       "nome": "Spedy",
+       "data": "23/12/2026",
+       "url": "https://spedy.com.br/blog/adiamento-do-ibs-e-cbs-na-nota-fiscal"
+      }
+     ]
+    },
+    {
+     "titulo": "Retenção de PIS e Cofins em janeiro segue sem orientação oficial",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Texto de 23/12 do Grupo Studio registra que a IN RFB nº 2.356/2026 trata só de IR e CSLL e que não houve manifestação da Receita sobre a retenção de PIS e Cofins em janeiro e fevereiro, meses em que esses tributos continuam pelo acordo homologado no STF.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Tomadores de serviço devem decidir, com registro da justificativa, se retêm ou não PIS e Cofins em janeiro, enquanto não sai ato da Receita.",
+     "fontes": [
+      {
+       "nome": "Grupo Studio",
+       "data": "23/12/2026",
+       "url": "https://grupostudio.com.br/noticia/retencao-de-pis-e-cofins-em-janeiro-o-que-se-sabe-ate-agora/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: OpenAI lança GPT-6.3 Astra no ChatGPT para serviços financeiros",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Anúncio de 22/12: o ChatGPT for Financial Services passa a usar o GPT-6.3 Astra, com triagem de empresas por critérios, busca financeira com índice próprio, comparação de term sheets e complementos para Excel, Word e PowerPoint. Em 56 tarefas internas de banco de investimento, o modelo teve média de 50,9%, contra 46,8% do Claude Fable 5.2, a cerca de 70% menos custo por tarefa (dados da própria OpenAI). Disponível para instituições financeiras clientes do ChatGPT Enterprise.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A IA para finanças deixa de ser genérica e passa a trabalhar sobre bases de dados licenciadas. Para contadores, o recado é que análise de balanço e de demonstrativos tende a virar tarefa assistida.",
+     "fontes": [
+      {
+       "nome": "OpenAI",
+       "data": "22/12/2026",
+       "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: data da NFS-e mudou dez dias antes de valer, e emissores precisam tratar datas como parâmetro",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Com o Ato Conjunto RFB/CGIBS nº 27, a obrigação de informar IBS e CBS na NFS-e do Simples, de condomínios e de locações passou de 1º/01 para 1º/03/2027 a menos de dez dias do início. Artigo técnico publicado em 24/12 por um emissor de notas recomenda tirar a data de obrigatoriedade do código e mantê-la em tabela de configuração por grupo de contribuinte.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Softwares fiscais e ERPs com datas fixas no código correm risco de rejeitar ou exigir campos antes da hora. Escritórios devem confirmar com os fornecedores de sistema como a data de março foi configurada.",
+     "fontes": [
+      {
+       "nome": "TabNews (Sendnf)",
+       "data": "24/12/2026",
+       "url": "https://www.tabnews.com.br/sendnfemissor/a-receita-mudou-a-data-da-nfs-e-dez-dias-antes-de-valer-como-nao-deixar-isso-fixo-no-codigo"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "23/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-fixam-1-de-marco-de-2027-para-emissao-de-114797"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Jumpad capta US$ 2,6 milhões para levar IA corporativa à nuvem do próprio cliente",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Criada por Maurício Chamati, cofundador do Mercado Bitcoin, a Jumpad instala sua plataforma na nuvem da empresa cliente e conecta ERPs, CRMs, documentos e reuniões a vários modelos de IA, com permissões por ação (ler um e-mail sem poder enviá-lo sem aprovação). A rodada seed foi liderada pela Citrino, gestora que tem a Totvs como principal cotista. São 10 clientes, entre eles Irani e Pacific Sec, e a meta é chegar a 30 até o fim de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O argumento de venda é governança de dados, não o modelo de IA. Para escritórios contábeis, que guardam dados fiscais de terceiros, o critério de escolha de ferramenta passa a ser onde o dado fica e quem pode agir sobre ele.",
+     "fontes": [
+      {
+       "nome": "Space Money",
+       "data": "14/12/2026",
+       "url": "https://www.spacemoney.com.br/tecnologia/jumpad-capta-us-26-milhoes-ia-corporativa/"
+      },
+      {
+       "nome": "Revista Startup",
+       "data": "18/12/2026",
+       "url": "https://revistastartup.com.br/noticias/jumpad-capta-us-26-milhoes-ia-empresas"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: escassez de talentos é barreira para 30% das grandes empresas que usam IA no Brasil",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Conteúdo de marca publicado em 23/12 reúne pesquisas de dezembro: estudo da IDC para a Microsoft com 73 grandes empresas brasileiras aponta ganho médio declarado de 24,5% com IA e escassez de talentos como barreira para 30%; pesquisa da Economist Enterprise (patrocinada pela SAP) com 2.015 executivos indica que, para 66% dos líderes financeiros, a implementação de IA avança mais rápido que a preparação das equipes.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Profissionais que unem conhecimento fiscal e dados (SQL, Power BI, Python e uso de IA) ocupam exatamente a lacuna apontada pelas empresas na transição de 2027.",
+     "fontes": [
+      {
+       "nome": "Jornal de Barueri (conteúdo de marca)",
+       "data": "23/12/2026",
+       "url": "https://jornaldebarueri.com.br/tecnologia/empresas-terao-de-transformar-ia-em-produtividade-em-2027"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: Google reconhece em texto apagado que resumos de IA reduzem cliques em sites",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Nota publicada e depois removida do blog do Google Cloud reconheceu que \"muito menos pessoas\" clicam nos links quando a busca mostra resumos de IA. O texto foi recuperado pelo Search Engine Roundtable. Pesquisas citadas apontam queda de quase 50% nos cliques, e o Google passou a exibir anúncios nos resumos de IA no Brasil na semana anterior.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Quem depende de tráfego orgânico para captar clientes, inclusive escritórios e consultorias, precisa de canais próprios (newsletter, redes, indicação) além do site.",
+     "fontes": [
+      {
+       "nome": "Tecnoblog",
+       "data": "22/12/2026",
+       "url": "https://tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE (ICMS, IPVA e ITCD): pagamento à vista ou da 1ª parcela",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "OKariri",
+   "url": "https://okariri.com/ceara/cearenses-tem-ate-30-de-dezembro-para-regularizar-dividas-de-icms-ipva-e-itcd/"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Início dos efeitos do novo Regimento Interno da Receita Federal (Portaria MF nº 3.709)",
+   "afetados": "Contribuintes atendidos pela Receita; cadastro e Simples nacionalizados",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Efeitos da Resolução CGSN nº 199, do ADI RFB nº 9 e remissão automática das dívidas previdenciárias do MEI",
+   "afetados": "ME, EPP e MEI; empresas com habilitações de PIS, Cofins e IPI",
+   "fonte": "Atlas Público",
+   "url": "https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214"
+  },
+  {
+   "data": "10/01/2027",
+   "obrigacao": "Extrato zerado das dívidas remitidas do MEI disponível no Regularize",
+   "afetados": "MEIs com débitos previdenciários",
+   "fonte": "Ministério da Fazenda",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa"
+  },
+  {
+   "data": "1º/02/2027",
+   "obrigacao": "Retomada do plenário físico do STF, onde será julgado o referendo do adiamento",
+   "afetados": "Contribuintes da CBS, do IBS e do IS",
+   "fonte": "ConJur",
+   "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/"
+  },
+  {
+   "data": "1º/03/2027",
+   "obrigacao": "IBS e CBS obrigatórios na nota do Simples, de condomínios, locações e bens imateriais; início da cobrança da CBS e do IBS (acordo homologado)",
+   "afetados": "Optantes do Simples, condomínios, locadores e imobiliárias",
+   "fonte": "Atlas Público",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-fixam-1-de-marco-de-2027-para-emissao-de-114797"
+  },
+  {
+   "data": "31/03/2027",
+   "obrigacao": "Fim da habilitação direta de comerciais exportadoras certificadas no OEA para suspensão de CBS e IBS",
+   "afetados": "Comerciais exportadoras",
+   "fonte": "Atlas Público",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-definem-como-empresas-obtem-habilitacao-114798"
+  },
+  {
+   "data": "5/04/2027",
+   "obrigacao": "Autenticação gov.br obrigatória no Simples Nacional",
+   "afetados": "ME e EPP do Simples",
+   "fonte": "Contábeis",
+   "url": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs"
+  },
+  {
+   "data": "20/07/2027",
+   "obrigacao": "Último vencimento do DAS-MEI do 1º semestre exigido para manter a remissão (janeiro a junho, entre 20/02 e 20/07)",
+   "afetados": "MEIs beneficiados que seguem no regime",
+   "fonte": "Ministério da Fazenda",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa"
+  }
+ ],
+ "acoes": [
+  "Listar os clientes que saem do MEI ou têm opção pelo Simples pendente em 2027 e provisionar a diferença entre a primeira faixa e a faixa provável (art. 144-H da Resolução CGSN nº 140).",
+  "Confirmar com os fornecedores de emissor de notas e ERP que a obrigação de IBS e CBS do Simples, condomínios e locações está parametrizada para 1º/03/2027, e não fixa no código.",
+  "Avisar os clientes MEI com débitos previdenciários sobre a remissão automática e criar alerta de pagamento do DAS-MEI de janeiro a junho de 2027.",
+  "Rodar a consulta SQL de Fiscal e dados sobre as notas de março de 2027 e montar no Power BI um painel de receita emitida com campos de IBS e CBS ausentes por cliente.",
+  "Conferir no DOE o texto da Lei estadual nº 20.065/2026 e revisar o cadastro CGF dos clientes cearenses antes da apuração assistida do ICMS."
+ ],
+ "glossario": [
+  {
+   "termo": "Apuração assistida",
+   "def": "Cálculo do tributo feito pelo fisco a partir dos documentos fiscais eletrônicos, para conferência e ajuste pelo contribuinte."
+  },
+  {
+   "termo": "PGDAS-D",
+   "def": "Programa que calcula o DAS do Simples Nacional e recebe a declaração mensal da ME e da EPP."
+  },
+  {
+   "termo": "RBT12",
+   "def": "Receita bruta acumulada nos 12 meses anteriores, usada para definir a faixa e a alíquota efetiva no Simples."
+  },
+  {
+   "termo": "Fator \"r\"",
+   "def": "Relação entre folha de salários e receita bruta de 12 meses que define se o serviço vai para o Anexo III ou V."
+  },
+  {
+   "termo": "Confissão de dívida",
+   "def": "Valor declarado que pode ser cobrado diretamente, sem lançamento de ofício, se não for pago."
+  },
+  {
+   "termo": "Ato Declaratório Interpretativo",
+   "def": "Ato da Receita que fixa a interpretação oficial de uma norma e vincula a própria administração."
+  },
+  {
+   "termo": "Valor de referência (CIB)",
+   "def": "Valor do imóvel no Cadastro Imobiliário Brasileiro, usado como parâmetro de base de cálculo de IBS e CBS."
+  },
+  {
+   "termo": "Remissão",
+   "def": "Perdão legal da dívida tributária, que extingue o débito sem pagamento."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "23/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/todas-as-noticias",
+   "titulo": "Notícias da Receita Federal (todas as notícias)"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "22/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+   "titulo": "Últimas notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "24/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias",
+   "titulo": "Reforma Tributária do Consumo: últimas notícias"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "23/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-formulario-eletronico-para-solicitacoes-relacionadas-ao-registro-especial-de-controle-de-papel-imune",
+   "titulo": "Formulário eletrônico do Registro Especial de Papel Imune"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "18/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional",
+   "titulo": "Ajuste na estrutura organizacional (Portaria MF nº 3.709)"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "22/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214",
+   "titulo": "Resolução CGSN nº 199/2026 (DOU de 22/12/2026, edição extra)"
+  },
+  {
+   "nome": "Contábeis",
+   "data": "23/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs",
+   "titulo": "Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS"
+  },
+  {
+   "nome": "Contadores.cnt.br",
+   "data": "23/12/2026",
+   "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/23/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-cbs-e-novas-tabelas-de-aliquotas-a-partir-de-2027.html",
+   "titulo": "CGSN define ajustes de IBS e CBS e novas tabelas"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "23/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-fixam-1-de-marco-de-2027-para-emissao-de-114797",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 27/2026"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "23/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-definem-como-empresas-obtem-habilitacao-114798",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 24/2026"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "23/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-fixam-percentuais-para-estimar-o-114799",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 25/2026"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "24/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-regulamentam-suspensao-de-cbs-e-ibs-na-114800",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 26/2026"
+  },
+  {
+   "nome": "Contadores.cnt.br",
+   "data": "23/12/2026",
+   "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/23/ato-declaratorio-interpretativo-dispensa-novo-requerimento-de-habilitacao-para-fruicao-de-beneficios-na-cbs.html",
+   "titulo": "ADI RFB nº 9/2026"
+  },
+  {
+   "nome": "Rota da Jurisprudência",
+   "data": "18/12/2026",
+   "url": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/norma-51.pdf",
+   "titulo": "Texto do ADI RFB nº 9/2026"
+  },
+  {
+   "nome": "Contadores.cnt.br",
+   "data": "23/12/2026",
+   "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/23/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa.html",
+   "titulo": "Perdão de dívidas do MEI pela PGFN será automático"
+  },
+  {
+   "nome": "OAM Advogados (fonte Sefaz-CE)",
+   "data": "23/12/2026",
+   "url": "https://www.oam.adv.br/2026/12/ce-estado-regulamenta-a-transicao-da-reforma-tributaria/",
+   "titulo": "Lei estadual nº 20.065/2026 (Ceará)"
+  },
+  {
+   "nome": "OKariri",
+   "data": "12/2026",
+   "url": "https://okariri.com/ceara/cearenses-tem-ate-30-de-dezembro-para-regularizar-dividas-de-icms-ipva-e-itcd/",
+   "titulo": "Refis-CE até 30 de dezembro"
+  },
+  {
+   "nome": "Jornal Contábil",
+   "data": "22/12/2026",
+   "url": "https://jornalcontabil.com.br/noticia/cfc-publica-tres-novas-normas-contabeis-veja-o-que-muda/",
+   "titulo": "CFC publica três novas normas contábeis"
+  },
+  {
+   "nome": "Spedy",
+   "data": "23/12/2026",
+   "url": "https://spedy.com.br/blog/adiamento-do-ibs-e-cbs-na-nota-fiscal",
+   "titulo": "Adiamento do IBS e CBS na nota fiscal"
+  },
+  {
+   "nome": "Grupo Studio",
+   "data": "23/12/2026",
+   "url": "https://grupostudio.com.br/noticia/retencao-de-pis-e-cofins-em-janeiro-o-que-se-sabe-ate-agora/",
+   "titulo": "Retenção de PIS e Cofins em janeiro"
+  },
+  {
+   "nome": "ConJur",
+   "data": "22/12/2026",
+   "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
+   "titulo": "Dino pede destaque no julgamento do adiamento"
+  },
+  {
+   "nome": "TabNews (Sendnf)",
+   "data": "24/12/2026",
+   "url": "https://www.tabnews.com.br/sendnfemissor/a-receita-mudou-a-data-da-nfs-e-dez-dias-antes-de-valer-como-nao-deixar-isso-fixo-no-codigo",
+   "titulo": "Data da NFS-e mudou dez dias antes de valer"
+  },
+  {
+   "nome": "OpenAI",
+   "data": "22/12/2026",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+   "titulo": "ChatGPT for Financial Services com GPT-6.3 Astra"
+  },
+  {
+   "nome": "Tecnoblog",
+   "data": "22/12/2026",
+   "url": "https://tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites/",
+   "titulo": "Google admite que resumos de IA derrubam acessos a sites"
+  },
+  {
+   "nome": "Olhar Digital",
+   "data": "22/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/22/pro/india-investiga-meta-por-bloquear-agentes-rivais-de-ia-no-whatsapp/",
+   "titulo": "Índia investiga Meta por bloquear agentes de IA no WhatsApp"
+  },
+  {
+   "nome": "Unite.AI",
+   "data": "22/12/2026",
+   "url": "https://www.unite.ai/pt/metr-finds-plausible-undetected-sabotage-risk-at-anthropic/",
+   "titulo": "Avaliação da Metr sobre a Anthropic"
+  },
+  {
+   "nome": "TV Sim Brasil",
+   "data": "23/12/2026",
+   "url": "https://tvsimbrasil.com.br/rn/macaiba/tecnologia/noticia/2026/12/23/plano-de-ia-do-brasil-ja-executou-maioria-meta",
+   "titulo": "Plano Brasileiro de IA executa 63,4% da meta"
+  },
+  {
+   "nome": "Exame",
+   "data": "23/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/cinco-ferramentas-de-ia-para-testar-no-recesso-e-voltar-ao-trabalho-com-novas-ideias-em-2027/",
+   "titulo": "Cinco ferramentas de IA para testar no recesso"
+  },
+  {
+   "nome": "Jornal de Barueri (conteúdo de marca)",
+   "data": "23/12/2026",
+   "url": "https://jornaldebarueri.com.br/tecnologia/empresas-terao-de-transformar-ia-em-produtividade-em-2027",
+   "titulo": "Empresas terão de transformar IA em produtividade em 2027"
+  },
+  {
+   "nome": "Space Money",
+   "data": "14/12/2026",
+   "url": "https://www.spacemoney.com.br/tecnologia/jumpad-capta-us-26-milhoes-ia-corporativa/",
+   "titulo": "Jumpad capta US$ 2,6 milhões"
+  },
+  {
+   "nome": "Revista Startup",
+   "data": "18/12/2026",
+   "url": "https://revistastartup.com.br/noticias/jumpad-capta-us-26-milhoes-ia-empresas",
+   "titulo": "Jumpad: rodada seed e clientes"
+  },
+  {
+   "nome": "Harvey",
+   "data": "22/12/2026",
+   "url": "https://www.harvey.ai/blog/harvey-integrates-sandp-global-to-bring-trusted-data-into-harvey",
+   "titulo": "Harvey integra dados da S&P Global"
+  },
+  {
+   "nome": "Exame",
+   "data": "29/01/2026",
+   "url": "https://exame.com/negocios/cresceu-900-em-1-ano-startup-brasileira-quer-faturar-r-500-milhoes-com-agentes-de-ia/",
+   "titulo": "Freedom: startup de agentes de IA cresce 900% em um ano"
+  }
+ ]
+}

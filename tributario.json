@@ -1,6 +1,119 @@
 {
  "temas": [
   {
+   "id": "simples-cgsn-199",
+   "titulo": "Simples Nacional em 2027: ajuste da apuração assistida e regra para ex-MEI",
+   "sub": "Resolução CGSN nº 199 obriga ME e EPP a ajustar a apuração de IBS e CBS quando a nota vier falha e define a primeira faixa provisória para quem sai do MEI em 2027.",
+   "atualizado": "2026-12-24",
+   "norma": "Resolução CGSN nº 199, de 18/12/2026, publicada no DOU de 22/12/2026 (edição extra)",
+   "ementa": "Altera as Resoluções CGSN nº 140/2018 e nº 196/2026 para disciplinar ajustes na apuração de IBS e CBS no Simples Nacional, a regra transitória de 2027 para desenquadrados do Simei e optantes pendentes, a autenticação gov.br e as tabelas dos Anexos I e V. (Síntese da ementa.)",
+   "literal": "",
+   "literalRef": "Texto oficial não transcrito: os pontos seguem os resumos do DOU de 22/12/2026 (edição extra) publicados pelo Atlas Público e pela Contábeis.",
+   "oQueDiz": "No Simples, a apuração de IBS e CBS passa a ser assistida: o sistema calcula a partir dos documentos fiscais eletrônicos. A Resolução CGSN nº 199 diz o que acontece quando o documento é falho: a ME ou EPP é obrigada a ajustar a apuração. Também define que o recolhimento informado no PGDAS-D abate o valor devido no período da operação, sem reduzir o montante confessado, e cria uma regra provisória para empresas que entram no Simples em 2027 sem histórico de 12 meses.",
+   "pontos": [
+    "Art. 144-I (incluído na Resolução CGSN nº 140/2018): ME e EPP devem ajustar as apurações assistidas de CBS e IBS quando o documento fiscal eletrônico tiver informação ausente, insuficiente, incorreta ou divergente, ou quando a falta do documento impedir o cálculo, com efeitos a partir de 1º/01/2027.",
+    "Art. 45-B da Resolução CGSN nº 196/2026: o recolhimento de IBS e CBS é informado no PGDAS-D no período de apuração em que a operação ocorreu e reduz o valor devido naquele período; o parágrafo único do art. 45-B é revogado.",
+    "Confissão de dívida: corresponde aos valores de IBS e CBS apurados antes da dedução do recolhimento informado no PGDAS-D.",
+    "Art. 144-H (regra transitória): quem sai do MEI em 2027 e segue no Simples, ou tem opção pendente confirmada com efeito retroativo, usa a primeira faixa do anexo da atividade e, quando couber, fator \"r\" de 0,28 enquanto não tiver RBT12 e folha de 12 meses, com ajuste posterior se a alíquota efetiva ou o fator \"r\" der valor diferente.",
+    "Art. 2º, VI, da Resolução CGSN nº 140/2018: a autenticação pela plataforma gov.br passa a ser exigida a partir de 5/04/2027.",
+    "Anexos: o Anexo I (comércio) ganha tabela para 2029 em diante, com seis faixas e alíquotas nominais de 4,00% a 19,00%; o Anexo V passa a ter alíquotas nominais de 15,50% a 30,40% em 2027 e 2028 e de 15,50% a 30,50% a partir de 2029, com limite efetivo do ISS de 5% (2027-2028), 4,5% (2029), 4% (2030), 3,5% (2031) e 3% (2032), saindo da tabela em 2033."
+   ],
+   "porQue": "A Resolução CGSN nº 196/2026 levou IBS e CBS para dentro do PGDAS-D a partir de 2027. Faltavam regras para três situações práticas: nota fiscal com dado errado ou ausente, empresa sem receita e folha de 12 meses (ex-MEI ou opção pendente) e a relação entre o valor recolhido e o valor confessado. A resolução fecha essas lacunas antes de 1º/01/2027 e ajusta as tabelas para a redução gradual do ISS até 2033.",
+   "datas": [
+    {
+     "data": "18/12/2026",
+     "quem": "Assinatura pelo CGSN"
+    },
+    {
+     "data": "22/12/2026",
+     "quem": "Publicação no DOU (edição extra) e início da vigência"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "Início da produção de efeitos"
+    },
+    {
+     "data": "1º/03/2027",
+     "quem": "Início da cobrança da CBS e do IBS pelo acordo homologado no STF (referendo pendente) e obrigação de o Simples informar IBS e CBS na NFS-e (Ato Conjunto RFB/CGIBS nº 27)"
+    },
+    {
+     "data": "5/04/2027",
+     "quem": "Exigência de autenticação gov.br no Simples Nacional"
+    },
+    {
+     "data": "2029 a 2033",
+     "quem": "Nova tabela do Anexo I e redução do limite efetivo do ISS no Anexo V até a saída do imposto da tabela"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: ex-MEI de Fortaleza que vira ME em 2027 (números ilustrativos)",
+    "passos": [
+     "A Ateliê Jangada (fictícia), loja de artesanato no Centro de Fortaleza, é desenquadrada do MEI e passa a ME no Simples em janeiro de 2027, com receita de R$ 25 mil no mês.",
+     "Sem RBT12 e folha de 12 meses, aplica a primeira faixa do Anexo I (art. 144-H): alíquota nominal de 4%, DAS de cerca de R$ 1.000 no mês.",
+     "Meses depois, com o histórico completo, a alíquota efetiva calculada fica em 5,32% (ilustrativo, segunda faixa). A diferença é de cerca de R$ 330 por mês de janeiro.",
+     "A empresa ajusta a apuração dos meses afetados e recolhe a diferença; se o fator \"r\" ou a faixa der valor menor, o ajuste reduz o devido.",
+     "Se alguma NFS-e de serviço de montagem saiu sem os campos de IBS e CBS a partir de 1º/03, a apuração assistida desses meses precisa ser ajustada (art. 144-I), e a confissão segue o valor apurado antes da dedução."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "A resolução produz efeitos em 1º/01/2027, mas a obrigação de o Simples informar IBS e CBS na nota foi adiada para 1º/03/2027 pelo Ato Conjunto RFB/CGIBS nº 27, e a cobrança da CBS depende do referendo do STF.",
+      "A confissão de dívida segue o valor apurado antes da dedução do recolhimento informado, o que exige conciliação cuidadosa entre o valor apurado, o recolhido e o declarado.",
+      "Ex-MEIs começam na primeira faixa: se a receita real indicar faixa maior, a diferença acumulada aparece de uma vez no ajuste."
+     ]
+    },
+    {
+     "titulo": "O que a norma resolve",
+     "itens": [
+      "Define quem corrige a apuração quando o documento fiscal é falho: a própria ME ou EPP.",
+      "Dá regra objetiva para empresas sem histórico de 12 meses, evitando apuração travada no início de 2027.",
+      "Publica as tabelas do Anexo V até 2033, com a redução gradual do limite do ISS, permitindo simulação de longo prazo."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Mapear os clientes que saem do MEI em 2027 ou têm opção pelo Simples pendente e provisionar a diferença entre a primeira faixa e a faixa provável.",
+    "Revisar o cadastro de produtos e serviços dos clientes do Simples para que as notas saiam com os campos de IBS e CBS completos a partir de 1º/03/2027.",
+    "Montar uma conferência mensal entre documentos emitidos e a apuração assistida antes de transmitir o PGDAS-D.",
+    "Garantir conta gov.br de nível adequado para os responsáveis pelas empresas antes de 5/04/2027.",
+    "Simular o efeito da nova tabela do Anexo V e da redução do ISS para clientes de serviços com fator \"r\" abaixo de 28%."
+   ],
+   "cuidado": "O texto oficial não foi transcrito nesta edição: os pontos seguem os resumos do DOU de 22/12/2026 (edição extra) publicados pelo Atlas Público e pela Contábeis, que citam os artigos alterados. A interação com o adiamento da CBS e do IBS para 1º/03/2027 ainda depende do referendo do STF e de orientação do CGSN. O exemplo é ilustrativo e simplifica a regra de receita bruta proporcional.",
+   "fonte": "Atlas Público e Contábeis (resumos do DOU de 22/12/2026, edição extra)",
+   "url": "https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214",
+   "cadeia": {
+    "titulo": "Da Resolução CGSN nº 199 ao caixa da empresa do Simples",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "A resolução obriga ME e EPP a ajustar a apuração assistida quando a nota tiver dado falho."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "O PGDAS-D calcula IBS e CBS a partir dos documentos fiscais eletrônicos emitidos."
+     },
+     {
+      "etapa": "Cadastro",
+      "texto": "Cadastro de item sem classificação ou sem os campos de IBS e CBS gera nota inadequada."
+     },
+     {
+      "etapa": "Preço",
+      "texto": "A nota errada afeta o crédito do cliente que compra do Simples e a margem negociada."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "O ajuste gera diferença a recolher, e a confissão segue o valor apurado antes da dedução."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Conferir a nota antes de emitir sai mais barato do que ajustar a apuração depois."
+     }
+    ]
+   }
+  },
+  {
    "id": "credito-presumido-rural-2027",
    "titulo": "Crédito presumido na compra de produtor rural em 2027",
    "sub": "Portaria Conjunta MF/CGIBS nº 17 fixa de 1,58% a 4,36% de CBS de crédito presumido conforme o grupo do produto, definido pelo NCM da nota de entrada.",
