@@ -1,6 +1,93 @@
 {
  "dias": [
   {
+   "date": "2026-12-25",
+   "titulo": "Salário de IA sobe, e marcas passam a disputar espaço nas respostas dos assistentes",
+   "resumo": "Os guias salariais de 2027 mostram gerentes de IA e de dados entre os cargos mais bem pagos, enquanto um levantamento com o ChatGPT e o crescimento da Rank indicam que aparecer nas respostas da IA virou ativo de reputação e serviço vendável. Na outra ponta, operadoras levam agentes prontos a pequenas empresas, e a OpenAI prepara a entrada no varejo físico. Para empresas e escritórios, o recado é duplo: a competência em dados vale mais, e o conteúdo próprio precisa ser claro para ser citado pela IA.",
+   "negocios": [
+    {
+     "nome": "Rank (ex-RankMyApp)",
+     "quem": "Leandro Scalise, CEO",
+     "local": "Brasil, com expansão a partir de São Paulo e clientes no México, Colômbia, Peru e Chile",
+     "fonte": "InfoMoney",
+     "data": "23/12/2026",
+     "url": "https://www.infomoney.com.br/business/startups-rank-muda-estrategia-e-mira-r-100m-em-receita-ate-2029/",
+     "negocio": "Tecnologia e inteligência de marketing que começou otimizando lojas de aplicativos e hoje vende presença de marcas em assistentes de IA.",
+     "comoUsaIA": "O RankMyGEO monitora até 200 prompts por projeto em ChatGPT, Gemini, Claude e Perplexity, mostra quais fontes as IAs usam e compara como a marca aparece frente aos concorrentes.",
+     "numeros": "Receita pouco acima da metade de R$ 100 milhões, meta para 2029; 60% da receita fora do universo de apps (meta de 80%); 90% da receita no Brasil; 129 profissionais; lucro desde outubro de 2023.",
+     "licao": "Um negócio antigo pode crescer mudando o problema que resolve sem trocar a base de clientes. Escritórios podem oferecer aos clientes um diagnóstico de como a IA descreve a empresa deles."
+    },
+    {
+     "nome": "PolyAI (conteúdo de marca)",
+     "quem": "Nikola Mrkšić, Tsung-Hsien Wen e Pei-Hao Su, pesquisadores de Cambridge",
+     "local": "Londres, Reino Unido",
+     "fonte": "Exame",
+     "data": "17/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/o-fim-do-digite-1-como-a-polyai-usa-inteligencia-artificial-para-atender-clientes-por-voz/",
+     "negocio": "Agentes de voz com IA que substituem a URA e atendem chamadas em linguagem natural.",
+     "comoUsaIA": "O agente ouve, interpreta, responde por voz e executa tarefas nos sistemas da empresa, como remarcar consultas, transferindo casos urgentes para uma pessoa; o Wren ajusta os agentes a partir de uma ligação de teste, sem programação.",
+     "numeros": "US$ 86 milhões captados em dezembro de 2025 e mais de US$ 200 milhões no total; mais de 2 mil implantações em 75 idiomas e 25 países; na Corilus, tempo médio de espera 50% menor com mais de 10 mil ligações por mês (dados da empresa).",
+     "licao": "O atendimento repetitivo por telefone é o primeiro candidato à automação. Um escritório pode começar mapeando as perguntas mais frequentes dos clientes antes de escolher qualquer ferramenta. Matéria marcada como conteúdo de marca, com números da própria empresa."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Guias de 2027 põem gerente de IA em até R$ 37 mil por mês",
+     "fonte": "Exame",
+     "data": "23/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/salario-de-gerente-de-ia-chega-a-r-37-mil-no-brasil-veja-o-que-mostram-os-guias-de-2027/",
+     "tema": "Trabalho",
+     "resumo": "Pelo guia da Michael Page, gerente de IA ganha de R$ 20 mil a R$ 37 mil (média de R$ 26,5 mil) e diretor de dados de R$ 30 mil a R$ 80 mil. A Robert Half aponta engenheiro de IA de R$ 20,3 mil a R$ 28,2 mil e gerente de dados de R$ 23,65 mil a R$ 39,45 mil. Segundo a Robert Half, 41% dos gestores pagam mais por habilidades em IA generativa, e a PwC estima prêmio salarial médio de 62% em vagas que exigem IA.",
+     "porQueImporta": "Dados e IA são as competências com maior prêmio salarial em 2027. Profissionais de áreas técnicas, como a fiscal, que somam essas habilidades se aproximam das faixas de gestão de dados."
+    },
+    {
+     "titulo": "ChatGPT cita mais CTOs de iFood, Bradesco e Elo ao falar de tecnologia no Brasil",
+     "fonte": "Exame",
+     "data": "23/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/os-100-lideres-de-tecnologia-do-brasil-mais-citados-pelo-chatgpt-em-2026/",
+     "tema": "Mercado",
+     "resumo": "A Ranqia fez 1.050 perguntas ao ChatGPT em 20 e 21/12 e reuniu 105.100 respostas. Flávio Stecca (iFood) aparece em 40,93% delas, Cíntia Barcelos (Bradesco) em 31,27% e Eduardo Merighi (Elo) em 28,62%. O ranking mede frequência de citação, não desempenho, e confirmou o cargo de 62 dos 100 nomes.",
+     "porQueImporta": "A IA virou vitrine de reputação profissional. Quem publica com consistência é mais citado, e o que a IA afirma sobre pessoas e empresas ainda precisa ser checado."
+    },
+    {
+     "titulo": "Sam Altman defende agência nos EUA para limitar até onde a IA supera a inteligência humana",
+     "fonte": "Exame",
+     "data": "23/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/sam-altman-quer-que-os-eua-limitem-o-quanto-a-ia-pode-superar-a-inteligencia-humana/",
+     "tema": "Regulação",
+     "resumo": "O CEO da OpenAI detalhou em 23/12 a proposta, feita pela empresa em 15/12, de uma agência federal que fiscalize poucas empresas e só modelos com potencial de danos catastróficos, exigindo evidências de segurança para ultrapassar limites. Ele não explicou como medir a distância entre inteligência humana e artificial nem quais seriam as punições. Altman disse que a OpenAI já pausou treinamentos e adiou lançamentos.",
+     "porQueImporta": "A regulação discutida nos EUA mira os grandes laboratórios, não o uso por empresas. No Brasil, o marco legal da IA ficou para fevereiro, e as regras de uso corporativo seguem indefinidas."
+    },
+    {
+     "titulo": "OpenAI prepara entrada no varejo físico antes do primeiro dispositivo",
+     "fonte": "Exame",
+     "data": "24/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/openai-mira-varejo-fisico-com-vagas-que-pagam-ate-us-423-mil-diz-site/",
+     "tema": "Empresas",
+     "resumo": "Segundo o Business Insider, vagas da OpenAI indicam espaços próprios e parcerias com redes de varejo para o aparelho criado com Jony Ive. A liderança de marketing de hardware paga de US$ 381 mil a US$ 423 mil por ano, e a vaga de showroom, de US$ 287 mil a US$ 318 mil. Documento judicial indica que o dispositivo não chega ao consumidor antes do fim de fevereiro de 2027.",
+     "porQueImporta": "Os assistentes de IA passam a disputar o ponto de venda físico, como já fazem Meta e Perplexity, e ampliam a concorrência pela atenção do consumidor."
+    },
+    {
+     "titulo": "Vivo leva hub com cinco agentes de IA, inclusive de fluxo de caixa, a pequenas empresas",
+     "fonte": "TV Sim Brasil",
+     "data": "25/12/2026",
+     "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/25/vivo-hub-de-agentes-ia-pequenas-empresas",
+     "tema": "Ferramentas",
+     "resumo": "Anunciado em 18/12 com o Google, o Hub de Agentes integra a oferta do Gemini for business, a partir de R$ 90 por mês por licença, com cinco agentes sem custo adicional: redes sociais, copywriting, propostas comerciais, assistente executivo e fluxo de caixa. Pesquisa da Vivo com cerca de mil micro e pequenas empresas mostra 24% usando IA diariamente e 53% de forma ocasional.",
+     "porQueImporta": "Agentes prontos chegam à pequena empresa pelo pacote de telefonia. O agente de fluxo de caixa só ajuda se os lançamentos estiverem corretos, o que abre espaço para o contador orientar o uso."
+    },
+    {
+     "titulo": "Receita mantém acesso de Sefaz e prefeituras a CPF e CNPJ pelo HOD até 30/06/2027",
+     "fonte": "Atlas Público",
+     "data": "24/12/2026",
+     "url": "https://atlaspublico.com.br/noticias/receita-federal-admite-acesso-de-fiscos-locais-a-cpf-e-cnpj-115052",
+     "tema": "Fisco",
+     "resumo": "A Portaria Cotec nº 350, publicada no DOU extra de 24/12/2026, prevê que o acesso dos fiscos estaduais, distrital e municipais aos dados cadastrais siga o art. 59 da LC nº 214/2025 e admite, em caráter excepcional, o uso do HOD até 30/06/2027. O HOD está sendo substituído pelo PCAD e não recebe novos usuários desde novembro de 2024.",
+     "porQueImporta": "O compartilhamento de cadastros entre União, estados e municípios é a base dos cruzamentos da reforma. Divergências entre CNPJ, inscrição estadual e cadastro municipal tendem a aparecer mais cedo."
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "titulo": "IA para finanças ganha modelo próprio, e governança vira argumento de venda",
    "resumo": "A OpenAI levou ao ChatGPT um modelo treinado para tarefas financeiras, a Harvey passou a consultar dados da S&P Global dentro da ferramenta jurídica e a Jumpad captou recursos vendendo IA instalada na nuvem do próprio cliente. O fio comum é o dado: modelos ganham valor quando trabalham sobre bases licenciadas e sob regras de acesso. Ao mesmo tempo, regulação (Índia) e avaliações independentes (Metr) mostram que controle e transparência passam a pesar na escolha de fornecedor.",
@@ -1653,123 +1740,6 @@
      "tema": "Mercado",
      "resumo": "Pesquisa da Criteo com 10.500 consumidores em dez mercados mostra que 45% dos brasileiros usam IA para encontrar produtos, ante 26% na média global. 42% usariam IA para escolher presentes de fim de ano; privacidade (50%) e informação enganosa (48%) são as principais preocupações.",
      "porQueImporta": "Varejistas precisam de catálogo com descrição, preço e estoque corretos para serem encontrados por assistentes de IA."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "titulo": "Agentes de compra chegam ao Brasil e a venda por conversa ganha escala",
-   "resumo": "O Muse, agente da Meta, estreia no Brasil com Magalu, Natura e Avon conectadas, e a Lu já vendeu R$ 180 milhões em 12 meses pelo WhatsApp. Na operação interna, Claranet e InDocs mostram agentes especializados com revisão humana e trilha de auditoria. Para empresas e profissionais, o recado é duplo: vagas que pedem IA quase triplicaram e o controle de custo e segurança dos agentes passa a ser tarefa de gestão.",
-   "negocios": [
-    {
-     "nome": "Magalu (Lu)",
-     "quem": "Varejista; fala André Fatala, vice-presidente do Luizalabs e da Magalu Cloud",
-     "local": "Brasil",
-     "fonte": "Exame",
-     "data": "04/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/magalu-estreia-no-muse-da-meta-apos-vender-r-180-milhoes-com-a-lu-no-whatsapp/",
-     "negocio": "Varejo multicanal com assistente de vendas no WhatsApp.",
-     "comoUsaIA": "A assistente Lu vende pelo WhatsApp, e o catálogo foi conectado ao Muse, da Meta, por navegação no site e por MCP. Vendedores do marketplace já usam conectores no ChatGPT e no Claude para consultar vendas e mudar ofertas.",
-     "numeros": "Mais de R$ 180 milhões em vendas pelo canal da Lu em 12 meses; 18 milhões de conversas desde o lançamento (dados da empresa).",
-     "licao": "Antes de pensar em agente próprio, deixar catálogo, preço e estoque legíveis por máquina. Um escritório pode fazer o mesmo com a tabela de serviços e honorários, para que um assistente responda e orce com dados corretos."
-    },
-    {
-     "nome": "Claranet Brasil",
-     "quem": "Provedora de serviços de TI e nuvem; CEO Daniel Galante",
-     "local": "Brasil (operação também no exterior)",
-     "fonte": "Exame",
-     "data": "03/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/com-ia-em-16-mil-chamados-de-ti-por-mes-claranet-leva-tecnologia-brasileira-para-operar-no-exterior/",
-     "negocio": "Serviços gerenciados de TI para mais de 2 mil clientes no Brasil.",
-     "comoUsaIA": "A plataforma Orbit.AI, desenvolvida no Brasil, usa agentes que leem chamados, executam tarefas autorizadas e conferem o resultado; ações sensíveis exigem aprovação humana e todo o histórico fica auditável.",
-     "numeros": "Cerca de 16 mil chamados por mês; 92% menos horas manuais (1.230 horas/mês); custo dos agentes de R$ 138,6 mil em 12 meses ante R$ 384 mil estimados para o trabalho manual (dados da empresa, sem verificação independente).",
-     "licao": "Automatizar primeiro tarefas repetitivas e bem definidas, com aprovação humana no que tem risco. Num escritório contábil, isso vale para triagem de e-mails, emissão de guias e conferência de notas."
-    },
-    {
-     "nome": "InDocs",
-     "quem": "Startup de inteligência contratual; fundadores Luisa Rossi, Luiz Rossi e Guilherme Rossetto",
-     "local": "Brasil",
-     "fonte": "Startups",
-     "data": "04/12/2026",
-     "url": "https://startups.com.br/negocios/indocs-capta-r-620-mil-na-eqseed-para-ampliar-ia-no-juridico-corporativo/",
-     "negocio": "Plataforma que transforma contratos em dados estruturados e acompanha cláusulas, riscos e obrigações.",
-     "comoUsaIA": "Dezenas de agentes de IA, cada um especializado numa etapa da análise contratual, extraem e organizam as informações.",
-     "numeros": "R$ 620 mil captados em equity crowdfunding na EqSeed (meta de R$ 600 mil); mais de 33 mil documentos analisados; 97% de precisão e até 87,5% menos tempo operacional (dados da empresa).",
-     "licao": "Dividir um processo documental em etapas e dar a cada uma um agente com tarefa única. Contratos de clientes com cláusula de reajuste ou de tributos podem ser lidos assim para mapear impactos da reforma."
-    }
-   ],
-   "noticias": [
-    {
-     "titulo": "Muse, agente de IA da Meta, chega ao Brasil e compra pelo WhatsApp",
-     "fonte": "Exame",
-     "data": "03/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/agente-pessoal-de-ia-da-meta-muse-chega-ao-brasil/",
-     "tema": "Ferramentas",
-     "resumo": "O Muse executa tarefas de várias etapas, como comparar preços, acompanhar pedidos e comprar ingressos, pelo WhatsApp, apps e site muse.ai. São mais de 20 conectores no lançamento, com liberação gradual. Compras e e-mails exigem aprovação do usuário; há versão gratuita e planos pagos, para maiores de 18 anos.",
-     "porQueImporta": "Abre um canal de venda operado por agente; lojas e prestadores precisam de dados de produto e preço confiáveis para aparecer e vender por ele."
-    },
-    {
-     "titulo": "Natura e Avon conectam suas lojas ao Muse",
-     "fonte": "Exame",
-     "data": "03/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/natura-avon-compras-muse-meta/",
-     "tema": "Empresas",
-     "resumo": "O cliente pede recomendações, consulta o histórico e repete pedidos em linguagem comum; nada é finalizado sem aval explícito. A Natura cita conversão quatro vezes maior e tíquete 22% superior em ferramentas anteriores das plataformas próprias, sem detalhar período ou base de comparação.",
-     "porQueImporta": "Grandes marcas já tratam o agente como canal de vendas; para pequenas empresas, a recompra automática passa a disputar o cliente recorrente."
-    },
-    {
-     "titulo": "Vagas que pedem IA quase triplicam no Brasil",
-     "fonte": "Exame",
-     "data": "03/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/vagas-de-ia-quase-triplicam-no-brasil-veja-os-cargos-em-alta-e-o-que-as-empresas-exigem/",
-     "tema": "Trabalho",
-     "resumo": "Segundo a PwC, 182 mil vagas exigiram competências em IA em 2025, 3,6% dos anúncios (ante 1,1%). Cerca de 102 mil eram para usuários de IA e 16,7 mil para desenvolvedores. Engenheiro de IA lidera o ranking do LinkedIn, com faixa de R$ 19,5 mil a R$ 27,1 mil.",
-     "porQueImporta": "A maior parte da demanda é por quem usa IA no trabalho, não por quem a constrói; checar informações e proteger dados aparecem como exigência."
-    },
-    {
-     "titulo": "Uso de IA no trabalho é quase duas vezes maior nas classes A e B",
-     "fonte": "Exame",
-     "data": "03/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/uso-de-ia-no-trabalho-e-quase-duas-vezes-maior-nas-classes-a-e-b-mostra-pesquisa/",
-     "tema": "Trabalho",
-     "resumo": "Pesquisa da Fundação Itaú com o Datafolha (3.180 entrevistas em outubro de 2026) mostra uso no trabalho por 72% dos usuários das classes A e B e 39% nas classes D e E. No total, 55% usam IA no trabalho, 71% só usam versões gratuitas e o ChatGPT é citado por 32%.",
-     "porQueImporta": "O uso de versões gratuitas no trabalho exige regra clara sobre dados de clientes e documentos fiscais que podem ser inseridos."
-    },
-    {
-     "titulo": "Criptografia pós-quântica pode custar até 5% de um ano de orçamento de TI",
-     "fonte": "Exame",
-     "data": "03/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/criptografia-pos-quantica-pode-custar-ate-5-do-orcamento-anual-de-ti-das-empresas-diz-bcg/",
-     "tema": "Empresas",
-     "resumo": "O BCG estima custo de 2,5% a 5% do orçamento anual de TI, diluído em vários anos; numa empresa com R$ 100 milhões de TI, seriam R$ 2,5 milhões a R$ 5 milhões. A Cloudflare antecipou de 2029 para 2027 a conclusão da própria migração.",
-     "porQueImporta": "Dados guardados hoje podem ser decifrados no futuro; empresas que mantêm arquivos fiscais e de clientes por anos devem mapear onde usam criptografia."
-    },
-    {
-     "titulo": "Startup de US$ 5 bilhões lança painel de quem gasta mais com IA dentro da empresa",
-     "fonte": "Exame",
-     "data": "03/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/wonderful-gastos-ia-empresas/",
-     "tema": "Mercado",
-     "resumo": "O AI Gateway da Wonderful distribui as chamadas entre modelos e mostra o gasto por área, equipe, usuário e tarefa, com limites e alertas. A empresa captou US$ 550 milhões em série C, avaliada em US$ 5 bilhões. Preço e economia obtida por clientes não foram divulgados.",
-     "porQueImporta": "Com agentes fazendo muitas chamadas por tarefa, o custo de IA precisa de centro de custo e orçamento como qualquer outra despesa."
-    },
-    {
-     "titulo": "Câmara aprova texto-base do PL das big techs",
-     "fonte": "TV Sim Brasil",
-     "data": "03/12/2026",
-     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/03/camara-aprova-pl-big-techs-amplia-poderes-cade",
-     "tema": "Regulação",
-     "resumo": "Por 311 a 160, a Câmara aprovou a criação de uma superintendência no Cade para grandes plataformas com receita acima de R$ 50 bilhões no mundo ou R$ 5 bilhões no Brasil. O texto prevê transparência em busca e recomendação, apps de terceiros e portabilidade gratuita de dados; segue para destaques e Senado.",
-     "porQueImporta": "Portabilidade de dados e regras para plataformas afetam empresas que dependem de lojas de apps, anúncios e nuvem das big techs."
-    },
-    {
-     "titulo": "Receita define quando projeto com IA vale como inovação na Lei do Bem",
-     "fonte": "Tax Prático",
-     "data": "03/12/2026",
-     "url": "https://taxpratico.com.br/detalhes-artigo/receita-federal-esclarece-criterios-para-enquadrar-atividades-com-inteligencia-artificial-como-inovacao-tecnologica",
-     "tema": "Fisco",
-     "resumo": "A Solução de Consulta Cosit nº 193, de 25/09/2026 (DOU de 29/09/2026), admite automação e integração de IA como inovação tecnológica se houver esforço efetivo de P&D, projeto formal e controle de custos. O uso rotineiro de ferramentas de mercado não basta, e uma das exclusões não vale para ME e EPP do Simples.",
-     "porQueImporta": "Empresas do lucro real que desenvolvem IA própria podem ter incentivo fiscal, desde que documentem o projeto desde o início."
     }
    ]
   }

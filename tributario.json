@@ -1,6 +1,129 @@
 {
  "temas": [
   {
+   "id": "transicao-marco-2027",
+   "titulo": "CBS e IBS em janeiro e fevereiro de 2027: destaque sem cobrança",
+   "sub": "Com a cobrança adiada para 1º/03/2027, a nota destaca CBS de 10,4% e IBS de 0,1% desde janeiro, o caixa segue com PIS/Cofins e os créditos de janeiro e fevereiro vão para a CBS.",
+   "atualizado": "2026-12-25",
+   "norma": "Comunicado Conjunto RFB/CGIBS, de 23/12/2026, publicado no portal da Receita Federal em 24/12/2026, com base no acordo homologado no STF nas ADIs 8.053 e 8.071 (referendo pendente)",
+   "ementa": "Orienta contribuintes sobre os efeitos do adiamento da cobrança da CBS, do IBS e do Imposto Seletivo para 1º/03/2027: tributos atuais, destaque nos documentos fiscais, Programa de Conformidade, ambientes de teste, apuração assistida, créditos, comércio exterior e cashback. (Síntese do conteúdo, e não ementa oficial.)",
+   "literal": "",
+   "literalRef": "Comunicado não publicado no DOU e sem transcrição nesta página; a redação oficial está no portal da Receita Federal.",
+   "oQueDiz": "O comunicado separa duas datas. Em 1º/01/2027 começa o destaque de CBS e IBS nos documentos fiscais do regime regular, com as alíquotas de 10,4% e 0,1%. Em 1º/03/2027 começa a cobrança. Entre as duas, PIS/Cofins, IPI e IOF-Seguros continuam cobrados como hoje, o Programa de Conformidade protege quem erra de boa-fé e os créditos de PIS/Cofins do período poderão ser levados para a CBS.",
+   "pontos": [
+    "Item 1: a cobrança da CBS, do IBS e do Imposto Seletivo começa em 1º/03/2027, data apresentada como definitiva e improrrogável.",
+    "Itens 2 e 7: PIS/Cofins, IPI e IOF-Seguros seguem cobrados, com as regras atuais, até 28/02/2027, inclusive nas escriturações de janeiro e fevereiro; ICMS e ISS seguem a legislação estadual e municipal.",
+    "Item 3: a partir de 1º/01/2027 o destaque na nota usa as alíquotas de 10,4% (CBS) e 0,1% (IBS), com redutores quando houver, sem cobrança até 28/02/2027; o Simples Nacional sem opção pelo regime regular não precisa alterar os documentos até essa data.",
+    "Item 4: o Programa de Conformidade 2026 (Ato Conjunto RFB/CGIBS nº 5) fica prorrogado até 28/02/2027, sem responsabilização por erros de quem cumprir os requisitos, em especial o aumento contínuo de notas com destaque correto.",
+    "Itens 10 e 11: o ambiente Beta reabre em 4/01/2027 e fecha em meados de fevereiro; o Piloto segue aberto; o módulo definitivo de apuração assistida poderá ser usado a partir de 16/04/2027, para a competência de março.",
+    "Item 12: créditos de PIS/Cofins apurados em janeiro e fevereiro de 2027 poderão ser aproveitados na CBS a partir de março, depois de ajuste na instrução normativa da Receita.",
+    "Item 6: o destaque do Imposto Seletivo só é obrigatório a partir de 1º/03/2027; até lá, vale o destaque e o recolhimento do IPI.",
+    "Item 13: importações seguem com PIS/Cofins-Importação até 28/02/2027, e comerciais exportadoras precisam estar habilitadas até essa data para a suspensão de CBS e IBS."
+   ],
+   "porQue": "O acordo homologado pelo ministro Dias Toffoli em 21/12/2026 moveu o início da cobrança de 1º/01 para 1º/03/2027, mas os sistemas, os documentos fiscais e o Programa de Conformidade estavam calibrados para janeiro. O comunicado diz o que muda e o que fica, para que as empresas não parem os testes nem paguem tributo que ainda não é devido.",
+   "datas": [
+    {
+     "data": "21/12/2026",
+     "quem": "Homologação do acordo no STF (ADIs 8.053 e 8.071)"
+    },
+    {
+     "data": "24/12/2026",
+     "quem": "Publicação do Comunicado Conjunto no portal da Receita"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "Destaque de CBS (10,4%) e IBS (0,1%) no regime regular, sem recolhimento"
+    },
+    {
+     "data": "4/01/2027",
+     "quem": "Reabertura do ambiente Beta"
+    },
+    {
+     "data": "1º/02/2027",
+     "quem": "Retomada do plenário físico do STF, que julgará o referendo"
+    },
+    {
+     "data": "28/02/2027",
+     "quem": "Fim do Programa de Conformidade 2026 prorrogado e dos tributos atuais na forma vigente"
+    },
+    {
+     "data": "1º/03/2027",
+     "quem": "Início da cobrança da CBS, do IBS e do Imposto Seletivo"
+    },
+    {
+     "data": "16/04/2027",
+     "quem": "Módulo definitivo de apuração assistida (competência de março)"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: atacadista do Lucro Real em Fortaleza em janeiro de 2027 (números ilustrativos)",
+    "passos": [
+     "O Atacado Benfica (fictício), de Fortaleza, no Lucro Real, vende R$ 500.000 e compra R$ 350.000 em mercadorias em janeiro de 2027.",
+     "As notas de venda destacam CBS de 10,4% (R$ 52.000) e IBS de 0,1% (R$ 500). São valores informativos: nada disso é recolhido em fevereiro.",
+     "O caixa segue com PIS/Cofins não cumulativos de 9,25%: débito de R$ 46.250, crédito de R$ 32.375 e R$ 13.875 a recolher até 25/02/2027.",
+     "Na conferência de janeiro, 40 de 1.200 notas saíram sem a classificação tributária do item. O atacadista corrige o cadastro e mostra aumento de notas corretas em fevereiro, o que mantém o enquadramento no programa.",
+     "Se sobrar saldo credor de PIS/Cofins em fevereiro, ele fica controlado à parte para abater a CBS a partir de março, quando a Receita ajustar a instrução normativa."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "O comunicado não é ato normativo: a Receita e o CGIBS informam que as normas serão ajustadas, inclusive a instrução normativa sobre créditos de PIS/Cofins.",
+      "O acordo que adiou a cobrança ainda depende de referendo no plenário do STF, a partir de 1º/02/2027.",
+      "Materiais de outras fontes ainda citam alíquota de teste de 1% em janeiro e fevereiro, o que diverge do destaque de 10,4% e 0,1% previsto no comunicado."
+     ]
+    },
+    {
+     "titulo": "O que o comunicado resolve",
+     "itens": [
+      "Deixa claro que janeiro e fevereiro não têm recolhimento de CBS e IBS e que os tributos atuais seguem sem mudança.",
+      "Mantém a proteção do Programa de Conformidade até 28/02/2027 para quem erra no destaque e cumpre os requisitos.",
+      "Abre caminho para usar na CBS os créditos de PIS/Cofins de janeiro e fevereiro."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Configurar os emissores do regime regular para destacar CBS de 10,4% e IBS de 0,1% a partir de 1º/01/2027.",
+    "Manter sem alteração os documentos do Simples sem opção pelo regime regular até 28/02/2027.",
+    "Continuar apurando e recolhendo PIS/Cofins, IPI e IOF-Seguros em janeiro e fevereiro pelas regras atuais.",
+    "Controlar à parte os créditos de PIS/Cofins de janeiro e fevereiro até a publicação do ajuste normativo.",
+    "Usar o ambiente Beta, a partir de 4/01/2027, para testar emissão, apuração assistida e a modalidade de recolhimento pelo adquirente."
+   ],
+   "cuidado": "O comunicado orienta, mas não substitui os atos normativos que a Receita e o CGIBS anunciaram para os próximos dias. O calendário depende do referendo do STF. O exemplo é ilustrativo e simplifica o cálculo de PIS/Cofins.",
+   "fonte": "Receita Federal e CGIBS (Comunicado Conjunto de 23/12/2026)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "cadeia": {
+    "titulo": "Do Comunicado Conjunto ao caixa de janeiro e fevereiro",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "O comunicado mantém o destaque de CBS e IBS desde 1º/01 e adia a cobrança para 1º/03/2027."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "O emissor passa a calcular 10,4% e 0,1% em cada nota do regime regular."
+     },
+     {
+      "etapa": "Cadastro",
+      "texto": "Item sem classificação tributária gera destaque errado e conta contra a permanência no programa."
+     },
+     {
+      "etapa": "Preço ou crédito",
+      "texto": "O cliente vê CBS e IBS na nota, mas o crédito válido em janeiro ainda é o de PIS/Cofins."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "Em fevereiro sai PIS/Cofins; a CBS só pesa no caixa a partir da competência de março."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Usar janeiro e fevereiro para corrigir cadastro sem multa custa menos do que corrigir em março."
+     }
+    ]
+   }
+  },
+  {
    "id": "simples-cgsn-199",
    "titulo": "Simples Nacional em 2027: ajuste da apuração assistida e regra para ex-MEI",
    "sub": "Resolução CGSN nº 199 obriga ME e EPP a ajustar a apuração de IBS e CBS quando a nota vier falha e define a primeira faixa provisória para quem sai do MEI em 2027.",

@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-25",
+  "titulo": "CBS e IBS no destaque desde janeiro, cobrança em março: Receita e CGIBS detalham a transição",
+  "atencao": "A partir de 1º/01/2027 a nota de quem está no regime regular passa a destacar CBS de 10,4% e IBS de 0,1%, mas nada disso é recolhido até 28/02/2027: em janeiro e fevereiro o caixa continua pagando PIS/Cofins e IPI pelas regras atuais. O destaque errado não gera punição para quem cumpre o Programa de Conformidade, prorrogado até 28/02/2027, mas a proteção depende de aumento contínuo de notas corretas. O comunicado ainda depende de atos normativos e o acordo que adiou a cobrança aguarda referendo no plenário do STF, que volta a funcionar em 1º/02/2027. Material do Sebrae divulgado em 24/12 fala em alíquota de teste de 1% em janeiro e fevereiro para empresas fora do Simples, o que diverge do comunicado oficial.",
+  "norma": "Ato Conjunto RFB/CGIBS nº 5/2026 (Programa de Conformidade 2026, prorrogado até 28/02/2027)",
+  "conexao": "Três publicações do período mostram o fisco organizando a cobrança em torno de dados compartilhados. O comunicado da Receita e do CGIBS mantém o cadastro do CNPJ aberto de forma contínua e põe a nota com CBS e IBS destacados como base da apuração assistida; a Portaria Cotec nº 350 garante que Sefaz e prefeituras sigam consultando CPF e CNPJ na transição; e a nova lei do ITCMD no Ceará prevê cruzamento de dados fiscais e financeiros na avaliação de heranças e doações. Para a empresa, cadastro e documento fiscal deixam de ser rotina administrativa e passam a definir quanto e quando se paga.",
+  "tags": [
+   "Reforma Tributária",
+   "CBS e IBS",
+   "Programa de Conformidade",
+   "Cadastros fiscais",
+   "Ceará",
+   "IA"
+  ]
+ },
+ {
   "date": "2026-12-24",
   "titulo": "Simples terá de ajustar apuração por nota falha, e IBS e CBS na nota do Simples ficam para março",
   "atencao": "A Resolução CGSN nº 199 produz efeitos em 1º/01/2027, mas a obrigação de o Simples informar IBS e CBS na nota só começa em 1º/03/2027 (Ato Conjunto nº 27), mesma data da cobrança da CBS pelo acordo ainda pendente de referendo no STF. Na prática, o ajuste da apuração assistida por nota falha tende a pesar a partir de março (interpretação, ainda sem orientação oficial). Já a regra provisória de primeira faixa para ex-MEIs vale desde janeiro: a diferença acumulada aparece quando o histórico de 12 meses ficar completo.",

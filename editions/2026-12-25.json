@@ -1,0 +1,733 @@
+{
+ "date": "2026-12-25",
+ "titulo": "CBS e IBS no destaque desde janeiro, cobrança em março: Receita e CGIBS detalham a transição",
+ "periodo": "Quinta-feira, 24/12/2026, a partir das 8h30, até a manhã de sexta-feira, 25/12/2026 (8h30), feriado nacional de Natal, sem edição regular do DOU. Inclui o Comunicado Conjunto RFB/CGIBS (datado de 23/12 e publicado no portal da Receita em 24/12, às 7h30) e a Lei estadual nº 20.075/2026 (DOE de 22/12/2026), que ainda não tinham sido tratados nas edições anteriores, identificados como tal.",
+ "tags": [
+  "Reforma Tributária",
+  "CBS e IBS",
+  "Programa de Conformidade",
+  "Cadastros fiscais",
+  "Ceará",
+  "IA"
+ ],
+ "atencao": "A partir de 1º/01/2027 a nota de quem está no regime regular passa a destacar CBS de 10,4% e IBS de 0,1%, mas nada disso é recolhido até 28/02/2027: em janeiro e fevereiro o caixa continua pagando PIS/Cofins e IPI pelas regras atuais. O destaque errado não gera punição para quem cumpre o Programa de Conformidade, prorrogado até 28/02/2027, mas a proteção depende de aumento contínuo de notas corretas. O comunicado ainda depende de atos normativos e o acordo que adiou a cobrança aguarda referendo no plenário do STF, que volta a funcionar em 1º/02/2027. Material do Sebrae divulgado em 24/12 fala em alíquota de teste de 1% em janeiro e fevereiro para empresas fora do Simples, o que diverge do comunicado oficial.",
+ "destaques": [
+  "Comunicado Conjunto RFB/CGIBS: CBS, IBS e Imposto Seletivo cobrados só a partir de 1º/03/2027; de 1º/01 a 28/02, destaque de 10,4% e 0,1% na nota sem recolhimento, e créditos de PIS/Cofins de janeiro e fevereiro usados na CBS a partir de março.",
+  "Programa de Conformidade 2026 prorrogado até 28/02/2027; Receita abre canal para entidades e CFC enviarem dúvidas técnicas sobre a CBS no PNCT 2027.",
+  "Portaria Cotec nº 350 (DOU extra de 24/12) mantém o acesso de Sefaz e prefeituras a CPF e CNPJ pelo HOD até 30/06/2027; Resolução Gecex nº 1.012 prorroga por 60 dias o Imposto de Exportação de 12% sobre petróleo bruto.",
+  "Ceará: Lei nº 20.075/2026 reescreve o ITCMD a partir de 2027, com faixas de 2% a 8%, soma de doações em 12 meses e incidência sobre criptoativos e trusts.",
+  "IA e dados: guias salariais de 2027 põem gerente de IA em até R$ 37 mil por mês, e a Rank mira R$ 100 milhões vendendo presença de marcas nas respostas de ChatGPT e Gemini."
+ ],
+ "conexao": {
+  "texto": "Três publicações do período mostram o fisco organizando a cobrança em torno de dados compartilhados. O comunicado da Receita e do CGIBS mantém o cadastro do CNPJ aberto de forma contínua e põe a nota com CBS e IBS destacados como base da apuração assistida; a Portaria Cotec nº 350 garante que Sefaz e prefeituras sigam consultando CPF e CNPJ na transição; e a nova lei do ITCMD no Ceará prevê cruzamento de dados fiscais e financeiros na avaliação de heranças e doações. Para a empresa, cadastro e documento fiscal deixam de ser rotina administrativa e passam a definir quanto e quando se paga.",
+  "liga": [
+   "Comunicado Conjunto RFB/CGIBS de 23/12/2026 (transição até 28/02/2027)",
+   "Portaria Cotec nº 350/2026 (acesso de fiscos locais a CPF e CNPJ)",
+   "Lei estadual nº 20.075/2026 (ITCMD no Ceará)"
+  ]
+ },
+ "ceara": {
+  "novidade": "Lei estadual nº 20.075/2026, publicada no DOE de 22/12/2026 e ainda não tratada nas edições anteriores, reescreve o ITCMD cearense com efeitos a partir de 1º/01/2027, observada a anterioridade. Segundo resumo da Tax Prático: faixas progressivas de 2%, 4%, 6% e 8%; isenção para heranças de até 7.000 Ufirces (até 10.000 Ufirces para beneficiários de programas sociais); soma das doações entre as mesmas partes nos 12 meses anteriores; incidência sobre criptoativos, NFTs e bens ligados a trusts; critérios próprios de avaliação de quotas e ações, inclusive de microempresas do Simples; e cruzamento de dados fiscais e financeiros. O texto integral deve ser conferido no DOE. Refis-CE (ICMS, IPVA e ITCD): adesão termina em 30/12/2026.",
+  "olho": "Para empresas de Fortaleza, a lei alcança diretamente a sucessão e a doação de quotas: o valor da participação passa a seguir critérios de avaliação definidos em lei, e doações fracionadas ao longo de 12 meses são somadas. Na reforma, o comunicado federal confirma que em janeiro e fevereiro o ICMS e o ISS seguem a legislação estadual e municipal, e a Portaria Cotec nº 350 mantém a Sefaz-CE e a Sefin de Fortaleza com acesso a CPF e CNPJ até 30/06/2027."
+ },
+ "normaExplicada": {
+  "norma": "Ato Conjunto RFB/CGIBS nº 5, de 12/08/2026, publicado no DOU de 13/08/2026 (edição extra), com vigência prorrogada até 28/02/2027 pelo Comunicado Conjunto RFB/CGIBS de 23/12/2026 (publicado no portal da Receita em 24/12/2026)",
+  "ementa": "Regulamenta o Programa Nacional de Conformidade Tributária no ano de 2026.",
+  "pontos": [
+   "Art. 1º: regulamenta, para 2026, o Programa Nacional de Conformidade Tributária (PNCT) previsto nos arts. 471-A a 471-C da LC nº 214/2025, para apoiar a adaptação à emissão de documentos fiscais com IBS e CBS.",
+   "Art. 2º, caput: considera enquadrado no PNCT, salvo manifestação contrária, quem cumprir as obrigações acessórias do IBS e da CBS.",
+   "Art. 2º, § 1º: quem não cumprir pode seguir enquadrado se atender, ao mesmo tempo, a quatro critérios: aumento constante e gradual de notas com IBS e CBS corretos (I), resposta no prazo às intimações (II), correção das inconsistências comunicadas até 31/12/2026 (III) e contador responsável indicado e mantido (IV).",
+   "Art. 2º, § 2º: as intimações de cruzamento e monitoramento (art. 329 da LC nº 214/2025) não afastam a espontaneidade nem o prazo de 60 dias do art. 348, § 3º, da LC nº 214/2025, desde que não iniciem procedimento fiscal.",
+   "Art. 3º: as comunicações sobre inconsistências podem ser compartilhadas com o contador indicado, com autorização expressa e sigilo fiscal, e ele pode representar o contribuinte na autorregularização.",
+   "Comunicado Conjunto RFB/CGIBS de 23/12/2026 (item 4): o programa fica prorrogado até 28/02/2027; o ato formal de prorrogação ainda não foi publicado."
+  ],
+  "literal": "Art. 2º Considera-se enquadrado no PNCT, para o ano de 2026, ressalvada manifestação em sentido contrário, o sujeito passivo que cumprir as obrigações acessórias previstas na legislação do Imposto sobre Bens e Serviços - IBS e da Contribuição Social sobre Bens e Serviços - CBS.",
+  "oQueDiz": "O ato cria uma faixa de proteção para a fase de testes da reforma. Quem cumpre as obrigações acessórias do IBS e da CBS está no programa; quem erra pode continuar nele se aumentar de forma contínua as notas com IBS e CBS corretos, responder às intimações no prazo, corrigir as inconsistências apontadas e manter um contador responsável. Com isso, o contribuinte preserva a espontaneidade e o prazo de 60 dias para regularizar. O comunicado de 23/12 estende essa proteção até 28/02/2027, justamente o período em que a nota passa a destacar CBS de 10,4% e IBS de 0,1% sem recolhimento.",
+  "porQue": "O acordo homologado no STF adiou a cobrança da CBS, do IBS e do Imposto Seletivo para 1º/03/2027, mas manteve a exigência de destacar os novos tributos nos documentos fiscais desde 1º/01/2027. Sem a prorrogação do programa, erros de destaque em janeiro e fevereiro poderiam gerar penalidade antes mesmo de haver tributo a pagar. A prorrogação alinha o período de tolerância ao novo calendário.",
+  "datas": [
+   {
+    "data": "13/08/2026",
+    "quem": "Publicação do Ato Conjunto nº 5 no DOU (edição extra) e início da vigência"
+   },
+   {
+    "data": "31/12/2026",
+    "quem": "Prazo original para corrigir as inconsistências comunicadas (art. 2º, § 1º, III)"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "Destaque de CBS (10,4%) e IBS (0,1%) nos documentos do regime regular, sem recolhimento"
+   },
+   {
+    "data": "4/01/2027",
+    "quem": "Reabertura do ambiente Beta para consulta e testes"
+   },
+   {
+    "data": "28/02/2027",
+    "quem": "Fim do Programa de Conformidade 2026 prorrogado e último dia sem cobrança da CBS e do IBS"
+   },
+   {
+    "data": "1º/03/2027",
+    "quem": "Início da cobrança da CBS, do IBS e do Imposto Seletivo"
+   },
+   {
+    "data": "16/04/2027",
+    "quem": "Uso do módulo definitivo de apuração assistida (competência de março)"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: atacadista do Lucro Real em Fortaleza em janeiro de 2027 (números ilustrativos)",
+   "passos": [
+    "O Atacado Benfica (fictício), de Fortaleza, no Lucro Real, vende R$ 500.000 e compra R$ 350.000 em mercadorias em janeiro de 2027.",
+    "As notas de venda destacam CBS de 10,4% (R$ 52.000) e IBS de 0,1% (R$ 500). São valores informativos: nada disso é recolhido em fevereiro.",
+    "O caixa segue com PIS/Cofins não cumulativos de 9,25%: débito de R$ 46.250, crédito de R$ 32.375 e R$ 13.875 a recolher até 25/02/2027.",
+    "Na conferência de janeiro, 40 de 1.200 notas saíram sem a classificação tributária do item. O atacadista corrige o cadastro e mostra aumento de notas corretas em fevereiro, o que mantém o enquadramento no programa.",
+    "Se sobrar saldo credor de PIS/Cofins em fevereiro, ele fica controlado à parte para abater a CBS a partir de março, quando a Receita ajustar a instrução normativa."
+   ]
+  },
+  "oQueFazer": [
+   "Configurar os emissores do regime regular para destacar CBS de 10,4% e IBS de 0,1% a partir de 1º/01/2027, com os redutores aplicáveis.",
+   "Manter o Simples sem opção pelo regime regular sem alteração nos documentos até 28/02/2027.",
+   "Indicar e manter o contador responsável pela conformidade de cada cliente no programa.",
+   "Responder às intimações no prazo e registrar a evolução mensal de notas corretas, que é o principal requisito de permanência.",
+   "Controlar à parte os créditos de PIS/Cofins de janeiro e fevereiro até a publicação do ajuste na instrução normativa."
+  ],
+  "cuidado": "A prorrogação do programa até 28/02/2027 foi anunciada em comunicado; o ato formal ainda não foi publicado, e o comunicado informa que os atos normativos serão ajustados. O prazo de 31/12/2026 para corrigir inconsistências (art. 2º, § 1º, III) tende a acompanhar a prorrogação, mas isso é interpretação até a publicação do novo ato. O acordo que adiou a cobrança aguarda referendo do plenário do STF. O exemplo é ilustrativo e simplifica o cálculo de PIS/Cofins.",
+  "fonte": "Receita Federal e CGIBS (Ato Conjunto nº 5 e Comunicado Conjunto de 23/12/2026)",
+  "url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/atos-conjuntos/ato-conjunto-rfb_cgibs-no-5-de-12-de-agosto-dee-2026.pdf/@@display-file/file"
+ },
+ "cadeia": {
+  "titulo": "Do Comunicado Conjunto ao caixa de janeiro e fevereiro",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "O comunicado mantém o destaque de CBS e IBS desde 1º/01 e adia a cobrança para 1º/03/2027."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O emissor passa a calcular 10,4% e 0,1% em cada nota do regime regular."
+   },
+   {
+    "etapa": "Cadastro",
+    "texto": "Item sem classificação tributária gera destaque errado e conta contra a permanência no programa."
+   },
+   {
+    "etapa": "Preço ou crédito",
+    "texto": "O cliente vê CBS e IBS na nota, mas o crédito válido em janeiro ainda é o de PIS/Cofins."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Em fevereiro sai PIS/Cofins; a CBS só pesa no caixa a partir da competência de março."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Usar janeiro e fevereiro para corrigir cadastro sem multa custa menos do que corrigir em março."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Notas de janeiro com destaque de CBS e IBS fora do padrão do comunicado",
+  "texto": "O comunicado fixa o destaque de 10,4% para a CBS e 0,1% para o IBS a partir de 1º/01/2027, com redutores quando houver. A permanência no Programa de Conformidade depende de aumento contínuo de notas corretas. Uma conferência semanal das notas emitidas mostra onde o destaque falhou antes de a falha virar intimação.",
+  "checklist": [
+   "O emissor de cada cliente do regime regular já usa 10,4% e 0,1% como alíquotas de destaque a partir de 1º/01/2027?",
+   "Os itens com redução de alíquota estão cadastrados com a classificação tributária correta?",
+   "Os clientes do Simples sem opção pelo regime regular estão fora da regra de destaque até 28/02/2027?",
+   "Há contador responsável indicado para cada cliente no programa?",
+   "Os saldos credores de PIS/Cofins de janeiro e fevereiro estão controlados à parte?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Notas do regime regular com destaque de CBS/IBS ausente ou fora do padrão (jan/2027)\n-- Tabela fictícia: notas_emitidas(cnpj, numero, data_emissao, valor, cclass_trib, aliq_cbs, aliq_ibs, tem_redutor, regime) | Sintaxe PostgreSQL\nSELECT cnpj,\n       COUNT(*) AS notas_total,\n       SUM(CASE WHEN cclass_trib IS NULL\n                  OR aliq_cbs IS NULL OR aliq_ibs IS NULL\n                  OR (tem_redutor = FALSE AND (aliq_cbs <> 10.4 OR aliq_ibs <> 0.1))\n                THEN 1 ELSE 0 END) AS notas_fora_padrao,\n       ROUND(100.0 * SUM(CASE WHEN cclass_trib IS NULL\n                  OR aliq_cbs IS NULL OR aliq_ibs IS NULL\n                  OR (tem_redutor = FALSE AND (aliq_cbs <> 10.4 OR aliq_ibs <> 0.1))\n                THEN 1 ELSE 0 END) / COUNT(*), 1) AS pct_fora_padrao\nFROM notas_emitidas\nWHERE regime = 'REGULAR'\n  AND data_emissao >= DATE '2027-01-01'\n  AND data_emissao <  DATE '2027-02-01'\nGROUP BY cnpj\nORDER BY pct_fora_padrao DESC;",
+  "ferramenta": "Comunicado Conjunto RFB/CGIBS (portal da Receita Federal)",
+  "ferramentaUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Comunicado Conjunto RFB/CGIBS: destaque de CBS e IBS desde janeiro, cobrança em 1º/03/2027 e créditos de PIS/Cofins levados para a CBS",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Comunicado Conjunto da Receita Federal e do Comitê Gestor do IBS, datado de 23/12/2026 e publicado no portal da Receita em 24/12/2026, às 7h30 (não é ato publicado no DOU). Ainda não tratado nas edições anteriores. Detalha a transição depois do acordo homologado no STF (ADIs 8.053 e 8.071). Além dos pontos abaixo: o destaque do Imposto Seletivo só é obrigatório a partir de 1º/03/2027 (até lá vale o IPI); importações seguem com PIS/Cofins-Importação até 28/02/2027; comerciais exportadoras precisam estar habilitadas até essa data para a suspensão de CBS e IBS; o cadastro do CNPJ fica aberto de forma contínua; e o cashback para famílias do CadÚnico começa nas compras de março de 2027. A alíquota de 10,4% corresponde aos 10,5% da Resolução do Senado nº 61/2026 reduzidos em 0,1 ponto pelo IBS de teste.",
+     "pontos": [
+      "Item 1: a cobrança da CBS, do IBS e do Imposto Seletivo começa em 1º/03/2027, data apresentada como definitiva e improrrogável.",
+      "Itens 2 e 7: PIS/Cofins, IPI e IOF-Seguros seguem cobrados, com as regras atuais, até 28/02/2027, inclusive nas escriturações de janeiro e fevereiro; ICMS e ISS seguem a legislação estadual e municipal.",
+      "Item 3: a partir de 1º/01/2027 o destaque na nota usa as alíquotas de 10,4% (CBS) e 0,1% (IBS), com redutores quando houver, sem cobrança até 28/02/2027; o Simples Nacional sem opção pelo regime regular não precisa alterar os documentos até essa data.",
+      "Item 4: o Programa de Conformidade 2026 (Ato Conjunto RFB/CGIBS nº 5) fica prorrogado até 28/02/2027, sem responsabilização por erros de quem cumprir os requisitos, em especial o aumento contínuo de notas com destaque correto.",
+      "Itens 10 e 11: o ambiente Beta reabre em 4/01/2027 e fecha em meados de fevereiro; o Piloto segue aberto; o módulo definitivo de apuração assistida poderá ser usado a partir de 16/04/2027, para a competência de março.",
+      "Item 12: créditos de PIS/Cofins apurados em janeiro e fevereiro de 2027 poderão ser aproveitados na CBS a partir de março, depois de ajuste na instrução normativa da Receita."
+     ],
+     "literal": "",
+     "impacto": "Empresas do regime regular: a nota passa a destacar CBS e IBS em 1º/01/2027, mas o caixa de janeiro e fevereiro continua com PIS/Cofins, IPI e IOF-Seguros. Quem tem saldo credor de PIS/Cofins ganha a perspectiva de usá-lo na CBS a partir de março. O Simples sem opção pelo regime regular só muda os documentos em 1º/03/2027.",
+     "fontes": [
+      {
+       "nome": "Receita Federal (Comunicado Conjunto RFB/CGIBS)",
+       "data": "24/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+      },
+      {
+       "nome": "SPED Brasil",
+       "data": "23/12/2026",
+       "url": "https://spedbrasil.com.br/reforma-tributaria-rfb-e-cgibs-esclarecem-os-impactos-do-adiamento-para-marco-de-2027/"
+      },
+      {
+       "nome": "Assertif",
+       "data": "23/12/2026",
+       "url": "https://assertif.com.br/cbs-ibs-janeiro-fevereiro-2027-comunicado-receita-cgibs/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita abre canal para entidades e CFC enviarem dúvidas técnicas sobre a CBS no PNCT 2027",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Receita Federal abriu em 24/12/2026 um canal para receber manifestações técnicas sobre a interpretação e a aplicação da legislação da CBS no âmbito do Programa Nacional de Conformidade Tributária de 2027 (Ato Conjunto RFB/CGIBS nº 9/2026). Podem enviar as entidades representativas de categorias econômicas que indicam representantes dos contribuintes nos órgãos de julgamento do IBS e da CBS, além do Conselho Federal de Contabilidade. As manifestações podem subsidiar normas, orientações e a harmonização de entendimentos entre Receita e CGIBS, sem efeito vinculante informado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Contadores e empresas não enviam diretamente: a dúvida precisa chegar pelo CFC ou pela entidade setorial. Escritórios que reúnem dúvidas recorrentes dos clientes podem levá-las ao CRC para encaminhamento.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "24/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027"
+      },
+      {
+       "nome": "O Povo",
+       "data": "24/12/2026",
+       "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/receita-abre-canal-para-manifestacoes-tecnicas-sobre-aplicacao-da-cbs-no-ambito-do-pnct-2027.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Portaria Cotec nº 350/2026: Sefaz e prefeituras mantêm acesso a CPF e CNPJ pelo HOD até 30/06/2027",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Portaria Cotec nº 350, de 23/12/2026, publicada no DOU de 24/12/2026 (edição extra), assinada pela coordenadora-geral de Tecnologia e Segurança da Informação da Receita. Altera a Portaria Cotec nº 54/2017. O HOD está sendo substituído pelo PCAD, segundo aviso do Serpro citado no resumo, e não recebe novos usuários desde novembro de 2024. Pontos extraídos do resumo do DOU publicado pelo Atlas Público; a redação literal deve ser conferida no DOU.",
+     "pontos": [
+      "Inclui o § 8º no art. 2º da Portaria Cotec nº 54, de 8/06/2017, que trata da segurança no acesso a dados da Receita Federal.",
+      "§ 8º: o acesso das administrações tributárias estaduais, distrital e municipais aos dados cadastrais segue o art. 59 da LC nº 214/2025, admitida também a forma do caput do art. 2º.",
+      "§ 8º: admite, em caráter excepcional, o acesso aos cadastros de CPF e CNPJ pela solução HOD até 30/06/2027.",
+      "Vigência na data da publicação (DOU de 24/12/2026, edição extra)."
+     ],
+     "literal": "",
+     "impacto": "Sefaz-CE, Sefin de Fortaleza e demais fiscos locais seguem consultando os cadastros federais durante a transição para o cadastro compartilhado da reforma. Para as empresas, divergência entre CNPJ, inscrição estadual e cadastro municipal tende a aparecer mais cedo nos cruzamentos.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (DOU de 24/12/2026, edição extra)",
+       "data": "24/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-admite-acesso-de-fiscos-locais-a-cpf-e-cnpj-115052"
+      }
+     ]
+    },
+    {
+     "titulo": "Resolução Gecex nº 1.012/2026: Imposto de Exportação de 12% sobre petróleo bruto prorrogado por 60 dias",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Resolução Gecex nº 1.012, de 23/12/2026, publicada no DOU de 24/12/2026. Mantém a cobrança do Imposto de Exportação sobre petróleo bruto nos dois primeiros meses de 2027. A medida foi adotada em 2026 para compensar a redução de tributos federais sobre o diesel e estimular o refino doméstico, segundo o governo. Pontos extraídos dos resumos do DOU; o texto oficial não foi transcrito.",
+     "pontos": [
+      "Alíquota: mantém em 12% o Imposto de Exportação sobre óleos brutos de petróleo e de minerais betuminosos (posição 2709 da NCM).",
+      "Prazo: prorroga a cobrança por 60 dias a partir de 1º/01/2027; a alíquota anterior venceria em 31/12/2026.",
+      "Origem: a alíquota de 12% foi fixada pela Resolução Gecex nº 938, de 9/07/2026, depois que a medida provisória de março de 2026 perdeu a validade.",
+      "Base técnica: aprovada na 244ª Reunião Ordinária do Gecex, em 16/12/2026, com base na Nota Técnica SEI nº 8481/2026/MF."
+     ],
+     "literal": "",
+     "impacto": "Exportadores de petróleo bruto (NCM 2709) seguem recolhendo 12% sobre as vendas externas a partir de 1º/01/2027. Efeito indireto em preço de derivados e em contratos de exportação do setor.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "24/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/gecex-prorroga-por-60-dias-a-aliquota-de-12pct-do-imposto-114925"
+      },
+      {
+       "nome": "O Povo",
+       "data": "24/12/2026",
+       "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: comunicados e normas de 24/12 até 8h30 de 25/12",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Além do Comunicado Conjunto, do canal do PNCT 2027 e da Portaria Cotec nº 350, sem outros atos normativos relevantes da Receita no período. No site do CGIBS, os atos conjuntos mais recentes seguem sendo os de nºs 24 a 27, já tratados na edição anterior. Sem DOU regular em 25/12 (feriado de Natal). Até a manhã de 25/12, sem ato ajustando a retenção de PIS e Cofins de janeiro e fevereiro (IN RFB nº 2.356) nem a instrução normativa de créditos citada no comunicado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Retenções e créditos de janeiro seguem a regra publicada até que saia o ajuste anunciado.",
+     "fontes": [
+      {
+       "nome": "Receita Federal: Reforma Tributária do Consumo, últimas notícias",
+       "data": "24/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias"
+      },
+      {
+       "nome": "CGIBS: atos conjuntos",
+       "data": "23/12/2026",
+       "url": "https://www.cgibs.gov.br/atos-conjuntos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período. Congresso em recesso até fevereiro de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF: sem fato novo; adiamento vale até o julgamento no plenário físico",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Sem decisão nova no período. Segue valendo a homologação do acordo pelo ministro Dias Toffoli, com o pedido de destaque do ministro Flávio Dino levando o referendo ao plenário físico, que retoma as sessões em 1º/02/2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O calendário de 1º/03/2027 tem efeito imediato, mas pode ser rediscutido no plenário. Planejamento de preço e caixa deve prever o cenário de manutenção e o de revisão.",
+     "fontes": [
+      {
+       "nome": "Agência Brasil",
+       "data": "22/12/2026",
+       "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Tax Prático: Ceará sanciona nova lei do ITCMD",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Tax Prático noticiou em 23/12/2026 a Lei estadual nº 20.075/2026, publicada no DOE de 22/12/2026 e ainda não tratada nas edições anteriores. Pontos extraídos do resumo da Tax Prático; a redação dos artigos deve ser conferida no DOE. Detalhes no campo E no Ceará?.",
+     "pontos": [
+      "Alíquotas: faixas progressivas de 2%, 4%, 6% e 8% para heranças e doações, conforme o valor transmitido.",
+      "Isenção: heranças de até 7.000 Ufirces, que podem chegar a 10.000 Ufirces para beneficiários de programas sociais, nos requisitos da lei.",
+      "Doações sucessivas: doações entre as mesmas partes nos 12 meses anteriores são somadas para recalcular o imposto.",
+      "Base ampliada: incidência sobre criptoativos, NFTs e bens ou direitos ligados a trusts, nas hipóteses previstas.",
+      "Empresas: critérios próprios de avaliação de quotas e ações, inclusive de microempresas do Simples, e previsão de cruzamento de dados fiscais e financeiros e de desconsideração de negócios simulados.",
+      "Vigência: efeitos a partir de 1º/01/2027, observada a anterioridade quando aplicável."
+     ],
+     "literal": "",
+     "impacto": "Famílias empresárias e sócios de empresas cearenses: doações e heranças de quotas a partir de 2027 seguem novos critérios de avaliação e faixas progressivas, e doações fracionadas em 12 meses são somadas.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "23/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/o-governo-do-ceara-sancionou-a-lei-no-20075-2026-que-estabelece-novas-regras-para-o-itcmd"
+      }
+     ]
+    },
+    {
+     "titulo": "Sebrae fala em alíquota de teste de 1% em janeiro e fevereiro; comunicado oficial fixa 10,4% e 0,1% no destaque",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Material do Sebrae reproduzido em 24/12/2026 afirma que empresas fora do Simples mantêm a alíquota de teste de 1% em janeiro e fevereiro e que o CGSN deve decidir nos próximos dias sobre a inclusão, na apuração de dezembro de 2026, das vendas a receber de quem usava o regime de caixa, com expectativa de prorrogação. Divergência: o Comunicado Conjunto RFB/CGIBS determina destaque de 10,4% (CBS) e 0,1% (IBS) a partir de 1º/01/2027, sem recolhimento até 28/02. A regra do regime de caixa segue a Resolução CGSN nº 196/2026 até ato em contrário.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para parametrizar emissores vale o comunicado oficial. Optantes do Simples que usaram o regime de caixa em 2026 devem manter o levantamento das vendas a receber de dezembro, já que a prorrogação é só expectativa.",
+     "fontes": [
+      {
+       "nome": "Paraíba Total (Agência Sebrae)",
+       "data": "24/12/2026",
+       "url": "https://paraibatotal.com.br/2026/12/24/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/"
+      },
+      {
+       "nome": "Receita Federal (Comunicado Conjunto RFB/CGIBS)",
+       "data": "24/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: ambiente Beta reabre em 4/01, Piloto segue com APIs e apuração assistida definitiva estreia em 16/04/2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "O Comunicado Conjunto RFB/CGIBS informa que o ambiente Beta, fechado em 14/12/2026 para conversão em sistema definitivo, reabre para consulta e testes em 4/01/2027 e fecha de novo em meados de fevereiro. O Piloto, com documentos simulados, segue aberto e pode ficar fora do ar na virada do ano. Os dois simulam pagamento pelo contribuinte (PCONT) e pelo adquirente (RAD, recomendado a partir de março para quem toma créditos). As APIs seguem no Piloto e voltam ao Beta no início de 2027. O protótipo do módulo de ajuste simplificado da apuração assistida sai no início de janeiro, e o módulo definitivo pode ser usado a partir de 16/04/2027, para a competência de março.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Fornecedores de ERP e emissores ganham janela de testes com documentos reais em janeiro e fevereiro. Empresas que tomam crédito devem testar a modalidade RAD antes de março.",
+     "fontes": [
+      {
+       "nome": "Receita Federal (Comunicado Conjunto RFB/CGIBS)",
+       "data": "24/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: guias de 2027 põem gerente de IA em até R$ 37 mil e gerente de dados em até R$ 39,45 mil",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Exame reuniu os guias salariais de 2027. Michael Page: gerente de IA de R$ 20 mil a R$ 37 mil (média de R$ 26,5 mil), desenvolvedor de IA de R$ 14 mil a R$ 27 mil e diretor de dados de R$ 30 mil a R$ 80 mil. Robert Half: engenheiro de IA de R$ 20,3 mil a R$ 28,2 mil e gerente de dados de R$ 23,65 mil a R$ 39,45 mil. Segundo a Robert Half, 41% dos gestores pagam mais por habilidades em IA generativa; a PwC aponta prêmio salarial médio de 62% para vagas que exigem IA.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Os guias não trazem faixa específica para funções fiscais com dados, mas mostram que dados e IA são as competências com maior prêmio. Para quem já domina tributos, somar SQL, Power BI e IA é o caminho para as faixas de gestão de dados.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "23/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/salario-de-gerente-de-ia-chega-a-r-37-mil-no-brasil-veja-o-que-mostram-os-guias-de-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Rank, ex-RankMyApp, mira R$ 100 milhões vendendo presença de marcas nas respostas de IA",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Fundada em 2014 para otimizar lojas de aplicativos, a Rank, de Leandro Scalise, mudou de foco e aposta no RankMyGEO, que monitora até 200 prompts por projeto em ChatGPT, Gemini, Claude e Perplexity, mostra as fontes que as IAs usam e compara a percepção da marca com a dos concorrentes. A receita está pouco acima da metade de R$ 100 milhões, meta para 2029; 60% já vem de fora do universo de apps. São 129 profissionais e lucro desde outubro de 2023.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A forma como uma IA descreve uma empresa virou serviço vendável. Escritórios e marcas pessoais precisam de conteúdo próprio claro e citável para aparecer nas respostas.",
+     "fontes": [
+      {
+       "nome": "InfoMoney",
+       "data": "23/12/2026",
+       "url": "https://www.infomoney.com.br/business/startups-rank-muda-estrategia-e-mira-r-100m-em-receita-ate-2029/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: ChatGPT cita mais CTOs de iFood, Bradesco e Elo ao falar de tecnologia no Brasil",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Levantamento da Ranqia publicado pela Exame fez 1.050 perguntas em português ao ChatGPT em 20 e 21/12/2026 e coletou 105.100 respostas. Flávio Stecca, CTO do iFood, aparece em 40,93% das respostas; Cíntia Barcelos, do Bradesco, em 31,27%; e Eduardo Merighi, da Elo, em 28,62%. O ranking mede frequência de citação, não desempenho, e confirmou o cargo de 62 dos 100 nomes.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A IA já funciona como vitrine de reputação profissional: quem publica com consistência é mais citado. Apenas 62% dos cargos foram confirmados, o que reforça a necessidade de checar o que a IA afirma sobre pessoas e empresas.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "23/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/os-100-lideres-de-tecnologia-do-brasil-mais-citados-pelo-chatgpt-em-2026/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: OpenAI prepara entrada no varejo físico antes do primeiro dispositivo",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Segundo o Business Insider, citado pela Exame, vagas abertas pela OpenAI indicam espaços próprios e parcerias com redes de varejo para o dispositivo desenvolvido com Jony Ive. A vaga de liderança de marketing de hardware paga de US$ 381 mil a US$ 423 mil por ano. Documento judicial indica que o aparelho não chega aos consumidores antes do fim de fevereiro de 2027. A OpenAI não comentou.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Assistentes de IA começam a disputar o ponto de venda físico, o que amplia a concorrência por atenção do consumidor também fora da tela.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "24/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/openai-mira-varejo-fisico-com-vagas-que-pagam-ate-us-423-mil-diz-site/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Adesão ao Refis-CE (ICMS, IPVA e ITCD): pagamento à vista ou da 1ª parcela",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "OKariri",
+   "url": "https://okariri.com/ceara/cearenses-tem-ate-30-de-dezembro-para-regularizar-dividas-de-icms-ipva-e-itcd/"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Pagamento do lote residual de restituição do IRPF 2026 (141.594 contribuintes, R$ 498,5 milhões)",
+   "afetados": "Pessoas físicas do lote residual",
+   "fonte": "NC News",
+   "url": "https://ncnews.com.br/2026/12/24/receita-federal-libera-consulta-ir-adia-reforma-marco/"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Destaque de CBS (10,4%) e IBS (0,1%) nos documentos do regime regular, sem recolhimento; efeitos da Lei estadual nº 20.075 (ITCMD-CE); início dos 60 dias da Resolução Gecex nº 1.012",
+   "afetados": "Empresas do regime regular; contribuintes do ITCMD no Ceará; exportadores de petróleo bruto",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+  },
+  {
+   "data": "4/01/2027",
+   "obrigacao": "Reabertura do ambiente Beta da reforma para consulta e testes",
+   "afetados": "Empresas e fornecedores de software",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+  },
+  {
+   "data": "1º/02/2027",
+   "obrigacao": "Retomada do plenário físico do STF, onde será julgado o referendo do adiamento",
+   "afetados": "Contribuintes da CBS, do IBS e do IS",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+  },
+  {
+   "data": "28/02/2027",
+   "obrigacao": "Fim do Programa de Conformidade 2026 prorrogado e prazo para habilitação de comerciais exportadoras à suspensão de CBS e IBS",
+   "afetados": "Contribuintes do IBS e da CBS; comerciais exportadoras",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+  },
+  {
+   "data": "1º/03/2027",
+   "obrigacao": "Início da cobrança da CBS, do IBS e do Imposto Seletivo; destaque obrigatório para o Simples",
+   "afetados": "Todas as empresas",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+  },
+  {
+   "data": "30/06/2027",
+   "obrigacao": "Fim do acesso excepcional de fiscos locais a CPF e CNPJ pelo HOD (Portaria Cotec nº 350)",
+   "afetados": "Sefaz e prefeituras",
+   "fonte": "Atlas Público",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-admite-acesso-de-fiscos-locais-a-cpf-e-cnpj-115052"
+  }
+ ],
+ "acoes": [
+  "Configurar até 31/12 os emissores dos clientes do regime regular para destacar CBS de 10,4% e IBS de 0,1% a partir de 1º/01/2027, e manter sem alteração os do Simples sem opção pelo regime regular.",
+  "Rodar na primeira semana de janeiro a consulta SQL de conferência das notas emitidas e levar o percentual de notas fora do padrão para um painel no Power BI, como evidência de evolução no Programa de Conformidade.",
+  "Separar em controle próprio os saldos credores de PIS/Cofins de janeiro e fevereiro de 2027, até a publicação do ajuste na instrução normativa que permitirá usá-los na CBS.",
+  "Revisar com clientes cearenses as doações de quotas e bens previstas para 2027 à luz da Lei estadual nº 20.075, conferindo o texto integral no DOE.",
+  "Reunir as dúvidas recorrentes dos clientes sobre a CBS e encaminhá-las ao CRC-CE ou à entidade setorial, para envio pelo canal do PNCT 2027."
+ ],
+ "glossario": [
+  {
+   "termo": "Comunicado Conjunto",
+   "def": "Orientação divulgada pela Receita e pelo CGIBS; não substitui ato normativo publicado no DOU."
+  },
+  {
+   "termo": "Destaque",
+   "def": "Indicação do valor do tributo no documento fiscal; em janeiro e fevereiro de 2027, informativo e sem recolhimento."
+  },
+  {
+   "termo": "PNCT",
+   "def": "Programa Nacional de Conformidade Tributária do IBS e da CBS, que protege de penalidade quem cumpre requisitos na fase de adaptação."
+  },
+  {
+   "termo": "Ambiente Beta",
+   "def": "Ambiente de testes da reforma com documentos fiscais reais, reaberto em 4/01/2027."
+  },
+  {
+   "termo": "Ambiente Piloto",
+   "def": "Ambiente de testes com documentos simulados, usado por empresas e fornecedores de software."
+  },
+  {
+   "termo": "RAD",
+   "def": "Recolhimento pelo adquirente: modalidade em que quem compra paga o tributo da operação."
+  },
+  {
+   "termo": "HOD",
+   "def": "Solução antiga de acesso aos cadastros de CPF e CNPJ, em substituição pelo PCAD."
+  },
+  {
+   "termo": "ITCMD",
+   "def": "Imposto estadual sobre heranças e doações; no Ceará também chamado de ITCD."
+  },
+  {
+   "termo": "Ufirce",
+   "def": "Unidade fiscal de referência do Ceará, usada para fixar limites e valores na legislação estadual."
+  },
+  {
+   "termo": "GEO",
+   "def": "Otimização para mecanismos generativos: trabalho para que uma marca apareça nas respostas de assistentes de IA."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal",
+   "data": "24/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "titulo": "Comunicado Conjunto RFB/CGIBS"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "24/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias",
+   "titulo": "Reforma Tributária do Consumo: últimas notícias"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "24/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
+   "titulo": "Canal para manifestações técnicas no PNCT 2027"
+  },
+  {
+   "nome": "Receita Federal e CGIBS",
+   "data": "13/08/2026",
+   "url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais/dere/atos-conjuntos/ato-conjunto-rfb_cgibs-no-5-de-12-de-agosto-dee-2026.pdf/@@display-file/file",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 5, de 12/08/2026"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "23/12/2026",
+   "url": "https://www.cgibs.gov.br/atos-conjuntos",
+   "titulo": "Atos conjuntos RFB/CGIBS"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "24/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-admite-acesso-de-fiscos-locais-a-cpf-e-cnpj-115052",
+   "titulo": "Portaria Cotec nº 350/2026"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "24/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/gecex-prorroga-por-60-dias-a-aliquota-de-12pct-do-imposto-114925",
+   "titulo": "Resolução Gecex nº 1.012/2026"
+  },
+  {
+   "nome": "O Povo",
+   "data": "24/12/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo.html",
+   "titulo": "Imposto de 12% sobre exportação de petróleo prorrogado"
+  },
+  {
+   "nome": "O Povo",
+   "data": "24/12/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/receita-abre-canal-para-manifestacoes-tecnicas-sobre-aplicacao-da-cbs-no-ambito-do-pnct-2027.html",
+   "titulo": "Receita abre canal sobre a CBS no PNCT 2027"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "24/12/2026",
+   "url": "https://www.taxpratico.com.br/",
+   "titulo": "Página inicial e legislação do dia"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "23/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/o-governo-do-ceara-sancionou-a-lei-no-20075-2026-que-estabelece-novas-regras-para-o-itcmd",
+   "titulo": "Lei nº 20.075/2026 (ITCMD no Ceará)"
+  },
+  {
+   "nome": "SPED Brasil",
+   "data": "23/12/2026",
+   "url": "https://spedbrasil.com.br/reforma-tributaria-rfb-e-cgibs-esclarecem-os-impactos-do-adiamento-para-marco-de-2027/",
+   "titulo": "RFB e CGIBS esclarecem o adiamento"
+  },
+  {
+   "nome": "Assertif",
+   "data": "23/12/2026",
+   "url": "https://assertif.com.br/cbs-ibs-janeiro-fevereiro-2027-comunicado-receita-cgibs/",
+   "titulo": "CBS e IBS em janeiro de 2027"
+  },
+  {
+   "nome": "Paraíba Total (Agência Sebrae)",
+   "data": "24/12/2026",
+   "url": "https://paraibatotal.com.br/2026/12/24/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
+   "titulo": "Pequenos negócios ganham mais tempo"
+  },
+  {
+   "nome": "Agência Brasil",
+   "data": "22/12/2026",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+   "titulo": "Dino pede destaque, e STF levará reforma ao plenário físico"
+  },
+  {
+   "nome": "NC News",
+   "data": "24/12/2026",
+   "url": "https://ncnews.com.br/2026/12/24/receita-federal-libera-consulta-ir-adia-reforma-marco/",
+   "titulo": "Lote residual do IR e adiamento da reforma"
+  },
+  {
+   "nome": "OKariri",
+   "data": "12/2026",
+   "url": "https://okariri.com/ceara/cearenses-tem-ate-30-de-dezembro-para-regularizar-dividas-de-icms-ipva-e-itcd/",
+   "titulo": "Refis-CE até 30 de dezembro"
+  },
+  {
+   "nome": "Exame",
+   "data": "25/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ultimas-noticias/1/",
+   "titulo": "Inteligência Artificial: últimas notícias"
+  },
+  {
+   "nome": "Exame",
+   "data": "24/12/2026",
+   "url": "https://exame.com/negocios/ultimas-noticias/",
+   "titulo": "Negócios: últimas notícias"
+  },
+  {
+   "nome": "Exame",
+   "data": "24/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/openai-mira-varejo-fisico-com-vagas-que-pagam-ate-us-423-mil-diz-site/",
+   "titulo": "OpenAI mira varejo físico"
+  },
+  {
+   "nome": "Exame",
+   "data": "23/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/sam-altman-quer-que-os-eua-limitem-o-quanto-a-ia-pode-superar-a-inteligencia-humana/",
+   "titulo": "Sam Altman propõe limites à IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "23/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/salario-de-gerente-de-ia-chega-a-r-37-mil-no-brasil-veja-o-que-mostram-os-guias-de-2027/",
+   "titulo": "Salário de gerente de IA chega a R$ 37 mil"
+  },
+  {
+   "nome": "Exame",
+   "data": "23/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/os-100-lideres-de-tecnologia-do-brasil-mais-citados-pelo-chatgpt-em-2026/",
+   "titulo": "Os 100 líderes de tecnologia mais citados pelo ChatGPT"
+  },
+  {
+   "nome": "Exame",
+   "data": "17/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/o-fim-do-digite-1-como-a-polyai-usa-inteligencia-artificial-para-atender-clientes-por-voz/",
+   "titulo": "PolyAI e o atendimento por voz com IA"
+  },
+  {
+   "nome": "InfoMoney",
+   "data": "23/12/2026",
+   "url": "https://www.infomoney.com.br/business/startups-rank-muda-estrategia-e-mira-r-100m-em-receita-ate-2029/",
+   "titulo": "Rank mira R$ 100 milhões em receita"
+  },
+  {
+   "nome": "TV Sim Brasil",
+   "data": "25/12/2026",
+   "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/25/vivo-hub-de-agentes-ia-pequenas-empresas",
+   "titulo": "Vivo lança Hub de Agentes de IA para pequenas empresas"
+  },
+  {
+   "nome": "Convergência Digital",
+   "data": "18/12/2026",
+   "url": "https://convergenciadigital.com.br/inovacao/vivo-cria-hub-de-agentes-ia-para-pmes-com-gemini-for-business/",
+   "titulo": "Vivo cria hub de agentes de IA para PMEs"
+  }
+ ]
+}
