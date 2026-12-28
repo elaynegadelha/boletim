@@ -1,0 +1,704 @@
+{
+ "date": "2026-12-28",
+ "titulo": "Imóvel abaixo do mercado ganha piso para CBS e IBS, e Ceará divide ICMS de dezembro em três parcelas",
+ "periodo": "Sexta-feira, 25/12/2026 (feriado de Natal, sem DOU regular), a partir das 8h30, até 8h30 de segunda-feira, 28/12/2026, com fim de semana no intervalo. Inclui o DOU de 28/12, o decreto cearense de parcelamento do ICMS anunciado em 24/12, a Resolução do Congresso Nacional nº 1/2026 (DOU de 23/12) e o Ato Conjunto RFB/CGIBS nº 25/2026 (DOU de 23/12), ainda não analisados nas edições anteriores, identificados como tal.",
+ "tags": [
+  "Reforma Tributária",
+  "CBS e IBS",
+  "Imóveis e locação",
+  "Ceará",
+  "ICMS",
+  "Dados",
+  "IA"
+ ],
+ "atencao": "O Ato Conjunto nº 25 só se aplica quando o valor de mercado do imóvel não puder ser apurado pelo critério principal da regulamentação (art. 2º), e a autoridade fiscal pode escolher outro percentual dentro da faixa, com fundamentação. Quem aluga imóvel a empresa ligada por valor baixo deve documentar agora o preço de mercado (laudo ou pesquisa comparável): sem isso, a base pode subir para 0,45% a 1,00% ao mês do valor de referência do CIB nos imóveis não residenciais. A cobrança de CBS e IBS e a obrigação de informá-los nos documentos de locação começam em 1º/03/2027. No Ceará, o decreto do parcelamento do ICMS de dezembro não teve número nem publicação no DOE divulgados pelas fontes até a manhã de 28/12: as condições devem ser conferidas no texto oficial antes de contar com o fôlego no caixa.",
+ "destaques": [
+  "Ato Conjunto RFB/CGIBS nº 25 (DOU de 23/12): valor de mercado de imóveis para CBS e IBS passa a ser de 0,35% a 0,80% ao mês do valor de referência do CIB (residencial) e de 0,45% a 1,00% (não residencial), quando não houver preço de mercado apurável.",
+  "Ceará: governo autoriza pagar o ICMS das vendas de dezembro em três parcelas iguais, em 29/01, 26/02 e 31/03/2027.",
+  "DOU de 28/12: Solução de Consulta nº 232 considera revogada a isenção de Imposto de Importação do Decreto-Lei nº 1.293/1973.",
+  "Congresso cria comissão mista permanente de proteção de dados, IA e segurança cibernética (Resolução CN nº 1/2026).",
+  "IA: Muse, da Meta, chega a 9,2 milhões de usuários diários, e a Runflow triplica receita vendendo gestão de agentes de IA para setores regulados."
+ ],
+ "conexao": {
+  "texto": "O Ato Conjunto nº 25 e o parcelamento do ICMS de dezembro no Ceará tratam de assuntos diferentes, mas dependem do mesmo insumo: o cadastro. No primeiro, quando não há preço de mercado apurável, a base de CBS e IBS sobre locações e cessões de imóveis sai do valor de referência do CIB; no segundo, segundo a imprensa, o acesso às três parcelas exige regime normal de recolhimento e regularidade fiscal, inclusive fora do Cadine. Na mesma semana, o Congresso criou uma comissão permanente para acompanhar proteção de dados e IA: o dado cadastral passa a decidir quanto e quando se paga, e o uso desses dados ganha fiscalização própria.",
+  "liga": [
+   "Ato Conjunto RFB/CGIBS nº 25/2026 (valor de mercado de imóveis)",
+   "Decreto do Ceará de parcelamento do ICMS de dezembro de 2026",
+   "Resolução do Congresso Nacional nº 1/2026 (comissão de dados e IA)"
+  ]
+ },
+ "ceara": {
+  "novidade": "O governador Elmano de Freitas assinou em 24/12/2026 decreto que permite pagar o ICMS das vendas de dezembro de 2026 em três parcelas de mesmo valor, com vencimentos em 29/01, 26/02 e 31/03/2027. A medida foi anunciada nas redes sociais e ainda não tinha sido tratada nas edições anteriores. As fontes consultadas não informam o número do decreto nem a publicação no DOE; segundo a imprensa, alcança comerciantes do regime normal de recolhimento com regularidade fiscal, inclusive sem registro no Cadine, e não é isenção nem desconto: o imposto é devido integralmente. Juros e setores excluídos não foram informados. Sem outra norma tributária nova da Sefaz-CE no período; a adesão ao Refis-CE (ICMS, IPVA e ITCD) termina em 30/12/2026.",
+  "olho": "Para o comércio de Fortaleza, o efeito é de caixa: o ICMS do mês de maior venda, que venceria em janeiro, passa a ser diluído até março, justamente quando começa a cobrança de CBS e IBS. O ganho só vale para quem estiver regular, o que torna a consulta ao Cadine e às pendências na Sefaz-CE a primeira tarefa da semana. No plano nacional, o Ato Conjunto nº 25 atinge diretamente empresas cearenses que funcionam em imóvel de sócio ou de holding familiar: aluguel abaixo do mercado pode ter a base de CBS e IBS ajustada a partir de março de 2027."
+ },
+ "normaExplicada": {
+  "norma": "Ato Conjunto RFB/CGIBS nº 25, de 22/12/2026, publicado no DOU de 23/12/2026",
+  "ementa": "Fixa os limites mínimos e máximos e os parâmetros percentuais aplicáveis sobre o valor de referência de bens imóveis para determinar o valor de mercado usado como base de cálculo da CBS e do IBS em operações não onerosas ou por valor inferior ao de mercado (resumo da ementa).",
+  "pontos": [
+   "Art. 1º: fixa limites mínimos e máximos e parâmetros percentuais sobre o valor de referência de bens imóveis, para determinar o valor de mercado usado como base de cálculo da CBS e do IBS, nos termos do Decreto nº 12.955/2026 e da Resolução CGIBS nº 6/2026.",
+   "Art. 2º: aplica-se às operações sem ônus ou por valor inferior ao de mercado, apenas quando o valor de mercado não puder ser determinado pelo critério principal da regulamentação.",
+   "Art. 3º: faixas mensais sobre o valor de referência: imóveis residenciais de 0,35% a 0,80%; não residenciais de 0,45% a 1,00%; imóveis rurais em arrendamento ou parceria, de 0,30% a 0,65% sobre o valor de referência rural.",
+   "Art. 4º: na locação, no arrendamento e na cessão onerosa, o valor de mercado mensal é o percentual aplicado sobre o valor de referência do imóvel no CIB, e o anual é o mensal multiplicado por 12; a autoridade fiscal pode adotar outro percentual da mesma faixa, em decisão fundamentada.",
+   "Art. 5º: percentuais próprios para direitos reais, como 50% para superfície e concessão de uso, 33% a 50% para usufruto vitalício conforme a idade do titular, 83% do terreno mais benfeitorias no domínio útil e 17% no domínio direto.",
+   "Arts. 6º a 8º: sem valor de referência disponível, aplica-se o procedimento do Ato Conjunto RFB/CGIBS nº 11/2026; os percentuais são revistos todo ano; vigência na data da publicação no DOU e no sítio do CGIBS."
+  ],
+  "literal": "Art. 3º, I: “para os imóveis de uso residencial: mínimo de 0,35% (trinta e cinco centésimos por cento) e máximo de 0,80% (oitenta centésimos por cento), por mês; e”. Art. 3º, II: “para os imóveis de uso não residencial: mínimo de 0,45% (quarenta e cinco centésimos por cento) e máximo de 1,00% (um por cento), por mês.”",
+  "oQueDiz": "Quando um imóvel é alugado, cedido ou arrendado de graça ou por valor abaixo do mercado, CBS e IBS incidem sobre o valor de mercado. Se esse valor não puder ser apurado pelo critério principal da regulamentação, o ato dá a régua: um percentual mensal sobre o valor de referência do imóvel no CIB, de 0,35% a 0,80% para imóveis residenciais, de 0,45% a 1,00% para não residenciais e de 0,30% a 0,65% para arrendamento rural. Para direitos reais, como usufruto e superfície, há percentuais próprios. O fisco pode trocar o percentual usado pelo contribuinte por outro dentro da mesma faixa, desde que fundamente.",
+  "porQue": "A regulamentação da CBS e do IBS (Decreto nº 12.955/2026 e Resolução CGIBS nº 6/2026) prevê o valor de mercado como base em operações gratuitas ou subavaliadas, para evitar que aluguéis simbólicos entre partes ligadas esvaziem o tributo. Faltava um critério objetivo para os casos em que não há preço de mercado comprovado. O ato usa o valor de referência do CIB porque é um dado que o fisco já administra, o que reduz discussão sobre laudos.",
+  "datas": [
+   {
+    "data": "23/12/2026",
+    "quem": "Publicação no DOU e início da vigência do Ato Conjunto nº 25"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "Destaque de CBS e IBS nos documentos do regime regular, sem recolhimento"
+   },
+   {
+    "data": "1º/03/2027",
+    "quem": "Início da cobrança de CBS e IBS e da obrigação de informá-los nos documentos de locação (Ato Conjunto nº 27/2026)"
+   },
+   {
+    "data": "Anual",
+    "quem": "Revisão dos percentuais pela Receita e pelo CGIBS (art. 7º)"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: sala comercial alugada à empresa do sócio em Fortaleza (números ilustrativos)",
+   "passos": [
+    "A Aldeota Participações (fictícia), holding de um casal de Fortaleza, aluga uma sala à Clínica Meireles (fictícia), dos mesmos sócios, por R$ 3.000 por mês.",
+    "O valor de referência da sala no CIB é de R$ 900.000 (ilustrativo). Por ser imóvel não residencial, a faixa do art. 3º é de 0,45% a 1,00% ao mês.",
+    "Faixa de valor de mercado mensal: 0,45% × R$ 900.000 = R$ 4.050; 1,00% × R$ 900.000 = R$ 9.000.",
+    "Se não houver prova do preço de mercado pelo critério principal, a base mínima passa a R$ 4.050 por mês, R$ 1.050 (35%) acima do aluguel contratado; no ano, R$ 48.600 contra R$ 36.000.",
+    "O fisco pode adotar outro percentual da faixa, até R$ 9.000 por mês, com decisão fundamentada. Sobre a base valem as alíquotas e a redução própria das locações previstas na LC nº 214/2025.",
+    "Com um laudo ou pesquisa de aluguéis comparáveis na mesma região, a holding demonstra o valor de mercado pelo critério principal e afasta a aplicação subsidiária do ato."
+   ]
+  },
+  "oQueFazer": [
+   "Listar locações, cessões e comodatos de imóveis entre empresas e sócios ou entre empresas do mesmo grupo.",
+   "Levantar a inscrição de cada imóvel no CIB e o valor de referência disponível.",
+   "Comparar o aluguel contratado com a faixa do art. 3º e documentar o preço de mercado (laudo ou pesquisa comparável) quando estiver abaixo.",
+   "Revisar contratos com aluguel simbólico antes de 1º/03/2027, avaliando reajuste ou formalização do critério de preço.",
+   "Configurar o emissor dos documentos de locação para a obrigação que começa em 1º/03/2027."
+  ],
+  "cuidado": "O ato é subsidiário: só se aplica quando o valor de mercado não puder ser apurado pelo critério principal da regulamentação. Os percentuais de direitos reais (art. 5º) foram extraídos do texto assinado publicado pelo CGIBS em resumo; para casos concretos, conferir a redação integral no DOU. Se o valor de referência do CIB não estiver disponível, vale o procedimento do Ato Conjunto nº 11/2026. Quem é contribuinte de CBS e IBS na locação depende das regras da LC nº 214/2025, inclusive para pessoas físicas. O exemplo é ilustrativo.",
+  "fonte": "Receita Federal e CGIBS (Ato Conjunto RFB/CGIBS nº 25/2026)",
+  "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf"
+ },
+ "cadeia": {
+  "titulo": "Do Ato Conjunto nº 25 ao contrato de aluguel entre partes ligadas",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "O ato fixa de 0,35% a 1,00% ao mês do valor de referência como valor de mercado subsidiário."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O Cadastro Imobiliário Brasileiro fornece o valor de referência de cada imóvel."
+   },
+   {
+    "etapa": "Cadastro",
+    "texto": "Imóvel sem inscrição ou com valor de referência desatualizado gera base estimada e discussão."
+   },
+   {
+    "etapa": "Preço",
+    "texto": "Aluguel simbólico entre sócio e empresa deixa de reduzir a base de CBS e IBS."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "A partir de março de 2027, a diferença de base vira tributo a recolher na locação."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Documentar o preço de mercado agora custa menos do que discutir o percentual arbitrado depois."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Aluguéis entre partes relacionadas abaixo da faixa do Ato Conjunto nº 25",
+  "texto": "O ato transforma o valor de referência do CIB em régua para a base de CBS e IBS quando não houver preço de mercado comprovado. Cruzar a carteira de contratos com essa régua mostra, antes de março de 2027, quais locações tendem a ter a base ajustada.",
+  "checklist": [
+   "Todos os imóveis locados ou cedidos a partes relacionadas estão identificados com inscrição no CIB?",
+   "O valor de referência de cada imóvel está disponível ou será estimado pelo Ato Conjunto nº 11/2026?",
+   "Algum aluguel mensal está abaixo de 0,35% (residencial) ou 0,45% (não residencial) do valor de referência?",
+   "Há laudo ou pesquisa de mercado que sustente o valor contratado pelo critério principal?",
+   "O emissor dos documentos de locação está preparado para informar IBS e CBS a partir de 1º/03/2027?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Locações entre partes relacionadas abaixo do mínimo do Ato Conjunto RFB/CGIBS nº 25/2026\n-- Tabela fictícia: contratos_locacao(id, locador, locatario, parte_relacionada, uso, valor_referencia_cib, aluguel_mensal, tem_laudo) | Sintaxe PostgreSQL\nSELECT id, locador, locatario, uso,\n       aluguel_mensal,\n       ROUND(valor_referencia_cib * CASE WHEN uso = 'RESIDENCIAL' THEN 0.0035 ELSE 0.0045 END, 2) AS piso_mensal,\n       ROUND(valor_referencia_cib * CASE WHEN uso = 'RESIDENCIAL' THEN 0.0080 ELSE 0.0100 END, 2) AS teto_mensal,\n       ROUND(valor_referencia_cib * CASE WHEN uso = 'RESIDENCIAL' THEN 0.0035 ELSE 0.0045 END - aluguel_mensal, 2) AS diferenca_base\nFROM contratos_locacao\nWHERE parte_relacionada = TRUE\n  AND tem_laudo = FALSE\n  AND aluguel_mensal < valor_referencia_cib * CASE WHEN uso = 'RESIDENCIAL' THEN 0.0035 ELSE 0.0045 END\nORDER BY diferenca_base DESC;",
+  "ferramenta": "Ato Conjunto RFB/CGIBS nº 25/2026 (texto assinado no site do CGIBS)",
+  "ferramentaUrl": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Ato Conjunto RFB/CGIBS nº 25/2026: faixas de 0,35% a 1,00% ao mês sobre o valor de referência do CIB definem o valor de mercado de imóveis para CBS e IBS",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 25, de 22/12/2026, publicado no DOU de 23/12/2026. Citado entre as fontes da edição de 24/12, ainda sem análise própria; é a Norma Explicada desta edição. Define como se mede o valor de mercado de imóveis quando a operação é gratuita ou abaixo do mercado e esse valor não pode ser apurado pelo critério principal: um percentual mensal sobre o valor de referência do imóvel no Cadastro Imobiliário Brasileiro (CIB). Assinam o secretário especial da Receita Federal e o presidente do Comitê Gestor do IBS.",
+     "pontos": [
+      "Art. 1º: fixa limites mínimos e máximos e parâmetros percentuais sobre o valor de referência de bens imóveis, para determinar o valor de mercado usado como base de cálculo da CBS e do IBS, nos termos do Decreto nº 12.955/2026 e da Resolução CGIBS nº 6/2026.",
+      "Art. 2º: aplica-se às operações sem ônus ou por valor inferior ao de mercado, apenas quando o valor de mercado não puder ser determinado pelo critério principal da regulamentação.",
+      "Art. 3º: faixas mensais sobre o valor de referência: imóveis residenciais de 0,35% a 0,80%; não residenciais de 0,45% a 1,00%; imóveis rurais em arrendamento ou parceria, de 0,30% a 0,65% sobre o valor de referência rural.",
+      "Art. 4º: na locação, no arrendamento e na cessão onerosa, o valor de mercado mensal é o percentual aplicado sobre o valor de referência do imóvel no CIB, e o anual é o mensal multiplicado por 12; a autoridade fiscal pode adotar outro percentual da mesma faixa, em decisão fundamentada.",
+      "Art. 5º: percentuais próprios para direitos reais, como 50% para superfície e concessão de uso, 33% a 50% para usufruto vitalício conforme a idade do titular, 83% do terreno mais benfeitorias no domínio útil e 17% no domínio direto.",
+      "Arts. 6º a 8º: sem valor de referência disponível, aplica-se o procedimento do Ato Conjunto RFB/CGIBS nº 11/2026; os percentuais são revistos todo ano; vigência na data da publicação no DOU e no sítio do CGIBS."
+     ],
+     "literal": "Art. 3º, I: “para os imóveis de uso residencial: mínimo de 0,35% (trinta e cinco centésimos por cento) e máximo de 0,80% (oitenta centésimos por cento), por mês; e”. Art. 3º, II: “para os imóveis de uso não residencial: mínimo de 0,45% (quarenta e cinco centésimos por cento) e máximo de 1,00% (um por cento), por mês.”",
+     "impacto": "Locações, cessões e arrendamentos entre partes relacionadas (sócio que aluga imóvel à própria empresa, holdings patrimoniais, grupos familiares) passam a ter um piso objetivo de base de cálculo quando o valor contratado ficar abaixo do mercado. A obrigação de informar IBS e CBS nos documentos de locação começa em 1º/03/2027 (Ato Conjunto nº 27/2026).",
+     "fontes": [
+      {
+       "nome": "CGIBS (texto assinado)",
+       "data": "23/12/2026",
+       "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf"
+      },
+      {
+       "nome": "Atlas Público (DOU de 23/12/2026)",
+       "data": "23/12/2026",
+       "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-25-de-22-de-dezembro-de-2026-1067587"
+      }
+     ]
+    },
+    {
+     "titulo": "Solução de Consulta nº 232/2026: Receita considera revogada a isenção de Imposto de Importação do Decreto-Lei nº 1.293/1973",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Solução de Consulta nº 232, de 23/12/2026, publicada no DOU de 28/12/2026 e assinada pelo coordenador-geral substituto Daniel Teixeira Prates. Conclui que a isenção de Imposto de Importação prevista no Decreto-Lei nº 1.293/1973 está revogada por não ter sido confirmada por lei posterior, com base no art. 41 do ADCT. Pelo texto disponível no Planalto, o decreto-lei tratava de bens destinados a emissoras de rádio e televisão; a ementa divulgada não descreve o objeto. Pontos extraídos do resumo do DOU publicado pelo Atlas Público; o texto integral deve ser conferido no DOU.",
+     "pontos": [
+      "Conclusão: a isenção de Imposto de Importação do Decreto-Lei nº 1.293/1973 está revogada por falta de confirmação por lei superveniente.",
+      "Fundamento central: art. 41 do ADCT, que extinguiu incentivos setoriais não confirmados por lei.",
+      "Base legal citada: CF, art. 150, § 6º; CTN, arts. 111, II, e 176; Decreto-Lei nº 2.434/1988; Leis nº 7.988/1989, 8.032/1990 e 8.402/1992; Regulamento Aduaneiro (Decreto nº 6.759/2009), arts. 114 a 189.",
+      "Efeito: a hipótese não pode ser aplicada como benefício vigente; a solução vincula a administração tributária e o consulente desde a publicação."
+     ],
+     "literal": "",
+     "impacto": "Importadores que ainda invocam o Decreto-Lei nº 1.293/1973 devem rever a classificação do benefício na DI ou Duimp e provisionar o Imposto de Importação. A solução vincula a Receita e o consulente.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (DOU de 28/12/2026)",
+       "data": "28/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-diz-que-isencao-do-imposto-de-importacao-do-115133"
+      },
+      {
+       "nome": "DOU",
+       "data": "28/12/2026",
+       "url": "https://www.in.gov.br/web/dou/-/solucao-de-consulta-n-232-de-23-de-dezembro-de-2026-752684963"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem atos normativos relevantes de CBS e IBS entre 25/12 e 8h30 de 28/12",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "No portal de notícias da Receita, as publicações mais recentes seguem sendo as de 24/12 (Comunicado Conjunto RFB/CGIBS e canal do PNCT 2027), já tratadas. Sem DOU regular em 25/12 (Natal). No DOU de 28/12, o ato da Receita com efeito tributário identificado é a Solução de Consulta nº 232. Seguem pendentes o ato formal de prorrogação do Programa de Conformidade até 28/02/2027, o ajuste da IN RFB nº 2.356 (retenções) e a instrução normativa que levará os créditos de PIS/Cofins de janeiro e fevereiro para a CBS. A Portaria MF nº 3.709/2026, que aprova o novo regimento interno da Receita, produz efeitos a partir de 30/12/2026.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Retenções, créditos e parametrização de janeiro seguem as regras publicadas até que saiam os ajustes anunciados no comunicado de 24/12. A mudança de regimento pode alterar a unidade responsável por processos em andamento a partir de 30/12.",
+     "fontes": [
+      {
+       "nome": "Receita Federal: últimas notícias",
+       "data": "28/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias"
+      },
+      {
+       "nome": "Receita Federal: Comunicado Conjunto RFB/CGIBS",
+       "data": "24/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+      },
+      {
+       "nome": "Receita Federal: ajuste na estrutura organizacional",
+       "data": "18/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Resolução do Congresso Nacional nº 1/2026 cria comissão mista permanente de proteção de dados, IA e segurança cibernética",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Resolução nº 1/2026 do Congresso Nacional, publicada no DOU de 23/12/2026 e ainda não tratada nas edições anteriores. Cria a CMCIBER, comissão mista permanente com 22 titulares, metade senadores e metade deputados, e igual número de suplentes. Pontos extraídos da cobertura de O Povo; o texto integral deve ser conferido no DOU.",
+     "pontos": [
+      "Composição: 22 membros titulares, divididos igualmente entre Senado e Câmara, com igual número de suplentes; presidente e vice com mandato de um ano, alternando entre as Casas.",
+      "Atribuições legislativas: elaborar e analisar proposições sobre proteção de dados, inteligência artificial e segurança cibernética, e indicar projetos prioritários.",
+      "Fiscalização: acompanhar políticas federais do tema, seus impactos e casos judiciais relevantes, em articulação com órgãos reguladores.",
+      "Encaminhamento: enviar conclusões às duas Casas e ao TCU e propor políticas públicas ao Executivo.",
+      "Vigência: na data da publicação (DOU de 23/12/2026); data de instalação não informada."
+     ],
+     "literal": "",
+     "impacto": "O marco legal da IA, cuja votação na Câmara ficou para fevereiro de 2027, ganha um foro permanente de acompanhamento. Para empresas e escritórios que usam IA com dados de clientes, a tendência é de mais cobrança sobre governança de dados e de agentes.",
+     "fontes": [
+      {
+       "nome": "O Povo",
+       "data": "24/12/2026",
+       "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/congresso-cria-comissao-para-monitorar-protecao-de-dados-ia-e-seguranca-cibernetica.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF: sem fato novo; referendo do acordo da reforma segue para o plenário físico em fevereiro",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Sem decisão nova no período. Segue valendo a homologação do acordo que adiou para 1º/03/2027 a cobrança de CBS, IBS e Imposto Seletivo, com o referendo levado ao plenário físico, que retoma as sessões em 1º/02/2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O calendário de 1º/03/2027 tem efeito imediato. Planejamento de preço e caixa deve prever o cenário de manutenção e o de revisão no plenário.",
+     "fontes": [
+      {
+       "nome": "Agência Brasil",
+       "data": "22/12/2026",
+       "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Tax Prático: sem publicações novas entre 25 e 28/12",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Os itens mais recentes da Tax Prático são de 24/12/2026 (comunicado conjunto, salário mínimo e Atos Conjuntos nº 24 e 25), já tratados nas edições anteriores ou nesta Norma Explicada.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "28/12/2026",
+       "url": "https://www.taxpratico.com.br/"
+      }
+     ]
+    },
+    {
+     "titulo": "Imprensa fala em \"CNPJ Técnico\" para autônomos na apuração assistida; tema corresponde ao CNPJ da pessoa física da reforma",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Reportagem do Diário do Grande ABC de 26/12/2026 resume a transição e afirma que autônomos e pessoas físicas prestadoras de serviço devem se inscrever em um \"CNPJ Técnico\", usado só para identificação na apuração assistida. A matéria não cita norma. O assunto corresponde ao CNPJ da pessoa física contribuinte de CBS e IBS disciplinado pelo ADE Cocad nº 96/2026, explicado na edição de 01/12/2026; a expressão \"CNPJ Técnico\" não aparece no Comunicado Conjunto de 24/12. A matéria também reforça a recomendação de usar janeiro e fevereiro para revisar cadastro de produtos e testar emissão.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Profissionais autônomos que serão contribuintes de CBS e IBS devem confirmar o enquadramento pelo ADE Cocad nº 96/2026, e não pela denominação usada na imprensa.",
+     "fontes": [
+      {
+       "nome": "Diário do Grande ABC",
+       "data": "26/12/2026",
+       "url": "https://dgabc.com.br/Noticia/4376378/empresas-ganham-mais-dois-meses-para-adaptacao-a-reforma-tributaria"
+      },
+      {
+       "nome": "Receita Federal (Comunicado Conjunto)",
+       "data": "24/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: Muse, agente da Meta, chega a 9,2 milhões de usuários diários três meses após o lançamento",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Estimativa do Citi com dados da Sensor Tower, publicada pela Exame em 26/12/2026: cerca de 9,17 milhões de usuários ativos diários na parcial de dezembro, ante 5,34 milhões em novembro (alta de 72%). Cerca de 70% dos downloads desde novembro vieram de fora dos EUA. No Brasil desde 3/12, o Muse funciona em português, inclusive no WhatsApp, com mais de 20 conectores e ações como compras e envio de e-mails mediante autorização. O Citi projeta até US$ 27 bilhões de receita anual em 2030.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Clientes e consumidores passam a delegar compras e mensagens a agentes dentro do WhatsApp. Pequenos negócios que vendem por esse canal precisam de catálogo, preços e políticas claros para serem lidos por agentes.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "26/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/muse-meta-usuarios-diarios-citi/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech e dados: valor de referência do CIB vira parâmetro de base de cálculo de CBS e IBS em imóveis",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Com o Ato Conjunto RFB/CGIBS nº 25/2026, o valor de referência do imóvel no Cadastro Imobiliário Brasileiro (CIB) passa a ser a base sobre a qual se aplicam os percentuais mensais que definem o valor de mercado em operações gratuitas ou abaixo do mercado. Quando o valor de referência não estiver disponível, vale o procedimento de estimativa do Ato Conjunto RFB/CGIBS nº 11/2026. O cadastro imobiliário deixa de ser só informação patrimonial e passa a influenciar o tributo.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Escritórios que atendem holdings e empresas com imóveis devem levantar a inscrição de cada imóvel no CIB e o valor de referência, cruzando com os contratos de locação para medir o risco de ajuste da base a partir de 1º/03/2027.",
+     "fontes": [
+      {
+       "nome": "CGIBS (Ato Conjunto nº 25)",
+       "data": "23/12/2026",
+       "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "23/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-fixam-percentuais-para-estimar-o-114799"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Runflow triplica receita em 2026 vendendo gestão de agentes de IA para setores regulados",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Reportagem do Startups.com.br de 28/12/2026: fundada em agosto de 2025 por Edmee Moreira (CEO), Danrley Morais (CTO) e Mariana Pastorelli (COO), ex-sócios da LinkAPI, a Runflow se apresenta como \"RH dos agentes de IA\": cria, conecta e monitora agentes em empresas, com permissões, rastreabilidade e uma camada que tenta barrar o envio de dados sensíveis aos modelos. Segundo a empresa, a receita triplicou em 2026 e a meta é crescer seis vezes em 2027; tem 27 funcionários e captou R$ 7 milhões em julho. Os números são declarações da empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mostra onde está a demanda: empresas reguladas aceitam agentes de IA desde que haja controle de acesso e registro do que o agente fez, exigência que também vale para escritórios contábeis com dados fiscais de clientes.",
+     "fontes": [
+      {
+       "nome": "Startups.com.br",
+       "data": "28/12/2026",
+       "url": "https://startups.com.br/negocios/top3-apos-triplicar-receita-runflow-quer-crescer-seis-vezes-em-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: uso de IA no trabalho sobe para 24% no Brasil, e agentes marcam o balanço de 2026",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Retrospectiva da Forbes Brasil de 27/12/2026 reúne dados do ano: pela Datafolha (junho), o uso de IA no trabalho entre quem conhece a tecnologia subiu de 17% para 24%, e o medo de perder o emprego caiu de 56% para 48%. O ChatGPT soma 1,2 bilhão de usuários semanais, e o ano foi marcado por agentes que executam tarefas, anúncios em chatbots e a primeira invasão autônoma por IA documentada publicamente.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A IA já faz parte da rotina de um quarto de quem a conhece. Para profissionais fiscais, a diferenciação passa a estar em combinar o domínio tributário com dados e automação, e não no simples uso da ferramenta.",
+     "fontes": [
+      {
+       "nome": "Forbes Brasil",
+       "data": "27/12/2026",
+       "url": "https://forbes.com.br/forbes-tech/2026/12/o-ano-da-ia-agentes-anuncios-processos-e-uma-invasao-sem-ordem-humana/"
+      }
+     ]
+    },
+    {
+     "titulo": "Ferramentas: Google anuncia publicação gratuita no AI Studio de apps criados com Codex e Claude Code",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Logan Kilpatrick, do Google, anunciou no X em 27/12/2026 que apps feitos com Codex, Claude Code, Antigravity ou Open Code poderão ser publicados de graça no Google AI Studio. O recurso está em teste inicial, sem data. Hoje o plano gratuito permite até 10 apps (eram 2 até 15/12), só para contas pessoais sem histórico de cobrança no Google Cloud; apps que chamam o Gemini consomem a chave do dono.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Reduz o custo de colocar no ar protótipos internos, como calculadoras fiscais ou conferências de notas. Atenção: contas Workspace ficam fora, e dados de clientes não devem ir para apps públicos sem controle de acesso.",
+     "fontes": [
+      {
+       "nome": "Antihype",
+       "data": "27/12/2026",
+       "url": "https://antihype.com.br/c/ia/google-ai-studio-publicar-app-codex-claude-code-gratis/"
+      }
+     ]
+    },
+    {
+     "titulo": "Empresas: Nvidia quer desenvolver modelos de IA de fronteira com base em modelos abertos",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Em podcast divulgado em 22/12 e noticiado pela Exame em 26/12/2026, o CEO da Nvidia, Jensen Huang, disse que a empresa pretende avançar em modelos de linguagem de fronteira, usando modelos abertos que parceiros como Mistral, Perplexity e Cognition adaptam a tarefas específicas. O Nemotron 4 Super, primeiro modelo da nova geração, está previsto para o início de 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Mais modelos abertos de qualidade ampliam a opção de rodar IA na infraestrutura da própria empresa, o que interessa a quem lida com dados protegidos por sigilo fiscal.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "26/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/nvidia-modelos-ia-jensen-huang/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Fim da adesão ao Refis-CE (ICMS, IPVA e ITCD)",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "OKariri",
+   "url": "https://okariri.com/ceara/cearenses-tem-ate-30-de-dezembro-para-regularizar-dividas-de-icms-ipva-e-itcd/"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Fim da adesão às transações dos Editais RFB nº 9 e 10/2026 (contencioso administrativo), prorrogada pela Portaria RFB nº 742/2026",
+   "afetados": "Contribuintes com litígio administrativo na Receita",
+   "fonte": "Oset",
+   "url": "https://oset.com.br/transacao-tributaria-prazos-portaria-rfb-742/"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Início dos efeitos do novo regimento interno da Receita (Portaria MF nº 3.709/2026)",
+   "afetados": "Contribuintes com processos na Receita",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Fim do regime de caixa no Simples: valores não recebidos entram na apuração de dezembro (Resolução CGSN nº 196/2026)",
+   "afetados": "Optantes do Simples que usaram o regime de caixa em 2026",
+   "fonte": "Paraíba Business",
+   "url": "https://paraibabusiness.com.br/simples-nacional-vendas-a-receber-entram-na-apuracao-de-dezembro-define-cgsn/"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Destaque de CBS (10,4%) e IBS (0,1%) nos documentos do regime regular, sem recolhimento",
+   "afetados": "Empresas do regime regular",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+  },
+  {
+   "data": "29/01/2027",
+   "obrigacao": "1ª parcela do ICMS das vendas de dezembro no Ceará; fim da adesão aos Editais PGDAU nº 6 e 9/2026 da PGFN",
+   "afetados": "Comerciantes cearenses do regime normal; devedores inscritos em dívida ativa da União",
+   "fonte": "Diário do Nordeste; Oset",
+   "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/elmano-assina-decreto-que-permite-parcelar-icms-das-vendas-de-dezembro-em-tres-vezes-no-ceara-1.3814066"
+  },
+  {
+   "data": "26/02/2027",
+   "obrigacao": "2ª parcela do ICMS das vendas de dezembro no Ceará",
+   "afetados": "Comerciantes cearenses que aderirem",
+   "fonte": "Diário do Nordeste",
+   "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/elmano-assina-decreto-que-permite-parcelar-icms-das-vendas-de-dezembro-em-tres-vezes-no-ceara-1.3814066"
+  },
+  {
+   "data": "1º/03/2027",
+   "obrigacao": "Início da cobrança de CBS, IBS e Imposto Seletivo; obrigação de informar IBS e CBS nos documentos de locação e do Simples",
+   "afetados": "Contribuintes em geral",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+  },
+  {
+   "data": "31/03/2027",
+   "obrigacao": "3ª parcela do ICMS das vendas de dezembro no Ceará",
+   "afetados": "Comerciantes cearenses que aderirem",
+   "fonte": "Diário do Nordeste",
+   "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/elmano-assina-decreto-que-permite-parcelar-icms-das-vendas-de-dezembro-em-tres-vezes-no-ceara-1.3814066"
+  }
+ ],
+ "acoes": [
+  "Mapear as locações e cessões de imóveis entre clientes e seus sócios ou empresas do grupo e comparar cada aluguel com a faixa do Ato Conjunto nº 25 sobre o valor de referência do CIB.",
+  "Rodar a consulta SQL de conferência sobre a carteira de contratos e levar o resultado para um painel no Power BI com a diferença de base por cliente, priorizando quem não tem laudo de mercado.",
+  "Conferir no DOE, assim que publicado, o número e as condições do decreto de parcelamento do ICMS de dezembro e verificar já esta semana a regularidade dos clientes cearenses na Sefaz-CE e no Cadine.",
+  "Fechar a apuração de dezembro dos optantes do Simples que usaram o regime de caixa, incluindo os valores a receber em 31/12/2026.",
+  "Testar um assistente de IA para extrair partes, valor, área e prazo dos contratos de locação dos clientes, com conferência humana e sem enviar dados identificados a ferramentas sem controle de acesso."
+ ],
+ "glossario": [
+  {
+   "termo": "CIB",
+   "def": "Cadastro Imobiliário Brasileiro, que reúne a identificação dos imóveis urbanos e rurais e seu valor de referência."
+  },
+  {
+   "termo": "Valor de referência",
+   "def": "Valor atribuído ao imóvel no CIB, usado como base para estimar o valor de mercado na CBS e no IBS."
+  },
+  {
+   "termo": "Valor de mercado",
+   "def": "Preço que partes independentes praticariam; base de CBS e IBS em operações gratuitas ou subavaliadas."
+  },
+  {
+   "termo": "Operação não onerosa",
+   "def": "Fornecimento sem contrapartida financeira, como comodato ou cessão gratuita."
+  },
+  {
+   "termo": "Direito real",
+   "def": "Direito sobre o imóvel, como usufruto, superfície ou domínio útil, com percentuais próprios no Ato Conjunto nº 25."
+  },
+  {
+   "termo": "Solução de Consulta",
+   "def": "Resposta da Receita a consulta formal; vincula a administração e o consulente."
+  },
+  {
+   "termo": "Cadine",
+   "def": "Cadastro de inadimplentes do Estado do Ceará, que pode impedir acesso a benefícios fiscais."
+  },
+  {
+   "termo": "CMCIBER",
+   "def": "Comissão mista permanente do Congresso para proteção de dados, IA e segurança cibernética."
+  },
+  {
+   "termo": "Governança de agentes",
+   "def": "Controle de permissões, registro de ações e proteção de dados de agentes de IA dentro da empresa."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "CGIBS",
+   "data": "23/12/2026",
+   "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 25, de 22/12/2026 (texto assinado)"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "23/12/2026",
+   "url": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-25-de-22-de-dezembro-de-2026-1067587",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 25 no DOU"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "28/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-diz-que-isencao-do-imposto-de-importacao-do-115133",
+   "titulo": "Solução de Consulta nº 232/2026 (DOU de 28/12/2026)"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "28/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias",
+   "titulo": "Notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "24/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "titulo": "Comunicado Conjunto RFB/CGIBS"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "18/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional",
+   "titulo": "Ajuste na estrutura organizacional (Portaria MF nº 3.709)"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "28/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-28-12-2026",
+   "titulo": "Agenda tributária: dia 28/12/2026"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "28/12/2026",
+   "url": "https://www.taxpratico.com.br/",
+   "titulo": "Página inicial e atos do dia"
+  },
+  {
+   "nome": "Diário do Nordeste",
+   "data": "24/12/2026",
+   "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/elmano-assina-decreto-que-permite-parcelar-icms-das-vendas-de-dezembro-em-tres-vezes-no-ceara-1.3814066",
+   "titulo": "Decreto permite parcelar ICMS das vendas de dezembro em três vezes"
+  },
+  {
+   "nome": "NE9",
+   "data": "28/12/2026",
+   "url": "https://ne9.com.br/ceara-parcela-icms-dezembro-tres-vezes-2027",
+   "titulo": "Comerciantes do Ceará poderão dividir ICMS"
+  },
+  {
+   "nome": "OpiniãoCE",
+   "data": "24/12/2026",
+   "url": "https://www.opiniaoce.com.br/economia/2026/12/24/elmano-autoriza-comerciantes-do-ceara-a-parcelar-icms-de-dezembro-em-tres-vezes/",
+   "titulo": "Parcelamento do ICMS de dezembro"
+  },
+  {
+   "nome": "O Povo",
+   "data": "24/12/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/congresso-cria-comissao-para-monitorar-protecao-de-dados-ia-e-seguranca-cibernetica.html",
+   "titulo": "Congresso cria comissão de proteção de dados, IA e segurança cibernética"
+  },
+  {
+   "nome": "Diário do Grande ABC",
+   "data": "26/12/2026",
+   "url": "https://dgabc.com.br/Noticia/4376378/empresas-ganham-mais-dois-meses-para-adaptacao-a-reforma-tributaria",
+   "titulo": "Empresas ganham mais dois meses para adaptação à reforma"
+  },
+  {
+   "nome": "Agência Brasil",
+   "data": "22/12/2026",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+   "titulo": "STF levará reforma tributária ao plenário físico"
+  },
+  {
+   "nome": "Oset",
+   "data": "01/11/2026",
+   "url": "https://oset.com.br/transacao-tributaria-prazos-portaria-rfb-742/",
+   "titulo": "Prazos de transação tributária"
+  },
+  {
+   "nome": "Paraíba Business",
+   "data": "26/11/2026",
+   "url": "https://paraibabusiness.com.br/simples-nacional-vendas-a-receber-entram-na-apuracao-de-dezembro-define-cgsn/",
+   "titulo": "Fim do regime de caixa no Simples (Resolução CGSN nº 196)"
+  },
+  {
+   "nome": "OKariri",
+   "data": "",
+   "url": "https://okariri.com/ceara/cearenses-tem-ate-30-de-dezembro-para-regularizar-dividas-de-icms-ipva-e-itcd/",
+   "titulo": "Refis-CE até 30/12"
+  },
+  {
+   "nome": "Exame",
+   "data": "26/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/muse-meta-usuarios-diarios-citi/",
+   "titulo": "Muse chega a 9,2 milhões de usuários diários"
+  },
+  {
+   "nome": "Exame",
+   "data": "26/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/nvidia-modelos-ia-jensen-huang/",
+   "titulo": "Nvidia aposta em modelos de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "26/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/elon-musk-ia-humanos-2027/",
+   "titulo": "Musk prevê IA superando humanos em 2027"
+  },
+  {
+   "nome": "Exame",
+   "data": "24/02/2026",
+   "url": "https://exame.com/negocios/empresa-de-ia-cresce-150-sem-investidor-e-mira-dobrar-receita-em-2026/",
+   "titulo": "AutoU cresce 150% sem investidor"
+  },
+  {
+   "nome": "Startups.com.br",
+   "data": "28/12/2026",
+   "url": "https://startups.com.br/negocios/top3-apos-triplicar-receita-runflow-quer-crescer-seis-vezes-em-2027/",
+   "titulo": "Runflow triplica receita"
+  },
+  {
+   "nome": "InfoMoney",
+   "data": "23/03/2026",
+   "url": "https://www.infomoney.com.br/colunistas/terapia-de-ideias/o-que-voce-pode-aprender-com-a-startup-viver-de-ia-que-projeta-faturar-r-100-milhoes-em-2026/",
+   "titulo": "Lições da Viver de IA"
+  },
+  {
+   "nome": "Forbes Brasil",
+   "data": "27/12/2026",
+   "url": "https://forbes.com.br/forbes-tech/2026/12/o-ano-da-ia-agentes-anuncios-processos-e-uma-invasao-sem-ordem-humana/",
+   "titulo": "O ano da IA"
+  },
+  {
+   "nome": "Antihype",
+   "data": "27/12/2026",
+   "url": "https://antihype.com.br/c/ia/google-ai-studio-publicar-app-codex-claude-code-gratis/",
+   "titulo": "Google AI Studio publicará apps de Codex e Claude Code"
+  },
+  {
+   "nome": "Canaltech",
+   "data": "26/12/2026",
+   "url": "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/",
+   "titulo": "13 lançamentos marcantes de IA em 2026"
+  }
+ ]
+}
