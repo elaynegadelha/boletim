@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-29",
+  "titulo": "PGFN fixa regras para IA generativa, e 20% dos estabelecimentos ainda não destacam CBS na nota",
+  "atencao": "Quem está no regime regular e ainda não destaca CBS precisa corrigir o emissor antes de 1º/01/2027, quando o destaque passa a 10,4% de CBS e 0,1% de IBS. O período sem penalidade vai até 28/02/2027, mas depende de melhora contínua das notas, e o Painel da Reforma Tributária mostra que 20% dos estabelecimentos ainda não destacam o tributo em nenhuma nota. No Ceará, a adesão ao Refis-CE (ICMS, IPVA e ITCD) termina em 30/12/2026, e só vale com a guia à vista ou a primeira parcela paga até essa data: gerar o DAE não basta. Notícias sobre teto do MEI de R$ 110 mil em 2027 não indicam lei publicada; até lá, o limite continua R$ 81 mil.",
+  "norma": "Portaria PGFN/MF nº 3.796/2026 (governança e uso de IA generativa na PGFN)",
+  "conexao": "A portaria da PGFN, o estudo do GPT-4 com balanços e a integração da Caveo apontam para a mesma regra de uso da IA sobre dados fiscais. A PGFN exige validação humana e registro do uso de IA no próprio documento. O estudo mostra que o modelo prevê lucros melhor que analistas, mas erra com confiança. A Caveo leva DRE e guias aos assistentes só com aprovação do cliente. Do lado do fisco e do lado do contribuinte, o diferencial deixa de ser usar IA e passa a ser provar quem conferiu o resultado.",
+  "tags": [
+   "Reforma Tributária",
+   "CBS e IBS",
+   "PGFN",
+   "IA",
+   "Dados",
+   "Simples Nacional",
+   "Ceará"
+  ]
+ },
+ {
   "date": "2026-12-28",
   "titulo": "Imóvel abaixo do mercado ganha piso para CBS e IBS, e Ceará divide ICMS de dezembro em três parcelas",
   "atencao": "O Ato Conjunto nº 25 só se aplica quando o valor de mercado do imóvel não puder ser apurado pelo critério principal da regulamentação (art. 2º), e a autoridade fiscal pode escolher outro percentual dentro da faixa, com fundamentação. Quem aluga imóvel a empresa ligada por valor baixo deve documentar agora o preço de mercado (laudo ou pesquisa comparável): sem isso, a base pode subir para 0,45% a 1,00% ao mês do valor de referência do CIB nos imóveis não residenciais. A cobrança de CBS e IBS e a obrigação de informá-los nos documentos de locação começam em 1º/03/2027. No Ceará, o decreto do parcelamento do ICMS de dezembro não teve número nem publicação no DOE divulgados pelas fontes até a manhã de 28/12: as condições devem ser conferidas no texto oficial antes de contar com o fôlego no caixa.",

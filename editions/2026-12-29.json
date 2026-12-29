@@ -1,0 +1,725 @@
+{
+ "date": "2026-12-29",
+ "titulo": "PGFN fixa regras para IA generativa, e 20% dos estabelecimentos ainda não destacam CBS na nota",
+ "periodo": "Segunda-feira, 28/12/2026 (dia inteiro), até 8h30 de terça-feira, 29/12/2026. Sem fim de semana ou feriado no intervalo. Inclui o DOU de 28/12 e os dados do Painel da Reforma Tributária divulgados no mesmo dia.",
+ "tags": [
+  "Reforma Tributária",
+  "CBS e IBS",
+  "PGFN",
+  "IA",
+  "Dados",
+  "Simples Nacional",
+  "Ceará"
+ ],
+ "atencao": "Quem está no regime regular e ainda não destaca CBS precisa corrigir o emissor antes de 1º/01/2027, quando o destaque passa a 10,4% de CBS e 0,1% de IBS. O período sem penalidade vai até 28/02/2027, mas depende de melhora contínua das notas, e o Painel da Reforma Tributária mostra que 20% dos estabelecimentos ainda não destacam o tributo em nenhuma nota. No Ceará, a adesão ao Refis-CE (ICMS, IPVA e ITCD) termina em 30/12/2026, e só vale com a guia à vista ou a primeira parcela paga até essa data: gerar o DAE não basta. Notícias sobre teto do MEI de R$ 110 mil em 2027 não indicam lei publicada; até lá, o limite continua R$ 81 mil.",
+ "destaques": [
+  "PGFN: Portaria PGFN/MF nº 3.796 (DOU de 28/12) exige validação humana de todo conteúdo gerado por IA e registro do uso em decisões e manifestações, a partir de 27/01/2027.",
+  "Painel da Reforma: 80,3% das notas já destacam CBS, mas 20% dos estabelecimentos não destacam em nenhuma nota.",
+  "Ceará: adesão ao Refis-CE termina amanhã, 30/12, com pagamento da guia ou da 1ª parcela até essa data.",
+  "IA: Microsoft integra GPT-6.3 Astra e Claude Opus e Sonnet 5.6 ao Copilot e ao Foundry; Caveo leva conta PJ, guias e DRE aos assistentes de IA.",
+  "MEI: notícia de teto de R$ 110 mil em 2027 diverge do anúncio da Câmara de que a atualização fica para votação em 2027."
+ ],
+ "conexao": {
+  "texto": "A portaria da PGFN, o estudo do GPT-4 com balanços e a integração da Caveo apontam para a mesma regra de uso da IA sobre dados fiscais. A PGFN exige validação humana e registro do uso de IA no próprio documento. O estudo mostra que o modelo prevê lucros melhor que analistas, mas erra com confiança. A Caveo leva DRE e guias aos assistentes só com aprovação do cliente. Do lado do fisco e do lado do contribuinte, o diferencial deixa de ser usar IA e passa a ser provar quem conferiu o resultado.",
+  "liga": [
+   "Portaria PGFN/MF nº 3.796/2026 (IA generativa na PGFN)",
+   "Estudo GPT-4 x analistas na leitura de balanços (Exame)",
+   "Caveo: conta PJ e contabilidade nos assistentes de IA via MCP"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza ou da Assembleia no período. A adesão ao Refis-CE (Lei nº 19.915/2026), para ICMS, IPVA e ITCD com fatos geradores até 30/04/2026, termina em 30/12/2026: o acordo só vale com a guia à vista ou a primeira parcela paga até essa data, com descontos de até 100% de multas e juros no pagamento à vista e parcela mínima de R$ 200. O decreto que permite pagar o ICMS das vendas de dezembro em três parcelas, anunciado em 24/12, seguia sem número e sem publicação no DOE divulgados pela imprensa em 28/12.",
+  "olho": "Para empresas de Fortaleza com débito estadual, a semana tem duas decisões de caixa ligadas: o Refis encerra em 30/12, e o parcelamento do ICMS de dezembro, segundo a imprensa, exige regularidade fiscal e ausência de registro no Cadine. Quitar ou parcelar pendências no Refis pode ser a condição para usar o fôlego de janeiro a março. No plano nacional, a regra de destaque da CBS a partir de 1º/01 alcança todo comércio cearense do regime regular, e o caso da Jota, fundada por um cearense, mostra que agentes de IA já cuidam das finanças de pequenos negócios pelo WhatsApp."
+ },
+ "normaExplicada": {
+  "norma": "Portaria PGFN/MF nº 3.796, de 22/12/2026, publicada no DOU de 28/12/2026",
+  "ementa": "Institui a Política de Governança, Segurança e Uso de Inteligência Artificial Generativa no âmbito da Procuradoria-Geral da Fazenda Nacional.",
+  "pontos": [
+   "Art. 1º: institui a Política de Governança, Segurança e Uso de Inteligência Artificial Generativa da PGFN, aplicável a procuradores, servidores, terceirizados, estagiários e demais agentes que atuam no órgão.",
+   "Art. 4º: dados institucionais de acesso restrito ou estratégicos só podem ser tratados em ferramentas de IA generativa institucionais; ficam vedadas ferramentas de terceiros e abertas na internet, e o cadastro com credenciais institucionais em ferramentas não institucionais.",
+   "Art. 5º: o armazenamento definitivo e as cópias de segurança devem ficar em centros de dados localizados no território nacional, com exceções restritas; nuvem de governo tem preferência sobre nuvem pública nacional e, só excepcionalmente, internacional.",
+   "Art. 8º, § 2º: todo conteúdo ou resultado gerado por IA generativa deve ser validado previamente por agente público; a IA apoia, mas não substitui, a decisão.",
+   "Art. 16: o uso de IA generativa em decisões e manifestações deve ser informado aos interessados e registrado no corpo do documento.",
+   "Arts. 17, 18 e 20: em 90 dias, a PGFN deve criar um modelo de avaliação de riscos e um subcomitê de governança de IA generativa no CETI/PGFN; a portaria entra em vigor 30 dias após a publicação (27/01/2027)."
+  ],
+  "literal": "Art. 8º, § 2º: “O conteúdo ou resultado gerado por IA generativa deve ser previamente validado por agente público” (trecho). Art. 16 (trecho): o uso em decisões e manifestações “deverá ser informado aos interessados e registrado no corpo do documento”. Art. 20: “Esta Portaria entra em vigor trinta dias após a data de sua publicação.”",
+  "oQueDiz": "A PGFN, que cobra a dívida ativa da União e negocia transações tributárias, passa a ter regras próprias para usar IA generativa. Dados sigilosos ou estratégicos só podem ser processados em ferramentas institucionais, com armazenamento no Brasil. Todo resultado gerado por IA precisa ser validado por um agente público antes de ser usado, e quando a IA for usada em decisões e manifestações isso deve ser informado ao interessado e registrado no corpo do documento. Em 90 dias, o órgão define um modelo de avaliação de riscos e cria um subcomitê de governança.",
+  "porQue": "O órgão lida com dados protegidos por sigilo fiscal de milhões de devedores e já usa automação na cobrança. Sem regra, o uso de ferramentas abertas exporia esses dados e deixaria sem controle decisões apoiadas por modelos que podem produzir informações falsas. A portaria segue a linha de políticas semelhantes do governo federal e cria um dever de transparência perante o contribuinte.",
+  "datas": [
+   {
+    "data": "28/12/2026",
+    "quem": "Publicação no DOU"
+   },
+   {
+    "data": "27/01/2027",
+    "quem": "Início da vigência (30 dias após a publicação, art. 20)"
+   },
+   {
+    "data": "Até 28/03/2027",
+    "quem": "Prazo de 90 dias para o modelo de avaliação de riscos e o subcomitê de IA generativa (arts. 17 e 18; data estimada a partir da publicação)"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: transação de dívida ativa de uma distribuidora de Fortaleza (números ilustrativos)",
+   "passos": [
+    "A Distribuidora Parangaba (fictícia), de Fortaleza, tem R$ 480.000 inscritos em dívida ativa da União e pede transação na PGFN em fevereiro de 2027.",
+    "A manifestação da PGFN que analisa a capacidade de pagamento foi preparada com apoio de IA generativa. Pelo art. 16, o documento precisa informar isso no próprio texto.",
+    "Ao conferir, o contador da empresa identifica que a manifestação considerou receita bruta anual de R$ 4,8 milhões, quando a ECF informa R$ 2,4 milhões (erro ilustrativo).",
+    "Com o registro do uso de IA e o erro documentado, a empresa pede revisão: a capacidade de pagamento menor pode alterar o desconto e o número de parcelas da proposta.",
+    "Resultado: o registro não anula a manifestação, mas dá ao contribuinte um ponto objetivo de conferência; quem não lê o documento perde essa oportunidade."
+   ]
+  },
+  "oQueFazer": [
+   "Ler com atenção, a partir de 27/01/2027, toda decisão ou manifestação da PGFN em processos de clientes e verificar se há registro de uso de IA generativa.",
+   "Conferir números, períodos e fundamentos citados nessas manifestações com a escrituração do cliente (ECF, EFD, balanço) antes de aceitar ou contestar.",
+   "Adotar no escritório política equivalente: dados fiscais de clientes só em ferramentas autorizadas, validação humana de todo resultado e registro de quando a IA foi usada.",
+   "Acompanhar a publicação do modelo de avaliação de riscos e do subcomitê de IA, previstos em 90 dias."
+  ],
+  "cuidado": "A portaria rege o trabalho interno da PGFN; ela não muda prazos, descontos ou regras de transação e não cria, por si, causa de nulidade. O registro do uso de IA é instrumento de conferência: o argumento de defesa continua sendo o erro de fato ou de direito demonstrado. A vigência começa em 27/01/2027; atos anteriores não estão sujeitos ao dever de registro.",
+  "fonte": "Procuradoria-Geral da Fazenda Nacional / Ministério da Fazenda (DOU de 28/12/2026)",
+  "url": "https://www.in.gov.br/web/dou/-/portaria-pgfn/mf-n-3.796-de-22-de-dezembro-de-2026-752683115"
+ },
+ "cadeia": {
+  "titulo": "Da Portaria PGFN/MF nº 3.796 à negociação da dívida ativa",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A portaria exige validação humana e registro do uso de IA generativa nas decisões e manifestações da PGFN."
+   },
+   {
+    "etapa": "Processo",
+    "texto": "Análises de transação, defesas e cobranças apoiadas por IA passam a informar isso no próprio documento a partir de 27/01/2027."
+   },
+   {
+    "etapa": "Dado",
+    "texto": "Os dados fiscais dos devedores só podem ser processados em ferramentas institucionais, com armazenamento no Brasil."
+   },
+   {
+    "etapa": "Preço ou crédito",
+    "texto": "Capacidade de pagamento, descontos e parcelas calculados com apoio de IA ficam sujeitos a conferência pelo contribuinte."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Um erro de base identificado e contestado pode mudar o valor das parcelas da transação."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Empresa e escritório passam a ler cada manifestação com a escrituração ao lado e a adotar política própria de IA."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Notas sem destaque de CBS antes de 1º/01/2027",
+  "texto": "O Painel da Reforma Tributária mostra que 20% dos estabelecimentos não destacam CBS em nenhuma nota e 22,7% destacam só em parte. Medir o mesmo indicador na carteira de clientes mostra quem precisa ajustar o emissor antes de o destaque passar a 10,4% de CBS e 0,1% de IBS.",
+  "checklist": [
+   "Quais clientes do regime regular emitiram notas sem o grupo de CBS e IBS preenchido em dezembro?",
+   "O percentual de notas com destaque de cada cliente está acima ou abaixo dos 80,3% da média nacional?",
+   "O emissor já está configurado com as alíquotas de 10,4% (CBS) e 0,1% (IBS) para 1º/01/2027?",
+   "As notas sem destaque se concentram em algum CFOP, série ou estabelecimento?",
+   "Há cliente do Simples Nacional sendo tratado por engano como regime regular, ou o contrário?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Percentual de notas com destaque de CBS por cliente em dezembro/2026\n-- Tabela fictícia: notas_emitidas(id, cnpj_cliente, regime, data_emissao, valor_cbs) | Sintaxe PostgreSQL\nSELECT cnpj_cliente,\n       COUNT(*) AS total_notas,\n       SUM(CASE WHEN valor_cbs IS NULL OR valor_cbs = 0 THEN 1 ELSE 0 END) AS sem_cbs,\n       ROUND(100.0 * SUM(CASE WHEN valor_cbs > 0 THEN 1 ELSE 0 END) / COUNT(*), 1) AS pct_com_cbs\nFROM notas_emitidas\nWHERE regime = 'REGULAR'\n  AND data_emissao BETWEEN '2026-12-01' AND '2026-12-31'\nGROUP BY cnpj_cliente\nHAVING ROUND(100.0 * SUM(CASE WHEN valor_cbs > 0 THEN 1 ELSE 0 END) / COUNT(*), 1) < 80.3\nORDER BY pct_com_cbs;",
+  "ferramenta": "Comunicado conjunto RFB/CGIBS de 24/12/2026 (destaque a partir de 1º/01/2027)",
+  "ferramentaUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Portaria PGFN/MF nº 3.796/2026: PGFN só usa IA generativa com validação humana e terá de informar o uso em decisões e manifestações",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Portaria PGFN/MF nº 3.796, de 22/12/2026, publicada no DOU de 28/12/2026. Institui a política de governança, segurança e uso de IA generativa na Procuradoria-Geral da Fazenda Nacional. É a Norma Explicada desta edição. Dados fiscais sigilosos ou estratégicos ficam restritos a ferramentas institucionais, o resultado da IA precisa ser validado por um agente público e o uso em decisões e manifestações deve ser informado aos interessados e registrado no próprio documento.",
+     "pontos": [
+      "Art. 1º: institui a Política de Governança, Segurança e Uso de Inteligência Artificial Generativa da PGFN, aplicável a procuradores, servidores, terceirizados, estagiários e demais agentes que atuam no órgão.",
+      "Art. 4º: dados institucionais de acesso restrito ou estratégicos só podem ser tratados em ferramentas de IA generativa institucionais; ficam vedadas ferramentas de terceiros e abertas na internet, e o cadastro com credenciais institucionais em ferramentas não institucionais.",
+      "Art. 5º: o armazenamento definitivo e as cópias de segurança devem ficar em centros de dados localizados no território nacional, com exceções restritas; nuvem de governo tem preferência sobre nuvem pública nacional e, só excepcionalmente, internacional.",
+      "Art. 8º, § 2º: todo conteúdo ou resultado gerado por IA generativa deve ser validado previamente por agente público; a IA apoia, mas não substitui, a decisão.",
+      "Art. 16: o uso de IA generativa em decisões e manifestações deve ser informado aos interessados e registrado no corpo do documento.",
+      "Arts. 17, 18 e 20: em 90 dias, a PGFN deve criar um modelo de avaliação de riscos e um subcomitê de governança de IA generativa no CETI/PGFN; a portaria entra em vigor 30 dias após a publicação (27/01/2027)."
+     ],
+     "literal": "Art. 8º, § 2º: “O conteúdo ou resultado gerado por IA generativa deve ser previamente validado por agente público” (trecho). Art. 16 (trecho): o uso em decisões e manifestações “deverá ser informado aos interessados e registrado no corpo do documento”. Art. 20: “Esta Portaria entra em vigor trinta dias após a data de sua publicação.”",
+     "impacto": "Para contribuintes com débitos inscritos em dívida ativa, transações e defesas na PGFN: a partir de 27/01/2027, data de início da vigência, manifestações e decisões que usarem IA generativa devem trazer esse registro, o que abre espaço para conferir e contestar fundamentos e cálculos. Para escritórios contábeis, a portaria funciona como modelo de política interna de IA sobre dados fiscais de clientes.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (reprodução do DOU)",
+       "data": "28/12/2026",
+       "url": "https://atlaspublico.com.br/regulacao/dou/portaria-pgfn-mf-n-3-796-de-22-de-dezembro-de-2026-1071022"
+      },
+      {
+       "nome": "Diário Oficial da União",
+       "data": "28/12/2026",
+       "url": "https://www.in.gov.br/web/dou/-/portaria-pgfn/mf-n-3.796-de-22-de-dezembro-de-2026-752683115"
+      }
+     ]
+    },
+    {
+     "titulo": "Painel da Reforma Tributária: 80,3% das notas já destacam CBS, mas 20% dos estabelecimentos ainda não informam o tributo",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Dados do Painel da Reforma Tributária da Receita Federal, divulgados pela Agência Brasil em 28/12/2026, mostram que, no acumulado de 30 dias até 27/12, 80,3% dos 6,03 bilhões de documentos fiscais emitidos destacaram a CBS, ante 75,2% em 4/12. Entre 1,54 milhão de estabelecimentos fornecedores, 57,2% destacam a CBS em todas as notas, 22,7% em parte delas e 20% em nenhuma. A reportagem menciona dedução da CBS e do IBS de teste de outros tributos; o comunicado conjunto RFB/CGIBS de 24/12 informa que não há recolhimento de CBS e IBS até 28/02/2027 e que os tributos atuais seguem sendo pagos pelas regras vigentes, que prevalecem como referência oficial.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas do regime regular que ainda não destacam a CBS têm até 28/02/2027 sem penalidade, mas a proteção do Programa de Conformidade depende de melhora contínua das notas. A partir de 1º/01/2027, o destaque passa a ser de 10,4% de CBS e 0,1% de IBS. O percentual de 20% de estabelecimentos sem destaque indica onde estarão as primeiras notificações de conformidade.",
+     "fontes": [
+      {
+       "nome": "Diário do Grande ABC / Agência Brasil",
+       "data": "28/12/2026",
+       "url": "https://dgabc.com.br/Noticia/4376692/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria"
+      },
+      {
+       "nome": "Receita Federal (comunicado conjunto RFB/CGIBS)",
+       "data": "24/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+      }
+     ]
+    },
+    {
+     "titulo": "Benefícios tributários: Fazenda e Planejamento propõem avaliar R$ 547 bilhões em renúncias, com prazo máximo de cinco anos",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Relatório de grupo de trabalho dos ministérios da Fazenda e do Planejamento, coordenado pela Secretaria de Política Econômica, divulgado em 28/12/2026, servirá de base para decreto que regulamentará trechos da Lei Complementar nº 224/2025. Dos 138 benefícios analisados (R$ 547 bilhões em 2024), 39 não têm órgão gestor definido e só 11 estão totalmente alinhados ao Plano Plurianual. O limite global de 2% do PIB para certos incentivos chegou a 2,32% em 2026, segundo o relatório. Não é norma: o decreto ainda não foi publicado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas que dependem de benefício federal (regimes especiais, reduções de base, créditos presumidos) devem esperar prazo máximo de cinco anos, metas mensuráveis para prorrogação e compensação integral de qualquer ampliação enquanto o limite estiver estourado. O efeito prático só começa com o decreto.",
+     "fontes": [
+      {
+       "nome": "Agência Brasil",
+       "data": "28/12/2026",
+       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem atos normativos relevantes no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Receita Federal: sem instrução normativa, ato declaratório, ato conjunto ou comunicado novo sobre tributos, obrigações ou reforma tributária entre 28/12/2026 e 8h30 de 29/12/2026. As páginas de notícias e de reforma tributária do consumo têm como publicações mais recentes as de 24/12 (comunicado conjunto RFB/CGIBS e canal de manifestações do PNCT 2027), já tratadas na edição de 25/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Seguem valendo os marcos já publicados: destaque de CBS e IBS a partir de 1º/01/2027, sem recolhimento até 28/02/2027, e calendário de pagamento do Ato Conjunto RFB/CGIBS nº 15/2026 para os períodos de janeiro a outubro de 2027.",
+     "fontes": [
+      {
+       "nome": "Receita Federal – Notícias",
+       "data": "29/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+      },
+      {
+       "nome": "Receita Federal – Reforma Tributária do Consumo",
+       "data": "29/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período. Congresso em recesso; a atualização dos limites do Simples Nacional e do MEI segue para votação em 2027, conforme anúncio do presidente da Câmara em 22/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": [
+      {
+       "nome": "Jornal do Comércio",
+       "data": "22/12/2026",
+       "url": "https://www.jornaldocomercio.com/colunas/reporter-brasilia/2026/12/1274978-simples-nacional-fica-para-2027.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "EFD-Contribuições de dezembro vira base do pedido de uso de créditos de PIS e Cofins contra a CBS",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "Reportagem de 28/12/2026 lembra que o Pedido de Utilização de Créditos (PUC), criado pela IN RFB nº 2.355/2026, usa a EFD-Contribuições de dezembro de 2026 para identificar o saldo de PIS e Cofins que pode ser compensado com a CBS. Divergências na escrituração obrigam a retificar antes do pedido; valores em discussão judicial ou administrativa ficam de fora. Segundo a reportagem, a Receita estima estoque de cerca de R$ 140 bilhões em 100 mil empresas, com cerca de R$ 44 bilhões (31,4%) divergentes em cerca de 12 mil empresas. O adiamento da cobrança para 1º/03/2027 não altera, por si, os critérios do PUC.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Exportadores e empresas com saldo credor acumulado de PIS e Cofins: a escrituração de dezembro precisa fechar sem divergências com a base de créditos, sob pena de atrasar por meses o uso do saldo. O mesmo valor não pode ir ao ressarcimento e à compensação com a CBS.",
+     "fontes": [
+      {
+       "nome": "Jornal do Vale",
+       "data": "28/12/2026",
+       "url": "https://jornaldovale.com/reforma-tributaria-erro-na-escrituracao-de-dezembro-pode-bloquear-bilhoes-em-creditos-fiscais-de-exportadores-de-soja-e-carne"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Tax Prático: teto do MEI de R$ 110 mil em 2027 aparece como certo, mas atualização ainda depende de votação",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "Texto do Diário do Comércio reproduzido pela Tax Prático em 28/12/2026 afirma que o teto do MEI sobe para R$ 110 mil em 2027 e R$ 140 mil em 2028, com até dois empregados, sem indicar a lei que fez a mudança. Há divergência: em 22/12, o presidente da Câmara anunciou que a atualização dos limites do Simples e do MEI fica para votação em 2027. O mesmo texto acerta ao lembrar as regras de 2026: excesso de até 20% (até R$ 97,2 mil) mantém o MEI com DAS complementar sobre o excedente; acima disso, o desenquadramento retroage ao início do ano.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para MEIs perto do limite: o planejamento de 2027 deve partir do teto de R$ 81 mil até a publicação de lei complementar. O fechamento de dezembro define se há DAS complementar ou desenquadramento retroativo.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "28/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/o-novo-teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao"
+      },
+      {
+       "nome": "Jornal do Comércio",
+       "data": "22/12/2026",
+       "url": "https://www.jornaldocomercio.com/colunas/reporter-brasilia/2026/12/1274978-simples-nacional-fica-para-2027.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Prático: crédito exige mais que nota válida, e na CBS e no IBS depende do pagamento do fornecedor",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Artigo de 28/12/2026 sustenta, com base em súmula recente do Carf (nº 250, segundo o texto), que a aparência regular da nota não basta: quando o crédito depende do fornecedor, da classificação fiscal ou de regime específico, o comprador precisa verificar e documentar esses requisitos. Na CBS e no IBS, o crédito do adquirente fica condicionado ao pagamento pelo fornecedor, com recolhimento antecipado por guia ou, no futuro, split payment como mecanismos de proteção.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Departamentos fiscais devem incluir na rotina de compras a verificação documentada do fornecedor e da classificação, base para defender créditos em fiscalização. Na CBS, a regularidade do fornecedor passa a afetar o caixa do comprador.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "28/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/o-direito-a-credito-tributario-vai-alem-da-emissao-de-nota-fiscal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: Microsoft leva GPT-6.3 Astra, Claude Opus 5.6 e Claude Sonnet 5.6 ao Foundry, ao GitHub Copilot e ao Copilot",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Microsoft anunciou em 28/12/2026 a integração de modelos da OpenAI e da Anthropic ao Microsoft Foundry, ao GitHub Copilot e ao Microsoft Copilot, incluindo Copilot Cowork e Copilot Studio, com previsão de chegada ao Word, ao Excel e ao PowerPoint sem data definida. O GPT-6.3 Astra é cobrado por consumo; o Claude Opus 5.6 exige autorização da organização para acesso a dados. O GPT-Ada fica em acesso antecipado para organizações selecionadas.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Empresas que usam Microsoft 365 passam a escolher o modelo dentro das ferramentas que já usam. A decisão relevante para áreas fiscais e contábeis é de governança: quem autoriza o acesso de cada modelo aos dados e como o custo por consumo é controlado.",
+     "fontes": [
+      {
+       "nome": "Times Brasil (licenciado CNBC)",
+       "data": "28/12/2026",
+       "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/microsoft-anuncia-integracao-com-agentes-de-ia/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: Caveo conecta conta PJ, guias e DRE a ChatGPT, Claude, Gemini e Muse via MCP",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A fintech de gestão financeira e contábil para PJ Caveo lançou em 28/12/2026 integração por Model Context Protocol (MCP) que permite consultar, dentro de assistentes de IA, saldo da conta PJ, notas fiscais de serviço, guias (DAS, INSS, DARF, ISS e TFE), parcelamentos, DRE e balanço. Segundo a empresa, nenhum comando é executado sem aprovação do cliente, e o acesso pode ser revogado. Está liberado para testadores, com previsão de abertura a toda a base na semana seguinte. Informação divulgada pela assessoria da empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Dados contábeis e fiscais passam a ser consultados em linguagem natural fora do sistema do escritório. Contadores precisam definir quais clientes autorizam esse acesso e como conferir respostas antes de qualquer decisão.",
+     "fontes": [
+      {
+       "nome": "Contadores.cnt.br (release da empresa)",
+       "data": "28/12/2026",
+       "url": "https://www.contadores.cnt.br/noticias/artigos/2026/12/28/caveo-conecta-conta-pj-e-contabilidade-a-assistentes-de-ia-como-chatgpt-e-claude.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Dados fiscais: Painel da Reforma Tributária vira termômetro público da adesão ao destaque de CBS",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "O painel da Receita mede, em janelas de 30 dias, o percentual de documentos e de estabelecimentos que destacam CBS: 80,3% dos documentos e 57,2% dos estabelecimentos com destaque em todas as notas até 27/12/2026. O dado permite acompanhar a evolução por janela e serve de referência para comparar a carteira de clientes de um escritório com a média nacional.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Escritórios podem replicar a métrica na própria carteira (percentual de notas com CBS por cliente) e priorizar quem está abaixo da média antes de 28/02/2027.",
+     "fontes": [
+      {
+       "nome": "Diário do Grande ABC / Agência Brasil",
+       "data": "28/12/2026",
+       "url": "https://dgabc.com.br/Noticia/4376692/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Jota, agente de IA no WhatsApp criado por cearense, chega a meio milhão de usuários",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A Jota, agente de IA que funciona por texto ou áudio no WhatsApp, fundada pelo cearense Davi Holanda e lançada em janeiro de 2025, informa cerca de 500 mil usuários e R$ 8,4 bilhões em volume anualizado, segundo reportagem de 29/12/2026. Começou como assistente financeiro de pequenos empreendedores e hoje organiza e-mail e agenda, compara preços, faz compras com confirmação e conecta contas bancárias via Open Finance. A empresa captou R$ 150 milhões em Série A. Números informados pela própria empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Pequenos empreendedores já operam finanças por um agente no WhatsApp. Para contadores, o cliente tende a chegar com dados financeiros organizados por IA, mas sem a leitura fiscal que dá sentido a eles.",
+     "fontes": [
+      {
+       "nome": "Startupi",
+       "data": "29/12/2026",
+       "url": "https://startupi.com.br/jota-ai-movimenta-8-4-bilhoes-agente-ia-whatsapp/"
+      },
+      {
+       "nome": "Diário do Nordeste",
+       "data": "31/01/2025",
+       "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/victor-ximenes/cearense-capta-r-50-milhoes-para-fintech-de-solucoes-bancarias-por-whatsapp-1.3612002"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: agente da SuperFrete resolve 86% dos atendimentos sem humano",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "A SuperFrete, que intermedeia envios com diversas transportadoras, informa que sua agente de IA Lia, lançada em agosto de 2026, resolveu 86% de 56,5 mil conversas no último mês sem transferência para humano (eram 56% no início), com resposta média de 16 segundos. A empresa mantém uma plataforma interna com 195 agentes, 166 criados pelos próprios funcionários, e projeta R$ 150 milhões em IA e tecnologia em cinco anos. Números da empresa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O primeiro retorno humano caiu de até duas horas para menos de 15 minutos: a IA não eliminou o atendimento humano, mudou onde ele entra. A lógica vale para escritórios que recebem dúvidas repetitivas de clientes.",
+     "fontes": [
+      {
+       "nome": "Startupi",
+       "data": "29/12/2026",
+       "url": "https://startupi.com.br/agente-de-ia-superfrete-resolve-86-por-cento-atendimentos/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: analistas de dados devem crescer 25% e contadores e auditores aparecem entre as funções que perdem vagas",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Matéria da Exame de 28/12/2026 reúne o Future of Jobs Report 2027 do Fórum Econômico Mundial, dados da OIT e o AI Jobs Barometer 2026 da PwC. Projeções de alta: especialistas em automação de processos (+43%), em IA e aprendizado de máquina (+38%) e analistas e cientistas de dados (+25%). Em queda: auxiliares de entrada de dados (-26%) e, sem percentual informado, contadores e auditores.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A queda atinge a função de lançar e conferir dados; a alta está em quem automatiza processos e lê dados. Para o profissional fiscal, a trilha SQL → Power BI → Python é a ponte entre as duas listas.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "28/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/profissoes-em-alta-e-em-queda-o-que-a-ia-reserva-para-o-mercado-de-trabalho-a-partir-de-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: GPT-4 acerta 60% das previsões de lucro a partir de balanços, contra 53% dos analistas, em estudo preliminar",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Estudo preliminar da University of Chicago, descrito pela Exame em 28/12/2026, entregou ao GPT-4 demonstrações financeiras padronizadas e sem nome das empresas: o modelo acertou cerca de 60% das previsões de alta ou queda do lucro no ano seguinte, contra 53% do consenso de analistas. A matéria ressalta risco de dados inventados, distorção por ganhos pontuais e necessidade de verificação humana.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A IA já ajuda a ler e comparar demonstrações, mas a conclusão sobre causas e riscos continua dependendo de conhecimento contábil. Dados confidenciais de clientes devem ir apenas para ferramentas autorizadas.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "28/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/gpt-4-superou-analistas-ao-prever-lucros-em-estudo-o-que-isso-muda-na-leitura-de-balancos/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Fim da adesão ao Refis-CE (ICMS, IPVA e ITCD), com pagamento da guia ou da 1ª parcela",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/refis-no-ceara-na-reta-final-prazo-vai-ate-30-de-dezembro.html"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Fim da adesão às transações dos Editais RFB nº 9 e 10/2026 (contencioso administrativo)",
+   "afetados": "Contribuintes com litígio administrativo na Receita",
+   "fonte": "Oset",
+   "url": "https://oset.com.br/transacao-tributaria-prazos-portaria-rfb-742/"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Fim do regime de caixa no Simples: valores não recebidos entram na apuração de dezembro (Resolução CGSN nº 196/2026)",
+   "afetados": "Optantes do Simples que usaram o regime de caixa em 2026",
+   "fonte": "Paraíba Business",
+   "url": "https://paraibabusiness.com.br/simples-nacional-vendas-a-receber-entram-na-apuracao-de-dezembro-define-cgsn/"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Destaque de CBS (10,4%) e IBS (0,1%) nos documentos do regime regular, sem recolhimento",
+   "afetados": "Empresas do regime regular",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+  },
+  {
+   "data": "27/01/2027",
+   "obrigacao": "Início da vigência da Portaria PGFN/MF nº 3.796/2026 (registro do uso de IA em decisões e manifestações da PGFN)",
+   "afetados": "Contribuintes com débitos e processos na PGFN",
+   "fonte": "Atlas Público (DOU)",
+   "url": "https://atlaspublico.com.br/regulacao/dou/portaria-pgfn-mf-n-3-796-de-22-de-dezembro-de-2026-1071022"
+  },
+  {
+   "data": "29/01/2027",
+   "obrigacao": "1ª parcela do ICMS das vendas de dezembro no Ceará (decreto anunciado em 24/12)",
+   "afetados": "Comerciantes cearenses do regime normal que aderirem",
+   "fonte": "NE9",
+   "url": "https://ne9.com.br/ceara-parcela-icms-dezembro-tres-vezes-2027"
+  },
+  {
+   "data": "28/02/2027",
+   "obrigacao": "Fim do período sem penalidades do Programa de Conformidade para CBS e IBS",
+   "afetados": "Contribuintes em geral",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+  },
+  {
+   "data": "1º/03/2027",
+   "obrigacao": "Início da cobrança de CBS, IBS e Imposto Seletivo",
+   "afetados": "Contribuintes em geral",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+  }
+ ],
+ "acoes": [
+  "Medir o percentual de notas com destaque de CBS de cada cliente do regime regular em dezembro e corrigir o emissor de quem estiver abaixo de 80,3% antes de 1º/01/2027.",
+  "Rodar a consulta SQL de conferência sobre as notas de dezembro e levar o resultado para um painel no Power BI por cliente, CFOP e estabelecimento.",
+  "Confirmar hoje, com clientes cearenses, o pagamento da guia ou da 1ª parcela do Refis-CE até 30/12/2026, e checar pendências no Cadine antes do parcelamento do ICMS de dezembro.",
+  "Redigir uma política interna de uso de IA no escritório inspirada na Portaria PGFN/MF nº 3.796: ferramentas autorizadas, validação humana e registro do uso em cada entrega.",
+  "Conferir a EFD-Contribuições de dezembro de clientes com saldo credor de PIS e Cofins antes de preparar o Pedido de Utilização de Créditos contra a CBS."
+ ],
+ "glossario": [
+  {
+   "termo": "IA generativa",
+   "def": "Sistema de inteligência artificial que produz texto, imagem ou código a partir de instruções."
+  },
+  {
+   "termo": "PGFN",
+   "def": "Procuradoria-Geral da Fazenda Nacional, que inscreve e cobra a dívida ativa da União e negocia transações."
+  },
+  {
+   "termo": "Validação humana",
+   "def": "Conferência obrigatória, por uma pessoa responsável, do resultado gerado pela IA antes do uso."
+  },
+  {
+   "termo": "MCP",
+   "def": "Model Context Protocol, padrão que conecta assistentes de IA a sistemas e dados externos com permissão do usuário."
+  },
+  {
+   "termo": "Destaque de CBS",
+   "def": "Informação do valor da CBS no documento fiscal, obrigatória no regime regular a partir de 1º/01/2027."
+  },
+  {
+   "termo": "Painel da Reforma Tributária",
+   "def": "Painel público da Receita que acompanha a adesão das notas fiscais aos campos de CBS e IBS."
+  },
+  {
+   "termo": "PUC",
+   "def": "Pedido de Utilização de Créditos, que permite usar saldo de PIS e Cofins para compensar CBS."
+  },
+  {
+   "termo": "Cadine",
+   "def": "Cadastro de inadimplentes do Estado do Ceará."
+  },
+  {
+   "termo": "Alucinação",
+   "def": "Resposta de IA plausível, mas com dado, fonte ou período inventado."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal – Notícias",
+   "data": "29/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Página de notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "29/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias",
+   "titulo": "Reforma Tributária do Consumo – Últimas notícias"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "16/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+   "titulo": "Receita e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "24/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "titulo": "Comunicado conjunto RFB/CGIBS"
+  },
+  {
+   "nome": "Receita Federal – Normas",
+   "data": "29/12/2026",
+   "url": "https://normas.receita.fazenda.gov.br/",
+   "titulo": "Sistema de normas da Receita Federal"
+  },
+  {
+   "nome": "Diário Oficial da União",
+   "data": "28/12/2026",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-pgfn/mf-n-3.796-de-22-de-dezembro-de-2026-752683115",
+   "titulo": "Portaria PGFN/MF nº 3.796, de 22/12/2026"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "28/12/2026",
+   "url": "https://atlaspublico.com.br/regulacao/dou/portaria-pgfn-mf-n-3-796-de-22-de-dezembro-de-2026-1071022",
+   "titulo": "Portaria PGFN/MF nº 3.796 no DOU (reprodução)"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "28/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/pgfn-institui-politica-de-governanca-e-seguranca-para-uso-115322",
+   "titulo": "PGFN institui política de governança e segurança para uso de IA generativa"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "29/12/2026",
+   "url": "https://www.taxpratico.com.br/",
+   "titulo": "Página inicial (atos e artigos do dia)"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "28/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/o-novo-teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao",
+   "titulo": "O novo teto do MEI sobe para R$ 110 mil em 2027"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "28/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/o-direito-a-credito-tributario-vai-alem-da-emissao-de-nota-fiscal",
+   "titulo": "O direito a crédito tributário vai além da emissão de nota fiscal"
+  },
+  {
+   "nome": "Radar NG",
+   "data": "28/12/2026",
+   "url": "https://notagateway.com.br/blog/radar-ng-noticias-fiscais-28-12-2026/",
+   "titulo": "Radar NG – notícias fiscais de 28/12/2026"
+  },
+  {
+   "nome": "Diário do Grande ABC / Agência Brasil",
+   "data": "28/12/2026",
+   "url": "https://dgabc.com.br/Noticia/4376692/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária"
+  },
+  {
+   "nome": "Agência Brasil",
+   "data": "28/12/2026",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+   "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários"
+  },
+  {
+   "nome": "Jornal do Vale",
+   "data": "28/12/2026",
+   "url": "https://jornaldovale.com/reforma-tributaria-erro-na-escrituracao-de-dezembro-pode-bloquear-bilhoes-em-creditos-fiscais-de-exportadores-de-soja-e-carne",
+   "titulo": "Erro na escrituração de dezembro pode bloquear créditos de exportadores"
+  },
+  {
+   "nome": "Jornal do Comércio",
+   "data": "22/12/2026",
+   "url": "https://www.jornaldocomercio.com/colunas/reporter-brasilia/2026/12/1274978-simples-nacional-fica-para-2027.html",
+   "titulo": "Simples Nacional fica para 2027"
+  },
+  {
+   "nome": "O Povo",
+   "data": "22/12/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/refis-no-ceara-na-reta-final-prazo-vai-ate-30-de-dezembro.html",
+   "titulo": "Refis do Ceará entra na reta final"
+  },
+  {
+   "nome": "NE9",
+   "data": "28/12/2026",
+   "url": "https://ne9.com.br/ceara-parcela-icms-dezembro-tres-vezes-2027",
+   "titulo": "Ceará parcela ICMS de dezembro em três vezes"
+  },
+  {
+   "nome": "Exame",
+   "data": "29/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ultimas-noticias/1/",
+   "titulo": "Inteligência Artificial – últimas notícias"
+  },
+  {
+   "nome": "Exame",
+   "data": "28/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/gpt-4-superou-analistas-ao-prever-lucros-em-estudo-o-que-isso-muda-na-leitura-de-balancos/",
+   "titulo": "GPT-4 superou analistas ao prever lucros em estudo"
+  },
+  {
+   "nome": "Exame",
+   "data": "28/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/profissoes-em-alta-e-em-queda-o-que-a-ia-reserva-para-o-mercado-de-trabalho-a-partir-de-2027/",
+   "titulo": "Profissões em alta e em queda com a IA a partir de 2027"
+  },
+  {
+   "nome": "Exame",
+   "data": "28/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/como-dois-funcionarios-do-rh-da-riachuelo-criaram-uma-ferramenta-de-ia-em-12-dias/",
+   "titulo": "Como o RH da Riachuelo criou um protótipo de IA em 12 dias"
+  },
+  {
+   "nome": "Exame",
+   "data": "28/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/como-o-brasil-juntou-china-e-eua-para-um-megaprojeto-no-rio-grande-do-norte/",
+   "titulo": "Como o Brasil juntou China e EUA para um megaprojeto no Rio Grande do Norte"
+  },
+  {
+   "nome": "Exame",
+   "data": "28/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/graph-engineering-como-organizar-as-etapas-de-um-agente-de-ia/",
+   "titulo": "Como organizar as etapas de um agente de IA"
+  },
+  {
+   "nome": "Times Brasil",
+   "data": "28/12/2026",
+   "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/microsoft-anuncia-integracao-com-agentes-de-ia/",
+   "titulo": "Microsoft anuncia integração de agentes de IA da OpenAI e Anthropic"
+  },
+  {
+   "nome": "Contadores.cnt.br",
+   "data": "28/12/2026",
+   "url": "https://www.contadores.cnt.br/noticias/artigos/2026/12/28/caveo-conecta-conta-pj-e-contabilidade-a-assistentes-de-ia-como-chatgpt-e-claude.html",
+   "titulo": "Caveo conecta conta PJ e contabilidade a assistentes de IA"
+  },
+  {
+   "nome": "Startupi",
+   "data": "29/12/2026",
+   "url": "https://startupi.com.br/jota-ai-movimenta-8-4-bilhoes-agente-ia-whatsapp/",
+   "titulo": "Jota.ai movimenta R$ 8,4 bi e resolve rotina de meio milhão no WhatsApp"
+  },
+  {
+   "nome": "Startupi",
+   "data": "29/12/2026",
+   "url": "https://startupi.com.br/agente-de-ia-superfrete-resolve-86-por-cento-atendimentos/",
+   "titulo": "Agente de IA da SuperFrete resolve 86% dos atendimentos"
+  },
+  {
+   "nome": "Diário do Nordeste",
+   "data": "31/01/2025",
+   "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/victor-ximenes/cearense-capta-r-50-milhoes-para-fintech-de-solucoes-bancarias-por-whatsapp-1.3612002",
+   "titulo": "Cearense capta R$ 50 milhões para fintech de soluções bancárias por WhatsApp"
+  }
+ ]
+}

@@ -1,6 +1,126 @@
 {
  "dias": [
   {
+   "date": "2026-12-29",
+   "titulo": "IA sob controle: PGFN exige validação humana, e empresas levam agentes ao WhatsApp e à contabilidade",
+   "resumo": "O dia juntou regra e prática. A PGFN passou a exigir validação humana e registro do uso de IA generativa, enquanto um estudo mostrou o GPT-4 prevendo lucros melhor que analistas, com o alerta de que erra com confiança. No mercado, Jota, SuperFrete e Caveo mostram agentes resolvendo finanças, atendimento e consultas contábeis, todos com aprovação humana no ponto decisivo.",
+   "negocios": [
+    {
+     "nome": "Jota",
+     "quem": "Davi Holanda, fundador e CEO",
+     "local": "Brasil (startup de origem cearense; sede não informada)",
+     "fonte": "Startupi",
+     "data": "29/12/2026",
+     "url": "https://startupi.com.br/jota-ai-movimenta-8-4-bilhoes-agente-ia-whatsapp/",
+     "negocio": "Agente de IA que funciona por texto ou áudio no WhatsApp para organizar finanças e rotinas de pequenos empreendedores e pessoas físicas.",
+     "comoUsaIA": "Lê e organiza e-mails, agenda compromissos, compara preços e conclui compras com confirmação, conecta contas via Open Finance e faz pagamentos; ações finais exigem senha do usuário.",
+     "numeros": "Cerca de 500 mil usuários e R$ 8,4 bilhões em volume anualizado; 1 milhão de tarefas agendadas executadas em 30 dias; Série A de R$ 150 milhões (números informados pela empresa).",
+     "licao": "Levar o serviço para o canal onde o cliente já está reduz a barreira de adoção. Um escritório pode oferecer consulta de guias e prazos pelo WhatsApp, com a mesma regra de confirmação antes de qualquer pagamento."
+    },
+    {
+     "nome": "SuperFrete",
+     "quem": "Plataforma de envios que trabalha com diversas transportadoras",
+     "local": "Brasil (sede não informada)",
+     "fonte": "Startupi",
+     "data": "29/12/2026",
+     "url": "https://startupi.com.br/agente-de-ia-superfrete-resolve-86-por-cento-atendimentos/",
+     "negocio": "Intermedeia envios de comércio eletrônico entre lojistas e transportadoras.",
+     "comoUsaIA": "A agente Lia faz o atendimento ao cliente; uma plataforma interna reúne 195 agentes de IA, 166 criados pelos próprios funcionários.",
+     "numeros": "56,5 mil conversas no último mês, 86% resolvidas sem humano (56% no início); resposta média de 16 segundos; primeiro retorno humano caiu de até duas horas para menos de 15 minutos; projeção de R$ 150 milhões em IA e tecnologia em cinco anos (números da empresa).",
+     "licao": "O ganho veio de deixar a IA resolver o repetitivo e reservar o humano para o caso difícil. Escritórios podem começar pelas dúvidas mais frequentes de clientes, medindo quanto a IA resolve sozinha."
+    },
+    {
+     "nome": "Caveo",
+     "quem": "Wilgo Cavalcante, CEO",
+     "local": "Brasil (sede não informada)",
+     "fonte": "Contadores.cnt.br (release da empresa)",
+     "data": "28/12/2026",
+     "url": "https://www.contadores.cnt.br/noticias/artigos/2026/12/28/caveo-conecta-conta-pj-e-contabilidade-a-assistentes-de-ia-como-chatgpt-e-claude.html",
+     "negocio": "Fintech de gestão financeira e contábil para profissionais que atuam como pessoa jurídica.",
+     "comoUsaIA": "Conecta conta PJ, notas, guias (DAS, INSS, DARF, ISS e TFE), parcelamentos, DRE e balanço a ChatGPT, Claude, Gemini e Muse via MCP, com autorização revogável e aprovação do cliente para cada comando.",
+     "numeros": "Sem números de clientes ou receita divulgados; liberado para testadores, com abertura à base prevista para a semana seguinte.",
+     "licao": "Contabilidade consultável em linguagem natural vira diferencial de serviço. Para escritórios, o ponto de partida é decidir quais dados o cliente pode consultar sozinho e quais exigem leitura do contador."
+    },
+    {
+     "nome": "Riachuelo (programa Builders)",
+     "quem": "Dois funcionários do RH sem experiência em programação, com apoio da área de tecnologia",
+     "local": "Brasil",
+     "fonte": "Exame",
+     "data": "28/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/como-dois-funcionarios-do-rh-da-riachuelo-criaram-uma-ferramenta-de-ia-em-12-dias/",
+     "negocio": "Varejista de moda que criou, em programa interno, protótipo para apoiar o ciclo de avaliação de desempenho.",
+     "comoUsaIA": "Automatiza formulários, lembretes e consolidação de relatórios e sugere ajustes de tom nos feedbacks e ideias de plano de desenvolvimento; a avaliação e as decisões de carreira ficam com os gestores.",
+     "numeros": "Primeira versão em 12 dias; piloto com 52 participantes; economia projetada de 3.600 horas, ainda não confirmada; projeção de R$ 16 de retorno por R$ 1 investido em dez projetos do programa (dados da empresa).",
+     "licao": "Quem conhece o processo pode prototipar a solução com IA em dias. Em escritório, o mesmo vale para rotinas como cobrança de documentos de clientes, desde que o resultado seja medido e não só projetado."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "PGFN exige validação humana e registro do uso de IA generativa em decisões",
+     "fonte": "Atlas Público (DOU)",
+     "data": "28/12/2026",
+     "url": "https://atlaspublico.com.br/noticias/pgfn-institui-politica-de-governanca-e-seguranca-para-uso-115322",
+     "tema": "Fisco",
+     "resumo": "A Portaria PGFN/MF nº 3.796, de 22/12/2026, publicada no DOU de 28/12, cria a política de governança de IA generativa da PGFN. Dados sigilosos ou estratégicos só podem ser processados em ferramentas institucionais, com armazenamento no Brasil; todo resultado precisa ser validado por um agente público; e o uso em decisões e manifestações deve ser informado ao interessado e registrado no documento. Vigência em 27/01/2027.",
+     "porQueImporta": "Contribuintes passam a saber quando a IA apoiou uma manifestação da PGFN e podem conferir os fundamentos. A política serve de modelo para escritórios que tratam dados fiscais de clientes."
+    },
+    {
+     "titulo": "Microsoft integra modelos da OpenAI e da Anthropic ao Copilot, ao Foundry e ao GitHub Copilot",
+     "fonte": "Times Brasil",
+     "data": "28/12/2026",
+     "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/microsoft-anuncia-integracao-com-agentes-de-ia/",
+     "tema": "Ferramentas",
+     "resumo": "A Microsoft anunciou GPT-6.3 Astra, Claude Opus 5.6 e Claude Sonnet 5.6 no Microsoft Foundry, no GitHub Copilot e no Microsoft Copilot, incluindo Copilot Cowork e Copilot Studio. A chegada ao Word, ao Excel e ao PowerPoint está prevista, sem data. O GPT-Ada fica em acesso antecipado para organizações selecionadas.",
+     "porQueImporta": "Empresas no Microsoft 365 passam a escolher o modelo dentro das ferramentas que já usam; a decisão relevante é quem autoriza o acesso de cada modelo aos dados e como controlar o custo por consumo."
+    },
+    {
+     "titulo": "GPT-4 prevê lucro melhor que analistas em estudo preliminar com balanços",
+     "fonte": "Exame",
+     "data": "28/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/gpt-4-superou-analistas-ao-prever-lucros-em-estudo-o-que-isso-muda-na-leitura-de-balancos/",
+     "tema": "Mercado",
+     "resumo": "Pesquisadores da University of Chicago entregaram ao GPT-4 demonstrações financeiras padronizadas, sem nome das empresas. O modelo acertou cerca de 60% das previsões de alta ou queda do lucro, contra 53% do consenso de analistas. A matéria aponta risco de dados inventados e necessidade de verificação humana.",
+     "porQueImporta": "A leitura de balanços com IA ganha base empírica, mas a interpretação de causas e riscos continua contábil. Dados confidenciais devem ficar em ferramentas autorizadas."
+    },
+    {
+     "titulo": "Analistas de dados sobem 25% e contadores aparecem entre funções que perdem vagas",
+     "fonte": "Exame",
+     "data": "28/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/profissoes-em-alta-e-em-queda-o-que-a-ia-reserva-para-o-mercado-de-trabalho-a-partir-de-2027/",
+     "tema": "Trabalho",
+     "resumo": "Com base no Future of Jobs Report 2027 do Fórum Econômico Mundial, na OIT e no AI Jobs Barometer 2026 da PwC, a matéria lista alta para especialistas em segurança (+44%), automação de processos (+43%), IA (+38%) e analistas de dados (+25%), e queda para auxiliares de entrada de dados (-26%) e, sem percentual, contadores e auditores.",
+     "porQueImporta": "O risco está na função de digitar e conferir; a demanda cresce para quem automatiza e interpreta dados. Profissionais fiscais com SQL e Power BI ficam do lado que cresce."
+    },
+    {
+     "titulo": "Supercomputador de IA de R$ 1,06 bilhão no RN aguarda edital sem data",
+     "fonte": "Exame",
+     "data": "28/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/como-o-brasil-juntou-china-e-eua-para-um-megaprojeto-no-rio-grande-do-norte/",
+     "tema": "Governo",
+     "resumo": "O supercomputador de Macaíba (RN), parte do pacote de R$ 2,5 bilhões em infraestrutura de IA anunciado em agosto, prevê 7.200 petaflops e operação no fim de 2027. Após dois adiamentos, o edital está em revisão técnica no MCTI, sem data. O plano inclui cooperação com a China no Rio de Janeiro e chips em Campinas.",
+     "porQueImporta": "A infraestrutura pública de IA anunciada ainda não saiu do papel; empresas e órgãos que contam com capacidade nacional de processamento devem planejar com nuvens existentes no curto prazo."
+    },
+    {
+     "titulo": "Grafo de execução organiza etapas de agentes de IA e registra onde o fluxo parou",
+     "fonte": "Exame",
+     "data": "28/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/graph-engineering-como-organizar-as-etapas-de-um-agente-de-ia/",
+     "tema": "Ferramentas",
+     "resumo": "A matéria explica o graph engineering: um grafo de execução define a ordem das etapas de um agente (buscar dados, checar inconsistências, montar o relatório) e permite voltar ou parar quando falta uma fonte, com a decisão final reservada a uma pessoa. Recomenda comparar resultados com e sem o grafo.",
+     "porQueImporta": "Rotinas fiscais como conciliação e apuração cabem nesse desenho: etapas claras, ponto de parada quando o dado não fecha e aprovação humana antes de transmitir."
+    },
+    {
+     "titulo": "Painel da Receita: 80,3% das notas já destacam CBS",
+     "fonte": "Diário do Grande ABC / Agência Brasil",
+     "data": "28/12/2026",
+     "url": "https://dgabc.com.br/Noticia/4376692/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+     "tema": "Fisco",
+     "resumo": "O Painel da Reforma Tributária da Receita mostra que, nos 30 dias até 27/12, 80,3% de 6,03 bilhões de documentos fiscais destacaram CBS. Entre 1,54 milhão de estabelecimentos, 57,2% destacam em todas as notas e 20% em nenhuma.",
+     "porQueImporta": "O fisco acompanha a conformidade em tempo quase real com dados das notas. Escritórios podem medir a própria carteira com a mesma métrica antes de 1º/01/2027."
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "titulo": "Agentes ganham escala e pedem governança: Muse passa de 9 milhões de usuários diários e startups vendem controle de IA",
    "resumo": "O agente da Meta já soma 9,2 milhões de usuários diários e roda no WhatsApp, enquanto a Runflow triplica receita vendendo controle de permissões e registro de ações para agentes em empresas reguladas. No mesmo período, o Congresso criou uma comissão permanente de dados e IA, e o balanço do ano mostra o uso de IA no trabalho em 24% no Brasil. Para empresas e escritórios, a vantagem passa a vir de usar agentes com dados próprios, controle de acesso e prova do que foi feito.",
@@ -1605,141 +1725,6 @@
      "tema": "Mercado",
      "resumo": "O Departamento de Justiça dos EUA tornou pública em 08/12 uma acusação contra o executivo Shuwei Shao por ajudar a enviar à China servidores com chips Nvidia sujeitos a restrição de exportação. Ele responde com dois executivos ligados à Supermicro, acusados em março num esquema de US$ 2,5 bilhões. As acusações ainda não foram julgadas.",
      "porQueImporta": "O controle sobre chips de IA acirra a disputa por infraestrutura de computação, o que pode afetar oferta e custo dos serviços de IA em nuvem contratados pelas empresas."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "titulo": "Shadow AI, equipes redesenhadas e dados que viram negócio",
-   "resumo": "Quase metade dos trabalhadores usa IA fora das regras da empresa, enquanto 87% dos executivos esperam redesenhar equipes com agentes até 2027: a adoção avança mais rápido que a governança. Os casos de Suridata e Renner mostram que o valor vem de dados organizados antes da IA. Para profissionais, vagas que exigem IA quase triplicaram, com dados e automação no topo da lista.",
-   "negocios": [
-    {
-     "nome": "Suridata",
-     "quem": "Healthtech fundada em 2018 por Daniel Barra (CEO) e Vagner Assis, que se conheceram na Unicamp",
-     "local": "Brasil",
-     "fonte": "Exame",
-     "data": "07/12/2026",
-     "url": "https://exame.com/negocios/startup-que-usa-dados-para-reduzir-despesas-de-planos-de-saude-capta-r-3-milhoes/",
-     "negocio": "Recebe e padroniza dados de operadoras de planos de saúde e gera relatórios de custo para empresas e corretoras negociarem reajustes.",
-     "comoUsaIA": "Algoritmos próprios tratam dados que chegam em formatos diferentes; parte do novo aporte vai para agentes de IA de auditoria e análise de preços.",
-     "numeros": "Aporte seed de R$ 3 milhões (Triaxis Capital e Crescera Capital); 150 corretoras e mais de 1.000 empresas clientes; 5 milhões de beneficiários; breakeven no fim do ano anterior. A redução de custos informada é dado da própria empresa.",
-     "licao": "Padronizar dados dispersos e transformá-los em relatório para negociação é um serviço que um escritório pode oferecer com dados de folha, benefícios e despesas dos clientes."
-    },
-    {
-     "nome": "Lojas Renner",
-     "quem": "Varejista de moda; projeto liderado por Flávio Reis, Chief Data & AI Officer",
-     "local": "Porto Alegre (RS)",
-     "fonte": "Exame",
-     "data": "07/12/2026",
-     "url": "https://exame.com/negocios/renner-investe-r-352-milhoes-em-tecnologia-e-usa-ia-para-montar-looks-a-partir-de-fotos/",
-     "negocio": "Varejo de moda com 725 lojas e vendas digitais crescentes.",
-     "comoUsaIA": "A assistente Rê, no site e no app, sugere looks a partir de foto, orçamento, local e clima, oferece provador virtual e consulta o estoque de cada loja; a IA aparece em sete etapas, de tendências ao pós-venda.",
-     "numeros": "R$ 351,9 milhões investidos em sistemas e equipamentos em 2025 (R$ 249,3 milhões em 2024); vendas digitais de R$ 705,1 milhões no 3º trimestre, 17,5% do varejo; o app responde por 75% do volume digital. O título da matéria cita 2026, mas o corpo informa o valor de 2025.",
-     "licao": "Antes de criar um assistente, organizar estoque e cadastro por canal: a IA só responde bem sobre o que está registrado."
-    },
-    {
-     "nome": "Redeprime",
-     "quem": "Empresa de videomonitoramento com central na Praia do Futuro",
-     "local": "Fortaleza (CE)",
-     "fonte": "Jornal Empresas & Negócios (coluna News@TI)",
-     "data": "07/12/2026",
-     "url": "https://jornalempresasenegocios.com.br/outras-colunas/news-ti/newsti-08-12-2026/",
-     "negocio": "Monitoramento de segurança com análise de imagens.",
-     "comoUsaIA": "A IA analisa leitura de placas e reconhecimento facial, aponta riscos e orienta as equipes de monitoramento.",
-     "numeros": "Mais de 20 mil dados por dia, cerca de 2 mil ocorrências por mês e confiança média de 90%, segundo a empresa.",
-     "licao": "Caso cearense em nota curta: a IA serve para priorizar o que a equipe olha primeiro, lógica que vale também para filas de conferência fiscal."
-    }
-   ],
-   "noticias": [
-    {
-     "titulo": "Shadow AI: quase metade dos trabalhadores usa IA fora das regras da empresa",
-     "fonte": "Exame",
-     "data": "07/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/shadow-ai-o-risco-de-usar-ia-no-trabalho-sem-regras-e-como-estruturar-o-uso-na-sua-equipe/",
-     "tema": "Empresas",
-     "resumo": "Estudo da Universidade de Melbourne com a KPMG ouviu 48 mil pessoas em 47 países: quase metade usa IA contra as políticas internas, 66% confiaram em respostas sem conferir e 56% erraram no trabalho por isso. No Brasil, relatório da Thomson Reuters aponta 38% de uso sem autorização. A LGPD alcança dados pessoais inseridos em ferramentas de IA.",
-     "porQueImporta": "Escritórios contábeis guardam dados fiscais e pessoais de clientes; sem política de uso e ferramenta aprovada, o risco de vazamento recai sobre o escritório."
-    },
-    {
-     "titulo": "IBM: 87% dos executivos esperam redesenhar equipes com agentes de IA até 2027",
-     "fonte": "Exame",
-     "data": "07/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/87-dos-executivos-esperam-redefinir-equipes-com-ia-em-2027-o-que-isso-muda-para-o-seu-cargo/",
-     "tema": "Empresas",
-     "resumo": "O IBM Institute for Business Value ouviu 750 executivos de operações em seis países. Análise financeira, RH e atendimento estão entre as primeiras áreas afetadas. 74% dizem que a mudança cria lacunas de competência.",
-     "porQueImporta": "Conferências e análises financeiras tendem a passar para agentes; supervisionar e validar resultados vira parte do trabalho."
-    },
-    {
-     "titulo": "Vagas que exigem IA no Brasil passam de 63 mil para 182 mil",
-     "fonte": "Exame",
-     "data": "07/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/vagas-de-negocios-pedem-ia-veja-as-5-habilidades-que-aparecem-com-mais-forca-nos-anuncios/",
-     "tema": "Trabalho",
-     "resumo": "Dados do AI Jobs Barometer 2026, da PwC, comparam 2024 e 2025. Pela Lightcast, machine learning aparece em 48% das vagas de finanças que pedem IA. As habilidades mais citadas incluem IA generativa na rotina, engenharia de prompt, análise de dados e automação com agentes.",
-     "porQueImporta": "Dados e automação passam a requisito em finanças: a trilha SQL, Power BI e Python ganha peso para profissionais fiscais."
-    },
-    {
-     "titulo": "IA assume tarefas de iniciantes e muda o primeiro emprego",
-     "fonte": "Exame",
-     "data": "07/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/ia-assume-tarefas-de-iniciantes-e-obriga-empresas-a-repensar-o-primeiro-degrau-da-carreira/",
-     "tema": "Trabalho",
-     "resumo": "Revisão de Stanford indica que jovens de 22 a 25 anos em funções muito expostas à IA nos EUA têm emprego cerca de 19% abaixo do esperado, por menos contratações. No Brasil, estimativa de Daniel Duque (FGV Ibre) aponta cerca de 5% menos chance de emprego para jovens de 18 a 29 anos em funções administrativas. A IBM, na direção oposta, planeja triplicar contratações de iniciantes nos EUA.",
-     "porQueImporta": "O auxiliar fiscal e contábil está entre as funções expostas; escritórios precisam separar tarefas que formam o profissional das que podem ser automatizadas."
-    },
-    {
-     "titulo": "Liderança e IA: só 26% veem alinhamento claro sobre o uso da tecnologia",
-     "fonte": "Exame",
-     "data": "08/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/liderar-com-ia-o-que-muda-na-rotina-de-quem-gerencia-equipes-e-como-se-preparar/",
-     "tema": "Trabalho",
-     "resumo": "O Work Trend Index 2026, da Microsoft, ouviu 20 mil usuários de IA em dez países: apenas 26% percebem alinhamento claro da liderança sobre como usar IA. Diretrizes genéricas não viram orientação prática para as equipes.",
-     "porQueImporta": "Gestores de escritórios e departamentos fiscais precisam definir quem usa qual ferramenta, em quais tarefas e com qual revisão."
-    },
-    {
-     "titulo": "Aos 23 anos, profissional opera 23 agentes e faz o trabalho de uma equipe de marketing",
-     "fonte": "Exame",
-     "data": "07/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/aos-23-anos-ela-usa-ia-para-fazer-o-trabalho-de-uma-equipe-de-marketing-de-10-pessoas/",
-     "tema": "Trabalho",
-     "resumo": "Haneen Azhar, da startup Lindy, criou 23 agentes no Claude Code e mira 100 anúncios por semana; o marketing da empresa caiu de nove para duas pessoas. Ela relata jornada de 72 horas semanais. A página traz faixa de patrocínio da TOTVS; a matéria se baseia no Business Insider.",
-     "porQueImporta": "Mostra o ganho de escala com agentes e o custo humano da mudança, tema de gestão para qualquer equipe pequena."
-    },
-    {
-     "titulo": "Anthropic reafirma apoio a regras que podem barrar lançamentos de IA",
-     "fonte": "Exame",
-     "data": "07/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/dona-do-claude-promete-apoiar-regras-que-podem-barrar-o-lancamento-de-novas-ias/",
-     "tema": "Regulação",
-     "resumo": "Dario Amodei, CEO da Anthropic, admitiu que o rascunho enviado ao Congresso dos EUA limitava demais as regras estaduais. Repetiu medidas como testes e auditorias obrigatórios, acesso de avaliadores externos, espera de 60 a 90 dias entre etapas e bloqueio de lançamento sem salvaguardas suficientes.",
-     "porQueImporta": "Regras mais rígidas nos EUA podem mudar o ritmo de lançamentos das ferramentas usadas no Brasil, onde o PL 2338 trata de transparência e risco."
-    },
-    {
-     "titulo": "Microsoft, Nvidia, OpenAI e Notion anunciam padronização de agentes de IA",
-     "fonte": "iMasters",
-     "data": "08/12/2026",
-     "url": "https://imasters.com.br/noticia/nvidia-microsoft-e-openai-se-unem-para-padronizar-interoperabilidade-entre-agent",
-     "tema": "Ferramentas",
-     "resumo": "O compromisso, anunciado em 07/12, busca permitir que agentes de plataformas diferentes compartilhem skills, plugins e instruções, citando MCP, AGENTS.md, Agent Skills e Agent Plugins. Não há especificação técnica nem cronograma; Anthropic e Google não assinaram.",
-     "porQueImporta": "Padrões abertos reduzem a dependência de um único fornecedor na automação de rotinas fiscais."
-    },
-    {
-     "titulo": "SoftBank, com US$ 64,6 bilhões na OpenAI, vê seguro contra calote no maior nível desde 2009",
-     "fonte": "Exame",
-     "data": "07/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/com-us-646-bi-na-openai-softbank-ve-seguro-contra-calote-subir-ao-maior-nivel-desde-2009/",
-     "tema": "Mercado",
-     "resumo": "O CDS de cinco anos do SoftBank chegou a cerca de 585 pontos-base em 05/12, maior nível desde agosto de 2009, segundo a Bloomberg. O grupo tem cerca de 13% da OpenAI.",
-     "porQueImporta": "A dúvida sobre o retorno financeiro da IA pode mexer com preços e planos dos fornecedores; diversificar ferramentas reduz o risco."
-    },
-    {
-     "titulo": "NFS-e nacional ganha novo modelo e usa a Calculadora de Tributos da Receita",
-     "fonte": "Receita Federal",
-     "data": "07/12/2026",
-     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
-     "tema": "Fisco",
-     "resumo": "Desde 07/12, a NFS-e nacional tem campos de IBS, CBS, Simples Nacional, locação e condomínios. No emissor nacional, o cálculo sai da Calculadora de Tributos, que a partir de janeiro considera a faixa do Simples. A plataforma recebeu mais de 2,8 bilhões de notas em 2026 até 27/11.",
-     "porQueImporta": "O cálculo automatizado pelo Fisco muda o papel do emissor: conferir cadastro e enquadramento passa a valer mais do que calcular."
     }
    ]
   }
