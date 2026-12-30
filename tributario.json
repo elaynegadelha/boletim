@@ -1,6 +1,261 @@
 {
  "temas": [
   {
+   "id": "simples-cgsn-199",
+   "titulo": "Simples Nacional em 2027: regras de 2026 até fevereiro, ajuste da apuração assistida e regra para ex-MEI",
+   "sub": "A Resolução CGSN nº 200 suspende de 1º/01 a 28/02/2027 as regras de IBS e CBS do Simples, inclusive as da Resolução CGSN nº 199, e mantém o fim do regime de caixa; a partir de março, voltam o ajuste obrigatório da apuração assistida e a faixa provisória para ex-MEI.",
+   "atualizado": "2026-12-30",
+   "norma": "Resolução CGSN nº 199, de 18/12/2026, publicada no DOU de 22/12/2026 (edição extra), com eficácia dos dispositivos de IBS e CBS suspensa de 1º/01 a 28/02/2027 pela Resolução CGSN nº 200, de 28/12/2026, publicada no DOU de 29/12/2026 (edição extra)",
+   "ementa": "Altera as Resoluções CGSN nº 140/2018 e nº 196/2026 para disciplinar ajustes na apuração de IBS e CBS no Simples Nacional, a regra transitória de 2027 para desenquadrados do Simei e optantes pendentes, a autenticação gov.br e as tabelas dos Anexos I e V. (Síntese da ementa.)",
+   "literal": "",
+   "literalRef": "Texto oficial não transcrito: os pontos seguem os resumos do DOU de 22/12/2026 (edição extra) publicados pelo Atlas Público e pela Contábeis.",
+   "oQueDiz": "No Simples, a apuração de IBS e CBS passa a ser assistida: o sistema calcula a partir dos documentos fiscais eletrônicos. A Resolução CGSN nº 199 diz o que acontece quando o documento é falho: a ME ou EPP é obrigada a ajustar a apuração. Também define que o recolhimento informado no PGDAS-D abate o valor devido no período da operação, sem reduzir o montante confessado, e cria uma regra provisória para empresas que entram no Simples em 2027 sem histórico de 12 meses.",
+   "pontos": [
+    "Art. 144-I (incluído na Resolução CGSN nº 140/2018): ME e EPP devem ajustar as apurações assistidas de CBS e IBS quando o documento fiscal eletrônico tiver informação ausente, insuficiente, incorreta ou divergente, ou quando a falta do documento impedir o cálculo, com efeitos a partir de 1º/01/2027.",
+    "Art. 45-B da Resolução CGSN nº 196/2026: o recolhimento de IBS e CBS é informado no PGDAS-D no período de apuração em que a operação ocorreu e reduz o valor devido naquele período; o parágrafo único do art. 45-B é revogado.",
+    "Confissão de dívida: corresponde aos valores de IBS e CBS apurados antes da dedução do recolhimento informado no PGDAS-D.",
+    "Art. 144-H (regra transitória): quem sai do MEI em 2027 e segue no Simples, ou tem opção pendente confirmada com efeito retroativo, usa a primeira faixa do anexo da atividade e, quando couber, fator \"r\" de 0,28 enquanto não tiver RBT12 e folha de 12 meses, com ajuste posterior se a alíquota efetiva ou o fator \"r\" der valor diferente.",
+    "Art. 2º, VI, da Resolução CGSN nº 140/2018: a autenticação pela plataforma gov.br passa a ser exigida a partir de 5/04/2027.",
+    "Anexos: o Anexo I (comércio) ganha tabela para 2029 em diante, com seis faixas e alíquotas nominais de 4,00% a 19,00%; o Anexo V passa a ter alíquotas nominais de 15,50% a 30,40% em 2027 e 2028 e de 15,50% a 30,50% a partir de 2029, com limite efetivo do ISS de 5% (2027-2028), 4,5% (2029), 4% (2030), 3,5% (2031) e 3% (2032), saindo da tabela em 2033."
+   ],
+   "porQue": "A Resolução CGSN nº 196/2026 levou IBS e CBS para dentro do PGDAS-D a partir de 2027. Faltavam regras para três situações práticas: nota fiscal com dado errado ou ausente, empresa sem receita e folha de 12 meses (ex-MEI ou opção pendente) e a relação entre o valor recolhido e o valor confessado. A resolução fecha essas lacunas antes de 1º/01/2027 e ajusta as tabelas para a redução gradual do ISS até 2033.",
+   "datas": [
+    {
+     "data": "18/12/2026",
+     "quem": "Assinatura pelo CGSN"
+    },
+    {
+     "data": "22/12/2026",
+     "quem": "Publicação no DOU (edição extra) e início da vigência"
+    },
+    {
+     "data": "29/12/2026",
+     "quem": "Resolução CGSN nº 200 (DOU extra) suspende as regras de IBS e CBS do Simples de 1º/01 a 28/02/2027"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "Início da produção de efeitos"
+    },
+    {
+     "data": "1º/03/2027",
+     "quem": "Início da cobrança da CBS e do IBS pelo acordo homologado no STF (referendo pendente) e obrigação de o Simples informar IBS e CBS na NFS-e (Ato Conjunto RFB/CGIBS nº 27)"
+    },
+    {
+     "data": "5/04/2027",
+     "quem": "Exigência de autenticação gov.br no Simples Nacional"
+    },
+    {
+     "data": "2029 a 2033",
+     "quem": "Nova tabela do Anexo I e redução do limite efetivo do ISS no Anexo V até a saída do imposto da tabela"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: ex-MEI de Fortaleza que vira ME em 2027 (números ilustrativos)",
+    "passos": [
+     "A Ateliê Jangada (fictícia), loja de artesanato no Centro de Fortaleza, é desenquadrada do MEI e passa a ME no Simples em janeiro de 2027, com receita de R$ 25 mil no mês.",
+     "Sem RBT12 e folha de 12 meses, aplica a primeira faixa do Anexo I (art. 144-H): alíquota nominal de 4%, DAS de cerca de R$ 1.000 no mês.",
+     "Meses depois, com o histórico completo, a alíquota efetiva calculada fica em 5,32% (ilustrativo, segunda faixa). A diferença é de cerca de R$ 330 por mês de janeiro.",
+     "A empresa ajusta a apuração dos meses afetados e recolhe a diferença; se o fator \"r\" ou a faixa der valor menor, o ajuste reduz o devido.",
+     "Se alguma NFS-e de serviço de montagem saiu sem os campos de IBS e CBS a partir de 1º/03, a apuração assistida desses meses precisa ser ajustada (art. 144-I), e a confissão segue o valor apurado antes da dedução."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Atualização de 30/12/2026: Resolução CGSN nº 200",
+     "itens": [
+      "Suspensão temporária (1º/01 a 28/02/2027): ficam sem eficácia os dispositivos das Resoluções CGSN nº 186, 190, 196 e 199, de 2026, ligados a IBS e CBS; no período vale a tributação do Simples vigente em 31/12/2026.",
+      "Itens suspensos (1): apuração, recolhimento e apropriação de créditos de IBS e CBS no Simples, ampliação do conceito de receita bruta e aplicação dos Anexos XVIII a XXIII da LC nº 214/2025.",
+      "Itens suspensos (2): mudanças nos períodos de referência do RBT12 e do FS12, novas regras de segregação de receitas e alterações e revogações ligadas a IPI, PIS/Pasep e Cofins.",
+      "Itens mantidos: extinção do regime de caixa, opções já feitas para 2027 (Simples, de 1º/09 a 15/10/2026; regime regular de IBS e CBS, de 1º/09 a 30/10/2026), sublimite único de receita bruta e demais regras que não dependem da cobrança dos novos tributos.",
+      "Fundamento: decisão de 21/12/2026 nas ADIs 8.053 e 8.071, que homologou, ad referendum do Plenário do STF, o acordo sobre a implementação da reforma.",
+      "Vigência: na data da publicação, 29/12/2026. (Pontos organizados por tema; a numeração dos artigos deve ser conferida no texto oficial.)",
+      "Efeito prático: o DAS de janeiro e fevereiro de 2027 segue os anexos, a partilha e o conceito de receita de 2026; as vendas de 2026 não recebidas até 31/12 entram na apuração de dezembro.",
+      "Divergência na imprensa sobre o prazo da opção pelo regime regular de IBS e CBS (1º/09 a 30/10/2026, no resumo do ato; 20/12, em matéria de 30/12), sem notícia de reabertura."
+     ]
+    },
+    {
+     "titulo": "Preocupações atuais",
+     "itens": [
+      "A resolução produz efeitos em 1º/01/2027, mas a obrigação de o Simples informar IBS e CBS na nota foi adiada para 1º/03/2027 pelo Ato Conjunto RFB/CGIBS nº 27, e a cobrança da CBS depende do referendo do STF.",
+      "A confissão de dívida segue o valor apurado antes da dedução do recolhimento informado, o que exige conciliação cuidadosa entre o valor apurado, o recolhido e o declarado.",
+      "Ex-MEIs começam na primeira faixa: se a receita real indicar faixa maior, a diferença acumulada aparece de uma vez no ajuste."
+     ]
+    },
+    {
+     "titulo": "O que a norma resolve",
+     "itens": [
+      "Define quem corrige a apuração quando o documento fiscal é falho: a própria ME ou EPP.",
+      "Dá regra objetiva para empresas sem histórico de 12 meses, evitando apuração travada no início de 2027.",
+      "Publica as tabelas do Anexo V até 2033, com a redução gradual do limite do ISS, permitindo simulação de longo prazo."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Mapear os clientes que saem do MEI em 2027 ou têm opção pelo Simples pendente e provisionar a diferença entre a primeira faixa e a faixa provável.",
+    "Revisar o cadastro de produtos e serviços dos clientes do Simples para que as notas saiam com os campos de IBS e CBS completos a partir de 1º/03/2027.",
+    "Montar uma conferência mensal entre documentos emitidos e a apuração assistida antes de transmitir o PGDAS-D.",
+    "Garantir conta gov.br de nível adequado para os responsáveis pelas empresas antes de 5/04/2027.",
+    "Simular o efeito da nova tabela do Anexo V e da redução do ISS para clientes de serviços com fator \"r\" abaixo de 28%."
+   ],
+   "cuidado": "O texto oficial não foi transcrito nesta edição: os pontos seguem os resumos do DOU de 22/12/2026 (edição extra) publicados pelo Atlas Público e pela Contábeis, que citam os artigos alterados. A interação com o adiamento da CBS e do IBS para 1º/03/2027 ainda depende do referendo do STF e de orientação do CGSN. O exemplo é ilustrativo e simplifica a regra de receita bruta proporcional. A suspensão da Resolução CGSN nº 200 depende do acordo homologado ad referendum no STF; sem referendo, as datas podem mudar.",
+   "fonte": "Atlas Público e Contábeis (resumos do DOU de 22/12/2026, edição extra)",
+   "url": "https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214",
+   "cadeia": {
+    "titulo": "Da Resolução CGSN nº 199 ao caixa da empresa do Simples",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "A resolução obriga ME e EPP a ajustar a apuração assistida quando a nota tiver dado falho."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "O PGDAS-D calcula IBS e CBS a partir dos documentos fiscais eletrônicos emitidos."
+     },
+     {
+      "etapa": "Cadastro",
+      "texto": "Cadastro de item sem classificação ou sem os campos de IBS e CBS gera nota inadequada."
+     },
+     {
+      "etapa": "Preço",
+      "texto": "A nota errada afeta o crédito do cliente que compra do Simples e a margem negociada."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "O ajuste gera diferença a recolher, e a confissão segue o valor apurado antes da dedução."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Conferir a nota antes de emitir sai mais barato do que ajustar a apuração depois."
+     }
+    ]
+   }
+  },
+  {
+   "id": "aliquota-cbs-2027",
+   "titulo": "CBS e IBS de 2027: 10,4%, 0,1% e redutor de 39,7% nas compras públicas",
+   "sub": "A Resolução do Senado nº 61/2026 fixou a referência da CBS em 10,5%, e o Ato Conjunto RFB/CGIBS nº 29, publicado em 29/12, transformou o número em alíquota aplicável: CBS de 10,4%, IBS de 0,05% estadual e 0,05% municipal, alíquotas agregadas para regimes específicos e redutor de 39,7% nas compras públicas.",
+   "atualizado": "2026-12-30",
+   "norma": "Resolução do Senado Federal nº 61, de 10/12/2026, publicada no DOU de 11/12/2026, aplicada pelo Ato Conjunto RFB/CGIBS nº 29, de 29/12/2026, publicado no DOU de 29/12/2026 (edição extra)",
+   "ementa": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) para 2027 e o redutor aplicável às compras da administração pública, nos termos da Lei Complementar nº 214/2025, a partir do cálculo encaminhado pelo TCU (Aviso nº 1/2026).",
+   "literal": "",
+   "literalRef": "Texto oficial publicado no DOU de 11/12/2026 (Seção 1, p. 4); os pontos seguem as sínteses publicadas a partir do DOU, e a numeração dos artigos deve ser conferida na publicação oficial",
+   "oQueDiz": "A resolução define o número que a CBS precisa ter em 2027 para repor a arrecadação de PIS e Cofins (e do IPI, zerado em 2027 fora da Zona Franca): 10,5%. Como em 2027 e 2028 o IBS é cobrado a 0,1% em caráter de teste, a CBS efetiva fica em 10,4%. A resolução também fixa em 39,7% o redutor das alíquotas nas compras da administração pública. A alíquota de 2027 propriamente dita será fixada em lei, tendo a resolução como referência; sem lei, vale a resolução.",
+   "pontos": [
+    "Alíquota de referência: fixa em 10,5% a alíquota de referência da CBS para 2027, abaixo dos 11,3% calculados pelo TCU; vale como referência até que lei fixe a alíquota do ano.",
+    "Ajuste do IBS-teste: em 2027 e 2028 a CBS é reduzida em 0,1 ponto por causa da cobrança experimental do IBS de 0,1%, o que leva a alíquota efetiva a 10,4%.",
+    "Redutor das compras públicas: 39,7% (TCU: 44,2%) sobre a CBS nas operações contratadas pela administração pública direta, autarquias e fundações públicas, inclusive importações.",
+    "Exceções ao redutor: seguem o parágrafo único do art. 472 da LC 214/2025; ficam fora, entre outras, compras presenciais com dispensa de licitação, aquisições de optantes do Simples Nacional e de MEI e as empresas estatais.",
+    "Premissa do cálculo: hiato de conformidade de 12,5% (TCU: 15,9%), considerando crédito amplo, split payment e apuração assistida.",
+    "Vigência: entra em vigor na data de publicação (11/12/2026); por ser resolução, não depende de sanção. O destaque começa em 1º/01/2027, e a cobrança, pelo acordo homologado no STF, em 1º/03/2027.",
+    "Acompanhamento: a Receita deve apurar o hiato de conformidade efetivo e informar a CAE; a primeira avaliação está prevista para o fim de 2027."
+   ],
+   "porQue": "A LC 214/2025 manda o Senado fixar todo ano, até 2033, a alíquota de referência que mantém a carga dos tributos substituídos. O TCU calculou 11,3%. O relator, senador Eduardo Braga, chegou a 10,5% ao usar hiato de conformidade de 12,5% (o TCU usou 15,9%) e apenas 2024 como ano-base, argumentando que split payment, apuração assistida, fiscalização entre empresas e responsabilização das plataformas reduzem a sonegação.",
+   "datas": [
+    {
+     "data": "09/12/2026",
+     "quem": "Aprovação do PRS 76/2026 na CAE e no Plenário do Senado"
+    },
+    {
+     "data": "11/12/2026",
+     "quem": "Publicação no DOU e início de vigência da Resolução nº 61/2026"
+    },
+    {
+     "data": "29/12/2026",
+     "quem": "Ato Conjunto RFB/CGIBS nº 29 (DOU extra) fixa as alíquotas aplicáveis de 2027"
+    },
+    {
+     "data": "1º/01/2027",
+     "quem": "Destaque de CBS de 10,4% e IBS de 0,1% nos documentos fiscais"
+    },
+    {
+     "data": "1º/03/2027",
+     "quem": "Início da cobrança de CBS e IBS, pelo acordo homologado no STF (referendo pendente)"
+    },
+    {
+     "data": "Fim de 2027",
+     "quem": "Primeira avaliação do hiato de conformidade efetivo pela Receita"
+    }
+   ],
+   "exemplo": {
+    "titulo": "Exemplo: distribuidora de Fortaleza no regime regular (números ilustrativos, sem considerar diferenças de base de cálculo)",
+    "passos": [
+     "A Distribuidora Benfica (fictícia), de Fortaleza, vende R$ 1.000.000 por mês a outras empresas em 2027.",
+     "Com a alíquota aprovada: CBS de 10,4% (R$ 104.000) mais IBS de 0,1% (R$ 1.000), total de R$ 105.000 sobre a venda.",
+     "Se valesse o cálculo do TCU (11,3%, ou 11,2% de CBS mais 0,1% de IBS), o total seria R$ 113.000: diferença de R$ 8.000 por mês, ou R$ 96.000 no ano.",
+     "O cliente do regime regular toma crédito do mesmo valor destacado; o efeito da alíquota menor aparece no preço final e no capital de giro, já que o débito sai no split payment e o crédito depende do documento fiscal.",
+     "Em uma venda de R$ 100.000 a uma autarquia federal, o redutor de 39,7% baixa a CBS de R$ 10.400 para cerca de R$ 6.271."
+    ]
+   },
+   "blocos": [
+    {
+     "titulo": "Atualização de 30/12/2026: Ato Conjunto RFB/CGIBS nº 29",
+     "itens": [
+      "CBS em 2027: alíquota de referência de 10,5% (Resolução do Senado nº 61/2026), aplicada com redução de 0,1 ponto percentual para fatos geradores de 1º/01 a 31/12/2027, o que resulta em 10,4%; se lei específica fixar outra alíquota (art. 466 do Decreto nº 12.955/2026), a redução de 0,1 ponto incide sobre ela.",
+      "Redução de 0,1 ponto: ajustada proporcionalmente nas operações com alíquota reduzida, aplicada também aos regimes específicos e antes de qualquer outra redução; não vale para combustíveis no regime específico, em que o IBS recolhido pode ser deduzido da CBS.",
+      "IBS em 2027: 0,05% estadual e 0,05% municipal (no Distrito Federal, 0,10%).",
+      "Alíquotas agregadas de CBS + IBS: serviços financeiros 10,85% (8,85% quando incide também o ISS); operações ligadas ao FGTS 1%; incorporação imobiliária no regime especial 2,08% ou 0,53%; parcelamento do solo 3,65%; locação, cessão onerosa e arrendamento de imóveis 3,65%.",
+      "Compras públicas: redutor uniforme de 39,7% sobre CBS, IBS estadual e IBS municipal nas contratações da administração direta, autarquias e fundações, inclusive importações, com as exceções do art. 442, § 1º, do Decreto nº 12.955/2026 e da Resolução CGIBS nº 6/2026.",
+      "Arredondamento e vigência: valores, inclusive intermediários, arredondados ao milésimo de ponto percentual; vigência na publicação, com efeitos para fatos geradores de 1º/01 a 31/12/2027."
+     ]
+    },
+    {
+     "titulo": "Pontos em aberto",
+     "itens": [
+      "O Ato Conjunto nº 29 já aplica 10,5% menos 0,1 ponto (10,4%); se lei específica fixar outra alíquota para 2027, a redução de 0,1 ponto passa a incidir sobre ela.",
+      "A divergência sobre o prazo final (15/12 ou 22/12) perdeu efeito com a publicação.",
+      "O acompanhamento do hiato de conformidade depende de relatórios da Receita, sem revisão automática da alíquota."
+     ]
+    },
+    {
+     "titulo": "O argumento do relator",
+     "itens": [
+      "Os estudos do TCU e da Receita não consideraram os mecanismos da reforma que reduzem sonegação, como split payment e apuração assistida.",
+      "A alíquota pode ser revista para baixo nos próximos anos, conforme a arrecadação se comportar.",
+      "A média efetiva para a cesta de consumo das famílias fica em 7,1%, por causa de alíquotas zeradas e reduzidas."
+     ]
+    }
+   ],
+   "oQueFazer": [
+    "Refazer a formação de preço de 2027 com 10,4% de CBS e 0,1% de IBS, lembrando que a CBS é calculada por fora.",
+    "Incluir em contratos e propostas de 2027 cláusula de revisão para o caso de a lei fixar alíquota diferente.",
+    "Para quem vende ao governo federal, parametrizar no ERP o redutor de 39,7% e as exceções (Simples, MEI, dispensa presencial, estatais).",
+    "Revisar com clientes do Simples a decisão sobre o regime híbrido até 20/12, com o novo número em mãos.",
+    "Conferir o texto integral da Resolução nº 61/2026 no DOU e acompanhar eventual lei que fixe a alíquota de 2027."
+   ],
+   "cuidado": "Os pontos seguem as sínteses publicadas a partir do DOU de 11/12/2026; o literal não foi reproduzido. Os valores do exemplo são ilustrativos e não consideram diferenças de base de cálculo entre PIS/Cofins e CBS nem regimes diferenciados. Os pontos do Ato Conjunto nº 29 seguem o resumo do DOU de 29/12/2026 publicado pelo Atlas Público; a numeração dos artigos deve ser conferida no texto oficial.",
+   "fonte": "Atlas Público, a partir do DOU de 11/12/2026; Senado Notícias (09/12/2026)",
+   "url": "https://atlaspublico.com.br/noticias/senado-fixa-aliquota-de-referencia-da-cbs-em-10-5pct-e-109934",
+   "cadeia": {
+    "titulo": "Da resolução da CBS ao caixa de 2027",
+    "elos": [
+     {
+      "etapa": "Norma",
+      "texto": "A Resolução nº 61/2026 fixa a alíquota de referência da CBS de 2027 em 10,5%."
+     },
+     {
+      "etapa": "Sistema",
+      "texto": "ERP e emissores precisam de CBS de 10,4%, IBS de 0,05% estadual e 0,05% municipal e arredondamento ao milésimo em 1º/01/2027."
+     },
+     {
+      "etapa": "Cadastro/dado",
+      "texto": "Cada produto e cliente precisa da classificação certa (padrão, reduzida, zero, compra pública)."
+     },
+     {
+      "etapa": "Preço ou crédito",
+      "texto": "A alíquota menor que a do TCU reduz o tributo destacado e o crédito do comprador na mesma medida."
+     },
+     {
+      "etapa": "Caixa",
+      "texto": "Com split payment, o débito sai na liquidação; preço errado vira margem perdida no ato."
+     },
+     {
+      "etapa": "Decisão",
+      "texto": "Fechar tabelas de 2027 com o número aprovado e cláusula de revisão até a lei."
+     }
+    ]
+   }
+  },
+  {
    "id": "transicao-marco-2027",
    "titulo": "CBS e IBS em janeiro e fevereiro de 2027: destaque sem cobrança",
    "sub": "Com a cobrança adiada para 1º/03/2027, a nota destaca CBS de 10,4% e IBS de 0,1% desde janeiro, o caixa segue com PIS/Cofins e os créditos de janeiro e fevereiro vão para a CBS.",
@@ -119,119 +374,6 @@
      {
       "etapa": "Decisão",
       "texto": "Usar janeiro e fevereiro para corrigir cadastro sem multa custa menos do que corrigir em março."
-     }
-    ]
-   }
-  },
-  {
-   "id": "simples-cgsn-199",
-   "titulo": "Simples Nacional em 2027: ajuste da apuração assistida e regra para ex-MEI",
-   "sub": "Resolução CGSN nº 199 obriga ME e EPP a ajustar a apuração de IBS e CBS quando a nota vier falha e define a primeira faixa provisória para quem sai do MEI em 2027.",
-   "atualizado": "2026-12-24",
-   "norma": "Resolução CGSN nº 199, de 18/12/2026, publicada no DOU de 22/12/2026 (edição extra)",
-   "ementa": "Altera as Resoluções CGSN nº 140/2018 e nº 196/2026 para disciplinar ajustes na apuração de IBS e CBS no Simples Nacional, a regra transitória de 2027 para desenquadrados do Simei e optantes pendentes, a autenticação gov.br e as tabelas dos Anexos I e V. (Síntese da ementa.)",
-   "literal": "",
-   "literalRef": "Texto oficial não transcrito: os pontos seguem os resumos do DOU de 22/12/2026 (edição extra) publicados pelo Atlas Público e pela Contábeis.",
-   "oQueDiz": "No Simples, a apuração de IBS e CBS passa a ser assistida: o sistema calcula a partir dos documentos fiscais eletrônicos. A Resolução CGSN nº 199 diz o que acontece quando o documento é falho: a ME ou EPP é obrigada a ajustar a apuração. Também define que o recolhimento informado no PGDAS-D abate o valor devido no período da operação, sem reduzir o montante confessado, e cria uma regra provisória para empresas que entram no Simples em 2027 sem histórico de 12 meses.",
-   "pontos": [
-    "Art. 144-I (incluído na Resolução CGSN nº 140/2018): ME e EPP devem ajustar as apurações assistidas de CBS e IBS quando o documento fiscal eletrônico tiver informação ausente, insuficiente, incorreta ou divergente, ou quando a falta do documento impedir o cálculo, com efeitos a partir de 1º/01/2027.",
-    "Art. 45-B da Resolução CGSN nº 196/2026: o recolhimento de IBS e CBS é informado no PGDAS-D no período de apuração em que a operação ocorreu e reduz o valor devido naquele período; o parágrafo único do art. 45-B é revogado.",
-    "Confissão de dívida: corresponde aos valores de IBS e CBS apurados antes da dedução do recolhimento informado no PGDAS-D.",
-    "Art. 144-H (regra transitória): quem sai do MEI em 2027 e segue no Simples, ou tem opção pendente confirmada com efeito retroativo, usa a primeira faixa do anexo da atividade e, quando couber, fator \"r\" de 0,28 enquanto não tiver RBT12 e folha de 12 meses, com ajuste posterior se a alíquota efetiva ou o fator \"r\" der valor diferente.",
-    "Art. 2º, VI, da Resolução CGSN nº 140/2018: a autenticação pela plataforma gov.br passa a ser exigida a partir de 5/04/2027.",
-    "Anexos: o Anexo I (comércio) ganha tabela para 2029 em diante, com seis faixas e alíquotas nominais de 4,00% a 19,00%; o Anexo V passa a ter alíquotas nominais de 15,50% a 30,40% em 2027 e 2028 e de 15,50% a 30,50% a partir de 2029, com limite efetivo do ISS de 5% (2027-2028), 4,5% (2029), 4% (2030), 3,5% (2031) e 3% (2032), saindo da tabela em 2033."
-   ],
-   "porQue": "A Resolução CGSN nº 196/2026 levou IBS e CBS para dentro do PGDAS-D a partir de 2027. Faltavam regras para três situações práticas: nota fiscal com dado errado ou ausente, empresa sem receita e folha de 12 meses (ex-MEI ou opção pendente) e a relação entre o valor recolhido e o valor confessado. A resolução fecha essas lacunas antes de 1º/01/2027 e ajusta as tabelas para a redução gradual do ISS até 2033.",
-   "datas": [
-    {
-     "data": "18/12/2026",
-     "quem": "Assinatura pelo CGSN"
-    },
-    {
-     "data": "22/12/2026",
-     "quem": "Publicação no DOU (edição extra) e início da vigência"
-    },
-    {
-     "data": "1º/01/2027",
-     "quem": "Início da produção de efeitos"
-    },
-    {
-     "data": "1º/03/2027",
-     "quem": "Início da cobrança da CBS e do IBS pelo acordo homologado no STF (referendo pendente) e obrigação de o Simples informar IBS e CBS na NFS-e (Ato Conjunto RFB/CGIBS nº 27)"
-    },
-    {
-     "data": "5/04/2027",
-     "quem": "Exigência de autenticação gov.br no Simples Nacional"
-    },
-    {
-     "data": "2029 a 2033",
-     "quem": "Nova tabela do Anexo I e redução do limite efetivo do ISS no Anexo V até a saída do imposto da tabela"
-    }
-   ],
-   "exemplo": {
-    "titulo": "Exemplo: ex-MEI de Fortaleza que vira ME em 2027 (números ilustrativos)",
-    "passos": [
-     "A Ateliê Jangada (fictícia), loja de artesanato no Centro de Fortaleza, é desenquadrada do MEI e passa a ME no Simples em janeiro de 2027, com receita de R$ 25 mil no mês.",
-     "Sem RBT12 e folha de 12 meses, aplica a primeira faixa do Anexo I (art. 144-H): alíquota nominal de 4%, DAS de cerca de R$ 1.000 no mês.",
-     "Meses depois, com o histórico completo, a alíquota efetiva calculada fica em 5,32% (ilustrativo, segunda faixa). A diferença é de cerca de R$ 330 por mês de janeiro.",
-     "A empresa ajusta a apuração dos meses afetados e recolhe a diferença; se o fator \"r\" ou a faixa der valor menor, o ajuste reduz o devido.",
-     "Se alguma NFS-e de serviço de montagem saiu sem os campos de IBS e CBS a partir de 1º/03, a apuração assistida desses meses precisa ser ajustada (art. 144-I), e a confissão segue o valor apurado antes da dedução."
-    ]
-   },
-   "blocos": [
-    {
-     "titulo": "Preocupações atuais",
-     "itens": [
-      "A resolução produz efeitos em 1º/01/2027, mas a obrigação de o Simples informar IBS e CBS na nota foi adiada para 1º/03/2027 pelo Ato Conjunto RFB/CGIBS nº 27, e a cobrança da CBS depende do referendo do STF.",
-      "A confissão de dívida segue o valor apurado antes da dedução do recolhimento informado, o que exige conciliação cuidadosa entre o valor apurado, o recolhido e o declarado.",
-      "Ex-MEIs começam na primeira faixa: se a receita real indicar faixa maior, a diferença acumulada aparece de uma vez no ajuste."
-     ]
-    },
-    {
-     "titulo": "O que a norma resolve",
-     "itens": [
-      "Define quem corrige a apuração quando o documento fiscal é falho: a própria ME ou EPP.",
-      "Dá regra objetiva para empresas sem histórico de 12 meses, evitando apuração travada no início de 2027.",
-      "Publica as tabelas do Anexo V até 2033, com a redução gradual do limite do ISS, permitindo simulação de longo prazo."
-     ]
-    }
-   ],
-   "oQueFazer": [
-    "Mapear os clientes que saem do MEI em 2027 ou têm opção pelo Simples pendente e provisionar a diferença entre a primeira faixa e a faixa provável.",
-    "Revisar o cadastro de produtos e serviços dos clientes do Simples para que as notas saiam com os campos de IBS e CBS completos a partir de 1º/03/2027.",
-    "Montar uma conferência mensal entre documentos emitidos e a apuração assistida antes de transmitir o PGDAS-D.",
-    "Garantir conta gov.br de nível adequado para os responsáveis pelas empresas antes de 5/04/2027.",
-    "Simular o efeito da nova tabela do Anexo V e da redução do ISS para clientes de serviços com fator \"r\" abaixo de 28%."
-   ],
-   "cuidado": "O texto oficial não foi transcrito nesta edição: os pontos seguem os resumos do DOU de 22/12/2026 (edição extra) publicados pelo Atlas Público e pela Contábeis, que citam os artigos alterados. A interação com o adiamento da CBS e do IBS para 1º/03/2027 ainda depende do referendo do STF e de orientação do CGSN. O exemplo é ilustrativo e simplifica a regra de receita bruta proporcional.",
-   "fonte": "Atlas Público e Contábeis (resumos do DOU de 22/12/2026, edição extra)",
-   "url": "https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214",
-   "cadeia": {
-    "titulo": "Da Resolução CGSN nº 199 ao caixa da empresa do Simples",
-    "elos": [
-     {
-      "etapa": "Norma",
-      "texto": "A resolução obriga ME e EPP a ajustar a apuração assistida quando a nota tiver dado falho."
-     },
-     {
-      "etapa": "Sistema",
-      "texto": "O PGDAS-D calcula IBS e CBS a partir dos documentos fiscais eletrônicos emitidos."
-     },
-     {
-      "etapa": "Cadastro",
-      "texto": "Cadastro de item sem classificação ou sem os campos de IBS e CBS gera nota inadequada."
-     },
-     {
-      "etapa": "Preço",
-      "texto": "A nota errada afeta o crédito do cliente que compra do Simples e a margem negociada."
-     },
-     {
-      "etapa": "Caixa",
-      "texto": "O ajuste gera diferença a recolher, e a confissão segue o valor apurado antes da dedução."
-     },
-     {
-      "etapa": "Decisão",
-      "texto": "Conferir a nota antes de emitir sai mais barato do que ajustar a apuração depois."
      }
     ]
    }
@@ -1205,112 +1347,6 @@
      {
       "etapa": "Decisão",
       "texto": "Simular 2027 com e sem o gatilho e antecipar o uso de créditos ainda permitido."
-     }
-    ]
-   }
-  },
-  {
-   "id": "aliquota-cbs-2027",
-   "titulo": "CBS de 2027: a alíquota de 10,5% explicada",
-   "sub": "A Resolução do Senado nº 61/2026, publicada no DOU de 11/12, fixou a alíquota de referência da CBS em 10,5% para 2027 e o redutor de compras públicas em 39,7%: o que muda no preço, no crédito e nas vendas ao governo.",
-   "atualizado": "2026-12-11",
-   "norma": "Resolução do Senado Federal nº 61, de 10/12/2026, publicada no DOU de 11/12/2026 (origem: PRS 76/2026)",
-   "ementa": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) para 2027 e o redutor aplicável às compras da administração pública, nos termos da Lei Complementar nº 214/2025, a partir do cálculo encaminhado pelo TCU (Aviso nº 1/2026).",
-   "literal": "",
-   "literalRef": "Texto oficial publicado no DOU de 11/12/2026 (Seção 1, p. 4); os pontos seguem as sínteses publicadas a partir do DOU, e a numeração dos artigos deve ser conferida na publicação oficial",
-   "oQueDiz": "A resolução define o número que a CBS precisa ter em 2027 para repor a arrecadação de PIS e Cofins (e do IPI, zerado em 2027 fora da Zona Franca): 10,5%. Como em 2027 e 2028 o IBS é cobrado a 0,1% em caráter de teste, a CBS efetiva fica em 10,4%. A resolução também fixa em 39,7% o redutor das alíquotas nas compras da administração pública. A alíquota de 2027 propriamente dita será fixada em lei, tendo a resolução como referência; sem lei, vale a resolução.",
-   "pontos": [
-    "Alíquota de referência: fixa em 10,5% a alíquota de referência da CBS para 2027, abaixo dos 11,3% calculados pelo TCU; vale como referência até que lei fixe a alíquota do ano.",
-    "Ajuste do IBS-teste: em 2027 e 2028 a CBS é reduzida em 0,1 ponto por causa da cobrança experimental do IBS de 0,1%, o que leva a alíquota efetiva a 10,4%.",
-    "Redutor das compras públicas: 39,7% (TCU: 44,2%) sobre a CBS nas operações contratadas pela administração pública direta, autarquias e fundações públicas, inclusive importações.",
-    "Exceções ao redutor: seguem o parágrafo único do art. 472 da LC 214/2025; ficam fora, entre outras, compras presenciais com dispensa de licitação, aquisições de optantes do Simples Nacional e de MEI e as empresas estatais.",
-    "Premissa do cálculo: hiato de conformidade de 12,5% (TCU: 15,9%), considerando crédito amplo, split payment e apuração assistida.",
-    "Vigência: entra em vigor na data de publicação (11/12/2026); por ser resolução, não depende de sanção. A cobrança da CBS começa em 1º/01/2027.",
-    "Acompanhamento: a Receita deve apurar o hiato de conformidade efetivo e informar a CAE; a primeira avaliação está prevista para o fim de 2027."
-   ],
-   "porQue": "A LC 214/2025 manda o Senado fixar todo ano, até 2033, a alíquota de referência que mantém a carga dos tributos substituídos. O TCU calculou 11,3%. O relator, senador Eduardo Braga, chegou a 10,5% ao usar hiato de conformidade de 12,5% (o TCU usou 15,9%) e apenas 2024 como ano-base, argumentando que split payment, apuração assistida, fiscalização entre empresas e responsabilização das plataformas reduzem a sonegação.",
-   "datas": [
-    {
-     "data": "09/12/2026",
-     "quem": "Aprovação do PRS 76/2026 na CAE e no Plenário do Senado"
-    },
-    {
-     "data": "11/12/2026",
-     "quem": "Publicação no DOU e início de vigência da Resolução nº 61/2026"
-    },
-    {
-     "data": "1º/1/2027",
-     "quem": "Início da cobrança da CBS, em substituição a PIS e Cofins; IBS de 0,1% em teste"
-    },
-    {
-     "data": "Fim de 2027",
-     "quem": "Primeira avaliação do hiato de conformidade efetivo pela Receita"
-    }
-   ],
-   "exemplo": {
-    "titulo": "Exemplo: distribuidora de Fortaleza no regime regular (números ilustrativos, sem considerar diferenças de base de cálculo)",
-    "passos": [
-     "A Distribuidora Benfica (fictícia), de Fortaleza, vende R$ 1.000.000 por mês a outras empresas em 2027.",
-     "Com a alíquota aprovada: CBS de 10,4% (R$ 104.000) mais IBS de 0,1% (R$ 1.000), total de R$ 105.000 sobre a venda.",
-     "Se valesse o cálculo do TCU (11,3%, ou 11,2% de CBS mais 0,1% de IBS), o total seria R$ 113.000: diferença de R$ 8.000 por mês, ou R$ 96.000 no ano.",
-     "O cliente do regime regular toma crédito do mesmo valor destacado; o efeito da alíquota menor aparece no preço final e no capital de giro, já que o débito sai no split payment e o crédito depende do documento fiscal.",
-     "Em uma venda de R$ 100.000 a uma autarquia federal, o redutor de 39,7% baixa a CBS de R$ 10.400 para cerca de R$ 6.271."
-    ]
-   },
-   "blocos": [
-    {
-     "titulo": "Pontos em aberto",
-     "itens": [
-      "A resolução está em vigor desde 11/12/2026; a alíquota de 2027 ainda pode ser fixada em lei, que pode adotar outro número.",
-      "A divergência sobre o prazo final (15/12 ou 22/12) perdeu efeito com a publicação.",
-      "O acompanhamento do hiato de conformidade depende de relatórios da Receita, sem revisão automática da alíquota."
-     ]
-    },
-    {
-     "titulo": "O argumento do relator",
-     "itens": [
-      "Os estudos do TCU e da Receita não consideraram os mecanismos da reforma que reduzem sonegação, como split payment e apuração assistida.",
-      "A alíquota pode ser revista para baixo nos próximos anos, conforme a arrecadação se comportar.",
-      "A média efetiva para a cesta de consumo das famílias fica em 7,1%, por causa de alíquotas zeradas e reduzidas."
-     ]
-    }
-   ],
-   "oQueFazer": [
-    "Refazer a formação de preço de 2027 com 10,4% de CBS e 0,1% de IBS, lembrando que a CBS é calculada por fora.",
-    "Incluir em contratos e propostas de 2027 cláusula de revisão para o caso de a lei fixar alíquota diferente.",
-    "Para quem vende ao governo federal, parametrizar no ERP o redutor de 39,7% e as exceções (Simples, MEI, dispensa presencial, estatais).",
-    "Revisar com clientes do Simples a decisão sobre o regime híbrido até 20/12, com o novo número em mãos.",
-    "Conferir o texto integral da Resolução nº 61/2026 no DOU e acompanhar eventual lei que fixe a alíquota de 2027."
-   ],
-   "cuidado": "Os pontos seguem as sínteses publicadas a partir do DOU de 11/12/2026; o literal não foi reproduzido. Os valores do exemplo são ilustrativos e não consideram diferenças de base de cálculo entre PIS/Cofins e CBS nem regimes diferenciados.",
-   "fonte": "Atlas Público, a partir do DOU de 11/12/2026; Senado Notícias (09/12/2026)",
-   "url": "https://atlaspublico.com.br/noticias/senado-fixa-aliquota-de-referencia-da-cbs-em-10-5pct-e-109934",
-   "cadeia": {
-    "titulo": "Da resolução da CBS ao caixa de 2027",
-    "elos": [
-     {
-      "etapa": "Norma",
-      "texto": "A Resolução nº 61/2026 fixa a alíquota de referência da CBS de 2027 em 10,5%."
-     },
-     {
-      "etapa": "Sistema",
-      "texto": "ERP e emissores de nota precisam vir parametrizados com 10,4% de CBS e 0,1% de IBS em 1º/1/2027."
-     },
-     {
-      "etapa": "Cadastro/dado",
-      "texto": "Cada produto e cliente precisa da classificação certa (padrão, reduzida, zero, compra pública)."
-     },
-     {
-      "etapa": "Preço ou crédito",
-      "texto": "A alíquota menor que a do TCU reduz o tributo destacado e o crédito do comprador na mesma medida."
-     },
-     {
-      "etapa": "Caixa",
-      "texto": "Com split payment, o débito sai na liquidação; preço errado vira margem perdida no ato."
-     },
-     {
-      "etapa": "Decisão",
-      "texto": "Fechar tabelas de 2027 com o número aprovado e cláusula de revisão até a lei."
      }
     ]
    }

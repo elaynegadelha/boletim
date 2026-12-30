@@ -1,0 +1,783 @@
+{
+ "date": "2026-12-30",
+ "titulo": "Simples mantém regras de 2026 até fevereiro, e ato conjunto fixa CBS de 10,4% e redutor de 39,7% para 2027",
+ "periodo": "Terça-feira, 29/12/2026 (dia inteiro), até 8h30 de quarta-feira, 30/12/2026. Sem fim de semana ou feriado no intervalo. Os principais atos saíram em edição extra do DOU de 29/12.",
+ "tags": [
+  "Reforma Tributária",
+  "Simples Nacional",
+  "CBS e IBS",
+  "Exportação",
+  "Ceará",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "A Resolução CGSN nº 200 suspende as regras de IBS e CBS do Simples só em janeiro e fevereiro de 2027, e não é isenção: o DAS segue devido, calculado como em dezembro de 2026. O fim do regime de caixa foi mantido, e por isso os valores faturados em 2026 e não recebidos até 31/12 entram na apuração de dezembro, com DAS vencendo em janeiro. Há divergência na imprensa sobre o prazo de opção pelo regime regular de IBS e CBS (resumo do ato cita 1º/09 a 30/10/2026; matéria de 30/12 fala em 20/12), mas nenhuma fonte indica reabertura. Tudo depende ainda do referendo do acordo no Plenário do STF.",
+ "destaques": [
+  "Simples: Resolução CGSN nº 200 (DOU extra de 29/12) suspende de 1º/01 a 28/02/2027 as regras de IBS e CBS; o DAS segue a tributação de 31/12/2026, e o fim do regime de caixa continua valendo.",
+  "Ato Conjunto RFB/CGIBS nº 29 fixa para 2027 CBS de 10,4% (10,5% menos 0,1 ponto), IBS de 0,05% estadual mais 0,05% municipal e redutor de 39,7% nas compras públicas.",
+  "Exportação: comerciais exportadoras com OEA até 31/12/2026 e patrimônio líquido de R$ 1 milhão têm suspensão de IBS e CBS automática de 1º/01 a 31/03/2027, orienta a Receita.",
+  "Tax Tech: NT 2025.002-RTC v1.62 da NF-e e NFC-e aceita alíquotas de teste até 28/02/2027, sem que IBS e CBS componham o total a pagar, segundo a Tax Prático.",
+  "IA: Google confirma cópia do código do Gemini 4 por invasor que usou credencial de funcionário; Centauro reduz de 4 horas para 5 minutos a atualização de estoque em 230 lojas com agentes."
+ ],
+ "conexao": {
+  "texto": "Na mesma edição extra do DOU, o regime regular recebeu as alíquotas oficiais de 2027 (CBS de 10,4% e IBS de 0,1%), e o Simples ganhou dois meses com as regras de 2026; a nota técnica da NF-e, por sua vez, aceita valores de teste até 28/02/2027 sem que entrem no total a pagar. Juntos, os três atos mostram que, até o fim de fevereiro, o tributo de cada nota depende de três dados combinados: o regime do emissor, a data do fato gerador e a tabela de alíquotas cadastrada no sistema. Quem controla esses três parâmetros no ERP controla o risco da transição.",
+  "liga": [
+   "Resolução CGSN nº 200/2026 (Simples com regras de 2026 até 28/02/2027)",
+   "Ato Conjunto RFB/CGIBS nº 29/2026 (alíquotas de CBS e IBS de 2027)",
+   "NT 2025.002-RTC v1.62 (validação da NF-e e NFC-e até 28/02/2027)"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza ou da Assembleia no período. Hoje, 30/12, termina a adesão ao Refis-CE (ICMS, IPVA e ITCD), que só vale com a guia à vista ou a primeira parcela paga até a data. O decreto que divide o ICMS das vendas de dezembro em três parcelas (29/01, 26/02 e 31/03/2027) foi assinado em 24/12, mas número e publicação no DOE seguem sem divulgação nas matérias sobre o tema.",
+  "olho": "Para o comércio de Fortaleza no Simples, a Resolução CGSN nº 200 mantém o DAS de janeiro e fevereiro de 2027 com os anexos e a partilha de 2026. O fim do regime de caixa, porém, foi mantido: vendas a prazo feitas em 2026 e não recebidas até 31/12 entram no DAS de dezembro, que vence em janeiro. Como o ICMS do optante está dentro do DAS, o parcelamento estadual do ICMS de dezembro, voltado, segundo a imprensa, a contribuintes do regime normal, não alivia esse caixa. Para exportadores cearenses (frutas, castanha, calçados, Pecém), a orientação da Receita sobre habilitação para suspensão de IBS e CBS define quem entra automaticamente em janeiro e quem precisa de requerimento."
+ },
+ "normaExplicada": {
+  "norma": "Resolução CGSN nº 200, de 28/12/2026, publicada no DOU de 29/12/2026 (edição extra)",
+  "ementa": "Dispõe sobre a suspensão temporária da eficácia de dispositivos de resoluções do Comitê Gestor do Simples Nacional. (Síntese da ementa.)",
+  "pontos": [
+   "Suspensão temporária (1º/01 a 28/02/2027): ficam sem eficácia os dispositivos das Resoluções CGSN nº 186, 190, 196 e 199, de 2026, ligados a IBS e CBS; no período vale a tributação do Simples vigente em 31/12/2026.",
+   "Itens suspensos (1): apuração, recolhimento e apropriação de créditos de IBS e CBS no Simples, ampliação do conceito de receita bruta e aplicação dos Anexos XVIII a XXIII da LC nº 214/2025.",
+   "Itens suspensos (2): mudanças nos períodos de referência do RBT12 e do FS12, novas regras de segregação de receitas e alterações e revogações ligadas a IPI, PIS/Pasep e Cofins.",
+   "Itens mantidos: extinção do regime de caixa, opções já feitas para 2027 (Simples, de 1º/09 a 15/10/2026; regime regular de IBS e CBS, de 1º/09 a 30/10/2026), sublimite único de receita bruta e demais regras que não dependem da cobrança dos novos tributos.",
+   "Fundamento: decisão de 21/12/2026 nas ADIs 8.053 e 8.071, que homologou, ad referendum do Plenário do STF, o acordo sobre a implementação da reforma.",
+   "Vigência: na data da publicação, 29/12/2026. (Pontos organizados por tema; a numeração dos artigos deve ser conferida no texto oficial.)"
+  ],
+  "literal": "",
+  "oQueDiz": "A resolução congela, por dois meses, a entrada de IBS e CBS no Simples Nacional. De 1º/01 a 28/02/2027, os dispositivos das Resoluções CGSN nº 186, 190, 196 e 199 que tratam dos novos tributos ficam sem eficácia, e as micro e pequenas empresas continuam calculando o DAS como em 31/12/2026: mesmos anexos, mesma partilha, mesmo conceito de receita bruta, mesmos períodos de RBT12 e de folha. O que não depende da cobrança dos novos tributos segue valendo, com destaque para o fim do regime de caixa e para as opções feitas em 2026.",
+  "porQue": "O acordo homologado em 21/12/2026 pelo ministro relator nas ADIs 8.053 e 8.071 adiou a cobrança de CBS e IBS para 1º/03/2027. Sem a resolução, o Simples teria regras de apuração de IBS e CBS valendo em janeiro sem que os tributos estivessem sendo cobrados. O CGSN alinha o regime ao novo calendário e preserva as decisões que já produziram efeitos, como as opções e a mudança para o regime de competência.",
+  "datas": [
+   {
+    "data": "21/12/2026",
+    "quem": "Homologação do acordo nas ADIs 8.053 e 8.071, ad referendum do Plenário do STF"
+   },
+   {
+    "data": "28/12/2026",
+    "quem": "Assinatura da Resolução CGSN nº 200"
+   },
+   {
+    "data": "29/12/2026",
+    "quem": "Publicação no DOU (edição extra) e início da vigência"
+   },
+   {
+    "data": "31/12/2026",
+    "quem": "Último dia do regime de caixa: valores faturados e não recebidos entram na apuração de dezembro"
+   },
+   {
+    "data": "1º/01 a 28/02/2027",
+    "quem": "Simples apurado com a tributação vigente em 31/12/2026"
+   },
+   {
+    "data": "1º/03/2027",
+    "quem": "Início previsto da cobrança de CBS e IBS, sujeito ao referendo do acordo no STF"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: papelaria de Fortaleza no Simples, Anexo I (números ilustrativos)",
+   "passos": [
+    "A Papelaria Benfica (fictícia), de Fortaleza, está no Anexo I com RBT12 de R$ 900.000. Na 4ª faixa (alíquota nominal de 10,7% e parcela a deduzir de R$ 22.500), a alíquota efetiva fica em 8,2%: (900.000 × 10,7% − 22.500) ÷ 900.000.",
+    "Em 2026 a empresa usou o regime de caixa. Em dezembro recebeu R$ 70.000 e, em 31/12, tem R$ 50.000 de vendas de 2026 faturadas e ainda não recebidas.",
+    "Com o fim do regime de caixa mantido, a apuração de dezembro soma R$ 120.000 (70.000 + 50.000). DAS ilustrativo: R$ 120.000 × 8,2% = R$ 9.840, com vencimento em janeiro de 2027, contra R$ 5.740 se só o recebido entrasse.",
+    "Em janeiro de 2027 a papelaria fatura R$ 75.000. Pela Resolução CGSN nº 200, o cálculo segue o Anexo I sem IBS e CBS e com o conceito de receita de 2026; mantida a alíquota efetiva de 8,2% (que depende do RBT12 do mês), o DAS seria de R$ 6.150.",
+    "O parcelamento estadual do ICMS de dezembro em três vezes não alcança a papelaria, porque o ICMS do optante é pago dentro do DAS. A diferença de R$ 4.100 no DAS de dezembro precisa estar no fluxo de caixa de janeiro."
+   ]
+  },
+  "oQueFazer": [
+   "Levantar, cliente a cliente, as vendas de 2026 faturadas e não recebidas até 31/12 e incluí-las na apuração de dezembro.",
+   "Manter o PGDAS-D de janeiro e fevereiro com os anexos e a partilha de 2026 e acompanhar eventual atualização do sistema pelo Comitê.",
+   "Comunicar aos clientes do Simples que a suspensão não é isenção: o DAS continua devido em janeiro e fevereiro.",
+   "Usar janeiro e fevereiro para testar emissores e simular o DAS de março com IBS e CBS, caso o acordo seja referendado pelo STF."
+  ],
+  "cuidado": "A suspensão depende do acordo homologado ad referendum; se o Plenário do STF não o confirmar, as datas podem mudar de novo. O texto literal da resolução não está transcrito aqui: os pontos seguem os resumos do DOU publicados pelo Atlas Público e a reprodução da Tax Prático, e a numeração dos artigos deve ser conferida na publicação oficial. Há divergência na imprensa sobre o prazo de opção pelo regime regular de IBS e CBS (resumo do ato: 1º/09 a 30/10/2026; matéria de 30/12: 20/12), sem notícia de reabertura.",
+  "fonte": "Comitê Gestor do Simples Nacional (DOU de 29/12/2026, edição extra), conforme resumo do Atlas Público",
+  "url": "https://atlaspublico.com.br/noticias/cgsn-suspende-ate-28-de-fevereiro-de-2027-regras-do-simples-115928"
+ },
+ "cadeia": {
+  "titulo": "Da Resolução CGSN nº 200 ao caixa de janeiro do pequeno comércio",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A resolução suspende de 1º/01 a 28/02/2027 as regras de IBS e CBS do Simples e mantém o fim do regime de caixa."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "O PGDAS-D de janeiro e fevereiro calcula o DAS com os anexos, a partilha e o conceito de receita de 2026."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "O contas a receber em 31/12 vira dado fiscal: as vendas de 2026 em aberto entram na apuração de dezembro."
+   },
+   {
+    "etapa": "Preço ou crédito",
+    "texto": "Sem IBS e CBS no Simples até fevereiro, não há motivo tributário para reajustar preço nesses dois meses."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "O DAS de dezembro, pago em janeiro, cresce na proporção das vendas a prazo de 2026."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Separar o caixa do DAS de janeiro e usar fevereiro para simular março com os novos tributos."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Vendas de 2026 em aberto que entram no DAS de dezembro",
+  "texto": "Com o fim do regime de caixa mantido pela Resolução CGSN nº 200, o contas a receber de 31/12/2026 de cada cliente do Simples passa a compor a base do DAS de dezembro. Uma consulta simples no financeiro mostra quanto cada empresa vai somar à apuração e quanto isso pesa no caixa de janeiro.",
+  "checklist": [
+   "Quais clientes do Simples usaram o regime de caixa em 2026?",
+   "Qual o total de notas emitidas em 2026 e não recebidas até 31/12 em cada um deles?",
+   "O financeiro do cliente está conciliado com as notas emitidas, ou há títulos baixados sem recebimento?",
+   "Quanto o DAS de dezembro aumenta em reais com a inclusão desses valores?",
+   "O cliente tem caixa para pagar esse DAS em janeiro sem recorrer a parcelamento?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Vendas de 2026 faturadas e não recebidas até 31/12/2026, por cliente do Simples\n-- Tabela fictícia: contas_receber(cnpj_empresa, num_nota, data_emissao, data_recebimento, valor) | Sintaxe PostgreSQL\nSELECT cnpj_empresa,\n       COUNT(*)            AS notas_em_aberto,\n       SUM(valor)          AS valor_em_aberto\nFROM contas_receber\nWHERE data_emissao BETWEEN '2026-01-01' AND '2026-12-31'\n  AND (data_recebimento IS NULL OR data_recebimento > '2026-12-31')\nGROUP BY cnpj_empresa\nORDER BY valor_em_aberto DESC;",
+  "ferramenta": "Resolução CGSN nº 200/2026 (resumo do DOU no Atlas Público)",
+  "ferramentaUrl": "https://atlaspublico.com.br/noticias/cgsn-suspende-ate-28-de-fevereiro-de-2027-regras-do-simples-115928"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Resolução CGSN nº 200/2026: Simples fica com as regras de 2026 até 28/02/2027, mas o fim do regime de caixa continua",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Resolução CGSN nº 200, de 28/12/2026, publicada no DOU de 29/12/2026 (edição extra). Suspende, de 1º/01 a 28/02/2027, a eficácia dos dispositivos das Resoluções CGSN nº 186, 190, 196 e 199 ligados a IBS e CBS, com base no acordo homologado em 21/12 nas ADIs 8.053 e 8.071. No período vale a tributação de 31/12/2026. Ficam mantidos o fim do regime de caixa, as opções feitas em 2026 e o sublimite único.",
+     "pontos": [
+      "Suspensão temporária (1º/01 a 28/02/2027): ficam sem eficácia os dispositivos das Resoluções CGSN nº 186, 190, 196 e 199, de 2026, ligados a IBS e CBS; no período vale a tributação do Simples vigente em 31/12/2026.",
+      "Itens suspensos (1): apuração, recolhimento e apropriação de créditos de IBS e CBS no Simples, ampliação do conceito de receita bruta e aplicação dos Anexos XVIII a XXIII da LC nº 214/2025.",
+      "Itens suspensos (2): mudanças nos períodos de referência do RBT12 e do FS12, novas regras de segregação de receitas e alterações e revogações ligadas a IPI, PIS/Pasep e Cofins.",
+      "Itens mantidos: extinção do regime de caixa, opções já feitas para 2027 (Simples, de 1º/09 a 15/10/2026; regime regular de IBS e CBS, de 1º/09 a 30/10/2026), sublimite único de receita bruta e demais regras que não dependem da cobrança dos novos tributos.",
+      "Fundamento: decisão de 21/12/2026 nas ADIs 8.053 e 8.071, que homologou, ad referendum do Plenário do STF, o acordo sobre a implementação da reforma.",
+      "Vigência: na data da publicação, 29/12/2026. (Pontos organizados por tema; a numeração dos artigos deve ser conferida no texto oficial.)"
+     ],
+     "literal": "",
+     "impacto": "Micro e pequenas empresas do Simples calculam o DAS de janeiro e fevereiro de 2027 como em dezembro de 2026, sem IBS e CBS. As vendas de 2026 não recebidas até 31/12 entram na apuração de dezembro (DAS pago em janeiro). A partir de 1º/03/2027, voltam as regras das resoluções suspensas, se o acordo for referendado pelo STF.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (resumo do DOU)",
+       "data": "29/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/cgsn-suspende-ate-28-de-fevereiro-de-2027-regras-do-simples-115928"
+      },
+      {
+       "nome": "Tax Prático (reprodução do ato)",
+       "data": "30/12/2026",
+       "url": "https://www.taxpratico.com.br/"
+      }
+     ]
+    },
+    {
+     "titulo": "Ato Conjunto RFB/CGIBS nº 29/2026: CBS de 10,4%, IBS de 0,1% e redutor de 39,7% nas compras públicas em 2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 29, de 29/12/2026, publicado no DOU de 29/12/2026 (edição extra), aprovado pelo Conselho Superior do CGIBS em reunião extraordinária na mesma data. Fixa as alíquotas de CBS e IBS para os fatos geradores de 2027, as alíquotas agregadas dos regimes específicos e o redutor das compras da administração pública. Converge com o comunicado conjunto de 24/12, que já indicava destaque de 10,4% de CBS e 0,1% de IBS.",
+     "pontos": [
+      "CBS em 2027: alíquota de referência de 10,5% (Resolução do Senado nº 61/2026), aplicada com redução de 0,1 ponto percentual para fatos geradores de 1º/01 a 31/12/2027, o que resulta em 10,4%; se lei específica fixar outra alíquota (art. 466 do Decreto nº 12.955/2026), a redução de 0,1 ponto incide sobre ela.",
+      "Redução de 0,1 ponto: ajustada proporcionalmente nas operações com alíquota reduzida, aplicada também aos regimes específicos e antes de qualquer outra redução; não vale para combustíveis no regime específico, em que o IBS recolhido pode ser deduzido da CBS.",
+      "IBS em 2027: 0,05% estadual e 0,05% municipal (no Distrito Federal, 0,10%).",
+      "Alíquotas agregadas de CBS + IBS: serviços financeiros 10,85% (8,85% quando incide também o ISS); operações ligadas ao FGTS 1%; incorporação imobiliária no regime especial 2,08% ou 0,53%; parcelamento do solo 3,65%; locação, cessão onerosa e arrendamento de imóveis 3,65%.",
+      "Compras públicas: redutor uniforme de 39,7% sobre CBS, IBS estadual e IBS municipal nas contratações da administração direta, autarquias e fundações, inclusive importações, com as exceções do art. 442, § 1º, do Decreto nº 12.955/2026 e da Resolução CGIBS nº 6/2026.",
+      "Arredondamento e vigência: valores, inclusive intermediários, arredondados ao milésimo de ponto percentual; vigência na publicação, com efeitos para fatos geradores de 1º/01 a 31/12/2027."
+     ],
+     "literal": "",
+     "impacto": "Empresas do regime regular devem destacar, a partir de 1º/01/2027, CBS de 10,4% e IBS de 0,05% estadual e 0,05% municipal, com recolhimento a partir de 1º/03/2027. Bancos, imobiliárias, incorporadoras e locadores de imóveis têm alíquota agregada própria. Fornecedores de órgãos públicos precisam aplicar o redutor de 39,7% e o arredondamento ao milésimo no emissor.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (resumo do DOU)",
+       "data": "29/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-aliquotas-de-cbs-e-ibs-115912"
+      },
+      {
+       "nome": "Tax Prático (reprodução do ato)",
+       "data": "30/12/2026",
+       "url": "https://www.taxpratico.com.br/"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita orienta exportadoras: habilitação automática para suspensão de IBS e CBS vale de 1º/01 a 31/03/2027 para quem tiver OEA",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Notícia da Receita Federal de 29/12/2026 explica como funciona, na prática, o Ato Conjunto RFB/CGIBS nº 24/2026 para a suspensão de IBS e CBS do art. 82 da LC nº 214/2025: compras de bens com fim específico de exportação por comerciais exportadoras e compras de produtos agropecuários in natura por empresas do regime regular que os industrializam para exportação.",
+     "pontos": [
+      "Base: art. 82 da LC nº 214/2025 e Ato Conjunto RFB/CGIBS nº 24/2026; a habilitação é formalizada por ato conjunto da RFB e do CGIBS.",
+      "Comerciais exportadoras: habilitação automática de 1º/01 a 31/03/2027, sem requerimento, para quem tiver certificação OEA até 31/12/2026, patrimônio líquido de pelo menos R$ 1 milhão e os demais requisitos.",
+      "A partir de 1º/04/2027 a suspensão depende de habilitação específica, com requerimentos aceitos desde 1º/01/2027; a certificação OEA é requisito, mas não garante a suspensão sozinha.",
+      "Para obter o OEA em prazo curto, a Receita indica a modalidade OEA-Conformidade, nível Essencial (IN RFB nº 2.318/2026, art. 7º, II, 'a').",
+      "Agroindústria exportadora (regime regular que compra produto agropecuário in natura para industrializar e exportar): sem OEA e sem habilitação automática; requerimento por processo eletrônico, com PL mínimo de R$ 1 milhão e exportações acima de 30% da receita bruta nos três anos-calendário anteriores.",
+      "Quem se enquadra nas duas hipóteses pode fazer requerimento único."
+     ],
+     "literal": "",
+     "impacto": "Comerciais exportadoras sem certificação OEA até 31/12/2026 não entram na habilitação automática e compram com IBS e CBS destacados a partir de 1º/01/2027. Agroindústrias exportadoras precisam protocolar requerimento. Os pedidos para depois de 31/03/2027 podem ser feitos desde 1º/01/2027.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "29/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs"
+      }
+     ]
+    },
+    {
+     "titulo": "IN RFB nº 2.357/2026: Bolsa-Atleta fora do salário de contribuição e retribuição de 7% sobre contribuições a terceiros a partir de 2027",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Instrução Normativa RFB nº 2.357, de 23/12/2026, publicada no DOU de 29/12/2026 (edição extra). Altera a IN RFB nº 2.110/2022, que consolida as regras das contribuições previdenciárias, para incorporar a Lei nº 15.588/2026 e outros ajustes.",
+     "pontos": [
+      "Altera a IN RFB nº 2.110/2022 (contribuições previdenciárias): o beneficiário da Bolsa-Atleta (Lei nº 14.597/2023) passa a ser segurado obrigatório do RGPS quando não filiado a regime próprio.",
+      "Salário de contribuição: deixam de integrar a base os valores da Bolsa-Atleta, a remuneração dos 15 primeiros dias antes do auxílio por incapacidade temporária e o auxílio-inclusão.",
+      "Salário-educação do produtor rural: pessoa física sem CNPJ não é sujeito passivo; com CNPJ, só contribui se exercer atividade rural em caráter empresarial.",
+      "Retribuição da Receita sobre contribuições a terceiros: 3,5% até 2026 e 7% a partir de 2027 (art. 25 da Lei nº 15.588/2026); revoga o § 5º do art. 81 da IN nº 2.110.",
+      "Órgãos públicos fora do Siafi recolhem valores retidos até o dia 20 do mês seguinte à liquidação do empenho; notários e registradores titulares não podem optar pela forma de contribuição do § 6º do art. 37.",
+      "Anexo IX substituído: declaração do segurado especial prevê 1,2% da receita bruta da comercialização e 0,1% para acidente do trabalho. Vigência na publicação (29/12/2026)."
+     ],
+     "literal": "",
+     "impacto": "Folhas com afastamento por incapacidade devem excluir da base os 15 primeiros dias pagos pelo empregador, conforme o novo texto. Produtores rurais pessoa física sem CNPJ ficam fora do salário-educação. A retribuição de 7% é retida pela Receita das entidades terceiras e não altera a alíquota paga pelas empresas.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (resumo do DOU)",
+       "data": "29/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-altera-regras-previdenciarias-bolsa-atleta-115916"
+      }
+     ]
+    },
+    {
+     "titulo": "Lei nº 15.616/2026 cria Condecine sobre streaming e plataformas de vídeo, com vigência em um ano",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Lei nº 15.616, sancionada em 29/12/2026 (origem: PL 2.331/2022). Regula o vídeo sob demanda e cria nova modalidade da Condecine sobre a receita bruta dessas plataformas. A data de publicação no DOU não é informada pela matéria que resume a lei; o texto oficial deve ser conferido no Planalto.",
+     "pontos": [
+      "Cria modalidade da Condecine sobre serviços de vídeo sob demanda, plataformas de compartilhamento de conteúdo audiovisual e TV por aplicação de internet oferecidos no Brasil, independentemente da sede do provedor.",
+      "Base de cálculo: receita bruta anual dos serviços, incluindo publicidade, com alíquotas progressivas.",
+      "Dedução de até 60% da contribuição com despesas de licenciamento ou pré-licenciamento de conteúdo brasileiro independente.",
+      "Cota de catálogo: 10% de conteúdo brasileiro (metade independente), começando em 2% um ano após a publicação e subindo 1,6 ponto por ano.",
+      "Vigência: um ano após a publicação oficial; multas de R$ 10 mil a R$ 50 milhões por infração. (Pontos com base no resumo da lei divulgado pela imprensa.)"
+     ],
+     "literal": "",
+     "impacto": "Provedores de streaming, plataformas de vídeo e TV por internet que atuam no Brasil passam a ter nova contribuição e obrigações de catálogo e credenciamento na Ancine, com efeitos um ano após a publicação. Produtoras independentes do Nordeste estão entre as destinatárias de pelo menos 30% dos recursos.",
+     "fontes": [
+      {
+       "nome": "Portal Rondon",
+       "data": "30/12/2026",
+       "url": "https://portalrondon.com.br/2026/12/pr-1956d169-d8be-4d69-82c0-64cfe1fb92ce/"
+      }
+     ]
+    },
+    {
+     "titulo": "Portaria RFB nº 775/2026: municípios com convênio do ITR denunciado têm até 29/01/2027 para aderir à autorregularização",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Portaria RFB nº 775, de 22/12/2026, publicada no DOU de 29/12/2026 (edição extra). Institui o Programa Convênio ITR Autorregularização, para o DF e municípios cujo convênio de fiscalização do ITR foi denunciado em 2026.",
+     "pontos": [
+      "Institui o Programa Convênio ITR Autorregularização para o DF e municípios com convênio do ITR denunciado em 2026 por descumprimento do art. 17 da IN RFB nº 1.640/2016.",
+      "Adesão até 29/01/2027, com termo de adesão, termo de compromisso e desistência de impugnações e ações sobre o ato que recomendou a denúncia.",
+      "Plano de ação até 26/02/2027 e conclusão da autorregularização até 30/06/2027, com declaração de conclusão em até cinco dias úteis.",
+      "Regularização confirmada permite novo convênio; no caso do art. 17, V, só a partir de 1º/01/2028. Vigência na publicação (29/12/2026)."
+     ],
+     "literal": "",
+     "impacto": "Interessa a prefeituras e a contadores do setor público municipal; para proprietários rurais, a regularização do convênio define qual fisco fiscaliza o ITR do município.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (resumo do DOU)",
+       "data": "29/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-programa-de-autorregularizacao-para-115925"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: comunicado sobre exportadoras é a única publicação tributária no portal de notícias no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Entre 29/12 e 8h30 de 30/12, o portal de notícias da Receita traz, além da orientação às exportadoras, apenas notícias aduaneiras sem efeito tributário (apreensões em Foz do Iguaçu e operação com o Ibama). Os atos normativos do período (IN RFB nº 2.357, Portaria RFB nº 775 e Ato Conjunto nº 29) saíram na edição extra do DOU de 29/12. Na agenda tributária, 30/12 concentra DCTFWeb, DeCripto e DME da competência de novembro.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Prazos de 30/12 seguem sem prorrogação: DCTFWeb, DeCripto e DME de novembro e parcelas de diversos parcelamentos federais.",
+     "fontes": [
+      {
+       "nome": "Receita Federal – Notícias",
+       "data": "30/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+      },
+      {
+       "nome": "Receita Federal – Agenda tributária",
+       "data": "30/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-30-12-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período. Congresso em recesso; a sanção da Lei nº 15.616 (Condecine do streaming) está registrada em atos oficiais federais.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF: sem fato novo; acordo homologado em 21/12 já sustenta a Resolução CGSN nº 200",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Sem decisão nova do STF no período. O acordo homologado ad referendum nas ADIs 8.053 e 8.071, que adia a cobrança de CBS e IBS para 1º/03/2027, segue aguardando referendo do Plenário, e já é o fundamento expresso da Resolução CGSN nº 200.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Enquanto não houver referendo, as datas de janeiro a março de 2027 dependem de uma decisão monocrática. Planejamentos de caixa devem prever os dois cenários.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "29/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/cgsn-suspende-ate-28-de-fevereiro-de-2027-regras-do-simples-115928"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem novidades relevantes no período em normas do CFC ou do CPC. O ponto contábil do dia é a conciliação do contas a receber de 31/12/2026, que passa a definir a base do DAS de dezembro dos optantes que usavam o regime de caixa.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Tax Prático reproduz a Resolução CGSN nº 200 e o Ato Conjunto nº 29 e lista prazo de 15/01 para o eSocial da nova jornada",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "A Tax Prático publicou em 30/12 a íntegra dos dois atos da edição extra de 29/12. Em 29/12, lembrou que empregadores devem atualizar até 15/01/2027, no evento S-2206 do eSocial, os códigos de jornada de todos os vínculos ativos, por causa da EC nº 141/2026 (limite de 42 horas semanais desde 16/12/2026 e de 40 horas a partir de 16/12/2027).",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Departamentos pessoais têm duas semanas para atualizar os contratos no eSocial; a matéria não informa penalidade específica pelo atraso.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "30/12/2026",
+       "url": "https://www.taxpratico.com.br/"
+      },
+      {
+       "nome": "Tax Prático",
+       "data": "29/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/reducao-da-jornada-de-trabalho-empresas-devem-atualizar-o-esocial-ate-15-de-janeiro"
+      }
+     ]
+    },
+    {
+     "titulo": "Imprensa diverge sobre o prazo de opção pelo regime regular de IBS e CBS no Simples",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Matéria de 30/12 (A Crítica) sobre a Resolução CGSN nº 200 afirma que valores faturados e não recebidos até 31/12 entram no DAS de dezembro e que o prazo para recolher IBS e CBS fora do Simples terminou em 20/12, sem reabertura. O resumo do DOU no Atlas Público lista como mantida a opção feita de 1º/09 a 30/10/2026. As duas fontes concordam que não há nova janela de opção.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para o cliente, o efeito prático é o mesmo: a escolha para o primeiro semestre de 2027 já está feita. A data exata deve ser conferida no portal do Simples antes de orientar qualquer pedido de revisão.",
+     "fontes": [
+      {
+       "nome": "A Crítica de Campo Grande",
+       "data": "30/12/2026",
+       "url": "https://acritica.net/economia/simples-nacional-fim-regime-de-caixa-mantido-31-dezembro-resolucao-cgsn-200/"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "29/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/cgsn-suspende-ate-28-de-fevereiro-de-2027-regras-do-simples-115928"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "IA: Google confirma que invasor copiou código do Gemini 4 Hydrogen e Carbon usando credencial de funcionário",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "O Google informou em 29/12 que, entre 24 e 25/12, um invasor não identificado copiou o código-fonte de dois modelos de IA a partir de um ambiente de testes isolado na nuvem, explorando uma credencial de funcionário. A empresa diz que cortou o acesso, que produtos e dados de clientes não foram afetados e que trabalha com as autoridades. Ainda não está confirmado se os pesos dos modelos foram obtidos.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O vetor foi uma credencial, não uma falha do produto. Escritórios e empresas que dão acesso a ERPs, certificados digitais e portais fiscais devem revisar senhas, autenticação em dois fatores e acessos de ex-colaboradores antes de janeiro.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "30/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/ataque-ao-gemini-4-google-confirma-roubo-de-codigo-de-dois-modelos-da-ia-por-hacker/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tax Tech: NT 2025.002-RTC v1.62 aceita alíquotas de teste na NF-e e NFC-e até 28/02/2027",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "Segundo a Tax Prático (29/12), a versão 1.62 da nota técnica ajusta seis regras de validação por causa do adiamento: até 28/02/2027, o ambiente de produção aceita IBS estadual de 0,1% ou 0,05%, IBS municipal de 0% ou 0,05% e CBS de 0,9% ou 10,40%, e esses valores não podem compor o total a pagar, cobrado ou repassado ao comprador. Também mudam regras de pagamento antecipado, compras governamentais e CBS monofásica de combustíveis. A versão ainda deve ser conferida no Portal Nacional da NF-e.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Software houses e emissores precisam tratar IBS e CBS como informativos até 28/02/2027 e ativar o cálculo no total da nota só a partir de 1º/03/2027. Notas que somarem os tributos ao valor cobrado antes disso repassam ao cliente um valor que ainda não é devido.",
+     "fontes": [
+      {
+       "nome": "Tax Prático",
+       "data": "29/12/2026",
+       "url": "https://www.taxpratico.com.br/detalhes-artigo/reforma-tributaria-novas-regras-de-validacao-da-nf-e-e-nfc-e"
+      }
+     ]
+    },
+    {
+     "titulo": "Dados fiscais: Ato Conjunto nº 29 exige arredondamento ao milésimo e redutor de 39,7% parametrizado por tipo de comprador",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Além das alíquotas, o Ato Conjunto RFB/CGIBS nº 29 define regras de cálculo que viram parâmetro de sistema: arredondamento de valores, inclusive intermediários, ao milésimo de ponto percentual; redutor de 39,7% aplicado sobre CBS, IBS estadual e IBS municipal quando o comprador é órgão da administração direta, autarquia ou fundação; e alíquotas agregadas próprias para serviços financeiros, FGTS e imóveis.",
+     "pontos": [
+      "Alíquotas agregadas de CBS + IBS: serviços financeiros 10,85% (8,85% quando incide também o ISS); operações ligadas ao FGTS 1%; incorporação imobiliária no regime especial 2,08% ou 0,53%; parcelamento do solo 3,65%; locação, cessão onerosa e arrendamento de imóveis 3,65%.",
+      "Compras públicas: redutor uniforme de 39,7% sobre CBS, IBS estadual e IBS municipal nas contratações da administração direta, autarquias e fundações, inclusive importações, com as exceções do art. 442, § 1º, do Decreto nº 12.955/2026 e da Resolução CGIBS nº 6/2026.",
+      "Arredondamento e vigência: valores, inclusive intermediários, arredondados ao milésimo de ponto percentual; vigência na publicação, com efeitos para fatos geradores de 1º/01 a 31/12/2027."
+     ],
+     "literal": "",
+     "impacto": "O cadastro de clientes precisa identificar quem é ente público (e quem está nas exceções, como estatais) para o emissor aplicar o redutor. Uma regra de arredondamento diferente entre ERP e Receita gera divergência na apuração assistida.",
+     "fontes": [
+      {
+       "nome": "Atlas Público (resumo do DOU)",
+       "data": "29/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-aliquotas-de-cbs-e-ibs-115912"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Centauro reduz de 4 horas para 5 minutos a atualização de regras de estoque em 230 lojas com agentes de IA",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A rede de artigos esportivos do Grupo SBF criou, no 1º trimestre de 2026, uma plataforma para as equipes montarem os próprios agentes. Segundo a empresa, são mais de 900 agentes em produção, cerca de 310 usados por dia e 1.400 usuários ativos; a atualização das regras de estoque caiu de 4 horas para 5 minutos, a adesão das lojas às regras subiu de 65% para 90% e o erro de previsão de demanda caiu 20% em um trimestre. Os números são informados pela companhia.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O ganho veio de tarefas repetitivas com regra clara (estoque, catálogo, classificação). Em escritórios contábeis, o equivalente são conferência de notas, classificação de lançamentos e parametrização de alíquotas, que mudam várias vezes em 2027.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "29/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/de-4-horas-a-5-minutos-como-a-centauro-usou-ia-para-organizar-o-estoque/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: 52% das empresas ainda não medem retorno da IA, e 48% apontam falta de capacitação das equipes",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A pesquisa Panorama 2027, da Amcham Brasil com a Humanizadas, ouviu 662 executivos: 68% veem IA e automação como resposta ao cenário econômico, 61% estão em estágio inicial de adoção, 52% não registram retorno mensurável, 48% citam a falta de capacitação prática como barreira e só 2% usam agentes em decisões operacionais sem supervisão humana.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O gargalo de 2027 é gente treinada, não ferramenta. Profissionais fiscais que dominam dados (SQL, Power BI) e sabem medir resultado de automação ganham espaço em projetos de IA das empresas.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "29/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/ia-entra-no-orcamento-de-2027-mas-capacitacao-das-equipes-ainda-trava-o-avanco-aponta-estudo/"
+      }
+     ]
+    },
+    {
+     "titulo": "Governança: o que não colar no chatbot da empresa, de CPF a cláusulas de contrato",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Matéria da Exame (29/12) reúne os dados que não devem ser enviados a ferramentas de IA: dados pessoais protegidos pela LGPD (nome completo, CPF, salário, saúde), senhas, tokens e chaves de API, resultados não divulgados, margens, preços, listas de clientes e contratos com cláusula de confidencialidade. Cita relatório da Cyberhaven segundo o qual 39,7% das interações com IA envolvem dados sensíveis.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Para quem trata dados fiscais de clientes, a regra prática é anonimizar antes de enviar (\"Cliente A\", faixas de valor, períodos gerais) e usar só ferramentas autorizadas, com política escrita no escritório.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "29/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/o-que-nao-colar-no-chatbot-da-empresa-os-dados-que-podem-expor-o-seu-negocio-e-a-sua-carreira/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "30/12/2026",
+   "obrigacao": "Fim da adesão ao Refis-CE (ICMS, IPVA e ITCD), com pagamento da guia ou da 1ª parcela",
+   "afetados": "Contribuintes do Ceará",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/refis-no-ceara-na-reta-final-prazo-vai-ate-30-de-dezembro.html"
+  },
+  {
+   "data": "30/12/2026",
+   "obrigacao": "DCTFWeb, DeCripto e DME da competência 11/2026 e parcelas de parcelamentos federais",
+   "afetados": "Empresas e pessoas obrigadas",
+   "fonte": "Receita Federal (agenda tributária)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-30-12-2026"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Fim do regime de caixa no Simples (mantido pela Resolução CGSN nº 200): valores não recebidos entram na apuração de dezembro",
+   "afetados": "Optantes do Simples que usaram o regime de caixa",
+   "fonte": "Atlas Público",
+   "url": "https://atlaspublico.com.br/noticias/cgsn-suspende-ate-28-de-fevereiro-de-2027-regras-do-simples-115928"
+  },
+  {
+   "data": "31/12/2026",
+   "obrigacao": "Data-limite de certificação OEA para a habilitação automática à suspensão de IBS e CBS",
+   "afetados": "Empresas comerciais exportadoras",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs"
+  },
+  {
+   "data": "1º/01/2027",
+   "obrigacao": "Destaque de CBS (10,4%) e IBS (0,05% + 0,05%) no regime regular (Ato Conjunto nº 29); Simples segue com as regras de 2026 (Resolução CGSN nº 200)",
+   "afetados": "Todas as empresas",
+   "fonte": "Atlas Público",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-aliquotas-de-cbs-e-ibs-115912"
+  },
+  {
+   "data": "15/01/2027",
+   "obrigacao": "Atualização da jornada (EC nº 141/2026) no evento S-2206 do eSocial",
+   "afetados": "Empregadores",
+   "fonte": "Tax Prático",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/reducao-da-jornada-de-trabalho-empresas-devem-atualizar-o-esocial-ate-15-de-janeiro"
+  },
+  {
+   "data": "Janeiro/2027",
+   "obrigacao": "Vencimento do DAS de dezembro/2026, já com as vendas de 2026 não recebidas",
+   "afetados": "Optantes do Simples",
+   "fonte": "A Crítica de Campo Grande",
+   "url": "https://acritica.net/economia/simples-nacional-fim-regime-de-caixa-mantido-31-dezembro-resolucao-cgsn-200/"
+  },
+  {
+   "data": "29/01/2027",
+   "obrigacao": "1ª parcela do ICMS das vendas de dezembro no Ceará (decreto assinado em 24/12)",
+   "afetados": "Comerciantes cearenses que aderirem",
+   "fonte": "Diário do Nordeste",
+   "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/elmano-assina-decreto-que-permite-parcelar-icms-das-vendas-de-dezembro-em-tres-vezes-no-ceara-1.3814066"
+  },
+  {
+   "data": "28/02/2027",
+   "obrigacao": "Fim da suspensão das regras de IBS e CBS no Simples e da aceitação de alíquotas de teste na NF-e",
+   "afetados": "Simples e emissores de NF-e e NFC-e",
+   "fonte": "Atlas Público",
+   "url": "https://atlaspublico.com.br/noticias/cgsn-suspende-ate-28-de-fevereiro-de-2027-regras-do-simples-115928"
+  },
+  {
+   "data": "31/03/2027",
+   "obrigacao": "Fim da habilitação automática; daí em diante, suspensão de IBS e CBS só com habilitação específica",
+   "afetados": "Empresas comerciais exportadoras",
+   "fonte": "Receita Federal",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs"
+  }
+ ],
+ "acoes": [
+  "Levantar o contas a receber de 31/12/2026 de cada cliente do Simples que usava o regime de caixa e incluir os valores na apuração de dezembro.",
+  "Parametrizar os emissores do regime regular com CBS de 10,4%, IBS de 0,05% estadual e 0,05% municipal, arredondamento ao milésimo e marcação de clientes públicos para o redutor de 39,7%.",
+  "Conferir hoje a certificação OEA e o patrimônio líquido dos clientes comerciais exportadores e preparar o requerimento das agroindústrias exportadoras.",
+  "Rodar em SQL a consulta de vendas em aberto em 31/12, levar o resultado ao Power BI como painel \"DAS de dezembro por cliente\" e, se usar IA para comentar o painel, enviar só dados anonimizados.",
+  "Revisar credenciais e autenticação em dois fatores de ERPs, certificados digitais e portais fiscais antes de janeiro."
+ ],
+ "glossario": [
+  {
+   "termo": "Resolução CGSN",
+   "def": "Norma do Comitê Gestor do Simples Nacional que regulamenta o regime das micro e pequenas empresas."
+  },
+  {
+   "termo": "Regime de caixa",
+   "def": "Forma de apuração em que a receita é tributada quando recebida, e não quando faturada; extinta no Simples a partir de 2027."
+  },
+  {
+   "termo": "RBT12",
+   "def": "Receita bruta dos 12 meses anteriores ao período de apuração, usada para achar a faixa e a alíquota efetiva do Simples."
+  },
+  {
+   "termo": "FS12",
+   "def": "Folha de salários dos 12 meses anteriores, usada no cálculo do fator \"r\" do Simples."
+  },
+  {
+   "termo": "Ad referendum",
+   "def": "Decisão tomada por um só ministro que depende de confirmação posterior do colegiado."
+  },
+  {
+   "termo": "Redutor de compras governamentais",
+   "def": "Percentual que reduz as alíquotas de CBS e IBS nas compras da administração pública (39,7% em 2027)."
+  },
+  {
+   "termo": "OEA",
+   "def": "Operador Econômico Autorizado: certificação da Receita para empresas de comércio exterior com bom histórico de conformidade."
+  },
+  {
+   "termo": "Nota Técnica (NT)",
+   "def": "Documento que define campos e regras de validação dos documentos fiscais eletrônicos, como NF-e e NFC-e."
+  },
+  {
+   "termo": "Pesos do modelo",
+   "def": "Parâmetros numéricos que guardam o que um modelo de IA aprendeu; com eles, o modelo pode ser executado fora do controle do dono."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal – Notícias",
+   "data": "30/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Página de notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "29/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "30/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-30-12-2026",
+   "titulo": "Agenda tributária – 30/12/2026"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "29/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/cgsn-suspende-ate-28-de-fevereiro-de-2027-regras-do-simples-115928",
+   "titulo": "CGSN suspende até 28 de fevereiro de 2027 regras do Simples Nacional ligadas ao IBS e à CBS"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "29/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-aliquotas-de-cbs-e-ibs-115912",
+   "titulo": "Receita e Comitê Gestor do IBS fixam alíquotas de CBS e IBS para 2027, com redutor de 39,7% para compras públicas"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "29/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-altera-regras-previdenciarias-bolsa-atleta-115916",
+   "titulo": "Receita Federal altera regras previdenciárias: Bolsa-Atleta, salário-educação rural e retribuição de 7% a partir de 2027"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "29/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-cria-programa-de-autorregularizacao-para-115925",
+   "titulo": "Receita Federal cria programa de autorregularização para municípios com convênio do ITR denunciado em 2026"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "30/12/2026",
+   "url": "https://www.taxpratico.com.br/",
+   "titulo": "Página inicial: Resolução CGSN nº 200 e Ato Conjunto RFB/CGIBS nº 29"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "29/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/reforma-tributaria-novas-regras-de-validacao-da-nf-e-e-nfc-e",
+   "titulo": "Reforma Tributária: novas regras de validação da NF-e e NFC-e"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "29/12/2026",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/reducao-da-jornada-de-trabalho-empresas-devem-atualizar-o-esocial-ate-15-de-janeiro",
+   "titulo": "Redução da jornada de trabalho: empresas devem atualizar o eSocial até 15 de janeiro"
+  },
+  {
+   "nome": "A Crítica de Campo Grande",
+   "data": "30/12/2026",
+   "url": "https://acritica.net/economia/simples-nacional-fim-regime-de-caixa-mantido-31-dezembro-resolucao-cgsn-200/",
+   "titulo": "Simples: fim do regime de caixa é mantido para esta quinta (31)"
+  },
+  {
+   "nome": "Portal Rondon",
+   "data": "30/12/2026",
+   "url": "https://portalrondon.com.br/2026/12/pr-1956d169-d8be-4d69-82c0-64cfe1fb92ce/",
+   "titulo": "Lula sanciona lei que regula vídeo sob demanda e cria cobrança da Condecine"
+  },
+  {
+   "nome": "Diário do Nordeste",
+   "data": "24/12/2026",
+   "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/elmano-assina-decreto-que-permite-parcelar-icms-das-vendas-de-dezembro-em-tres-vezes-no-ceara-1.3814066",
+   "titulo": "Elmano assina decreto que permite parcelar ICMS das vendas de dezembro em três vezes no Ceará"
+  },
+  {
+   "nome": "O Povo",
+   "data": "22/12/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/refis-no-ceara-na-reta-final-prazo-vai-ate-30-de-dezembro.html",
+   "titulo": "Refis no Ceará na reta final; prazo vai até 30 de dezembro"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ataque-ao-gemini-4-google-confirma-roubo-de-codigo-de-dois-modelos-da-ia-por-hacker/",
+   "titulo": "Ataque ao Gemini 4: Google confirma roubo de código de dois modelos da IA por hacker"
+  },
+  {
+   "nome": "Exame",
+   "data": "29/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/de-4-horas-a-5-minutos-como-a-centauro-usou-ia-para-organizar-o-estoque/",
+   "titulo": "De 4 horas a 5 minutos: como a Centauro usou IA para organizar o estoque"
+  },
+  {
+   "nome": "Exame",
+   "data": "29/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ia-entra-no-orcamento-de-2027-mas-capacitacao-das-equipes-ainda-trava-o-avanco-aponta-estudo/",
+   "titulo": "IA entra no orçamento de 2027, mas capacitação das equipes ainda trava o avanço, aponta estudo"
+  },
+  {
+   "nome": "Exame",
+   "data": "29/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/o-que-nao-colar-no-chatbot-da-empresa-os-dados-que-podem-expor-o-seu-negocio-e-a-sua-carreira/",
+   "titulo": "O que não colar no chatbot da empresa"
+  },
+  {
+   "nome": "Exame",
+   "data": "29/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/proibido-fazer-sem-ia-a-empresa-do-japao-que-deixou-so-3-tarefas-nas-maos-das-equipes/",
+   "titulo": "Proibido fazer sem IA: a empresa do Japão que deixou só 3 tarefas nas mãos das equipes"
+  },
+  {
+   "nome": "Exame",
+   "data": "29/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/congresso-dos-eua-ouvira-musk-zuckerberg-e-altman-em-debate-sobre-regulacao-da-ia/",
+   "titulo": "Congresso dos EUA ouvirá Musk, Zuckerberg e Altman em debate sobre regulação da IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "29/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/chatgpt-gemini-claude-ou-copilot-qual-ia-usar-em-cada-tarefa-do-seu-dia-de-trabalho/",
+   "titulo": "ChatGPT, Gemini, Claude ou Copilot: qual IA usar em cada tarefa do seu dia de trabalho"
+  },
+  {
+   "nome": "Exame",
+   "data": "29/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/claude-docs-como-criar-documentos-com-ia-e-exportar-para-word/",
+   "titulo": "Como criar e compartilhar arquivos no Claude Docs"
+  },
+  {
+   "nome": "SpaceMoney",
+   "data": "29/12/2026",
+   "url": "https://www.spacemoney.com.br/tecnologia/openai-anthropic-acusacoes-seguranca-ia",
+   "titulo": "Segurança de IA: OpenAI e Anthropic negam acusações"
+  },
+  {
+   "nome": "Startups.com.br",
+   "data": "03/12/2026",
+   "url": "https://startups.com.br/negocios/estrategia/awsales-vira-novah-e-muda-o-foco-para-inteligencia-comportamental/",
+   "titulo": "Awsales vira Novah e muda o foco para inteligência comportamental"
+  }
+ ]
+}

@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-30",
+  "titulo": "Simples mantém regras de 2026 até fevereiro, e ato conjunto fixa CBS de 10,4% e redutor de 39,7% para 2027",
+  "atencao": "A Resolução CGSN nº 200 suspende as regras de IBS e CBS do Simples só em janeiro e fevereiro de 2027, e não é isenção: o DAS segue devido, calculado como em dezembro de 2026. O fim do regime de caixa foi mantido, e por isso os valores faturados em 2026 e não recebidos até 31/12 entram na apuração de dezembro, com DAS vencendo em janeiro. Há divergência na imprensa sobre o prazo de opção pelo regime regular de IBS e CBS (resumo do ato cita 1º/09 a 30/10/2026; matéria de 30/12 fala em 20/12), mas nenhuma fonte indica reabertura. Tudo depende ainda do referendo do acordo no Plenário do STF.",
+  "norma": "Resolução CGSN nº 200/2026 (suspensão das regras de IBS e CBS no Simples até 28/02/2027)",
+  "conexao": "Na mesma edição extra do DOU, o regime regular recebeu as alíquotas oficiais de 2027 (CBS de 10,4% e IBS de 0,1%), e o Simples ganhou dois meses com as regras de 2026; a nota técnica da NF-e, por sua vez, aceita valores de teste até 28/02/2027 sem que entrem no total a pagar. Juntos, os três atos mostram que, até o fim de fevereiro, o tributo de cada nota depende de três dados combinados: o regime do emissor, a data do fato gerador e a tabela de alíquotas cadastrada no sistema. Quem controla esses três parâmetros no ERP controla o risco da transição.",
+  "tags": [
+   "Reforma Tributária",
+   "Simples Nacional",
+   "CBS e IBS",
+   "Exportação",
+   "Ceará",
+   "IA",
+   "Dados"
+  ]
+ },
+ {
   "date": "2026-12-29",
   "titulo": "PGFN fixa regras para IA generativa, e 20% dos estabelecimentos ainda não destacam CBS na nota",
   "atencao": "Quem está no regime regular e ainda não destaca CBS precisa corrigir o emissor antes de 1º/01/2027, quando o destaque passa a 10,4% de CBS e 0,1% de IBS. O período sem penalidade vai até 28/02/2027, mas depende de melhora contínua das notas, e o Painel da Reforma Tributária mostra que 20% dos estabelecimentos ainda não destacam o tributo em nenhuma nota. No Ceará, a adesão ao Refis-CE (ICMS, IPVA e ITCD) termina em 30/12/2026, e só vale com a guia à vista ou a primeira parcela paga até essa data: gerar o DAE não basta. Notícias sobre teto do MEI de R$ 110 mil em 2027 não indicam lei publicada; até lá, o limite continua R$ 81 mil.",
