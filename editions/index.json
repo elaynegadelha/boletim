@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-31",
+  "titulo": "PIS e Cofins voltam à gasolina em janeiro, e subvenção do etanol passa a depender da NF-e",
+  "atencao": "Desde 1º/01/2027, a gasolina volta a ter PIS e Cofins, mas só parcialmente e só para janeiro: o Decreto nº 13.226 fixa R$ 17,81 e R$ 82,21 por m³ (cerca de R$ 0,10 por litro), mantém Cide e etanol zerados até 31/01 e não define fevereiro. Não confundir com a reforma: até 28/02/2027, CBS e IBS seguem só em destaque de teste, e PIS e Cofins continuam sendo os tributos devidos. O calendário de março depende do referendo do acordo no STF, levado ao plenário presencial e ainda sem data.",
+  "norma": "Decreto nº 13.226/2026 (PIS/Cofins e Cide sobre gasolina e etanol em janeiro de 2027)",
+  "conexao": "O Decreto nº 13.226 e a MP nº 1.412 saíram no mesmo DOU e tratam do mesmo mercado por caminhos diferentes: um calibra o PIS e a Cofins da gasolina por metro cúbico, a outra paga a subvenção do etanol só sobre o volume comprovado em NF-e, que a Receita passa a entregar à ANP com as chaves de acesso. Nos dois casos, o valor que chega ao caixa sai do volume registrado no documento fiscal. É a mesma lógica da plataforma da CBS, dimensionada para 200 milhões de registros por dia: a política tributária passa a ser executada a partir da nota, e o dado fiscal correto vira condição para receber benefício, não só para pagar tributo.",
+  "tags": [
+   "Combustíveis",
+   "PIS e Cofins",
+   "Reforma Tributária",
+   "Dados fiscais",
+   "Ceará",
+   "IA",
+   "Dados"
+  ]
+ },
+ {
   "date": "2026-12-30",
   "titulo": "Simples mantém regras de 2026 até fevereiro, e ato conjunto fixa CBS de 10,4% e redutor de 39,7% para 2027",
   "atencao": "A Resolução CGSN nº 200 suspende as regras de IBS e CBS do Simples só em janeiro e fevereiro de 2027, e não é isenção: o DAS segue devido, calculado como em dezembro de 2026. O fim do regime de caixa foi mantido, e por isso os valores faturados em 2026 e não recebidos até 31/12 entram na apuração de dezembro, com DAS vencendo em janeiro. Há divergência na imprensa sobre o prazo de opção pelo regime regular de IBS e CBS (resumo do ato cita 1º/09 a 30/10/2026; matéria de 30/12 fala em 20/12), mas nenhuma fonte indica reabertura. Tudo depende ainda do referendo do acordo no Plenário do STF.",

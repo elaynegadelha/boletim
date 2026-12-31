@@ -1,0 +1,834 @@
+{
+ "date": "2026-12-31",
+ "titulo": "PIS e Cofins voltam à gasolina em janeiro, e subvenção do etanol passa a depender da NF-e",
+ "periodo": "Quarta-feira, 30/12/2026 (dia inteiro), até 8h30 de quinta-feira, 31/12/2026. Sem fim de semana ou feriado no intervalo. Os atos federais relevantes saíram no DOU de 30 e de 31/12; Congresso e tribunais estão em recesso.",
+ "tags": [
+  "Combustíveis",
+  "PIS e Cofins",
+  "Reforma Tributária",
+  "Dados fiscais",
+  "Ceará",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "Desde 1º/01/2027, a gasolina volta a ter PIS e Cofins, mas só parcialmente e só para janeiro: o Decreto nº 13.226 fixa R$ 17,81 e R$ 82,21 por m³ (cerca de R$ 0,10 por litro), mantém Cide e etanol zerados até 31/01 e não define fevereiro. Não confundir com a reforma: até 28/02/2027, CBS e IBS seguem só em destaque de teste, e PIS e Cofins continuam sendo os tributos devidos. O calendário de março depende do referendo do acordo no STF, levado ao plenário presencial e ainda sem data.",
+ "destaques": [
+  "Decreto nº 13.226 (DOU de 31/12): PIS/Cofins sobre gasolina volta em janeiro com coeficiente de 0,8738, R$ 17,81 + R$ 82,21 por m³ (cerca de R$ 0,10 por litro); Cide e etanol seguem zerados até 31/01/2027.",
+  "MP nº 1.412 (DOU de 31/12): subvenção ao etanol só sobre volume vendido, e a Receita entrega à ANP os dados das NF-e, com chaves de acesso, em até 30 dias.",
+  "LC nº 243 (DOU de 31/12) prorroga até 08/01/2032 a não incidência do AFRMM na cabotagem e na navegação interior do Norte e do Nordeste.",
+  "STF: referendo do acordo que adia CBS, IBS e IS para 1º/03/2027 segue pendente no plenário presencial, sem data.",
+  "Dados e IA: software fiscal aponta 37 de 38 pendências técnicas da reforma em aberto; 78% dos contadores já usam IA toda semana."
+ ],
+ "conexao": {
+  "texto": "O Decreto nº 13.226 e a MP nº 1.412 saíram no mesmo DOU e tratam do mesmo mercado por caminhos diferentes: um calibra o PIS e a Cofins da gasolina por metro cúbico, a outra paga a subvenção do etanol só sobre o volume comprovado em NF-e, que a Receita passa a entregar à ANP com as chaves de acesso. Nos dois casos, o valor que chega ao caixa sai do volume registrado no documento fiscal. É a mesma lógica da plataforma da CBS, dimensionada para 200 milhões de registros por dia: a política tributária passa a ser executada a partir da nota, e o dado fiscal correto vira condição para receber benefício, não só para pagar tributo.",
+  "liga": [
+   "Decreto nº 13.226/2026 (PIS/Cofins da gasolina em janeiro)",
+   "MP nº 1.412/2026 (subvenção ao etanol e dados de NF-e para a ANP)",
+   "Plataforma da CBS no Serpro (200 milhões de registros por dia)"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza ou da Assembleia no período. Em entrevista em 30/12, o governador Elmano de Freitas anunciou a intenção de criar um benefício de IPVA para quem comprar veículos produzidos no Ceará, ligado ao complexo da GM em Horizonte; não há projeto de lei, percentual nem prazo. A adesão ao Refis-CE terminou em 30/12, sem prorrogação divulgada até 31/12, 8h30.",
+  "olho": "A LC nº 243 interessa diretamente ao Ceará: cargas de cabotagem que entram ou saem de Pecém e Mucuripe seguem sem AFRMM até 2032, o que mantém o frete costeiro competitivo frente ao rodoviário. No mesmo dia, o Decreto nº 13.226 encarece em cerca de R$ 0,10 por litro a gasolina de janeiro, peso que cai sobre frotas de entrega e serviços de Fortaleza no mês em que o varejo do regime normal paga a 1ª parcela do ICMS de dezembro (29/01). Um eventual benefício de IPVA para carros fabricados no estado depende de lei estadual e não altera o IPVA de 2027."
+ },
+ "normaExplicada": {
+  "norma": "Decreto nº 13.226, de 30/12/2026, publicado no DOU de 31/12/2026",
+  "ementa": "Altera o Decreto nº 5.059/2004, o Decreto nº 5.060/2004 e o Decreto nº 13.134/2026, para dispor sobre as alíquotas das contribuições incidentes sobre a gasolina e o etanol hidratado combustível. (Síntese da ementa.)",
+  "pontos": [
+   "Art. 1º (altera o art. 1º, § 3º, III, do Decreto nº 5.059/2004): fixa em 0,8738 o coeficiente de redução das alíquotas de PIS/Pasep e Cofins sobre gasolinas e suas correntes, exceto gasolina de aviação, de 1º a 31/01/2027.",
+   "Art. 1º (altera o art. 2º, § 4º, do Decreto nº 5.059/2004): com esse coeficiente, as alíquotas ficam em R$ 17,81 (PIS/Pasep) e R$ 82,21 (Cofins) por metro cúbico, ou R$ 100,02 por m³ somadas (cerca de R$ 0,10 por litro).",
+   "Art. 2º (insere o art. 1º-A no Decreto nº 5.060/2004): zera a alíquota específica da Cide-Combustíveis sobre gasolinas de 10/10/2026 a 31/01/2027.",
+   "Art. 3º (nova redação do art. 2º do Decreto nº 13.134/2026): fixa em um inteiro o coeficiente de redução de PIS/Pasep e Cofins do etanol hidratado combustível de 10/10/2026 a 31/01/2027, o que mantém as alíquotas zeradas.",
+   "Art. 4º: vigência na data da publicação, 31/12/2026. O decreto não trata de fevereiro de 2027."
+  ],
+  "literal": "Decreto nº 5.059/2004, art. 2º, § 4º, na redação do Decreto nº 13.226/2026: \"As alíquotas da Contribuição para o PIS/Pasep e da Cofins, com a utilização do coeficiente estabelecido no art. 1º, § 3º, inciso III, ficam reduzidas, respectivamente, para R$ 17,81 (dezessete reais e oitenta e um centavos) e R$ 82,21 (oitenta e dois reais e vinte e um centavos) por metro cúbico de gasolinas e suas correntes, exceto a gasolina de aviação.\" (Reprodução do Planalto, que não substitui o texto do DOU.)",
+  "oQueDiz": "O decreto define a tributação federal dos combustíveis de janeiro de 2027. Na gasolina, PIS/Pasep e Cofins voltam a ser cobrados, mas com um coeficiente de redução de 0,8738: das alíquotas específicas cheias, fica só 12,62%, o que dá R$ 17,81 e R$ 82,21 por metro cúbico. A Cide sobre a gasolina continua zerada e o etanol hidratado segue com PIS/Cofins zerados, ambos até 31/01/2027. Os tributos são monofásicos: recolhidos por produtores e importadores, chegam ao restante da cadeia pelo preço.",
+  "porQue": "A desoneração total de PIS/Cofins e Cide sobre a gasolina, prorrogada pelo Decreto nº 13.200/2026, terminava em 31/12/2026. O governo optou por uma volta parcial e por um mês, mantendo a Cide e o etanol zerados, o que preserva a vantagem relativa do etanol e limita o impacto na bomba. O decreto usa a autorização legal para reduzir e restabelecer as alíquotas por coeficiente, prevista na legislação do PIS e da Cofins sobre combustíveis.",
+  "datas": [
+   {
+    "data": "10/10/2026",
+    "quem": "Início do período de Cide zerada na gasolina e de PIS/Cofins zerados no etanol (agora estendido)"
+   },
+   {
+    "data": "30/12/2026",
+    "quem": "Assinatura do decreto"
+   },
+   {
+    "data": "31/12/2026",
+    "quem": "Publicação no DOU e início da vigência"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "PIS/Cofins da gasolina passa a R$ 17,81 + R$ 82,21 por m³"
+   },
+   {
+    "data": "31/01/2027",
+    "quem": "Fim do coeficiente de janeiro, da Cide zerada e do etanol zerado; fevereiro depende de novo ato"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: frota de entregas de Fortaleza (números ilustrativos)",
+   "passos": [
+    "A Entregas Aldeota (fictícia), de Fortaleza, abastece 15 motos e 6 utilitários com gasolina e consome 15.000 litros por mês (15 m³).",
+    "Em dezembro de 2026, com a desoneração total, o PIS/Cofins embutido nessa gasolina era zero.",
+    "Em janeiro de 2027, a carga federal passa a R$ 100,02 por m³ (R$ 17,81 + R$ 82,21). Para 15 m³: 15 × R$ 100,02 = R$ 1.500,30 de PIS/Cofins embutidos no combustível do mês, se repassados integralmente pela cadeia.",
+    "Por litro, o efeito é de cerca de R$ 0,10. Se a empresa pagava R$ 6,20 por litro (valor ilustrativo), o custo iria a cerca de R$ 6,30, desde que preço de refinaria, ICMS e margens não mudem.",
+    "Se parte da frota rodasse com etanol hidratado, esses litros continuariam sem PIS/Cofins em janeiro, porque o coeficiente do etanol segue igual a um."
+   ]
+  },
+  "oQueFazer": [
+   "Separar, no controle de custos de janeiro, o efeito tributário (cerca de R$ 0,10 por litro de gasolina) das demais variações de preço.",
+   "Para empresas no lucro real que usam combustível como insumo, conferir o tratamento de crédito de PIS e Cofins aplicável antes do fechamento de janeiro.",
+   "Revisar contratos de frete e serviços com cláusula de reajuste atrelada a combustível.",
+   "Acompanhar o DOU até o fim de janeiro: o decreto não define a tributação de fevereiro."
+  ],
+  "cuidado": "O valor por litro é cálculo a partir das alíquotas por metro cúbico; o preço na bomba depende também da política de preços da Petrobras, do ICMS e da mistura obrigatória de etanol. O decreto vale só para janeiro e não se confunde com a CBS, que até 28/02/2027 aparece apenas em destaque de teste.",
+  "fonte": "Presidência da República (DOU de 31/12/2026), texto reproduzido no Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
+ },
+ "cadeia": {
+  "titulo": "Do Decreto nº 13.226 ao custo da frota em janeiro",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "O decreto fixa PIS/Cofins da gasolina em R$ 100,02 por m³ de 1º a 31/01/2027 e mantém Cide e etanol zerados."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "Produtores e importadores atualizam a alíquota específica no faturamento e na apuração da EFD-Contribuições."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "A NF-e de venda da gasolina passa a carregar o tributo monofásico na base do preço da distribuidora."
+   },
+   {
+    "etapa": "Preço ou crédito",
+    "texto": "O custo sobe cerca de R$ 0,10 por litro na cadeia; o etanol ganha vantagem relativa no mês."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "Uma frota de 15 mil litros por mês desembolsa cerca de R$ 1.500 a mais em janeiro (ilustrativo)."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Rever reajustes de frete e o mix gasolina/etanol enquanto fevereiro não é definido."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Quanto a gasolina de janeiro pesa no custo da frota",
+  "texto": "Com o PIS/Cofins da gasolina de volta em janeiro, o custo por litro da frota muda por dois motivos: o tributo (cerca de R$ 0,10 por litro) e o preço de mercado. Comparar dezembro e janeiro, abastecimento a abastecimento, mostra quanto da alta é tributária e ajuda a justificar reajuste de frete ou de serviço.",
+  "checklist": [
+   "Quais clientes têm frota própria ou gasto relevante com combustível?",
+   "O controle de abastecimentos registra litros, valor e tipo de combustível em cada nota?",
+   "Quanto do aumento por litro em janeiro corresponde aos R$ 0,10 do decreto?",
+   "Há contratos com reajuste automático atrelado ao preço do combustível?",
+   "No lucro real, o combustível é tratado como insumo para crédito de PIS e Cofins?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Preço médio por litro da gasolina: dezembro/2026 x janeiro/2027\n-- Tabela fictícia: abastecimentos(cnpj_empresa, data, placa, combustivel, litros, valor_total) | Sintaxe PostgreSQL\nSELECT cnpj_empresa,\n       DATE_TRUNC('month', data)            AS mes,\n       SUM(litros)                          AS litros,\n       ROUND(SUM(valor_total) / SUM(litros), 3) AS preco_medio_litro,\n       ROUND(SUM(litros) * 0.10002, 2)      AS pis_cofins_estimado_jan\nFROM abastecimentos\nWHERE combustivel = 'GASOLINA'\n  AND data BETWEEN '2026-12-01' AND '2027-01-31'\nGROUP BY cnpj_empresa, DATE_TRUNC('month', data)\nORDER BY cnpj_empresa, mes;",
+  "ferramenta": "Decreto nº 13.226/2026 (texto no Planalto)",
+  "ferramentaUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "Decreto nº 13.226/2026: PIS e Cofins sobre a gasolina voltam em janeiro, a cerca de R$ 0,10 por litro; Cide e etanol seguem zerados até 31/01/2027",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Decreto nº 13.226, de 30/12/2026, publicado no DOU de 31/12/2026. Encerrada em 31/12 a desoneração total da gasolina, o decreto fixa para janeiro de 2027 um coeficiente de redução de 0,8738, que mantém só 12,62% das alíquotas cheias de PIS/Pasep e Cofins: R$ 17,81 e R$ 82,21 por m³. A Cide sobre gasolina e o PIS/Cofins do etanol hidratado continuam zerados até 31/01/2027. O decreto não define a regra de fevereiro.",
+     "pontos": [
+      "Art. 1º (altera o art. 1º, § 3º, III, do Decreto nº 5.059/2004): fixa em 0,8738 o coeficiente de redução das alíquotas de PIS/Pasep e Cofins sobre gasolinas e suas correntes, exceto gasolina de aviação, de 1º a 31/01/2027.",
+      "Art. 1º (altera o art. 2º, § 4º, do Decreto nº 5.059/2004): com esse coeficiente, as alíquotas ficam em R$ 17,81 (PIS/Pasep) e R$ 82,21 (Cofins) por metro cúbico, ou R$ 100,02 por m³ somadas (cerca de R$ 0,10 por litro).",
+      "Art. 2º (insere o art. 1º-A no Decreto nº 5.060/2004): zera a alíquota específica da Cide-Combustíveis sobre gasolinas de 10/10/2026 a 31/01/2027.",
+      "Art. 3º (nova redação do art. 2º do Decreto nº 13.134/2026): fixa em um inteiro o coeficiente de redução de PIS/Pasep e Cofins do etanol hidratado combustível de 10/10/2026 a 31/01/2027, o que mantém as alíquotas zeradas.",
+      "Art. 4º: vigência na data da publicação, 31/12/2026. O decreto não trata de fevereiro de 2027."
+     ],
+     "literal": "Decreto nº 5.059/2004, art. 2º, § 4º, na redação do Decreto nº 13.226/2026: \"As alíquotas da Contribuição para o PIS/Pasep e da Cofins, com a utilização do coeficiente estabelecido no art. 1º, § 3º, inciso III, ficam reduzidas, respectivamente, para R$ 17,81 (dezessete reais e oitenta e um centavos) e R$ 82,21 (oitenta e dois reais e vinte e um centavos) por metro cúbico de gasolinas e suas correntes, exceto a gasolina de aviação.\" (Reprodução do Planalto, que não substitui o texto do DOU.)",
+     "impacto": "De 1º a 31/01/2027, produtores e importadores de gasolina recolhem R$ 100,02 por m³ de PIS/Cofins (cerca de R$ 0,10 por litro), que tende a chegar ao preço de distribuidoras, postos e frotas. Empresas com frota própria sentem o efeito no custo; no lucro real, o tratamento de crédito sobre combustível usado como insumo precisa ser conferido caso a caso. Para fevereiro, a regra depende de novo ato.",
+     "fontes": [
+      {
+       "nome": "Planalto (texto do decreto)",
+       "data": "31/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
+      },
+      {
+       "nome": "Planalto (lista de decretos de 2026)",
+       "data": "31/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/_decretos2026.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "MP nº 1.412/2026: subvenção ao etanol só sobre volume vendido, e Receita passa à ANP os dados de NF-e, inclusive chaves de acesso",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Medida Provisória nº 1.412, de 30/12/2026, publicada no DOU de 31/12/2026. Altera a LC nº 235/2026: a subvenção a produtores e cooperativas de etanol hidratado passa a ser calculada e rateada sobre os volumes efetivamente vendidos e comprovados, e a Receita Federal deve entregar à ANP, em até 30 dias, os dados e documentos fiscais dessas vendas, com as chaves de acesso das NF-e, sob sigilo fiscal estendido à agência.",
+     "pontos": [
+      "Art. 1º (inclui o § 7º-A no art. 2º da LC nº 235/2026): o valor unitário da subvenção ao etanol hidratado passa a considerar só os volumes efetivamente vendidos por produtores e cooperativas habilitados pela ANP ou com pedido de habilitação pendente, respeitados os limites total e unitário.",
+      "Art. 1º (§ 7º-B): o rateio é proporcional aos volumes comprovados, e o pagamento vai apenas a beneficiários habilitados.",
+      "Art. 1º (§ 7º-C): as parcelas de pedidos pendentes ficam reservadas e são redistribuídas se o indeferimento se tornar definitivo.",
+      "Art. 1º (§ 10, nova redação): a Receita Federal fornece à ANP, por meio eletrônico e em até 30 dias, os dados e documentos fiscais das vendas de etanol hidratado, inclusive as chaves de acesso das NF-e, nos termos dos arts. 2º e 3º da LC nº 241/2026; o sigilo fiscal se estende à ANP.",
+      "Art. 1º (§ 11): a ANP pode contratar sem licitação a empresa pública federal de tecnologia da informação designada pela Receita Federal.",
+      "Arts. 2º e 3º: revoga o § 9º do art. 2º da LC nº 235/2026; vigência na publicação, 31/12/2026."
+     ],
+     "literal": "",
+     "impacto": "Usinas e cooperativas de etanol passam a ter a subvenção medida pela NF-e de venda: divergência de volume, CFOP ou destinatário na nota pode reduzir ou atrasar o valor recebido. Vigência imediata; a MP precisa ser convertida em lei pelo Congresso.",
+     "fontes": [
+      {
+       "nome": "Planalto (texto da MP)",
+       "data": "31/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1412.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "LC nº 243/2026 prorroga até 2032 a não incidência do AFRMM na cabotagem e na navegação interior do Norte e do Nordeste",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Lei Complementar nº 243, de 30/12/2026, publicada no DOU de 31/12/2026. Altera o art. 24 da Lei nº 14.301/2022 e prorroga até 08/01/2032 a não incidência do Adicional ao Frete para Renovação da Marinha Mercante na cabotagem e na navegação interior fluvial e lacustre quando a origem ou o destino for porto do Norte ou do Nordeste. Na véspera, a Lei nº 15.599/2026 (DOU de 29/12) também tratou da não incidência do AFRMM; a relação entre os dois textos deve ser conferida.",
+     "pontos": [
+      "Art. 1º: objeto, a alteração da Lei nº 14.301/2022 (BR do Mar) para prorrogar a não incidência do AFRMM na navegação de cabotagem, interior fluvial e lacustre com origem ou destino em porto do Norte ou do Nordeste.",
+      "Art. 2º: dá nova redação ao art. 24 da Lei nº 14.301/2022 e prorroga até 08/01/2032 o prazo do art. 17 da Lei nº 9.432/1997.",
+      "Art. 3º: afasta, para esta lei complementar, o art. 14-A da LRF (LC nº 101/2000), o art. 6º-A da LC nº 200/2023 e o art. 149 da Lei nº 15.321/2025.",
+      "Art. 4º: vigência na data da publicação, 31/12/2026."
+     ],
+     "literal": "Art. 24 da Lei nº 14.301/2022, na redação da LC nº 243/2026 (trecho): \"fica prorrogado até 8 de janeiro de 2032\". (Reprodução do Planalto.)",
+     "impacto": "Donos de carga e transportadores que usam portos do Norte e do Nordeste, como Pecém e Mucuripe, mantêm o frete de cabotagem sem AFRMM por mais cinco anos, o que preserva o custo logístico na formação de preço. Vigência imediata.",
+     "fontes": [
+      {
+       "nome": "Planalto (texto da LC)",
+       "data": "31/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp243.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "Lei nº 15.621/2026: isenções federais para a Copa do Mundo Feminina FIFA 2027, condicionadas a habilitação na Receita",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Lei nº 15.621, de 29/12/2026, publicada no DOU de 30/12/2026. Concede isenções e suspensões de tributos federais na importação, na renda, no IOF e nas compras internas para FIFA, CBF, emissora, prestadores de serviço e voluntários do evento, com habilitação eletrônica na Receita Federal e prazos de fruição até 2029.",
+     "pontos": [
+      "Arts. 2º e 3º: beneficiários (FIFA, subsidiárias, CBF, confederações, emissora fonte, prestadores de serviço e voluntários), com fruição condicionada a habilitação eletrônica na Receita Federal.",
+      "Arts. 4º a 7º: isenção de II, IPI, PIS/Cofins-Importação, taxa Siscomex e AFRMM na importação de bens para o evento (duráveis até US$ 2.200 por unidade) e admissão temporária com suspensão, convertida em isenção na reexportação ou doação.",
+      "Arts. 8º a 13: isenções de IRPJ, IRRF, IOF, CSLL, PIS e Cofins para FIFA, CBF, emissora, fundo legado e prestadores; IRPF isento para não residentes e IOF-câmbio isento para não residentes com visto temporário.",
+      "Arts. 14 a 16: isenção ou suspensão de IPI e suspensão de PIS/Cofins nas compras internas, com responsabilidade solidária em caso de desvio de finalidade.",
+      "Arts. 22, 24 e 25: fiscalizações devem começar até 31/12/2028; fruição até 30/06/2028, 31/12/2028 ou 31/12/2029, conforme o beneficiário; sem crédito de PIS/Cofins nas desonerações.",
+      "Art. 30: vigência na data da publicação, 30/12/2026."
+     ],
+     "literal": "Art. 4º (trecho): \"Fica concedida, na forma estabelecida em regulamento, isenção dos tributos federais incidentes sobre a importação\". (Reprodução do Planalto.)",
+     "impacto": "Prestadores de serviço contratados para o evento só usufruem as isenções com habilitação na Receita, que depende de regulamento. As desonerações não geram crédito de PIS/Cofins para quem compra desses beneficiários.",
+     "fontes": [
+      {
+       "nome": "Planalto (texto da lei)",
+       "data": "30/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15621.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: sem atos normativos relevantes no período",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem instrução normativa, portaria, ato declaratório ou ato conjunto da Receita Federal com efeito tributário relevante em 30/12 e até 8h30 de 31/12. O portal de notícias trouxe em 30/12 um aviso de parada programada do Receitanet e uma notícia aduaneira sem efeito tributário. Os ajustes nos atos da reforma anunciados no comunicado conjunto RFB/CGIBS de 24/12 seguem sem publicação.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Transmissões pelo Receitanet na virada do ano devem considerar a janela de manutenção divulgada pela Receita. Para a reforma, valem os atos já publicados: destaque de CBS e IBS em teste até 28/02/2027 e ambiente Beta reaberto em 04/01/2027.",
+     "fontes": [
+      {
+       "nome": "Receita Federal – Notícias",
+       "data": "30/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias"
+      },
+      {
+       "nome": "Comunicado conjunto RFB/CGIBS",
+       "data": "24/12/2026",
+       "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "Sem votações tributárias no período; LOA 2027 segue sem sanção publicada",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "BAIXA",
+     "resumo": "Congresso em recesso, sem projeto tributário aprovado em 30 e 31/12. As leis do período (LC nº 243 e Lei nº 15.621) estão em 3.1. O orçamento de 2027, aprovado em dezembro, não aparece entre os atos sancionados até 31/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem mudança legal nova para empresas além dos atos já publicados. A sanção da LOA define o espaço para benefícios e subvenções de 2027.",
+     "fontes": [
+      {
+       "nome": "Congresso Nacional – LOA 2027, etapa de sanção",
+       "data": "31/12/2026",
+       "url": "https://www.congressonacional.leg.br/web/orcamento/acompanhe/orcamento-anual/-/loa/2027/etapas/sancao"
+      },
+      {
+       "nome": "Planalto – resenha de dezembro de 2026",
+       "data": "31/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF: referendo do acordo que adia CBS, IBS e IS para março segue pendente no plenário presencial, sem data",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "ALTA",
+     "resumo": "Sem decisão nova em 30 e 31/12, com os tribunais em recesso. Na sessão virtual extraordinária de 21 e 22/12, que referendaria a homologação do acordo nas ADIs 8.053 e 8.071, houve pedido de destaque do ministro Flávio Dino, que leva o caso ao plenário presencial, ainda sem data. Até lá, segue valendo a decisão monocrática que homologou o acordo e adiou a cobrança para 1º/03/2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O calendário de transição (teste até 28/02 e cobrança a partir de 1º/03/2027), a Resolução CGSN nº 200 e o Ato Conjunto nº 29 se apoiam numa decisão ainda não referendada. Empresas devem manter os sistemas prontos para os dois cenários.",
+     "fontes": [
+      {
+       "nome": "Migalhas",
+       "data": "21/12/2026",
+       "url": "https://www.migalhas.com.br/quentes/471038/stf-julga-acordo-que-adia-cobranca-de-tributos-da-reforma-tributaria"
+      },
+      {
+       "nome": "Times Brasil",
+       "data": "21/12/2026",
+       "url": "https://timesbrasil.com.br/brasil/fachin-convoca-julgamento-extraordinario-sobre-adiamento-da-reforma-tributaria/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "Sem novidades relevantes no período.",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Sem norma do CFC, pronunciamento do CPC ou comunicado do Ibracon em 30 e 31/12.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "No fechamento de 2026, vale registrar em notas explicativas os efeitos esperados da transição para CBS e IBS e do adiamento da cobrança para março.",
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Desoneração da gasolina cai de R$ 0,89 para R$ 0,79 por litro, e a conta bate com o decreto",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Matéria da SpaceMoney de 29/12, anterior ao decreto e sem citar ato, previu que a desoneração da gasolina cairia de R$ 0,89 para R$ 0,79 por litro em 1º/01. O Decreto nº 13.226 não fala em litro, mas a soma das novas alíquotas (R$ 17,81 + R$ 82,21 por m³) dá R$ 0,10 por litro, exatamente a diferença noticiada.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O aumento de carga federal na gasolina em janeiro é de cerca de R$ 0,10 por litro. O preço final ainda depende da política da Petrobras, do ICMS e da mistura de etanol.",
+     "fontes": [
+      {
+       "nome": "SpaceMoney",
+       "data": "29/12/2026",
+       "url": "https://www.spacemoney.com.br/economia/gasolina-mais-cara-inicio-2027/"
+      },
+      {
+       "nome": "Planalto (Decreto nº 13.226)",
+       "data": "31/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "Agenda de janeiro de 2027 sai sem código de recolhimento de CBS e IBS",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Levantamento publicado em 28/12, com base na agenda tributária da Receita para janeiro, lista os vencimentos de 2027: DAS e tributos retidos em 20/01, PIS/Cofins de dezembro em 25/01 e IRPJ e CSLL do lucro presumido do 4º trimestre em 29/01, sem nenhum código de CBS ou IBS, coerente com o adiamento da cobrança para março.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Em janeiro e fevereiro, o caixa tributário das empresas segue o desenho de 2026 (PIS, Cofins, IPI e ICMS). A conferência dos vencimentos deve ser feita na agenda oficial da Receita.",
+     "fontes": [
+      {
+       "nome": "Contabilidade Scalabrini",
+       "data": "28/12/2026",
+       "url": "https://www.contabilidadescalabrini.com.br/agenda-tributaria-janeiro-2027-vencimentos-sem-cbs/"
+      },
+      {
+       "nome": "Receita Federal – Agenda tributária",
+       "data": "31/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: entidades de software apontam 37 de 38 pendências técnicas da reforma em aberto; ambiente Beta só reabre em 04/01",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "ALTA",
+     "resumo": "Manifesto de Brasscom, ABES, AFRAC, Assespro e P&D Brasil, divulgado em 29/12, aponta que a ferramenta oficial de cálculo da CBS não está liberada para grandes volumes e que RAD e split payment ainda não podem ser integrados aos sistemas. As regras novas de emissão valem desde 14/12 sem ambiente de testes, que fechou nessa data e reabre em 04/01/2027. As entidades pedem 60 dias de teste antes de cada obrigação e conformidade assistida, sem multa, em 2027.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "ERPs e emissores terão menos de dois meses de testes antes da cobrança prevista para 1º/03/2027. Escritórios e empresas devem cobrar dos fornecedores de software o cronograma de homologação.",
+     "fontes": [
+      {
+       "nome": "Times Brasil | CNBC",
+       "data": "29/12/2026",
+       "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-avanca-para-2027-com-pendencias-que-preocupam-empresas-de-tecnologia/"
+      },
+      {
+       "nome": "Jornal de Brasília",
+       "data": "29/12/2026",
+       "url": "https://jornaldebrasilia.com.br/noticias/economia/entidades-apontam-37-pendencias-ainda-em-aberto-na-reforma-tributaria/"
+      }
+     ]
+    },
+    {
+     "titulo": "Dados fiscais: MP nº 1.412 transforma a chave da NF-e em base de pagamento de subvenção",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "A MP nº 1.412 (DOU de 31/12) determina que a Receita Federal entregue à ANP, em até 30 dias e por meio eletrônico, os dados das vendas de etanol hidratado, com as chaves de acesso das NF-e, para calcular a subvenção sobre o volume efetivamente vendido. A troca segue a LC nº 241/2026, sobre compartilhamento de dados fiscais.",
+     "pontos": [
+      "Art. 1º (§ 10 do art. 2º da LC nº 235/2026): entrega de dados e chaves de NF-e da Receita à ANP em até 30 dias, com sigilo fiscal estendido.",
+      "Art. 1º (§§ 7º-A e 7º-B): cálculo e rateio sobre volumes vendidos e comprovados.",
+      "Art. 1º (§ 11): contratação sem licitação da empresa pública de TI designada pela Receita."
+     ],
+     "literal": "",
+     "impacto": "O documento fiscal deixa de servir só para pagar tributo e passa a definir quanto o contribuinte recebe do governo. Qualidade do cadastro e do XML vira receita.",
+     "fontes": [
+      {
+       "nome": "Planalto (texto da MP)",
+       "data": "31/12/2026",
+       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1412.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "Fisco digital: Serpro prepara plataforma da CBS para cerca de 200 milhões de registros por dia, com APIs para os sistemas das empresas",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Reportagem de 30/12 de portal regional, com base em informações do Serpro e da Assespro-PR, descreve a Plataforma da Reforma Tributária do Consumo, dimensionada para cerca de 200 milhões de registros diários, e as APIs da Receita para consulta de débitos, créditos e pagamentos da CBS. Fonte de menor porte; os números devem ser conferidos nos canais oficiais.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A apuração assistida da CBS será alimentada pelas notas em tempo quase real. Quem integrar o ERP às APIs consegue conciliar débitos e créditos sem esperar o fechamento do mês.",
+     "fontes": [
+      {
+       "nome": "GuaíraNews",
+       "data": "30/12/2026",
+       "url": "https://www.guairanews.com/2026/12/30/reforma-tributaria-2027-adaptacao-tecnologia-empresas/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: Enter, avaliada em US$ 1,2 bilhão, leva a IA ao contencioso de massa e entra em choque com a OAB",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "A Enter, fundada em 2023, lê processos, cruza relatos com registros das empresas e prepara esboços de contestação para clientes como iFood, Nubank, SulAmérica e Mercado Livre. Na SulAmérica, analisou mais de meio milhão de documentos de mais de 30 mil ações. A OAB questiona até onde vai a revisão humana do trabalho jurídico feito pela IA.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O debate sobre limites profissionais da IA chega às profissões regulamentadas. Para contadores, a régua é a mesma: a IA prepara, o profissional responde pela peça e precisa provar que revisou.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "30/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/enter-oab-ia-advocacia/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Alexandria (Lex) usa IA e indicação de contadores para movimentar R$ 430 milhões em energia",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "A curitibana Alexandria Tecnologia, criada em 2024, aproxima consumidores de usinas pela geração compartilhada. A IA analisa o perfil de consumo e escolhe a oferta; a plataforma resolve os trâmites com a concessionária. Prevê mais de R$ 430 milhões em transações em 2026, com mais de 90 mil clientes e cerca de 51 mil parceiros, entre eles contadores que recebem comissão recorrente.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O contador aparece como canal de venda de confiança: indicados ativam cerca de 20 vezes mais que clientes de anúncio. É uma fonte de receita recorrente para escritórios, que exige cuidado com conflito de interesse e transparência com o cliente.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "28/12/2026",
+       "url": "https://exame.com/negocios/eles-unem-o-boca-a-boca-a-ia-para-movimentar-r-430-milhoes-com-energia/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: 78% dos contadores usam IA toda semana, e BI e reforma tributária lideram as competências pedidas para 2027",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Pesquisa IOB/CFC/Fenacon com 393 profissionais mostra 78% usando IA ao menos uma vez por semana e 53% todos os dias. O Guia Salarial 2027 da Robert Half aponta demanda por analista contábil e fiscal, controller e gerente tributário, com valorização de BI, IFRS e reforma tributária; o especialista em Transformação Tributária chega a R$ 24 mil em grandes empresas.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A combinação de conhecimento fiscal com dados (SQL, Power BI) e IA passa a ser critério de contratação e de salário na área tributária.",
+     "fontes": [
+      {
+       "nome": "Portal Contábeis",
+       "data": "30/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81434/contabilidade-ganha-destaque-e-oferece-oportunidades-em-2027"
+      },
+      {
+       "nome": "Portal Contábeis",
+       "data": "25/12/2026",
+       "url": "https://www.contabeis.com.br/noticias/81456/profissoes-em-alta-em-2027-veja-areas-com-salarios-de-ate-r-93-5-mil"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: 86% dos profissionais tratam a resposta da IA como rascunho, segundo o Work Trend Index da Microsoft",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "BAIXA",
+     "resumo": "Matéria sobre a rotina da CEO da David's Bridal, que usa Granola para registrar decisões de reunião e Claude para priorizar ações, cita o Work Trend Index 2026 (20 mil profissionais em 10 países, Brasil incluído): 86% usam a resposta da IA como ponto de partida, e controle de qualidade (50%) e pensamento crítico (46%) aparecem como competências em alta. Conteúdo com marcação de marketing da editoria.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Revisar o que a IA produz virou competência valorizada, não etapa opcional.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "30/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/claude-e-granola-conheca-as-duas-ferramentas-de-ia-na-rotina-diaria-da-ceo-da-davids-bridal/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "1º a 31/01/2027",
+   "obrigacao": "PIS/Cofins sobre gasolina com coeficiente de 0,8738 (R$ 17,81 + R$ 82,21 por m³); Cide e etanol zerados",
+   "afetados": "Produtores, importadores, distribuidoras e frotas",
+   "fonte": "Decreto nº 13.226/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
+  },
+  {
+   "data": "04/01/2027",
+   "obrigacao": "Reabertura do ambiente Beta da reforma tributária para testes",
+   "afetados": "Empresas e desenvolvedores de ERP e emissores",
+   "fonte": "Comunicado conjunto RFB/CGIBS",
+   "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+  },
+  {
+   "data": "15/01/2027",
+   "obrigacao": "Atualização da jornada (EC nº 141/2026) no evento S-2206 do eSocial",
+   "afetados": "Empregadores",
+   "fonte": "Tax Prático",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/reducao-da-jornada-de-trabalho-empresas-devem-atualizar-o-esocial-ate-15-de-janeiro"
+  },
+  {
+   "data": "20/01/2027",
+   "obrigacao": "DAS da competência 12/2026 (já com as vendas de 2026 não recebidas), INSS e IRRF retidos",
+   "afetados": "Optantes do Simples e empregadores",
+   "fonte": "Contabilidade Scalabrini (agenda da RFB)",
+   "url": "https://www.contabilidadescalabrini.com.br/agenda-tributaria-janeiro-2027-vencimentos-sem-cbs/"
+  },
+  {
+   "data": "25/01/2027",
+   "obrigacao": "PIS e Cofins da competência 12/2026",
+   "afetados": "Empresas do lucro real e presumido",
+   "fonte": "Contabilidade Scalabrini (agenda da RFB)",
+   "url": "https://www.contabilidadescalabrini.com.br/agenda-tributaria-janeiro-2027-vencimentos-sem-cbs/"
+  },
+  {
+   "data": "29/01/2027",
+   "obrigacao": "IRPJ e CSLL do lucro presumido do 4º trimestre; 1ª parcela do ICMS das vendas de dezembro no Ceará",
+   "afetados": "Lucro presumido; varejo cearense do regime normal",
+   "fonte": "Contabilidade Scalabrini; O Povo",
+   "url": "https://www.contabilidadescalabrini.com.br/agenda-tributaria-janeiro-2027-vencimentos-sem-cbs/"
+  },
+  {
+   "data": "31/01/2027",
+   "obrigacao": "Fim do coeficiente de janeiro da gasolina e da Cide zerada; regra de fevereiro depende de novo ato",
+   "afetados": "Cadeia de combustíveis",
+   "fonte": "Decreto nº 13.226/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
+  },
+  {
+   "data": "28/02/2027",
+   "obrigacao": "Fim do destaque de CBS e IBS em caráter de teste e da suspensão das regras de IBS e CBS no Simples",
+   "afetados": "Todas as empresas",
+   "fonte": "Comunicado conjunto RFB/CGIBS",
+   "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+  },
+  {
+   "data": "1º/03/2027",
+   "obrigacao": "Início previsto da cobrança de CBS, IBS e IS, sujeito ao referendo do STF",
+   "afetados": "Todas as empresas",
+   "fonte": "Migalhas",
+   "url": "https://www.migalhas.com.br/quentes/471038/stf-julga-acordo-que-adia-cobranca-de-tributos-da-reforma-tributaria"
+  }
+ ],
+ "acoes": [
+  "Rodar uma consulta SQL nos abastecimentos de dezembro e janeiro para medir quanto o custo por litro da frota subiu e levar o resultado a um painel no Power BI, separando efeito tributário (cerca de R$ 0,10 por litro) de efeito de preço.",
+  "Avisar clientes com frota ou atividade de transporte que o PIS/Cofins da gasolina volta parcialmente só em janeiro e que a regra de fevereiro ainda não foi publicada.",
+  "Conferir, em clientes produtores ou cooperativas de etanol, se volume, CFOP e destinatário das NF-e de venda estão consistentes, porque a subvenção passa a ser calculada sobre esses dados.",
+  "Revisar com os fornecedores de ERP e emissores o cronograma de testes no ambiente Beta a partir de 04/01/2027.",
+  "Formalizar no escritório um protocolo de uso de IA com revisão humana registrada, na linha do debate entre a Enter e a OAB."
+ ],
+ "glossario": [
+  {
+   "termo": "Tributação monofásica",
+   "def": "Regime em que o PIS e a Cofins são cobrados de uma vez, no produtor ou importador, e as etapas seguintes ficam com alíquota zero."
+  },
+  {
+   "termo": "Alíquota específica (ad rem)",
+   "def": "Alíquota fixada em reais por unidade de medida, como por metro cúbico, e não em percentual do preço."
+  },
+  {
+   "termo": "Coeficiente de redução",
+   "def": "Fator previsto em decreto que reduz a alíquota específica; 0,8738 significa reduzir 87,38% e cobrar 12,62%."
+  },
+  {
+   "termo": "Cide-Combustíveis",
+   "def": "Contribuição de intervenção no domínio econômico sobre a importação e a venda de combustíveis."
+  },
+  {
+   "termo": "AFRMM",
+   "def": "Adicional ao Frete para Renovação da Marinha Mercante, cobrado sobre o frete do transporte aquaviário."
+  },
+  {
+   "termo": "Cabotagem",
+   "def": "Navegação entre portos do mesmo país, pela costa."
+  },
+  {
+   "termo": "Subvenção econômica",
+   "def": "Pagamento do governo a um setor para reduzir custo ou preço, sem contrapartida de serviço."
+  },
+  {
+   "termo": "Chave de acesso da NF-e",
+   "def": "Código de 44 dígitos que identifica cada nota fiscal eletrônica e permite consultá-la."
+  },
+  {
+   "termo": "Medida provisória",
+   "def": "Ato do Presidente com força de lei desde a publicação, que perde eficácia se não for convertido pelo Congresso no prazo."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal – Notícias",
+   "data": "30/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Página de notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal – Normas (Sijut)",
+   "data": "31/12/2026",
+   "url": "http://normas.receita.fazenda.gov.br/sijut2consulta/",
+   "titulo": "Consulta de atos normativos da RFB"
+  },
+  {
+   "nome": "Receita Federal – Agenda tributária",
+   "data": "31/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria",
+   "titulo": "Agenda tributária"
+  },
+  {
+   "nome": "Ministério da Fazenda",
+   "data": "24/12/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+   "titulo": "Comunicado conjunto RFB/CGIBS sobre o adiamento da reforma tributária"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "30/12/2026",
+   "url": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos",
+   "titulo": "Atos técnicos conjuntos"
+  },
+  {
+   "nome": "Diário Oficial da União",
+   "data": "31/12/2026",
+   "url": "https://www.in.gov.br/",
+   "titulo": "Portal da Imprensa Nacional"
+  },
+  {
+   "nome": "Tax Prático",
+   "data": "31/12/2026",
+   "url": "https://www.taxpratico.com.br/",
+   "titulo": "Atos federais do dia"
+  },
+  {
+   "nome": "Planalto",
+   "data": "31/12/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm",
+   "titulo": "Decreto nº 13.226, de 30/12/2026"
+  },
+  {
+   "nome": "Planalto",
+   "data": "31/12/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1412.htm",
+   "titulo": "Medida Provisória nº 1.412, de 30/12/2026"
+  },
+  {
+   "nome": "Planalto",
+   "data": "31/12/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp243.htm",
+   "titulo": "Lei Complementar nº 243, de 30/12/2026"
+  },
+  {
+   "nome": "Planalto",
+   "data": "30/12/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15621.htm",
+   "titulo": "Lei nº 15.621, de 29/12/2026"
+  },
+  {
+   "nome": "Planalto",
+   "data": "31/12/2026",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm",
+   "titulo": "Resenha de atos de dezembro de 2026"
+  },
+  {
+   "nome": "Congresso Nacional",
+   "data": "31/12/2026",
+   "url": "https://www.congressonacional.leg.br/web/orcamento/acompanhe/orcamento-anual/-/loa/2027/etapas/sancao",
+   "titulo": "LOA 2027 – etapa de sanção"
+  },
+  {
+   "nome": "Migalhas",
+   "data": "21/12/2026",
+   "url": "https://www.migalhas.com.br/quentes/471038/stf-julga-acordo-que-adia-cobranca-de-tributos-da-reforma-tributaria",
+   "titulo": "STF julga acordo que adia cobrança de tributos da reforma tributária"
+  },
+  {
+   "nome": "Times Brasil",
+   "data": "21/12/2026",
+   "url": "https://timesbrasil.com.br/brasil/fachin-convoca-julgamento-extraordinario-sobre-adiamento-da-reforma-tributaria/",
+   "titulo": "Fachin convoca julgamento extraordinário sobre adiamento da reforma"
+  },
+  {
+   "nome": "SpaceMoney",
+   "data": "29/12/2026",
+   "url": "https://www.spacemoney.com.br/economia/gasolina-mais-cara-inicio-2027/",
+   "titulo": "Gasolina mais cara no início de 2027"
+  },
+  {
+   "nome": "O Povo",
+   "data": "11/12/2026",
+   "url": "https://mais.opovo.com.br/jornal/economia/2026/12/11/isencao-de-tributos-federais-sobre-a-gasolina-e-prorrogada-ate-o-fim-do-ano.html",
+   "titulo": "Isenção de tributos federais sobre a gasolina é prorrogada até o fim do ano"
+  },
+  {
+   "nome": "Contabilidade Scalabrini",
+   "data": "28/12/2026",
+   "url": "https://www.contabilidadescalabrini.com.br/agenda-tributaria-janeiro-2027-vencimentos-sem-cbs/",
+   "titulo": "Agenda tributária de janeiro de 2027"
+  },
+  {
+   "nome": "Diário do Nordeste",
+   "data": "30/12/2026",
+   "url": "https://diariodonordeste.verdesmares.com.br/negocios/refis-2026-no-ceara-quem-pode-aderir-prazos-limites-e-passo-a-passo-1.3814918",
+   "titulo": "Refis 2026 no Ceará: prazos e passo a passo"
+  },
+  {
+   "nome": "Diário do Nordeste",
+   "data": "30/12/2026",
+   "url": "https://diariodonordeste.verdesmares.com.br/negocios/governo-quer-criar-beneficio-de-ipva-para-veiculos-produzidos-no-ceara-diz-elmano-1.3814893",
+   "titulo": "Governo quer criar benefício de IPVA para veículos produzidos no Ceará"
+  },
+  {
+   "nome": "O Povo",
+   "data": "24/12/2026",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/elmano-permite-comercio-parcelar-o-icms-das-vendas-de-dezembro.html",
+   "titulo": "Elmano permite comércio parcelar o ICMS das vendas de dezembro"
+  },
+  {
+   "nome": "Times Brasil | CNBC",
+   "data": "29/12/2026",
+   "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-avanca-para-2027-com-pendencias-que-preocupam-empresas-de-tecnologia/",
+   "titulo": "Reforma tributária avança para 2027 com pendências que preocupam empresas de tecnologia"
+  },
+  {
+   "nome": "Jornal de Brasília",
+   "data": "29/12/2026",
+   "url": "https://jornaldebrasilia.com.br/noticias/economia/entidades-apontam-37-pendencias-ainda-em-aberto-na-reforma-tributaria/",
+   "titulo": "Entidades apontam 37 pendências ainda em aberto na reforma tributária"
+  },
+  {
+   "nome": "GuaíraNews",
+   "data": "30/12/2026",
+   "url": "https://www.guairanews.com/2026/12/30/reforma-tributaria-2027-adaptacao-tecnologia-empresas/",
+   "titulo": "Reforma tributária 2027: adaptação de tecnologia nas empresas"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/enter-oab-ia-advocacia/",
+   "titulo": "Enter, IA na advocacia e a OAB"
+  },
+  {
+   "nome": "Exame",
+   "data": "28/12/2026",
+   "url": "https://exame.com/negocios/eles-unem-o-boca-a-boca-a-ia-para-movimentar-r-430-milhoes-com-energia/",
+   "titulo": "Eles unem o boca a boca à IA para movimentar R$ 430 milhões com energia"
+  },
+  {
+   "nome": "Exame",
+   "data": "17/11/2026",
+   "url": "https://exame.com/tecnologia/mande-audio-receba-a-nota-fiscal-como-funciona-a-ia-brasileira-que-faz-contabilidade-pelo-whatsapp/",
+   "titulo": "IA brasileira que faz contabilidade pelo WhatsApp"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "30/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81434/contabilidade-ganha-destaque-e-oferece-oportunidades-em-2027",
+   "titulo": "Contabilidade ganha destaque e oferece oportunidades em 2027"
+  },
+  {
+   "nome": "Portal Contábeis",
+   "data": "25/12/2026",
+   "url": "https://www.contabeis.com.br/noticias/81456/profissoes-em-alta-em-2027-veja-areas-com-salarios-de-ate-r-93-5-mil",
+   "titulo": "Profissões em alta em 2027"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/chefe-de-ia-da-microsoft-preve-maquinas-mais-inteligentes-que-qualquer-humano-ate-o-fim-de-2027/",
+   "titulo": "Chefe de IA da Microsoft prevê máquinas mais inteligentes que humanos até o fim de 2027"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/digitar-virou-coisa-do-passado-por-que-profissionais-estao-conversando-em-voz-alta-com-a-ia/",
+   "titulo": "Por que profissionais estão conversando em voz alta com a IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/bussola/5-passos-para-preparar-sua-empresa-para-operar-com-agentes-de-ia-em-2027/",
+   "titulo": "5 passos para operar com agentes de IA em 2027"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/ia-chinesa-mais-barata-o-que-os-lideres-precisam-saber-sobre-o-novo-modelo-da-moonshot-ai/",
+   "titulo": "O novo modelo da Moonshot AI"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/o-que-aconteceu-com-a-ia-da-prefeitura-do-rio-lancada-em-2026/",
+   "titulo": "O que aconteceu com a IA da Prefeitura do Rio"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/invest/mercados/fed-alerta-para-pressao-da-ia-na-inflacao-dos-eua-e-sinaliza-alta-de-juros-em-2027/",
+   "titulo": "Fed alerta para pressão da IA na inflação dos EUA"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/claude-e-granola-conheca-as-duas-ferramentas-de-ia-na-rotina-diaria-da-ceo-da-davids-bridal/",
+   "titulo": "Claude e Granola na rotina da CEO da David's Bridal"
+  }
+ ]
+}
