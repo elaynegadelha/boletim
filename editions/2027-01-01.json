@@ -1,0 +1,796 @@
+{
+ "date": "2027-01-01",
+ "titulo": "Lucro presumido mais caro já no 1º trimestre, e o calendário de 2027 ganha um corte em 28/02",
+ "periodo": "Quinta-feira, 31/12/2026, a partir das 8h30 (incluindo as edições extras do DOU de 31/12), até 8h30 de sexta-feira, 01/01/2027, feriado nacional de Confraternização Universal, sem DOU ordinário. Entram também os Atos Conjuntos RFB/CGIBS nº 30 a 33, publicados em edição extra do DOU de 30/12/2026 e ainda não registrados na edição anterior.",
+ "tags": [
+  "Lucro presumido",
+  "Benefícios fiscais",
+  "Reforma Tributária",
+  "CBS e IBS",
+  "Ceará",
+  "IA",
+  "Dados"
+ ],
+ "atencao": "No lucro presumido, a IN RFB nº 2.360 (DOU extra de 31/12/2026) já vale para o 1º trimestre de 2027: a parcela da receita acima do limite proporcional (R$ 5 milhões por ano) tem presunção 20% maior no IRPJ desde janeiro, mas na CSLL o acréscimo é de 10% em janeiro e fevereiro e de 20% em março. A apuração do trimestre precisa separar a receita por mês, e o primeiro DARF de IRPJ e CSLL, que vence em 30/04/2027, também formaliza a opção pelo regime de 2027.",
+ "destaques": [
+  "IN RFB nº 2.360 (DOU extra de 31/12): redução linear de benefícios em 20% e presunção do lucro presumido 20% maior na receita acima do limite; no 1º trimestre, CSLL com 10% em jan–fev e 20% em março.",
+  "Ato Conjunto RFB/CGIBS nº 30 (DOU extra de 30/12): datas de CBS e IBS passam para 28/02 e 1º/03/2027, CNPJ de pessoa física contribuinte só em março, e o saldo a recuperar de 28/02 não passa para março nem é ressarcido.",
+  "Portarias Conjuntas MF/CGIBS nº 19 e 20 (DOU extra de 31/12): lista de 116 insumos de defensivos com redução de 60% e lista de medicamentos com alíquota zero de CBS e IBS.",
+  "LDO de 2027 sancionada (Lei nº 15.623) com veto à dispensa de avaliação para benefícios fiscais ampliados e ao acesso amplo de órgãos de controle a bases como CPF e eSocial.",
+  "Dados e IA: Ato Conjunto nº 31 obriga a nota de combustível a informar volume a 20 °C, temperatura e massa específica; 85% das startups brasileiras já usam IA, segundo a ABStartups."
+ ],
+ "conexao": {
+  "texto": "A IN RFB nº 2.360 e o Ato Conjunto RFB/CGIBS nº 30 partem de motivos diferentes (a noventena da CSLL e o acordo no STF que adiou CBS e IBS), mas produzem o mesmo efeito prático: 28/02/2027 vira linha de corte dentro do 1º trimestre. No lucro presumido, a receita de janeiro e fevereiro tem acréscimo de 10% na CSLL e a de março, 20%; na reforma, o saldo a recuperar apurado em 28/02 é desconsiderado a partir de março. Quem apura só por trimestre, sem separar o dado por mês e por competência, erra nas duas frentes.",
+  "liga": [
+   "IN RFB nº 2.360/2026 (redução linear e lucro presumido)",
+   "Ato Conjunto RFB/CGIBS nº 30/2026 (datas de CBS e IBS)",
+   "Ato Conjunto RFB/CGIBS nº 31/2026 (dados da nota de combustível)"
+  ]
+ },
+ "ceara": {
+  "novidade": "Sem norma tributária nova da Sefaz-CE, da Prefeitura de Fortaleza ou da Assembleia no período, que inclui o feriado de 1º/01. A adesão ao Refis-CE terminou em 30/12/2026, sem prorrogação divulgada até 8h30 de 01/01.",
+  "olho": "A IN RFB nº 2.360 alcança empresas cearenses do lucro presumido com receita acima de R$ 5 milhões por ano, comum em clínicas, escritórios de engenharia, transportadoras e atacados de Fortaleza: o IRPJ mais alto já incide sobre a receita de janeiro. A Portaria Conjunta nº 20 interessa às farmácias e distribuidoras de medicamentos do estado, porque define os itens que terão CBS e IBS zerados quando a cobrança começar, em 1º/03/2027. Para o varejo do regime normal, o prazo local de janeiro segue o mesmo: 1ª parcela do ICMS das vendas de dezembro em 29/01."
+ },
+ "normaExplicada": {
+  "norma": "Instrução Normativa RFB nº 2.360, de 30/12/2026, publicada no DOU de 31/12/2026 (edição extra)",
+  "ementa": "Altera a Instrução Normativa RFB nº 2.305/2025, que regulamenta a redução linear de incentivos e benefícios tributários, financeiros ou creditícios da União, e revoga a Instrução Normativa RFB nº 2.307/2026. (Síntese do conteúdo, e não a ementa oficial.)",
+  "pontos": [
+   "Arts. 7º a 13 da IN RFB nº 2.305/2025 (nova redação): isenção e alíquota zero passam a 20% da alíquota padrão; alíquota reduzida vira 80% da reduzida mais 20% da padrão; redução de base vale em 80%; crédito, inclusive presumido, fica limitado a 80% do valor original, com cancelamento do excedente.",
+   "Regimes com tributo sobre a receita bruta: o percentual sobe 20%, exceto a CPRB dos arts. 7º e 8º da Lei nº 12.546/2011.",
+   "Art. 14: no lucro presumido, os percentuais de presunção de IRPJ e CSLL sobem 20%, só sobre a parcela da receita do trimestre que exceder o limite proporcional.",
+   "Art. 15: prevê hipóteses em que não há acréscimo no último trimestre do ano e em que a empresa pode recalcular os trimestres anteriores.",
+   "Art. 15-A (regra transitória do 1º trimestre de 2027): IRPJ com acréscimo de 20% sobre a receita excedente do trimestre inteiro; CSLL com 10% sobre a de janeiro e fevereiro e 20% sobre a de março.",
+   "Anexo Único substituído (38 itens de exceção) e revogação da IN RFB nº 2.307/2026: ficam fora da redução, entre outros, Simples Nacional, MEI, Zona Franca de Manaus, Prouni, CPRB, Minha Casa, Minha Vida, entidades filantrópicas, Lei Rouanet, Audiovisual e incentivos ao esporte da LC nº 222/2025."
+  ],
+  "literal": "",
+  "oQueDiz": "A IN ajusta à LC nº 239/2026 a regulamentação do corte linear de benefícios fiscais federais criado pela LC nº 224/2025: o corte sobe de 10% para 20%. Na prática, quem tem isenção passa a pagar 20% da alíquota cheia, quem tem crédito presumido aproveita só 80% dele e quem está no lucro presumido com receita acima de R$ 5 milhões por ano aplica presunção 20% maior sobre a parcela excedente. Para o 1º trimestre de 2027, a IN cria regra de transição na CSLL, que só pode subir 90 dias depois da lei.",
+  "porQue": "A LC nº 239/2026, publicada em 24/11/2026, dobrou o corte linear para reforçar a arrecadação de 2027. A Receita precisava atualizar a IN antes de 1º/01, inclusive para dizer como calcular a CSLL de um trimestre em que o aumento só vale a partir de março, por causa da noventena, e para ampliar a lista de benefícios preservados.",
+  "datas": [
+   {
+    "data": "24/11/2026",
+    "quem": "Publicação da LC nº 239/2026, que eleva o corte linear para 20%"
+   },
+   {
+    "data": "31/12/2026",
+    "quem": "Publicação da IN RFB nº 2.360 no DOU (edição extra) e início da vigência"
+   },
+   {
+    "data": "1º/01/2027",
+    "quem": "Efeitos para IRPJ e para a maior parte dos tributos; CSLL do lucro presumido com acréscimo de 10% em janeiro e fevereiro"
+   },
+   {
+    "data": "1º/03/2027",
+    "quem": "Efeitos para tributos sujeitos à noventena (art. 195, § 6º, da Constituição): CSLL com acréscimo de 20%"
+   },
+   {
+    "data": "30/04/2027",
+    "quem": "Vencimento da 1ª quota (ou quota única) de IRPJ e CSLL do 1º trimestre de 2027"
+   }
+  ],
+  "exemplo": {
+   "titulo": "Exemplo: empresa de engenharia de Fortaleza no lucro presumido (números ilustrativos)",
+   "passos": [
+    "A Projetos Meireles (fictícia), de Fortaleza, presta serviços de engenharia (presunção de 32%) e fatura R$ 1,6 milhão no 1º trimestre de 2027: R$ 533.333 por mês.",
+    "O limite proporcional do trimestre é R$ 1,25 milhão (R$ 5 milhões ÷ 4). A parcela excedente é R$ 350.000.",
+    "IRPJ: base de R$ 400.000 (R$ 1,25 milhão × 32%) mais R$ 134.400 (R$ 350.000 × 38,4%) = R$ 534.400, contra R$ 512.000 sem acréscimo. Com 15% e adicional de 10% acima de R$ 60.000, o IRPJ sobe R$ 5.600 no trimestre.",
+    "CSLL: supondo o excedente distribuído igualmente nos meses (hipótese), R$ 233.333 de janeiro e fevereiro têm acréscimo de 10% e R$ 116.667 de março, de 20%. A base aumenta R$ 14.933 e a CSLL (9%), cerca de R$ 1.344.",
+    "Total: cerca de R$ 6.944 a mais no 1º trimestre. Em um ano inteiro com o mesmo ritmo, com 20% também na CSLL, a diferença passa de R$ 30.000, número que entra na comparação com o lucro real antes do DARF de 30/04/2027."
+   ]
+  },
+  "oQueFazer": [
+   "Listar os clientes do lucro presumido com receita projetada acima de R$ 5 milhões em 2027 e separar a receita de janeiro, fevereiro e março.",
+   "Ajustar a planilha ou o sistema de apuração para calcular o acréscimo por parcela excedente e por mês na CSLL do 1º trimestre.",
+   "Rever benefícios em uso (isenções, créditos presumidos, reduções de base) e conferir se estão na lista de 38 exceções do novo Anexo Único.",
+   "Simular lucro presumido e lucro real para 2027 antes do primeiro pagamento do trimestre, que formaliza a opção pelo regime.",
+   "Conferir no texto do DOU a forma de cálculo do limite proporcional quando a receita oscila entre os trimestres (art. 15)."
+  ],
+  "cuidado": "Os pontos seguem a síntese do texto publicado; a redação oficial está no DOU de 31/12/2026 (edição extra). A distribuição mensal do excedente no exemplo é hipótese de cálculo: o método exato de repartir o limite entre janeiro, fevereiro e março deve ser confirmado no art. 15-A. Simples Nacional e MEI estão fora da redução.",
+  "fonte": "Receita Federal (DOU de 31/12/2026, edição extra); síntese do Atlas Público",
+  "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.360-de-30-de-dezembro-de-2026-753682761"
+ },
+ "cadeia": {
+  "titulo": "Da IN RFB nº 2.360 ao DARF de abril do lucro presumido",
+  "elos": [
+   {
+    "etapa": "Norma",
+    "texto": "A IN aplica presunção 20% maior à receita acima do limite proporcional e escalona a CSLL do 1º trimestre."
+   },
+   {
+    "etapa": "Sistema",
+    "texto": "A apuração trimestral passa a calcular o excedente e, na CSLL, a separá-lo por mês."
+   },
+   {
+    "etapa": "Cadastro/dado",
+    "texto": "A receita precisa estar registrada por competência mensal e por atividade, com o percentual de presunção de cada uma."
+   },
+   {
+    "etapa": "Preço ou crédito",
+    "texto": "A base tributável sobe cerca de R$ 22 mil no IRPJ do exemplo, custo que pesa na margem dos serviços."
+   },
+   {
+    "etapa": "Caixa",
+    "texto": "O DARF de 30/04/2027 sai cerca de R$ 6,9 mil maior no trimestre (ilustrativo)."
+   },
+   {
+    "etapa": "Decisão",
+    "texto": "Comparar presumido e real antes do primeiro pagamento, que define o regime de 2027."
+   }
+  ]
+ },
+ "fiscalDados": {
+  "titulo": "Quanto da receita do 1º trimestre passa do limite do lucro presumido",
+  "texto": "O acréscimo da IN RFB nº 2.360 depende de um dado simples, mas raramente organizado: a receita mensal por atividade. Com ela, dá para calcular o excedente do trimestre, separar o que cai em janeiro e fevereiro (CSLL com 10%) do que cai em março (20%) e antecipar o DARF de abril.",
+  "checklist": [
+   "Quais clientes do lucro presumido faturaram mais de R$ 5 milhões em 2026?",
+   "A receita está registrada por mês de competência e por atividade (8%, 16%, 32%)?",
+   "Há receitas sujeitas a presunções diferentes no mesmo CNPJ?",
+   "Algum benefício usado pelo cliente está fora da lista de exceções do Anexo Único?",
+   "A simulação presumido × real de 2027 está pronta antes de 30/04/2027?"
+  ],
+  "sqlTitulo": "Consulta de conferência (exemplo com tabela fictícia)",
+  "sql": "-- Receita excedente do 1º trimestre de 2027 e acréscimo estimado de base (IN RFB 2.360)\n-- Tabela fictícia: receitas(cnpj, competencia, atividade, presuncao, valor) | Sintaxe PostgreSQL\nWITH tri AS (\n  SELECT cnpj, SUM(valor) AS receita_tri,\n         SUM(valor * presuncao) / SUM(valor) AS presuncao_media\n  FROM receitas\n  WHERE competencia BETWEEN '2027-01-01' AND '2027-03-31'\n  GROUP BY cnpj\n)\nSELECT cnpj, receita_tri,\n       GREATEST(receita_tri - 1250000, 0)                              AS excedente,\n       ROUND(GREATEST(receita_tri - 1250000, 0) * presuncao_media * 0.20, 2) AS acrescimo_base_irpj\nFROM tri\nORDER BY excedente DESC;",
+  "ferramenta": "IN RFB nº 2.360/2026 no DOU",
+  "ferramentaUrl": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.360-de-30-de-dezembro-de-2026-753682761"
+ },
+ "categorias": [
+  {
+   "id": "federal",
+   "nome": "Atos oficiais federais",
+   "itens": [
+    {
+     "titulo": "IN RFB nº 2.360/2026: corte linear de benefícios passa a 20%, e lucro presumido tem regra de transição no 1º trimestre",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Instrução Normativa RFB nº 2.360, de 30/12/2026, publicada no DOU de 31/12/2026 (edição extra). Atualiza a IN RFB nº 2.305/2025 à LC nº 239/2026: benefícios federais passam a valer 80% do original e o lucro presumido aplica presunção 20% maior sobre a receita acima do limite proporcional. Na CSLL, por causa da noventena, o acréscimo é de 10% em janeiro e fevereiro e de 20% a partir de março. O Anexo Único de exceções foi substituído e tem 38 itens.",
+     "pontos": [
+      "Arts. 7º a 13 da IN RFB nº 2.305/2025 (nova redação): isenção e alíquota zero passam a 20% da alíquota padrão; alíquota reduzida vira 80% da reduzida mais 20% da padrão; redução de base vale em 80%; crédito, inclusive presumido, fica limitado a 80% do valor original, com cancelamento do excedente.",
+      "Regimes com tributo sobre a receita bruta: o percentual sobe 20%, exceto a CPRB dos arts. 7º e 8º da Lei nº 12.546/2011.",
+      "Art. 14: no lucro presumido, os percentuais de presunção de IRPJ e CSLL sobem 20%, só sobre a parcela da receita do trimestre que exceder o limite proporcional.",
+      "Art. 15: prevê hipóteses em que não há acréscimo no último trimestre do ano e em que a empresa pode recalcular os trimestres anteriores.",
+      "Art. 15-A (regra transitória do 1º trimestre de 2027): IRPJ com acréscimo de 20% sobre a receita excedente do trimestre inteiro; CSLL com 10% sobre a de janeiro e fevereiro e 20% sobre a de março.",
+      "Anexo Único substituído (38 itens de exceção) e revogação da IN RFB nº 2.307/2026: ficam fora da redução, entre outros, Simples Nacional, MEI, Zona Franca de Manaus, Prouni, CPRB, Minha Casa, Minha Vida, entidades filantrópicas, Lei Rouanet, Audiovisual e incentivos ao esporte da LC nº 222/2025."
+     ],
+     "literal": "",
+     "impacto": "Empresas do lucro presumido acima de R$ 5 milhões por ano pagam mais IRPJ já sobre a receita de janeiro; quem usa isenção, alíquota zero ou crédito presumido federal perde 20% do benefício desde 1º/01/2027 (ou 1º/03 nos tributos com noventena). Simples Nacional e MEI ficam fora.",
+     "fontes": [
+      {
+       "nome": "Imprensa Nacional (DOU)",
+       "data": "31/12/2026",
+       "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.360-de-30-de-dezembro-de-2026-753682761"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "31/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-muda-regras-da-reducao-linear-de-beneficios-116560"
+      }
+     ]
+    },
+    {
+     "titulo": "Ato Conjunto RFB/CGIBS nº 30/2026: datas de CBS e IBS vão para 28/02 e 1º/03/2027, e saldo a recuperar de 28/02 não é aproveitado nem ressarcido",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 30, de 30/12/2026, publicado no DOU de 30/12/2026 (edição extra), não registrado na edição anterior. Aplica o acordo homologado no STF nas ADIs 8.053 e 8.071: troca 31/12/2026 e 1º/01/2027 por 28/02/2027 e 1º/03/2027 em quatro atos conjuntos (imóveis, incorporação, automóveis para pessoas com deficiência e TEA, seguros), adia a inscrição no CNPJ de pessoa física contribuinte e desconsidera o saldo a recuperar apurado em 28/02/2027. Vale enquanto durarem os efeitos da homologação.",
+     "pontos": [
+      "Art. 1º: o ato regula a alteração de datas e prazos decorrente do acordo homologado nas ADIs 8.053 e 8.071, com incidência e cobrança de IBS e CBS a partir de 1º/03/2027.",
+      "Arts. 2º e 3º: nos Atos Conjuntos nº 11, 21, 22 e 23/2026, 31/12/2026 passa a ser 28/02/2027 e 1º/01/2027 passa a ser 1º/03/2027, exceto o art. 8º, I, \"a\", e § 1º do Ato nº 11.",
+      "Art. 4º: o valor de mercado de imóveis por comparação considera transações entre 1º/09/2026 e 28/02/2027.",
+      "Arts. 5º e 6º: os marcos das obrigações acessórias ficam mantidos, mas a inscrição no CNPJ de pessoa física contribuinte ou responsável só produz efeitos em 1º/03/2027.",
+      "Art. 7º e parágrafo único: ajusta as datas do art. 465 do Decreto nº 12.955/2026 e do art. 466 da Resolução CGIBS nº 6/2026; o saldo a recuperar, inclusive de créditos presumidos, em 28/02/2027 é desconsiderado a partir de março e não será ressarcido.",
+      "Arts. 8º e 9º: vigência enquanto durarem os efeitos da decisão homologatória; entrada em vigor na publicação."
+     ],
+     "literal": "Art. 7º, parágrafo único: \"O saldo a recuperar, inclusive decorrente de créditos presumidos, em 28 de fevereiro de 2027, relativo à apuração (...)\" (trecho inicial, do texto oficial publicado pelo CGIBS).",
+     "impacto": "Incorporadoras, seguradoras, concessionárias e quem avalia imóveis pelo valor de mercado ganham dois meses nos prazos. Empresas que contavam com saldo a recuperar de IBS e CBS na virada para março não podem levá-lo adiante nem pedir ressarcimento. O destino dos créditos de PIS/Cofins de janeiro e fevereiro segue o comunicado conjunto e o ajuste prometido na IN.",
+     "fontes": [
+      {
+       "nome": "CGIBS (texto oficial)",
+       "data": "31/12/2026",
+       "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf"
+      },
+      {
+       "nome": "Imprensa Nacional (DOU)",
+       "data": "30/12/2026",
+       "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "31/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-ajustam-datas-do-ibs-e-da-cbs-ao-116256"
+      }
+     ]
+    },
+    {
+     "titulo": "Atos Conjuntos RFB/CGIBS nº 32 e 33/2026: importador OEA paga CBS e IBS até o dia 20 do mês seguinte; courier recolhe em nome próprio",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Atos Conjuntos RFB/CGIBS nº 32 e 33, de 30/12/2026, publicados no DOU de 30/12/2026 (edição extra), não registrados na edição anterior. O nº 32 permite ao importador certificado como OEA, na modalidade e no nível previstos, pagar CBS e IBS até o dia 20 do mês seguinte à entrega ou liberação dos bens, de 1º/01 a 31/12/2027. O nº 33 determina que empresas postais e couriers recolham CBS e IBS das remessas internacionais em nome e CNPJ próprios.",
+     "pontos": [
+      "Ato nº 32: vale para importação definitiva e para aquisição de bens em entreposto aduaneiro, com DUIMP que indique o enquadramento e certificação OEA válida até o evento que define o vencimento.",
+      "Ato nº 32: vencimento no dia 20 do mês seguinte à entrega pelo depositário, à liberação pela aduana (se anterior) ou à liberação de bens em regime suspensivo para o mercado interno; dia não útil prorroga para o primeiro dia útil seguinte.",
+      "Ato nº 32: atraso gera acréscimos legais e suspende a postergação nas declarações seguintes até a regularização; exclusão do OEA impede novas opções.",
+      "Ato nº 33: nas importações por remessa, o recolhimento de CBS e IBS é feito pela empresa postal ou pelo courier, em nome e CNPJ próprios (base: art. 175, § 3º, do Decreto nº 12.955/2026)."
+     ],
+     "literal": "",
+     "impacto": "Importadores OEA ganham até cerca de 50 dias de prazo de caixa sobre CBS e IBS na importação, quando a cobrança começar. Com a incidência adiada para 1º/03/2027 pelo Ato nº 30, o benefício tende a valer na prática a partir de março (interpretação).",
+     "fontes": [
+      {
+       "nome": "Imprensa Nacional (DOU)",
+       "data": "30/12/2026",
+       "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-32-de-30-de-dezembro-de-2026-753415658"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "31/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-definem-regras-para-importador-oea-pagar-116253"
+      },
+      {
+       "nome": "IPDA – Aduana 360",
+       "data": "31/12/2026",
+       "url": "https://institutoaduaneiro.com.br/aduana-360/2026-12-31/"
+      }
+     ]
+    },
+    {
+     "titulo": "Portarias Conjuntas MF/CGIBS nº 19 e 20/2026: insumos de defensivos com redução de 60% e medicamentos com alíquota zero de CBS e IBS",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Portarias Conjuntas MF/CGIBS nº 19 e 20, de 31/12/2026, publicadas no DOU de 31/12/2026 (edição extra), aprovadas pelo Conselho Superior do CGIBS em 30/12. A nº 19 revisa a lista de 116 insumos para fabricação de defensivos agropecuários com redução de 60% das alíquotas. A nº 20 lista os medicamentos com alíquotas de CBS e IBS reduzidas a zero, por princípio ativo, NCM e registro.",
+     "pontos": [
+      "Portaria nº 19, Anexo Único: 116 itens com NCM, descrição e registro no Ministério da Agricultura (ex.: glifosato, atrazina, mancozebe, além de emulsificantes e solventes).",
+      "Portaria nº 19: base no Anexo IX da LC nº 214/2025, no art. 213, § 2º, II, do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026; vigência na publicação.",
+      "Portaria nº 20, Anexo Único: medicamentos para doenças raras e negligenciadas, oncologia, diabetes, HIV/aids e outras ISTs, doenças cardiovasculares, Farmácia Popular, soros e vacinas.",
+      "Portaria nº 20: base no art. 222 do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026; Ministério da Saúde ouvido; vigência na publicação."
+     ],
+     "literal": "",
+     "impacto": "Indústrias de defensivos, farmácias, distribuidoras e hospitais precisam casar NCM e registro de cada item com as listas para parametrizar a classificação tributária da nota. O efeito no caixa começa com a cobrança de CBS e IBS, em 1º/03/2027.",
+     "fontes": [
+      {
+       "nome": "Imprensa Nacional (DOU) – Portaria nº 19",
+       "data": "31/12/2026",
+       "url": "https://www.in.gov.br/web/dou/-/portaria-conjunta-mf/cgibs-n-19-de-31-de-dezembro-de-2026-753684055"
+      },
+      {
+       "nome": "Imprensa Nacional (DOU) – Portaria nº 20",
+       "data": "31/12/2026",
+       "url": "https://www.in.gov.br/web/dou/-/portaria-conjunta-mf/cgibs-n-20-de-31-de-dezembro-de-2026-753683411"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "31/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-divulgam-lista-de-116553"
+      }
+     ]
+    },
+    {
+     "titulo": "Receita Federal: Receitanet parado de 0h de 1º/01 até 8h de 04/01/2027",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Comunicado da Receita Federal de 30/12/2026: a transmissão de arquivos pelo Receitanet fica suspensa para manutenção de 0h de 1º/01 até 8h de 04/01/2027. Fora o comunicado e os atos acima, sem outros atos normativos relevantes da Receita no período.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Arquivos que dependem do Receitanet só podem ser transmitidos a partir da manhã de segunda-feira, 04/01. Não há prazo de entrega vencendo no intervalo.",
+     "fontes": [
+      {
+       "nome": "Receita Federal",
+       "data": "30/12/2026",
+       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/sistema-receitanet-tera-parada-programada-para-manutencao"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legislativo",
+   "nome": "Legislativo",
+   "itens": [
+    {
+     "titulo": "LDO de 2027 sancionada (Lei nº 15.623) com vetos a benefício fiscal sem avaliação e à Cide vinculada ao transporte público",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Lei nº 15.623, de 31/12/2026, publicada no DOU de 31/12/2026 (edição extra), com vetos (Mensagem nº 1.035). Fixa meta de superávit primário de R$ 73,2 bilhões para o Governo Central, com tolerância entre R$ 36,6 bilhões e R$ 109,8 bilhões, e permite execução provisória de despesas essenciais se a LOA não estiver publicada. Entre os vetos estão a dispensa de requisitos de avaliação para benefícios tributários ampliados, a vinculação da Cide-Combustíveis ao transporte público e a ampliação do acesso direto de órgãos de controle a bases como CPF e eSocial.",
+     "pontos": [
+      "Meta de resultado primário do Governo Central: superávit de R$ 73.216.092.959,00, com intervalo de tolerância.",
+      "Precatórios: 39,4% das despesas com precatórios e RPV previstas na LOA 2027 entram na meta.",
+      "Execução provisória: sem LOA publicada, ficam liberadas obrigações constitucionais e legais, saúde, Fies e Novo PAC, e custeio e capital limitados a 1/12 por mês.",
+      "Vetos: benefícios tributários ampliados sem requisitos de avaliação; Cide-Combustíveis vinculada ao transporte público; acesso amplo de órgãos de controle a bases como CPF, eSocial e Renavam (arts. 165 e 168)."
+     ],
+     "literal": "",
+     "impacto": "A meta de superávit sustenta a pressão arrecadatória de 2027, coerente com o corte linear de benefícios. O veto mantém a exigência de avaliação para ampliar benefício fiscal, o que tende a dificultar novas desonerações ao longo do ano (interpretação).",
+     "fontes": [
+      {
+       "nome": "Imprensa Nacional (DOU)",
+       "data": "31/12/2026",
+       "url": "https://www.in.gov.br/web/dou/-/lei-n-15.623-de-31-de-dezembro-de-2026-753688461"
+      },
+      {
+       "nome": "Atlas Público (sanção)",
+       "data": "31/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/lula-sanciona-ldo-de-2027-com-meta-de-superavit-primario-de-116578"
+      },
+      {
+       "nome": "Atlas Público (vetos)",
+       "data": "31/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/presidente-veta-trechos-da-ldo-de-2027-entre-eles-emendas-116577"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribunais",
+   "nome": "Tribunais",
+   "itens": [
+    {
+     "titulo": "STF em recesso: referendo do acordo que adia CBS, IBS e IS para março segue para o plenário, sem data",
+     "status": "EM TRAMITAÇÃO",
+     "relevancia": "MÉDIA",
+     "resumo": "Sem decisão tributária nova no período. O acordo homologado em 21/12/2026 nas ADIs 8.053 e 8.071 continua produzindo efeitos e agora ampara o Ato Conjunto RFB/CGIBS nº 30, que vale enquanto durarem os efeitos da homologação.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Todo o calendário de março (Ato nº 30, prorrogação do Programa de Conformidade até 28/02) depende do referendo no plenário, esperado após o recesso.",
+     "fontes": [
+      {
+       "nome": "CGIBS (Ato Conjunto nº 30)",
+       "data": "31/12/2026",
+       "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Contabilidade",
+   "itens": [
+    {
+     "titulo": "ADE Cosit nº 58/2026: CPC 51 e Revisão de Pronunciamentos nº 28 sem efeito nos tributos federais",
+     "status": "PUBLICADO",
+     "relevancia": "MÉDIA",
+     "resumo": "Ato Declaratório Executivo Cosit nº 58, de 30/12/2026, publicado no DOU de 31/12/2026. Com base no art. 58 da Lei nº 12.973/2014, declara que o CPC 51 e a Revisão de Pronunciamentos Técnicos nº 28 não trazem novos critérios contábeis ou não produzem efeitos na apuração de tributos federais, e fixa como as demonstrações devem ser preparadas no lucro real e no presumido.",
+     "pontos": [
+      "Declaração principal: CPC 51 e Revisão nº 28 sem efeito na apuração de tributos federais (art. 58 da Lei nº 12.973/2014 e art. 283, § 2º, da IN RFB nº 1.700/2017).",
+      "Lucro real: balanço, DRE e demonstração de lucros ou prejuízos acumulados conforme o art. 286 do RIR/2018 e a Lei nº 6.404/1976.",
+      "Plano de contas: as demonstrações seguem a estrutura e os subtotais do plano de contas referencial (art. 2º, III, da IN RFB nº 2.004/2021), regra que vale também para o lucro presumido.",
+      "Vigência na publicação."
+     ],
+     "literal": "",
+     "impacto": "Adotar o CPC 51 no fechamento de 2026 não altera IRPJ, CSLL, PIS e Cofins. Na ECD e na ECF, as demonstrações precisam continuar alinhadas ao plano referencial.",
+     "fontes": [
+      {
+       "nome": "Imprensa Nacional (DOU)",
+       "data": "31/12/2026",
+       "url": "https://www.in.gov.br/web/dou/-/ato-declaratorio-executivo-cosit-n-58-de-30-de-dezembro-de-2026-753658626"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "31/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-declara-que-cpc-51-nao-altera-tributos-federais-e-116488"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa especializada",
+   "itens": [
+    {
+     "titulo": "Regra da CSLL no 1º trimestre, antes sem orientação oficial, agora está na IN",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Análises publicadas após a LC nº 239/2026 indicavam que a Receita dividia o limite de R$ 5 milhões em R$ 1,25 milhão por trimestre e que a CSLL mais alta só começaria em março, mas apontavam ausência de orientação sobre o cálculo dentro do trimestre. A IN RFB nº 2.360 preenche essa lacuna com o art. 15-A (10% em janeiro e fevereiro, 20% em março). Sem outras novidades relevantes da imprensa especializada no período, marcado pelo feriado.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Simulações de 2027 feitas em novembro e dezembro precisam ser refeitas com a regra transitória da CSLL.",
+     "fontes": [
+      {
+       "nome": "VHSYS Blog",
+       "data": "25/11/2026",
+       "url": "https://blog.vhsys.com.br/lucro-presumido-acrescimo-20-2027/"
+      },
+      {
+       "nome": "Atlas Público",
+       "data": "31/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/receita-federal-muda-regras-da-reducao-linear-de-beneficios-116560"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Dados, IA e tecnologia",
+   "itens": [
+    {
+     "titulo": "Tax Tech: nota de combustível passa a informar volume a 20 °C, temperatura e massa específica (Ato Conjunto RFB/CGIBS nº 31)",
+     "status": "PUBLICADO",
+     "relevancia": "ALTA",
+     "resumo": "Ato Conjunto RFB/CGIBS nº 31, de 30/12/2026, publicado no DOU de 30/12/2026 (edição extra), não registrado na edição anterior. No regime específico de combustíveis, a base de CBS e IBS é o volume convertido a 20 °C (V20 = volume observado × coeficiente de correção, pelas tabelas da ANP e da ABNT). O documento fiscal passa a carregar o volume a 20 °C, o volume observado, a temperatura e a massa específica. Efeitos para fatos geradores a partir de 1º/01/2027.",
+     "pontos": [
+      "Art. 1º: alcança combustíveis vendidos por litro, como gasolina A, etanol anidro e hidratado, óleo diesel A, B100 e querosene de aviação.",
+      "Arts. 2º a 5º: base de cálculo no volume a 20 °C, com temperatura e massa específica medidas na transferência de custódia; na importação, volume do certificado de quantidade.",
+      "Arts. 6º e 7º: o documento eletrônico informa volume a 20 °C, volume observado, temperatura e massa específica; nas operações seguintes vale o fator da unidade federada de saída.",
+      "Art. 8º: variação só de temperatura, dentro do limite do fator, não gera nova incidência; acima dele, a fiscalização aplica fórmula de volume não justificado.",
+      "Art. 10: efeitos a partir de 1º/01/2027; Anexo Único com o fator por UF para gasolina A e diesel A."
+     ],
+     "literal": "",
+     "impacto": "Distribuidoras, TRRs e postos precisam de dados de medição integrados ao emissor: um campo de temperatura errado vira base errada ou volume não justificado. É mais um caso de tributo calculado a partir de dado técnico da operação.",
+     "fontes": [
+      {
+       "nome": "CGIBS (texto oficial)",
+       "data": "31/12/2026",
+       "url": "https://cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf"
+      },
+      {
+       "nome": "IPDA – Aduana 360",
+       "data": "31/12/2026",
+       "url": "https://institutoaduaneiro.com.br/aduana-360/2026-12-31/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA: como auditar agentes de IA que conversam entre si",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Reportagem da Exame de 31/12 explica os protocolos A2A e MCP, usados para agentes de IA trocarem mensagens e acessarem sistemas, e um experimento da Emergence AI em que agentes criaram convenções próprias. A conclusão prática: a trilha de auditoria reconstrói o que o agente fez, mas não explica por que decidiu, e guardar o conteúdo integral das mensagens pode expor dados pessoais. A página exibe patrocínio da TOTVS.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Escritórios que automatizam conferência fiscal com agentes precisam registrar entradas, saídas e revisão humana, e tratar os logs como dado sensível (LGPD).",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "31/12/2026",
+       "url": "https://exame.com/inteligencia-artificial/como-agentes-de-ia-conversam-entre-si-e-o-que-humanos-conseguem-auditar/"
+      }
+     ]
+    },
+    {
+     "titulo": "IA e os negócios: Muffato abre em Curitiba loja sem caixas com IA, 587 câmeras e 817 prateleiras com sensores",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Em retrospectiva publicada em 30/12 (reportagem original de 20/10), a Exame mostra a MGO, loja autônoma do Grupo Muffato (R$ 20,3 bilhões de faturamento em 2025) em Curitiba: IA e visão computacional montam a cesta virtual, e hortifrúti é identificado por peso e imagem. Investimento de R$ 10 milhões, com tecnologia da portuguesa Sensei.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "Sem caixa, a venda e o documento fiscal nascem do dado capturado pelo sistema: cadastro de produto e classificação tributária precisam estar certos antes de a câmera registrar o item.",
+     "fontes": [
+      {
+       "nome": "Exame",
+       "data": "30/12/2026",
+       "url": "https://exame.com/negocios/gigante-de-r-20-bilhoes-lanca-nova-geracao-de-supermercados-sem-caixas-no-brasil-2/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mercado: 85% das startups brasileiras usam IA, e 83% vendem para empresas",
+     "status": "ESPECULAÇÃO/IMPRENSA",
+     "relevancia": "MÉDIA",
+     "resumo": "Mapeamento da ABStartups com 3.136 startups, divulgado em 29/12, indica que 85% usam IA, 51,5% operam em SaaS e 83,1% vendem para empresas. Só 10% atendem o setor público, embora 76% das demais queiram entrar nesse mercado; 37,9% não faturaram nos últimos 12 meses.",
+     "pontos": [],
+     "literal": "",
+     "impacto": "A oferta de ferramentas de IA para empresas cresce mais rápido que o faturamento das startups: vale avaliar solidez do fornecedor antes de plugar um sistema fiscal crítico.",
+     "fontes": [
+      {
+       "nome": "Startups",
+       "data": "29/12/2026",
+       "url": "https://startups.com.br/pesquisas/85-das-startups-brasileiras-usam-ia-e-76-querem-vender-para-setor-publico"
+      }
+     ]
+    },
+    {
+     "titulo": "Dados públicos: veto na LDO barra acesso amplo de órgãos de controle a bases como CPF e eSocial",
+     "status": "PUBLICADO",
+     "relevancia": "BAIXA",
+     "resumo": "Os arts. 165 e 168 do projeto da LDO de 2027 ampliariam a consulta direta de órgãos de controle a sistemas como CPF, eSocial, Cadin, Renavam e cadastros do TSE. O Executivo vetou alegando viabilidade operacional não avaliada e risco ao sigilo de dados pessoais e fiscais (Lei nº 15.623, DOU de 31/12/2026, edição extra).",
+     "pontos": [],
+     "literal": "",
+     "impacto": "O compartilhamento de dados fiscais segue restrito aos convênios e regras atuais, tema que o Congresso ainda pode rever ao analisar os vetos.",
+     "fontes": [
+      {
+       "nome": "Atlas Público",
+       "data": "31/12/2026",
+       "url": "https://atlaspublico.com.br/noticias/presidente-veta-trechos-da-ldo-de-2027-entre-eles-emendas-116577"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "prazos": [
+  {
+   "data": "04/01/2027",
+   "obrigacao": "Retorno do Receitanet (8h) e reabertura do ambiente Beta da reforma tributária",
+   "afetados": "Empresas, escritórios e desenvolvedores de ERP",
+   "fonte": "Receita Federal; Comunicado conjunto RFB/CGIBS",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/sistema-receitanet-tera-parada-programada-para-manutencao"
+  },
+  {
+   "data": "15/01/2027",
+   "obrigacao": "Atualização da jornada (EC nº 141/2026) no evento S-2206 do eSocial",
+   "afetados": "Empregadores",
+   "fonte": "Tax Prático",
+   "url": "https://www.taxpratico.com.br/detalhes-artigo/reducao-da-jornada-de-trabalho-empresas-devem-atualizar-o-esocial-ate-15-de-janeiro"
+  },
+  {
+   "data": "20/01/2027",
+   "obrigacao": "DAS da competência 12/2026, INSS e IRRF retidos",
+   "afetados": "Optantes do Simples e empregadores",
+   "fonte": "Contabilidade Scalabrini (agenda da RFB)",
+   "url": "https://www.contabilidadescalabrini.com.br/agenda-tributaria-janeiro-2027-vencimentos-sem-cbs/"
+  },
+  {
+   "data": "25/01/2027",
+   "obrigacao": "PIS e Cofins da competência 12/2026",
+   "afetados": "Lucro real e presumido",
+   "fonte": "Contabilidade Scalabrini (agenda da RFB)",
+   "url": "https://www.contabilidadescalabrini.com.br/agenda-tributaria-janeiro-2027-vencimentos-sem-cbs/"
+  },
+  {
+   "data": "29/01/2027",
+   "obrigacao": "IRPJ e CSLL do 4º trimestre de 2026 (presumido); 1ª parcela do ICMS de dezembro no Ceará",
+   "afetados": "Lucro presumido; varejo cearense do regime normal",
+   "fonte": "Contabilidade Scalabrini",
+   "url": "https://www.contabilidadescalabrini.com.br/agenda-tributaria-janeiro-2027-vencimentos-sem-cbs/"
+  },
+  {
+   "data": "28/02/2027",
+   "obrigacao": "Fim do Programa Nacional de Conformidade prorrogado e data de corte do saldo a recuperar (Ato Conjunto nº 30)",
+   "afetados": "Contribuintes do regime regular",
+   "fonte": "Receita Federal; CGIBS",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria"
+  },
+  {
+   "data": "1º/03/2027",
+   "obrigacao": "Início da cobrança de CBS e IBS; CSLL do presumido com acréscimo de 20% na receita excedente",
+   "afetados": "Regime regular; lucro presumido acima do limite",
+   "fonte": "Ato Conjunto RFB/CGIBS nº 30; IN RFB nº 2.360",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf"
+  },
+  {
+   "data": "30/04/2027",
+   "obrigacao": "1ª quota ou quota única de IRPJ e CSLL do 1º trimestre de 2027, já com a IN RFB nº 2.360",
+   "afetados": "Lucro presumido e real trimestral",
+   "fonte": "IN RFB nº 2.360/2026",
+   "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.360-de-30-de-dezembro-de-2026-753682761"
+  }
+ ],
+ "acoes": [
+  "Levantar, com uma consulta SQL, a receita mensal de janeiro a março dos clientes do lucro presumido e levar a um painel no Power BI o excedente sobre R$ 1,25 milhão por trimestre e o acréscimo estimado de IRPJ e CSLL.",
+  "Simular lucro presumido × lucro real para 2027 nos clientes acima de R$ 5 milhões antes do DARF de 30/04/2027.",
+  "Conferir os benefícios fiscais federais em uso por cada cliente contra o novo Anexo Único de exceções da IN RFB nº 2.360.",
+  "Mapear clientes com saldo a recuperar de IBS e CBS previsto para 28/02/2027, que não será aproveitado nem ressarcido.",
+  "Cadastrar NCM e registro de medicamentos e insumos de defensivos contra as Portarias Conjuntas nº 19 e 20 antes de março."
+ ],
+ "glossario": [
+  {
+   "termo": "Redução linear de benefícios",
+   "def": "Corte uniforme, hoje de 20%, no valor dos incentivos fiscais federais, previsto na LC nº 224/2025 e ampliado pela LC nº 239/2026."
+  },
+  {
+   "termo": "Limite proporcional",
+   "def": "Parcela do limite anual de R$ 5 milhões de receita atribuída a cada período de apuração (R$ 1,25 milhão por trimestre)."
+  },
+  {
+   "termo": "Percentual de presunção",
+   "def": "Porcentagem da receita bruta que o lucro presumido considera lucro, como 8% no comércio e 32% em serviços."
+  },
+  {
+   "termo": "Noventena",
+   "def": "Regra constitucional que impede cobrar contribuição aumentada antes de 90 dias da lei que a aumentou."
+  },
+  {
+   "termo": "Saldo a recuperar",
+   "def": "Valor de crédito que sobra após abater os débitos da apuração e poderia ser usado depois ou ressarcido."
+  },
+  {
+   "termo": "OEA",
+   "def": "Operador Econômico Autorizado, certificação da Receita para empresas de comércio exterior com controles confiáveis."
+  },
+  {
+   "termo": "Volume a 20 °C",
+   "def": "Volume do combustível convertido para a temperatura de referência, usado como base de CBS e IBS por litro."
+  },
+  {
+   "termo": "Ato Declaratório Executivo",
+   "def": "Ato de órgão da Receita que declara um entendimento ou situação, como a falta de efeito tributário de uma norma contábil."
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal – Notícias",
+   "data": "01/01/2027",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
+   "titulo": "Página de notícias da Receita Federal"
+  },
+  {
+   "nome": "Receita Federal – Normas (Sijut)",
+   "data": "01/01/2027",
+   "url": "http://normas.receita.fazenda.gov.br/sijut2consulta/",
+   "titulo": "Consulta de atos normativos da RFB"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "30/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/sistema-receitanet-tera-parada-programada-para-manutencao",
+   "titulo": "Sistema Receitanet terá parada programada para manutenção"
+  },
+  {
+   "nome": "Receita Federal",
+   "data": "30/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+   "titulo": "Receita e CGIBS prorrogam o Programa Nacional de Conformidade Tributária"
+  },
+  {
+   "nome": "Diário Oficial da União",
+   "data": "31/12/2026",
+   "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.360-de-30-de-dezembro-de-2026-753682761",
+   "titulo": "Instrução Normativa RFB nº 2.360/2026"
+  },
+  {
+   "nome": "Diário Oficial da União",
+   "data": "30/12/2026",
+   "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 30/2026"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "31/12/2026",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 30/2026 (PDF oficial)"
+  },
+  {
+   "nome": "CGIBS",
+   "data": "31/12/2026",
+   "url": "https://cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 31/2026 (PDF oficial)"
+  },
+  {
+   "nome": "Diário Oficial da União",
+   "data": "30/12/2026",
+   "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-32-de-30-de-dezembro-de-2026-753415658",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 32/2026"
+  },
+  {
+   "nome": "Diário Oficial da União",
+   "data": "31/12/2026",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-conjunta-mf/cgibs-n-19-de-31-de-dezembro-de-2026-753684055",
+   "titulo": "Portaria Conjunta MF/CGIBS nº 19/2026"
+  },
+  {
+   "nome": "Diário Oficial da União",
+   "data": "31/12/2026",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-conjunta-mf/cgibs-n-20-de-31-de-dezembro-de-2026-753683411",
+   "titulo": "Portaria Conjunta MF/CGIBS nº 20/2026"
+  },
+  {
+   "nome": "Diário Oficial da União",
+   "data": "31/12/2026",
+   "url": "https://www.in.gov.br/web/dou/-/ato-declaratorio-executivo-cosit-n-58-de-30-de-dezembro-de-2026-753658626",
+   "titulo": "ADE Cosit nº 58/2026"
+  },
+  {
+   "nome": "Diário Oficial da União",
+   "data": "31/12/2026",
+   "url": "https://www.in.gov.br/web/dou/-/lei-n-15.623-de-31-de-dezembro-de-2026-753688461",
+   "titulo": "Lei nº 15.623/2026 (LDO 2027)"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "31/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-muda-regras-da-reducao-linear-de-beneficios-116560",
+   "titulo": "Receita muda regras da redução linear de benefícios"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "31/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-ajustam-datas-do-ibs-e-da-cbs-ao-116256",
+   "titulo": "Receita e Comitê Gestor ajustam datas do IBS e da CBS"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "31/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-e-cgibs-definem-regras-para-importador-oea-pagar-116253",
+   "titulo": "Regras para importador OEA pagar CBS e IBS"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "31/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/portaria-conjunta-fazenda-cgibs-divulga-lista-revisada-de-116535",
+   "titulo": "Lista revisada de insumos de defensivos"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "31/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-divulgam-lista-de-116553",
+   "titulo": "Lista de medicamentos com alíquota zero"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "31/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/receita-declara-que-cpc-51-nao-altera-tributos-federais-e-116488",
+   "titulo": "CPC 51 não altera tributos federais"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "31/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/lula-sanciona-ldo-de-2027-com-meta-de-superavit-primario-de-116578",
+   "titulo": "Sanção da LDO 2027"
+  },
+  {
+   "nome": "Atlas Público",
+   "data": "31/12/2026",
+   "url": "https://atlaspublico.com.br/noticias/presidente-veta-trechos-da-ldo-de-2027-entre-eles-emendas-116577",
+   "titulo": "Vetos à LDO 2027"
+  },
+  {
+   "nome": "IPDA – Aduana 360",
+   "data": "31/12/2026",
+   "url": "https://institutoaduaneiro.com.br/aduana-360/2026-12-31/",
+   "titulo": "Aduana 360, 31/12/2026"
+  },
+  {
+   "nome": "VHSYS Blog",
+   "data": "25/11/2026",
+   "url": "https://blog.vhsys.com.br/lucro-presumido-acrescimo-20-2027/",
+   "titulo": "Lucro presumido 2027: acréscimo de 20%"
+  },
+  {
+   "nome": "Diário do Nordeste",
+   "data": "30/12/2026",
+   "url": "https://diariodonordeste.verdesmares.com.br/negocios/refis-2026-no-ceara-quem-pode-aderir-prazos-limites-e-passo-a-passo-1.3814918",
+   "titulo": "Refis 2026 no Ceará: prazos"
+  },
+  {
+   "nome": "Exame",
+   "data": "31/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/como-agentes-de-ia-conversam-entre-si-e-o-que-humanos-conseguem-auditar/",
+   "titulo": "Como agentes de IA conversam entre si"
+  },
+  {
+   "nome": "Exame",
+   "data": "31/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/escritor-premiado-na-australia-tem-contos-retirados-de-circulacao-por-suspeita-de-ia/",
+   "titulo": "Escritor premiado tem contos retirados por suspeita de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "31/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/foto-de-milei-com-trump-e-bukele-vira-meme-sob-suspeita-de-edicao-por-ia/",
+   "titulo": "Foto de Milei vira meme sob suspeita de IA"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/inteligencia-artificial/chefe-de-ia-da-meta-diz-que-humanos-sao-retardados-e-serao-substituidos/",
+   "titulo": "Chefe de IA da Meta e a polêmica sobre humanos"
+  },
+  {
+   "nome": "Exame",
+   "data": "30/12/2026",
+   "url": "https://exame.com/negocios/gigante-de-r-20-bilhoes-lanca-nova-geracao-de-supermercados-sem-caixas-no-brasil-2/",
+   "titulo": "Muffato e os supermercados sem caixas"
+  },
+  {
+   "nome": "Euronews",
+   "data": "31/12/2026",
+   "url": "https://pt.euronews.com/2026/12/31/anthropic-trava-ciberataque-apos-roubo-de-codigo-de-ia-a-google",
+   "titulo": "Anthropic trava ciberataque após roubo de código da Google"
+  },
+  {
+   "nome": "Startups",
+   "data": "29/12/2026",
+   "url": "https://startups.com.br/pesquisas/85-das-startups-brasileiras-usam-ia-e-76-querem-vender-para-setor-publico",
+   "titulo": "85% das startups brasileiras usam IA"
+  },
+  {
+   "nome": "Startups",
+   "data": "30/12/2026",
+   "url": "https://startups.com.br/negocios/conheca-os-tres-vencedores-do-startup-sprint-o-hackathon-de-startups-com-ia/",
+   "titulo": "Vencedores do Startup Sprint"
+  },
+  {
+   "nome": "Terra (conteúdo comercial Dino)",
+   "data": "23/12/2026",
+   "url": "https://www.terra.com.br/noticias/impulsionada-por-ia-akquinet-brasil-cresce-33-em-2026,3db83092b4a84cc8729ae3a2d8089091p0hrp39u.html",
+   "titulo": "Akquinet Brasil cresce 33% em 2026"
+  }
+ ]
+}

@@ -1,6 +1,114 @@
 {
  "dias": [
   {
+   "date": "2027-01-01",
+   "titulo": "Auditoria de agentes, segurança dos laboratórios e o dado como matéria-prima da venda",
+   "resumo": "A virada do ano trouxe um recado comum: quanto mais a IA age sozinha, mais importa o registro. A Exame mostra que a trilha de auditoria de agentes reconstrói ações mas não explica decisões, e o ataque ao código do Gemini, seguido do alerta da Anthropic, lembra que o risco também está na infraestrutura. Nos casos do dia, IA e visão computacional vendem sem caixa no Muffato, organizam cadastros na Akquinet e viram produto em duas semanas num hackathon: em todos, o resultado depende da qualidade do dado de entrada.",
+   "negocios": [
+    {
+     "nome": "Grupo Muffato (loja MGO)",
+     "quem": "Rede familiar de supermercados; Ederson Muffato, diretor",
+     "local": "Curitiba (PR)",
+     "fonte": "Exame",
+     "data": "30/12/2026",
+     "url": "https://exame.com/negocios/gigante-de-r-20-bilhoes-lanca-nova-geracao-de-supermercados-sem-caixas-no-brasil-2/",
+     "negocio": "Sexta maior rede de supermercados do país, com cerca de 130 lojas no Paraná e em São Paulo, abriu uma loja totalmente autônoma, sem caixas.",
+     "comoUsaIA": "IA e visão computacional, com 587 câmeras 4K e 817 prateleiras com sensores, montam a cesta virtual do cliente; hortifrúti é identificado por peso e imagem, e o pagamento é por app ou totem na saída.",
+     "numeros": "R$ 10 milhões investidos na loja; faturamento do grupo de R$ 20,3 bilhões em 2025 (ranking ABRAS). Retrospectiva de 2026; reportagem original de 20/10/2026.",
+     "licao": "A automação só funciona com cadastro de produto impecável. Para um pequeno varejo, o primeiro passo é ter código, NCM e preço certos em cada item, base também da nota fiscal."
+    },
+    {
+     "nome": "Akquinet Brasil (conteúdo de marca)",
+     "quem": "Leonardo Libardi (CEO); unidade do grupo alemão Akquinet",
+     "local": "Brasil, com clientes em 21 países",
+     "fonte": "Terra (conteúdo comercial Dino)",
+     "data": "23/12/2026",
+     "url": "https://www.terra.com.br/noticias/impulsionada-por-ia-akquinet-brasil-cresce-33-em-2026,3db83092b4a84cc8729ae3a2d8089091p0hrp39u.html",
+     "negocio": "Governança e automação de cadastros de dados mestres (MDM) de materiais, clientes e fornecedores, para SAP e outros sistemas.",
+     "comoUsaIA": "A IA analisa documentos e riscos de compliance na homologação de fornecedores e identifica materiais por foto, preenchendo atributos técnicos do cadastro.",
+     "numeros": "Projeção da empresa para 2026: receita +33,3%, EBITDA +95,1% e lucro líquido +181,8%; mais de 50 clientes ativos; 14,4% do faturamento vindo de exportação. Números autodeclarados em conteúdo comercial.",
+     "licao": "Cadastro virou produto vendável. Escritórios podem oferecer saneamento de cadastro fiscal (NCM, CST, classificação de CBS e IBS) como serviço antes de março de 2027."
+    },
+    {
+     "nome": "Plano 23h e vencedores do Startup Sprint",
+     "quem": "Shirley Gomes Nascimento (Plano 23h); Miguel Almeida (Glia.ai); Guilherme Komiyama Marques (Bingsu Studio)",
+     "local": "Praia Grande (SP), São Paulo (SP) e Curitiba (PR)",
+     "fonte": "Startups",
+     "data": "30/12/2026",
+     "url": "https://startups.com.br/negocios/conheca-os-tres-vencedores-do-startup-sprint-o-hackathon-de-startups-com-ia/",
+     "negocio": "Três produtos criados em duas semanas num hackathon com a Replit: gestão pedagógica para escolas públicas, simulador clínico para estudantes de medicina e gravador de tela que oculta dados sensíveis.",
+     "comoUsaIA": "No Plano 23h, a IA monta o plano de aula em cerca de 20 minutos, contra 1h30 sem a ferramenta; a Glia.ai usa pacientes virtuais guiados por IA; o Bingsu usa agentes para gravar, narrar e editar vídeos.",
+     "numeros": "Prêmios de US$ 300, US$ 200 e US$ 100 em créditos; o Plano 23h tem versão com sete módulos em piloto numa escola estadual de São Paulo.",
+     "licao": "Um protótipo útil sai em semanas quando o problema é bem conhecido. Um contador pode transformar uma rotina repetitiva do escritório em ferramenta própria e testá-la com poucos clientes."
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Trilha de auditoria mostra o que o agente de IA fez, mas não por que decidiu",
+     "fonte": "Exame",
+     "data": "31/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/como-agentes-de-ia-conversam-entre-si-e-o-que-humanos-conseguem-auditar/",
+     "tema": "Empresas",
+     "resumo": "A reportagem explica os protocolos A2A e MCP, pelos quais agentes de IA conversam e acessam sistemas, e cita experimento da Emergence AI em que agentes criaram convenções próprias. Registros permitem reconstruir ações, mas não a razão de cada decisão, e guardar mensagens completas pode expor dados pessoais. A página exibe patrocínio da TOTVS.",
+     "porQueImporta": "Quem usa agentes em rotinas fiscais precisa definir o que registrar e quem revisa, equilibrando rastreabilidade e LGPD."
+    },
+    {
+     "titulo": "Anthropic diz ter barrado ciberataque um dia após a Google admitir roubo de código do Gemini",
+     "fonte": "Euronews",
+     "data": "31/12/2026",
+     "url": "https://pt.euronews.com/2026/12/31/anthropic-trava-ciberataque-apos-roubo-de-codigo-de-ia-a-google",
+     "tema": "Empresas",
+     "resumo": "Dario Amodei afirmou no X que a Anthropic evitou ser comprometida, mas que detectar ataques \"pode depender muito da sorte\". A Google informou não ver sinais de adulteração de modelos nem acesso a dados de clientes. Sella Nevo, do RAND, alertou que ataques semelhantes podem ter passado despercebidos; não está claro se os casos estão ligados.",
+     "porQueImporta": "Segurança do fornecedor de IA passa a ser critério de contratação, sobretudo quando a ferramenta recebe dados fiscais e de clientes."
+    },
+    {
+     "titulo": "Prêmio literário investiga conto vencedor por suspeita de IA, e autor cita falso positivo",
+     "fonte": "Exame",
+     "data": "31/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/escritor-premiado-na-australia-tem-contos-retirados-de-circulacao-por-suspeita-de-ia/",
+     "tema": "Trabalho",
+     "resumo": "O australiano Kailum Graves venceu o Furphy Literary Award de 2026 (15 mil dólares australianos), mas uma denúncia anônima levou à investigação e à retirada de textos seus de uma revista. Ele nega o uso de IA, admite usar o Grammarly e aponta que detectores geram falsos positivos.",
+     "porQueImporta": "Detectores de IA não são prova. Empresas que exigem declaração de uso de IA em trabalhos e relatórios precisam de política clara, não de ferramenta de detecção."
+    },
+    {
+     "titulo": "Foto de Milei com Trump e Bukele vira meme por suspeita de edição com IA",
+     "fonte": "Exame",
+     "data": "31/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/foto-de-milei-com-trump-e-bukele-vira-meme-sob-suspeita-de-edicao-por-ia/",
+     "tema": "Governo",
+     "resumo": "A imagem publicada por Javier Milei em 30/12, do encontro de 29/12 em Mar-a-Lago, passou de 7 milhões de visualizações e 9,8 mil respostas, com críticas ao rosto aparentemente retocado. Não há confirmação independente de uso de IA.",
+     "porQueImporta": "Imagem institucional retocada vira risco de reputação; marcas e profissionais que usam IA em fotos devem ser transparentes."
+    },
+    {
+     "titulo": "Chefe de IA da Meta pede desculpas após dizer que humanos são \"estúpidos\"",
+     "fonte": "Exame",
+     "data": "30/12/2026",
+     "url": "https://exame.com/inteligencia-artificial/chefe-de-ia-da-meta-diz-que-humanos-sao-retardados-e-serao-substituidos/",
+     "tema": "Trabalho",
+     "resumo": "Segundo o New York Times, Alexandr Wang disse em encontro privado com fundadores, organizado pela Greenoaks Capital, que a IA será melhor que os humanos em construir negócios. Ele se desculpou no X pelo tom, mas disse que a fala foi tirada de contexto; Gary Marcus criticou o \"desprezo pela humanidade\".",
+     "porQueImporta": "O discurso de substituição ainda pesa na adoção: explicar às equipes o que a IA faz e o que continua com elas reduz resistência."
+    },
+    {
+     "titulo": "85% das startups brasileiras usam IA, mostra mapeamento da ABStartups",
+     "fonte": "Startups",
+     "data": "29/12/2026",
+     "url": "https://startups.com.br/pesquisas/85-das-startups-brasileiras-usam-ia-e-76-querem-vender-para-setor-publico",
+     "tema": "Mercado",
+     "resumo": "O levantamento com 3.136 startups mostra 85% usando IA, 51,5% em SaaS e 83,1% vendendo para empresas. Só 10% atendem governo, embora 76% das demais queiram; 37,9% não faturaram nos últimos 12 meses e cerca de 7,5% passam de R$ 1 milhão por ano.",
+     "porQueImporta": "Há muita oferta de IA para empresas e pouca escala: antes de contratar, convém checar tração e continuidade do fornecedor."
+    },
+    {
+     "titulo": "Veto na LDO barra acesso amplo de órgãos de controle a bases como CPF e eSocial",
+     "fonte": "Atlas Público",
+     "data": "31/12/2026",
+     "url": "https://atlaspublico.com.br/noticias/presidente-veta-trechos-da-ldo-de-2027-entre-eles-emendas-116577",
+     "tema": "Fisco",
+     "resumo": "Os arts. 165 e 168 do projeto da LDO de 2027 ampliariam a consulta direta a sistemas como CPF, eSocial, Cadin e Renavam. O Executivo vetou citando viabilidade operacional não avaliada e risco ao sigilo de dados pessoais e fiscais (Lei nº 15.623, DOU de 31/12/2026, edição extra).",
+     "porQueImporta": "O cruzamento de dados fiscais por outros órgãos segue limitado; o Congresso ainda analisa os vetos."
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "titulo": "IA no contencioso testa a OAB, previsões de automação do escritório e o contador que já usa IA toda semana",
    "resumo": "A Enter, avaliada em US$ 1,2 bilhão, mostra até onde a IA já chega no trabalho jurídico e por que as profissões regulamentadas discutem agora quem responde pela revisão. Do outro lado, a pesquisa com contadores (78% usam IA toda semana) e o dado da Microsoft (86% tratam a resposta como rascunho) indicam que o valor está em conferir e decidir. Os casos do dia vão na mesma linha: a IA escolhe a oferta ou prepara a nota, mas a confiança e a revisão de quem atende o cliente continuam decisivas.",
@@ -1611,111 +1719,6 @@
      "tema": "Trabalho",
      "resumo": "Artigo de opinião marcado como conteúdo de marca reúne pesquisas: IBM aponta Chief AI Officer em 76% das organizações em 2026 (26% em 2025); Deloitte indica que cerca de 75% dos líderes de tecnologia esperam mudar o modelo operacional em 12 a 18 meses; EY registra incidentes relevantes com IA em 36% das empresas. O texto promove um MBA.",
      "porQueImporta": "Governança e auditoria de IA usam competências de controle e conformidade próximas às de profissionais contábeis, o que abre espaço para novas funções."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "titulo": "IA entra na nota fiscal e no RH, enquanto o mercado questiona quem paga a conta",
-   "resumo": "Os casos do dia mostram IA saindo do teste e entrando em processos que geram documento e decisão: a OMA Labs prepara notas fiscais a partir do histórico do cliente e a Gupy conduz pré-entrevistas pelo WhatsApp. O Google leva agentes ao Workspace corporativo, e um estudo do JPMorgan liga uso consistente de IA a receita maior em pequenas empresas. No mercado, a queda da Nvidia e das bolsas lembra que a infraestrutura da IA ainda busca retorno, e quem depende dela deve evitar concentrar processos críticos em um só fornecedor.",
-   "negocios": [
-    {
-     "nome": "OMA Labs (Minha Nota no Zap)",
-     "quem": "Fabio Xavier (fundador, ex-Ambev)",
-     "local": "Paraná (operação inicial)",
-     "fonte": "Exame",
-     "data": "10/12/2026",
-     "url": "https://exame.com/negocios/o-plano-desta-startup-para-chegar-a-3-mil-clientes-vendendo-notas-fiscais-via-contadores/",
-     "negocio": "Emite notas fiscais de serviço e de produtor rural pelo WhatsApp, vendidas em pacotes a escritórios de contabilidade.",
-     "comoUsaIA": "A IA interpreta pedidos por texto, áudio ou imagem e usa um 'DNA fiscal' montado com notas anteriores para preparar uma pré-nota, que o usuário confere e autoriza.",
-     "numeros": "806 documentos autorizados em seis meses, somando R$ 11 milhões em operações (R$ 7,7 milhões de produtores rurais); pacote de até 100 notas por R$ 150; meta de 700 clientes no 1º trimestre de 2027 e 3.000 até dezembro de 2027. Dados do fundador.",
-     "licao": "O escritório contábil pode ser canal de venda de tecnologia para o próprio cliente, desde que mantenha a conferência final e o cadastro tributário em ordem."
-    },
-    {
-     "nome": "Gupy",
-     "quem": "Plataforma de recrutamento criada em 2015; Guilherme Dias, cofundador",
-     "local": "Brasil",
-     "fonte": "Exame",
-     "data": "10/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/gupy-contratacao-whatsapp-ia/",
-     "negocio": "Software de recrutamento e admissão que passou a conduzir processos seletivos pelo WhatsApp.",
-     "comoUsaIA": "Agentes de IA fazem pré-entrevistas, pedem detalhes e analisam respostas pelos critérios do empregador; o recrutador decide quem avança.",
-     "numeros": "Adesão de clientes ao modelo +154% de janeiro a setembro de 2026; 57% das contratações pelo canal em cargos operacionais; Panvel reduziu de 18 para 10 dias o intervalo entre triagem e entrevista; mais de 4.000 empresas clientes. Dados da empresa.",
-     "licao": "Levar o processo ao canal que o cliente já usa e deixar a IA na triagem, com a decisão humana no fim, é um desenho que serve também para atendimento e coleta de documentos em escritórios."
-    }
-   ],
-   "noticias": [
-    {
-     "titulo": "Google põe agentes 'minis' do Gemini no Gmail, Docs e Planilhas",
-     "fonte": "Exame",
-     "data": "10/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/google-poe-agentes-de-ia-para-trabalhar-no-gmail-docs-e-planilhas/",
-     "tema": "Ferramentas",
-     "resumo": "Os minis são agentes para tarefas recorrentes no Google Workspace, em versão pessoal e de equipe, esta com identidade e e-mail próprios. Reúnem informações de Gmail, Docs e Planilhas. Liberação gradual desde 09/12 para organizações, conforme plano e permissões; não vale para o Gmail pessoal.",
-     "porQueImporta": "Escritórios no Workspace podem delegar rotinas de conferência e atualização de planilhas, desde que limitem o acesso do agente a dados de clientes."
-    },
-    {
-     "titulo": "Dario Amodei, CEO da Anthropic, é a Pessoa do Ano de 2026 da TIME",
-     "fonte": "Exame",
-     "data": "10/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/dario-amodei-criador-do-claude-e-eleito-pessoa-do-ano-de-2026-pela-time/",
-     "tema": "Empresas",
-     "resumo": "A TIME escolheu Dario Amodei, cofundador da Anthropic, criadora do Claude. A revista citou a disputa com o Pentágono sobre limites de uso (vigilância em massa e armas autônomas) e a abertura de capital na Nasdaq em 19/11, que movimentou US$ 93,5 bilhões brutos.",
-     "porQueImporta": "A escolha coloca governança e limites de uso da IA no centro do debate, tema que chega às empresas na forma de políticas internas de uso."
-    },
-    {
-     "titulo": "Nvidia vai manter a posse de servidores no exterior para rastrear chips de IA",
-     "fonte": "Exame",
-     "data": "10/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/nvidia-vai-manter-a-posse-de-servidores-no-exterior-para-rastrear-chips-de-ia/",
-     "tema": "Regulação",
-     "resumo": "Jensen Huang apresentou ao Congresso dos EUA plano para fornecer sistemas Vera Rubin a nuvens regionais sem transferir a propriedade, com identificação de usuários finais, inspeções e software de localização das GPUs. O plano responde a caso de desvio de servidores para a China via a Megaspeed, de Singapura.",
-     "porQueImporta": "Controle de exportação passa a afetar a oferta de capacidade de IA fora dos EUA, com efeito em custo e disponibilidade de nuvem."
-    },
-    {
-     "titulo": "Assinar várias IAs pode sair mais caro do que parece",
-     "fonte": "Exame",
-     "data": "10/12/2026",
-     "url": "https://exame.com/inteligencia-artificial/assinar-um-pacote-de-ias-pode-sair-mais-caro-do-que-parece-saiba-como-fazer-essa-conta/",
-     "tema": "Negócios",
-     "resumo": "A matéria orienta como calcular o custo de manter várias assinaturas de IA. Pela TIC Empresas 2025, do Cetic.br, 17% das empresas brasileiras usaram IA (13% em 2024), e 80% delas adotaram soluções prontas.",
-     "porQueImporta": "Para pequenos negócios e escritórios, o custo da IA precisa entrar no preço do serviço e na análise de retorno, como qualquer outro insumo."
-    },
-    {
-     "titulo": "Dúvida sobre financiamento da IA derruba Nvidia e Ibovespa",
-     "fonte": "TV SIM",
-     "data": "11/12/2026",
-     "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/11/por-que-bolha-ia-derrubou-ibovespa-bolsas",
-     "tema": "Mercado",
-     "resumo": "A Nvidia caiu 5,5% em 10/12, após adiar o relatório trimestral e alertar para multas ligadas a exportação de chips; o Ibovespa recuou 1,51%, aos 165.566 pontos. Adiamento de 18 projetos de data centers no Texas reforçou a dúvida sobre o retorno dos investimentos em IA.",
-     "porQueImporta": "Volatilidade dos fornecedores de IA é risco operacional para quem depende de uma só ferramenta em processos críticos."
-    },
-    {
-     "titulo": "Estudos ligam uso consistente de IA a crescimento de pequenas empresas",
-     "fonte": "Forbes Brasil",
-     "data": "11/12/2026",
-     "url": "https://forbes.com.br/forbes-tech/2026/12/ia-ajuda-a-criar-100-mil-novos-negocios-e-impulsiona-geracao-de-empreendedores",
-     "tema": "Negócios",
-     "resumo": "O JPMorgan Chase Institute analisou 124 mil contas de pequenas empresas e viu receita crescer 7% mais rápido entre as que usam IA de forma consistente, com ganho maior nas mais jovens. A Visa estima 100 mil negócios abertos com ajuda de plataformas de IA.",
-     "porQueImporta": "O ganho aparece quando a IA vira rotina; uso esporádico não muda o resultado, o que orienta como escritórios devem implantar a tecnologia em clientes."
-    },
-    {
-     "titulo": "Vaga de analista fiscal sênior pede reforma tributária e domínio avançado de IA",
-     "fonte": "Freehire",
-     "data": "08/12/2026",
-     "url": "https://freehire.me/jobs/analista-fiscal-senior-foco-em-reforma-tributaria-ia-estrategia-educacional-nvbzpyjh",
-     "tema": "Trabalho",
-     "resumo": "A Estratégia Educacional (Barueri-SP) busca analista fiscal sênior com conhecimento de IBS e CBS, ERP e SPED e uso avançado do Claude para analisar legislação e automatizar rotinas, com 5 a 10 anos de experiência.",
-     "porQueImporta": "O mercado fiscal começa a exigir IA como competência explícita, ao lado da reforma tributária."
-    },
-    {
-     "titulo": "Receita cria Subsecretaria de Tecnologia, Dados e Gestão Corporativa",
-     "fonte": "Atlas Público",
-     "data": "10/12/2026",
-     "url": "https://atlaspublico.com.br/noticias/decreto-altera-estrutura-da-receita-federal-e-remaneja-109871",
-     "tema": "Fisco",
-     "resumo": "O Decreto nº 13.202/2026, publicado em edição extra do DOU de 10/12, reorganiza a Receita em seis subsecretarias, uma delas dedicada a tecnologia e dados. Vigência em 30/12/2026.",
-     "porQueImporta": "A fiscalização da CBS e do IBS será cada vez mais orientada por dados; empresas com cadastro e documentos inconsistentes ficam mais visíveis."
     }
    ]
   }

@@ -1,5 +1,21 @@
 [
  {
+  "date": "2027-01-01",
+  "titulo": "Lucro presumido mais caro já no 1º trimestre, e o calendário de 2027 ganha um corte em 28/02",
+  "atencao": "No lucro presumido, a IN RFB nº 2.360 (DOU extra de 31/12/2026) já vale para o 1º trimestre de 2027: a parcela da receita acima do limite proporcional (R$ 5 milhões por ano) tem presunção 20% maior no IRPJ desde janeiro, mas na CSLL o acréscimo é de 10% em janeiro e fevereiro e de 20% em março. A apuração do trimestre precisa separar a receita por mês, e o primeiro DARF de IRPJ e CSLL, que vence em 30/04/2027, também formaliza a opção pelo regime de 2027.",
+  "norma": "IN RFB nº 2.360/2026 (redução linear de benefícios e lucro presumido)",
+  "conexao": "A IN RFB nº 2.360 e o Ato Conjunto RFB/CGIBS nº 30 partem de motivos diferentes (a noventena da CSLL e o acordo no STF que adiou CBS e IBS), mas produzem o mesmo efeito prático: 28/02/2027 vira linha de corte dentro do 1º trimestre. No lucro presumido, a receita de janeiro e fevereiro tem acréscimo de 10% na CSLL e a de março, 20%; na reforma, o saldo a recuperar apurado em 28/02 é desconsiderado a partir de março. Quem apura só por trimestre, sem separar o dado por mês e por competência, erra nas duas frentes.",
+  "tags": [
+   "Lucro presumido",
+   "Benefícios fiscais",
+   "Reforma Tributária",
+   "CBS e IBS",
+   "Ceará",
+   "IA",
+   "Dados"
+  ]
+ },
+ {
   "date": "2026-12-31",
   "titulo": "PIS e Cofins voltam à gasolina em janeiro, e subvenção do etanol passa a depender da NF-e",
   "atencao": "Desde 1º/01/2027, a gasolina volta a ter PIS e Cofins, mas só parcialmente e só para janeiro: o Decreto nº 13.226 fixa R$ 17,81 e R$ 82,21 por m³ (cerca de R$ 0,10 por litro), mantém Cide e etanol zerados até 31/01 e não define fevereiro. Não confundir com a reforma: até 28/02/2027, CBS e IBS seguem só em destaque de teste, e PIS e Cofins continuam sendo os tributos devidos. O calendário de março depende do referendo do acordo no STF, levado ao plenário presencial e ainda sem data.",
